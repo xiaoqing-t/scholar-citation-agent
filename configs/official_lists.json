@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "description": "Phase B roster 自动候选的官方名单配置。URL 可替换；403/JS-only 页面跳过并在 review 中记录，不静默当作 0 人。",
+  "lists": [
+    {
+      "id": "acl_fellows",
+      "name": "ACL Fellows",
+      "tier": "T2",
+      "honor_type": "ACL Fellow",
+      "url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "parser": "acl_fellows",
+      "enabled": true
+    },
+    {
+      "id": "aaai_fellows",
+      "name": "AAAI Fellows",
+      "tier": "T2",
+      "honor_type": "AAAI Fellow",
+      "url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/current-aaai-members-who-are-fellows/",
+      "parser": "aaai_fellows",
+      "enabled": true
+    },
+    {
+      "id": "ieee_fellows",
+      "name": "IEEE Fellows",
+      "tier": "T2",
+      "honor_type": "IEEE Fellow",
+      "url": "https://services27.ieee.org/fellowsdirectory/home.html",
+      "parser": "generic_names",
+      "enabled": true
+    },
+    {
+      "id": "acm_fellows",
+      "name": "ACM Fellows",
+      "tier": "T2",
+      "honor_type": "ACM Fellow",
+      "url": "https://awards.acm.org/fellows/award-winners",
+      "parser": "generic_names",
+      "enabled": true
+    },
+    {
+      "id": "cas_academicians",
+      "name": "中国科学院院士（信息技术科学部静态页）",
+      "tier": "T1",
+      "honor_type": "中国科学院院士",
+      "url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/",
+      "parser": "cas_list",
+      "enabled": true
+    },
+    {
+      "id": "cae_academicians",
+      "name": "中国工程院院士",
+      "tier": "T1",
+      "honor_type": "中国工程院院士",
+      "url": "https://www.cae.cn/cae/html/main/col48/column_48_1.html",
+      "parser": "cae_list",
+      "enabled": true
+    },
+    {
+      "id": "turing_award",
+      "name": "ACM Turing Award",
+      "tier": "T1",
+      "honor_type": "图灵奖",
+      "url": "https://amturing.acm.org/byyear.cfm",
+      "parser": "generic_names",
+      "enabled": true
+    }
+  ],
+  "homepages": {},
+  "seed_roster": "configs/roster_v0.5.json",
+  "notes": [
+    "homepages 是可选的人工主页覆盖表：{归一化姓名或 ORCID: URL}；主路径仍是 ORCID researcher-urls + 官方名单。",
+    "seed_roster 只作为格式/补充来源，不作为唯一来源；来源条目必须自带 source_url 和 year。",
+    "LLM 默认关闭；开启时只允许抽取候选，必须回到 source_url 人工/规则核验。"
+  ]
+}

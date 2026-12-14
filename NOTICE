@@ -1,0 +1,14 @@
+This project uses public scholarly metadata and full-text sources. The MIT
+license covers the code in this repository only. Data and third-party content
+remain under their original terms.
+
+- OpenAlex: https://openalex.org/ (CC0 for the data)
+- Semantic Scholar Academic Graph API: https://api.semanticscholar.org/
+- Crossref: https://www.crossref.org/
+- arXiv: https://arxiv.org/
+- ORCID: https://orcid.org/
+- Unpaywall: https://unpaywall.org/
+
+This repository does not redistribute publisher PDFs, full-text caches, or
+bulk metadata dumps. Run the pipeline yourself and respect each source's
+rate limits and terms of service.

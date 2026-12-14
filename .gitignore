@@ -1,0 +1,25 @@
+# runtime data — never commit
+cache/
+out/
+identity_cache/
+probes/
+dist/
+*.zip
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
