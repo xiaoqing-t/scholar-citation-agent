@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "1d5f8eb63e85c6244ab27e7a2126975a184101ccc5d2d4ee407063f1ceff67a2",
+  "created_at": "2026-12-15T02:34:18+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F029-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We mine separate training corpora from 8k problems drawn from DeepMath-103K ( He et al., 2025 ) and 16k problems drawn from OpenMathInstruct-2 ( Toshniwal et al., 2025 ) .\", \"rationale\": \"The citing paper uses DeepMath-103K as a source dataset for mining training problems/corpora, not merely as a background citation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 30,
+    "output_tokens": 428,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

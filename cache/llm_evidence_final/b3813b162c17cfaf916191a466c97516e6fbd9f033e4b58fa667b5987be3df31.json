@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b3813b162c17cfaf916191a466c97516e6fbd9f033e4b58fa667b5987be3df31",
+  "created_at": "2026-12-15T02:32:09+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F064-Q1\", \"relation\": \"testbed\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We evaluate LongCat-AudioDiT-1B and -3.5B ( Xin et al., 2026 ) , which generate waveform latents, and F5-TTS ( Chen et al., 2025b ) , which generates mel-spectrograms.\", \"rationale\": \"The citing paper evaluates F5-TTS as one of the TTS systems in its quantization study, using it as an experimental system/testbed rather than as a backbone, dataset, or merely listing it as a baseline. No qualitative praise or criticism is expressed.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 77,
+    "output_tokens": 1193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

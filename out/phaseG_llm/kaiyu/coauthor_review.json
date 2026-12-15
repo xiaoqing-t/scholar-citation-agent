@@ -1,0 +1,1519 @@
+{
+ "scholar": "俞凯",
+ "scope": "补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。",
+ "directory_size": 521,
+ "verified_papers": 1,
+ "audit_gate": true,
+ "sources": {
+  "https://arxiv.org/abs/2507.19374": {
+   "url": "https://arxiv.org/abs/2507.19374",
+   "sha256": "61f04d456efd3a745948d488cfcdbf745159619c01950a3053c671cb6bda9f6b",
+   "retrieved": "2026-12-13T07:27:52.141772+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/abs/2606.00684": {
+   "url": "https://arxiv.org/abs/2606.00684",
+   "sha256": "84cc436fc45e068592f5fd65e1ae6270bbaa2227cf7146812fe55988586d8320",
+   "retrieved": "2026-12-13T07:27:56.318024+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/abs/2609.14743": {
+   "url": "https://arxiv.org/abs/2609.14743",
+   "sha256": "dfc11b5e50fbe440b569abb8c6ccbbb42ae73cb94f839545cef721426081a31f",
+   "retrieved": "2026-12-13T07:27:50.151961+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/html/2507.19374": {
+   "url": "https://arxiv.org/html/2507.19374",
+   "sha256": "938fe13ece5f1b6f140a33a11801cde39271b2e3771e187de0c1f4adff3d712c",
+   "retrieved": "2026-12-13T07:27:52.502439+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/html/2606.00684": {
+   "url": "https://arxiv.org/html/2606.00684",
+   "sha256": "13ba819acb614fd5e0b39cdfeaaa43b6ed6ee30859998bc7e8eac9e0dddd4e60",
+   "retrieved": "2026-12-13T07:27:57.227890+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/html/2609.14743": {
+   "url": "https://arxiv.org/html/2609.14743",
+   "sha256": "c7e0e10bffad2acc601bc18ca44702bc11f75b5b2225885fc146348fb466449b",
+   "retrieved": "2026-12-13T07:27:50.972025+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/pdf/2507.19374": {
+   "url": "https://arxiv.org/pdf/2507.19374",
+   "sha256": "8bfefe5970474aa4ca5d2664876fc913771cd2c94789fba0d63e024e5a2b5720",
+   "retrieved": "2026-12-13T07:27:53.619717+00:00",
+   "status": "cache"
+  },
+  "https://hai.stanford.edu/sitemap.xml": {
+   "url": "https://hai.stanford.edu/sitemap.xml",
+   "sha256": "85b0e51a9593fd904f2695e0204f0c2f4b7c52d605de3839c94b0e77cc38be1d",
+   "retrieved": "2026-12-13T07:27:49.191302+00:00",
+   "status": "cache"
+  },
+  "https://www.emma.cam.ac.uk/people": {
+   "url": "https://www.emma.cam.ac.uk/people",
+   "sha256": "eb3a38f358856a67871adc19f7b4e66a249bf282dab577f9b83eb8312d546433",
+   "retrieved": "2026-12-13T07:27:48.377313+00:00",
+   "status": "cache"
+  },
+  "https://www.emma.cam.ac.uk/people/mengjie-qian": {
+   "url": "https://www.emma.cam.ac.uk/people/mengjie-qian",
+   "sha256": "b596500f7d88b37f8fe7b828ea5510c9d9cc143b987ead760e2dc24737e65d7b",
+   "retrieved": "2026-12-13T07:27:55.258592+00:00",
+   "status": "cache"
+  },
+  "https://www.emma.cam.ac.uk/people/prof-mark-gales": {
+   "url": "https://www.emma.cam.ac.uk/people/prof-mark-gales",
+   "sha256": "00fa37c4da9f6ff4a5bc2dc438f250d1afac8c488e7c5b276f89bd3feb6651b3",
+   "retrieved": "2026-12-13T07:27:55.933975+00:00",
+   "status": "cache"
+  },
+  "https://www.isca-speech.org/ISCA-Fellow-Program": {
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program",
+   "sha256": "6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+   "retrieved": "2026-12-13T07:27:45.718474+00:00",
+   "status": "cache"
+  }
+ },
+ "results": [
+  {
+   "id": "F001",
+   "work": "F5-TTS",
+   "title": "FlowTTS-GRPO: Online Reinforcement Learning with Multi-Objective Reward Optimization for Flow-Matching Based Text-to-Speech",
+   "arxiv": "2606.23190",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F002",
+   "work": "F5-TTS",
+   "title": "PoDAR: Power-Decoupled Audio Representation for Generative Modeling",
+   "arxiv": "2605.10084",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F003",
+   "work": "F5-TTS",
+   "title": "AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing",
+   "arxiv": "2609.08936",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F004",
+   "work": "F5-TTS",
+   "title": "More Data, Fewer Diacritics: Scaling Arabic TTS",
+   "arxiv": "2603.01622",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F005",
+   "work": "F5-TTS",
+   "title": "Computational Narrative Understanding for Expressive Text-to-Speech",
+   "arxiv": "2509.04072",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F006",
+   "work": "F5-TTS",
+   "title": "Speech-based Person Retrieval",
+   "arxiv": "2611.35952",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F007",
+   "work": "F5-TTS",
+   "title": "Chaboom at ImageCLEF 2026 Deepfake Task: Multimodal Deepfake Detection and Generation",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F008",
+   "work": "F5-TTS",
+   "title": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning",
+   "arxiv": "2606.20266",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F009",
+   "work": "F5-TTS",
+   "title": "PFluxTTS: Hybrid Flow-Matching TTS with Robust Cross-Lingual Voice Cloning and Inference-Time Model Fusion",
+   "arxiv": "2602.04160",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F010",
+   "work": "F5-TTS",
+   "title": "LEMAS: Large A 150K-Hour Large-scale Extensible Multilingual Audio Suite with Generative Speech Models",
+   "arxiv": "2601.04233",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F011",
+   "work": "F5-TTS",
+   "title": "EZ-VC: Easy Zero-shot Any-to-Any Voice Conversion",
+   "arxiv": "2505.16691",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F012",
+   "work": "F5-TTS",
+   "title": "VoiceDesigner: Text-to-Voice Generation and Editing via Unified Diffusion Modeling and Data Augmentation",
+   "arxiv": "2608.13613",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F013",
+   "work": "F5-TTS",
+   "title": "Towards Real-world Environment-aware Zero-shot Text-to-speech Synthesis via Disentangled Audio Infilling",
+   "arxiv": "2608.03011",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F014",
+   "work": "F5-TTS",
+   "title": "MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis",
+   "arxiv": "2502.18924",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F015",
+   "work": "F5-TTS",
+   "title": "Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F016",
+   "work": "F5-TTS",
+   "title": "AffectDF: The Most Comprehensive Benchmark for Speech Deepfake Detection against Emotionally Expressive Attacks",
+   "arxiv": "2608.05507",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F017",
+   "work": "F5-TTS",
+   "title": "Cross-Lingual F5-TTS: Towards Language-Agnostic Voice Cloning and Speech Synthesis",
+   "arxiv": "2509.14579",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F018",
+   "work": "F5-TTS",
+   "title": "Seeing What You Say: Expressive Image Generation from Speech",
+   "arxiv": "2511.03423",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F019",
+   "work": "F5-TTS",
+   "title": "What Makes a Good Audio Prompt for Zero-Shot TTS? Learning Prompt Selection from Synthesis Outcomes",
+   "arxiv": "2610.40372",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F020",
+   "work": "F5-TTS",
+   "title": "Best-of-N TTS Evaluation is Confounded by ASR Family Alignment",
+   "arxiv": "2607.08256",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F021",
+   "work": "F5-TTS",
+   "title": "SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement",
+   "arxiv": "2509.24708",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F022",
+   "work": "F5-TTS",
+   "title": "Quantifying the Generation Modality Gap in Speech-Text Language Models",
+   "arxiv": "2609.14743",
+   "steps": [
+    "正文已有采用或复用线索，逐一检查所有署名，名单仅作候选",
+    "K. Livescu · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · K. Livescu → Karen Livescu",
+    "原文段落与参考条目 bib.bib25 均匹配目标论文",
+    "查到学会名单 · Karen Livescu / ISCA Fellow 2021，继续核对机构",
+    "未形成完整身份依据，仅保留原始引用判断"
+   ],
+   "matches": [],
+   "status": "unresolved",
+   "url": "https://arxiv.org/html/2609.14743",
+   "section": "IV-A Datasets",
+   "quote": "For C4, we use F5-TTS [ 25 ] to synthesize sampled sentences ( ∼ \\sim 2M).",
+   "impact": "method_adoption",
+   "bib": "[25] Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. JianZhao, K. Yu, and X. Chen, “F5-TTS: a fairytaler that fakes fluent and faithful speech with flow matching,” in Proc. ACL , 2025.",
+   "marker": "bib.bib25"
+  },
+  {
+   "id": "F023",
+   "work": "F5-TTS",
+   "title": "CineBrain: A Large-Scale Multi-Modal Brain Dataset During Naturalistic Audiovisual Narrative Processing",
+   "arxiv": "2503.06940",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F024",
+   "work": "F5-TTS",
+   "title": "VoiceTTA: Enhancing Zero-Shot Text-to-Speech via Reinforcement Learning-Based Test-Time Adaptation",
+   "arxiv": "2606.26534",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F025",
+   "work": "F5-TTS",
+   "title": "EZ-Ar-VC: Robust Arabic Voice Anonymization with Generalization across Dialects and Code-Switching",
+   "arxiv": "2611.01268",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F026",
+   "work": "F5-TTS",
+   "title": "Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing",
+   "arxiv": "2509.17052",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F027",
+   "work": "F5-TTS",
+   "title": "Lost in Phonation: Voice Quality Variation as an Evaluation Dimension for Speech Foundation Models",
+   "arxiv": "2510.25577",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F028",
+   "work": "F5-TTS",
+   "title": "P-MUSE: Prompt-MIDI-Optional Model for Unified Instrumental Music Synthesis and Editing",
+   "arxiv": "2608.01920",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F029",
+   "work": "F5-TTS",
+   "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions",
+   "arxiv": "2511.03334",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F030",
+   "work": "F5-TTS",
+   "title": "Zero-Shot Lombard Speech Synthesis with Controllable Style Embeddings",
+   "arxiv": "2601.12966",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F031",
+   "work": "F5-TTS",
+   "title": "Hi-Reco: High-Fidelity Real-Time Conversational Digital Humans",
+   "arxiv": "2511.12662",
+   "steps": [
+    "含比较或对照表达，未见明确采用动作，转人工复查"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F032",
+   "work": "F5-TTS",
+   "title": "F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization",
+   "arxiv": "2504.02407",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F033",
+   "work": "F5-TTS",
+   "title": "Semantic-VAE: Semantic-Alignment Latent Representation for Better Speech Synthesis",
+   "arxiv": "2509.22167",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F034",
+   "work": "F5-TTS",
+   "title": "UltraEdit: Text-Guided Editing with Adaptive Coupling",
+   "arxiv": "2611.35262",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F035",
+   "work": "F5-TTS",
+   "title": "Synthetic Audio Generation Framework for Air Traffic Control Speech Recognition",
+   "arxiv": "2606.21340",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F036",
+   "work": "F5-TTS",
+   "title": "Improving Contextual Biasing in Chinese ASR via Multimodal Large Language Models",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F037",
+   "work": "F5-TTS",
+   "title": "Improved Intelligibility of Dysarthric Speech using Conditional Flow Matching",
+   "arxiv": "2506.16127",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F038",
+   "work": "F5-TTS",
+   "title": "DeepDubber-V1: Towards High Quality and Dialogue, Narration, Monologue Adaptive Movie Dubbing Via Multi-Modal Chain-of-Thoughts Reasoning Guidance",
+   "arxiv": "2503.23660",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F039",
+   "work": "F5-TTS",
+   "title": "NormToken: Speaker- and Duration-Normalized Semantic Speech Tokens via Iterative S2U-T2U Refinement",
+   "arxiv": "2608.16235",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F040",
+   "work": "F5-TTS",
+   "title": "MM-MovieDubber: Towards Multi-Modal Learning for Multi-Modal Movie Dubbing",
+   "arxiv": "2505.16279",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F041",
+   "work": "F5-TTS",
+   "title": "Fish Audio Drama 3 Technical Report",
+   "arxiv": "2610.18010",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F042",
+   "work": "F5-TTS",
+   "title": "DiTReducio: A Training-Free Acceleration for DiT-Based TTS via Progressive Calibration",
+   "arxiv": "2509.09748",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F043",
+   "work": "F5-TTS",
+   "title": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis",
+   "arxiv": "2601.13802",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F044",
+   "work": "F5-TTS",
+   "title": "Beyond Sentence-level Labels: Integrating Conversational Context and Personal Experience for Natural Emotional Expression",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F045",
+   "work": "F5-TTS",
+   "title": "DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech",
+   "arxiv": "2607.04140",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F046",
+   "work": "F5-TTS",
+   "title": "FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations",
+   "arxiv": "2605.24618",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F047",
+   "work": "F5-TTS",
+   "title": "Data Augmentation for Spoken Grammatical Error Correction",
+   "arxiv": "2507.19374",
+   "steps": [
+    "正文已有采用或复用线索，逐一检查所有署名，名单仅作候选",
+    "Meng-Jie Qian · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · Meng-Jie Qian → Mengjie Qian",
+    "M. Gales · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · M. Gales → Mark J. F. Gales",
+    "K. Knill · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · K. Knill → Kate M. Knill",
+    "原文段落与参考条目 bib.bib20 均匹配目标论文",
+    "HTML 未能绑定个人机构，回读 PDF 首页，仅接受单一机构署名",
+    "PDF 首页 · Data Augmentation for Spoken Grammatical Error Correction Penny Karanasou, Mengjie Qian, Stefano Bann`o, Mark J.F. Gales, Kate M. Knill 1ALTA Institute, Department of Engineering, University of Cambridge, UK",
+    "机构主页未同时确认姓名与荣誉，保留待查",
+    "查到学会名单 · Mark Gales / ISCA Fellow 2019，继续核对机构",
+    "机构主页确认 · Mark J. F. Gales / IEEE Fellow, ISCA Fellow",
+    "查到学会名单 · Kate Knill / ISCA Fellow 2023，继续核对机构",
+    "共同署名团队证据成立，仅说明论文层面的使用，不推断个人评价或独立增益"
+   ],
+   "matches": [
+    {
+     "alias": "M. Gales",
+     "author": "Mark J. F. Gales",
+     "institution": "University of Cambridge",
+     "profile": "https://www.emma.cam.ac.uk/people/prof-mark-gales",
+     "honors": [
+      "IEEE Fellow",
+      "ISCA Fellow"
+     ],
+     "society": [
+      {
+       "name": "Mark Gales",
+       "honor": "ISCA Fellow",
+       "year": 2019,
+       "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+      }
+     ]
+    }
+   ],
+   "status": "verified_team",
+   "url": "https://arxiv.org/html/2507.19374",
+   "section": "2.3 TTS module",
+   "quote": "Our chosen TTS is a pretrained F5-TTS model [ 20 ] , a flow-matching non-autoregressive TTS system based on Diffusion Transformer [ 21 ] . Trained on a 100 ​ K 100K hours multilingual dataset, F5-TTS demonstrates natural and expressive zero-shot capabilities and offers faster inference compared to other diffusion-based models.",
+   "impact": "method_adoption",
+   "bib": "[20] Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen, “F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching,” 2024. [Online]. Available: https://arxiv.org/abs/2410.06885",
+   "marker": "bib.bib20"
+  },
+  {
+   "id": "F048",
+   "work": "F5-TTS",
+   "title": "Learning task-specific subspaces via interventional post-training of speech foundation models",
+   "arxiv": "2606.17967",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F049",
+   "work": "F5-TTS",
+   "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching",
+   "arxiv": "2510.08373",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F050",
+   "work": "F5-TTS",
+   "title": "SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis",
+   "arxiv": "2508.07944",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F051",
+   "work": "F5-TTS",
+   "title": "Certas Palavras: A 1980s-90s Brazilian Radio Corpus to Test TTS Models in Noisy Multi-Speaker Dialogues",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F052",
+   "work": "F5-TTS",
+   "title": "Time-Layer Adaptive Alignment for Speaker Similarity in Flow-Matching Based Zero-Shot TTS",
+   "arxiv": "2511.09995",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F053",
+   "work": "F5-TTS",
+   "title": "MM-Sonate: Multimodal Controllable Audio-Video Generation with Zero-Shot Voice Cloning",
+   "arxiv": "2601.01568",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F054",
+   "work": "F5-TTS",
+   "title": "Toward Human-Aligned Judgement of Speech Emotion Similarity",
+   "arxiv": "2609.32504",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F055",
+   "work": "F5-TTS",
+   "title": "Multi-Backbone Self-Supervised Ensembles for Audio Deepfake Detection and a Cross-Track Analysis of Generation-Detection Asymmetry",
+   "arxiv": "2608.01796",
+   "steps": [
+    "含比较或对照表达，未见明确采用动作，转人工复查"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F056",
+   "work": "F5-TTS",
+   "title": "SafeSpeech: Robust and Universal Voice Protection Against Malicious Speech Synthesis",
+   "arxiv": "2504.09839",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F057",
+   "work": "F5-TTS",
+   "title": "Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation",
+   "arxiv": "2510.01284",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F058",
+   "work": "F5-TTS",
+   "title": "Local Diagnostics of Continuous Normalizing Flow for Out-of-Distribution Detection",
+   "arxiv": "2606.00684",
+   "steps": [
+    "正文已有采用或复用线索，逐一检查所有署名，名单仅作候选",
+    "Torbjørn Svendsen · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · Torbjørn Svendsen → Torbjørn Svendsen",
+    "原文段落与参考条目 bib.bib8 均匹配目标论文",
+    "查到学会名单 · Torbjørn Svendsen / ISCA Fellow 2024，继续核对机构",
+    "未形成完整身份依据，仅保留原始引用判断"
+   ],
+   "matches": [],
+   "status": "unresolved",
+   "url": "https://arxiv.org/html/2606.00684",
+   "section": "4.2.1 Experimental Settings",
+   "quote": "We use a publicly available pretrained model for TTS called F5-TTS [ 6 ] . This is a CNF-based model trained with flow-matching with optimal-transport path on roughly 100,000 hours of diverse speech data (details in Appendix A ).",
+   "impact": "method_adoption",
+   "bib": "[6] Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen (2024) F5-TTS: a fairytaler that fakes fluent and faithful speech with flow matching . arXiv preprint arXiv:2410.06885 . Cited by: Appendix A , §4.2.1 .",
+   "marker": "bib.bib8"
+  },
+  {
+   "id": "F059",
+   "work": "F5-TTS",
+   "title": "JoyVoice: Long-Context Conditioning for Anthropomorphic Multi-Speaker Conversational Synthesis",
+   "arxiv": "2512.19090",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F060",
+   "work": "F5-TTS",
+   "title": "Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation",
+   "arxiv": "2512.23278",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F061",
+   "work": "F5-TTS",
+   "title": "Beyond Utterance-Level Speaker Similarity: Perception-Aligned Segmental Evaluation of Accent in Speech Generation",
+   "arxiv": "2610.37912",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F062",
+   "work": "F5-TTS",
+   "title": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F063",
+   "work": "F5-TTS",
+   "title": "SyncSpeech: Low-Latency and Efficient Dual-Stream Text-to-Speech based on Temporal Masked Transformer",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F064",
+   "work": "F5-TTS",
+   "title": "TTS-Q: Speaker-Aware Post-Training Quantization of Text-to-Speech Diffusion Transformers",
+   "arxiv": "2610.12474",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F065",
+   "work": "F5-TTS",
+   "title": "Zero-Shot TTS with Enhanced Audio Prompts: BSC Submission for the 2026 WildSpoof Challenge TTS Track",
+   "arxiv": "2602.05770",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F066",
+   "work": "F5-TTS",
+   "title": "ZipL-Dialog: Memory-Efficient Long-Form Spoken Dialog Synthesis via Latent Flow Matching",
+   "arxiv": "2607.12496",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F067",
+   "work": "F5-TTS",
+   "title": "Spoken question answering for visual queries",
+   "arxiv": "2505.23308",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F068",
+   "work": "F5-TTS",
+   "title": "Few-Shot Speech Deepfake Detection Adaptation with Gaussian Processes",
+   "arxiv": "2505.23619",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F069",
+   "work": "F5-TTS",
+   "title": "Streaming Sequence-to-Sequence Learning with Delayed Streams Modeling",
+   "arxiv": "2509.08753",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F070",
+   "work": "F5-TTS",
+   "title": "Tacit-TTS: From Autoregressive Decoding to Masked Prediction for Efficient Transcript-Free Voice Cloning",
+   "arxiv": "2609.38658",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F071",
+   "work": "F5-TTS",
+   "title": "The State Of TTS: A Case Study with Human Fooling Rates",
+   "arxiv": "2508.04179",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F072",
+   "work": "F5-TTS",
+   "title": "Probabilistic Verification of Voice Anti-Spoofing Models",
+   "arxiv": "2603.10713",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F073",
+   "work": "F5-TTS",
+   "title": "TwinShift: Benchmarking Audio Deepfake Detection across Synthesizer and Speaker Shifts",
+   "arxiv": "2510.23096",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F074",
+   "work": "F5-TTS",
+   "title": "PilotTTS: A Disciplined Modular Recipe for Competitive Speech Synthesis",
+   "arxiv": "2605.27258",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F075",
+   "work": "F5-TTS",
+   "title": "Speech Quality-Based Localization of Low-Quality Speech and Text-to-Speech Synthesis Artefacts",
+   "arxiv": "2601.21886",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F076",
+   "work": "F5-TTS",
+   "title": "MRSAudio: A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations",
+   "arxiv": "2510.10396",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F077",
+   "work": "F5-TTS",
+   "title": "FlexSpeech: Towards Stable, Controllable and Expressive Text-to-Speech",
+   "arxiv": "2505.05159",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F078",
+   "work": "F5-TTS",
+   "title": "A Scalable Pipeline for Enabling Non-Verbal Speech Generation and Understanding",
+   "arxiv": "2508.05385",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F079",
+   "work": "F5-TTS",
+   "title": "TTS-CtrlNet: Time varying emotion aligned text-to-speech generation with ControlNet",
+   "arxiv": "2507.04349",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F080",
+   "work": "F5-TTS",
+   "title": "When Text-to-Speech Speaks in Your Voice: A Study on Public Perception",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F081",
+   "work": "F5-TTS",
+   "title": "MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation",
+   "arxiv": "2411.15262",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F082",
+   "work": "F5-TTS",
+   "title": "LIUM Submission for IWSLT 2026 Low-resource Speech Translation Track",
+   "arxiv": "",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F083",
+   "work": "F5-TTS",
+   "title": "Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS",
+   "arxiv": "2611.29985",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F084",
+   "work": "F5-TTS",
+   "title": "MADBench: A Benchmark for Modality-Aware Audio Deepfake Detection",
+   "arxiv": "2608.09593",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F085",
+   "work": "F5-TTS",
+   "title": "SARA: A Dual-Stream VAE for High-Fidelity Speech Generation via Integrating Semantic and Acoustic Representations",
+   "arxiv": "2606.11611",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F086",
+   "work": "F5-TTS",
+   "title": "DEFINE: Exemplar-Guided Accent Control for Zero-Shot TTS",
+   "arxiv": "2609.32777",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F087",
+   "work": "F5-TTS",
+   "title": "SNAP: Speaker Nulling for Artifact Projection in Speech Deepfake Detection",
+   "arxiv": "2603.20686",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F088",
+   "work": "F5-TTS",
+   "title": "VoXtream2: Full-stream TTS with dynamic speaking rate control",
+   "arxiv": "2603.13518",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F089",
+   "work": "F5-TTS",
+   "title": "Nord-Parl-TTS: Finnish and Swedish TTS Dataset from Parliament Speech",
+   "arxiv": "2509.17988",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F090",
+   "work": "F5-TTS",
+   "title": "CAST-TTS: A Simple Cross-Attention Framework for Unified Timbre Control in TTS",
+   "arxiv": "2603.16280",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F091",
+   "work": "F5-TTS",
+   "title": "Erasing Your Voice Before It's Heard: Training-free Speaker Unlearning for Zero-shot Text-to-Speech",
+   "arxiv": "2601.20481",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F092",
+   "work": "F5-TTS",
+   "title": "DMOSpeech 2: Reinforcement Learning for Duration Prediction in Metric-Optimized Speech Synthesis",
+   "arxiv": "2507.14988",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F093",
+   "work": "F5-TTS",
+   "title": "Region-Aware Masking for Accent-Robust Cross-Lingual Text-to-Speech",
+   "arxiv": "2610.07524",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F094",
+   "work": "F5-TTS",
+   "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+   "arxiv": "2604.00688",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F095",
+   "work": "F5-TTS",
+   "title": "ReaFlow-TTS: Realization-Conditioned Flow Matching for High-Quality and Controllable Speech Synthesis",
+   "arxiv": "2609.28906",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F096",
+   "work": "F5-TTS",
+   "title": "Scaling phoneme-based TTS augmentation for ASR: A unified pipeline and controlled study",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F097",
+   "work": "F5-TTS",
+   "title": "ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis",
+   "arxiv": "2601.03632",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F098",
+   "work": "F5-TTS",
+   "title": "InstructAudio: Unified speech and music generation with natural language instruction",
+   "arxiv": "2511.18487",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F099",
+   "work": "F5-TTS",
+   "title": "VISAGENT: An Agent-Based End-to-End Voice Interaction System",
+   "arxiv": "2610.26168",
+   "steps": [
+    "含比较或对照表达，未见明确采用动作，转人工复查"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F100",
+   "work": "F5-TTS",
+   "title": "SV++’s Vietnamese Spoofing-Aware Speaker Verification Systems for VLSP 2025",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F101",
+   "work": "F5-TTS",
+   "title": "On the Distillation Loss Functions of Speech VAE for Unified Reconstruction, Understanding, and Generation",
+   "arxiv": "2604.12383",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F102",
+   "work": "F5-TTS",
+   "title": "Phir Hera Fairy: An English Fairytaler is a Strong Faker of Fluent Speech in Low-Resource Indian Languages",
+   "arxiv": "2505.20693",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F103",
+   "work": "F5-TTS",
+   "title": "Towards Emotionally Consistent Text-Based Speech Editing: Introducing EmoCorrector and The ECD-TSE Dataset",
+   "arxiv": "2505.20341",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F104",
+   "work": "F5-TTS",
+   "title": "Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models",
+   "arxiv": "2511.11039",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F105",
+   "work": "F5-TTS",
+   "title": "ILT-Iterative LoRA Training through Focus-Feedback-Fix for Multilingual Speech Recognition",
+   "arxiv": "2507.08477",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F106",
+   "work": "F5-TTS",
+   "title": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+   "arxiv": "2605.05611",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F107",
+   "work": "LGESQL",
+   "title": "STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing",
+   "arxiv": "2210.11888",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F108",
+   "work": "LGESQL",
+   "title": "Assessing the utility of text-to-SQL approaches for satisfying software developer information needs",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F109",
+   "work": "LGESQL",
+   "title": "G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F110",
+   "work": "LGESQL",
+   "title": "TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information",
+   "arxiv": "",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F111",
+   "work": "LGESQL",
+   "title": "SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis",
+   "arxiv": "2504.04301",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F112",
+   "work": "LGESQL",
+   "title": "Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing",
+   "arxiv": "2206.14017",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F113",
+   "work": "LGESQL",
+   "title": "xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph",
+   "arxiv": "2210.03768",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F114",
+   "work": "LGESQL",
+   "title": "SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset",
+   "arxiv": "2208.12711",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F115",
+   "work": "LGESQL",
+   "title": "Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F116",
+   "work": "LGESQL",
+   "title": "FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F117",
+   "work": "LGESQL",
+   "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+   "arxiv": "2305.15891",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F118",
+   "work": "LGESQL",
+   "title": "S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers",
+   "arxiv": "2203.06958",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C001",
+   "work": "F5-TTS",
+   "title": "VoiceCraft-X: Unifying Multilingual, Voice-Cloning Speech Synthesis and Speech Editing",
+   "arxiv": "2511.12347",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C002",
+   "work": "F5-TTS",
+   "title": "Traceable TTS: Toward Watermark-Free TTS with Strong Traceability",
+   "arxiv": "2507.03887",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C004",
+   "work": "very-deep-CNN",
+   "title": "Linguistic Search Optimization for Deep Learning Based LVCSR",
+   "arxiv": "1808.00687",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C006",
+   "work": "very-deep-CNN",
+   "title": "Exploring sequence transformation in magnetic resonance imaging via deep learning using data from a single asymptomatic patient",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C008",
+   "work": "very-deep-CNN",
+   "title": "A Review on Deep Learning Architectures for Speech Recognition",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C011",
+   "work": "LGESQL",
+   "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+   "arxiv": "2303.13547",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C012",
+   "work": "LGESQL",
+   "title": "Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  }
+ ]
+}

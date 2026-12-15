@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "5a93e1baeefa9ff7ccc5b3f32d509e7c3ae17a4c5d155d344ea568a224af9d40",
+  "created_at": "2026-12-15T02:32:55+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"F095-Q1\",\"relation\":\"resource_dataset\",\"polarity\":\"neutral\",\"resource_kind\":\"dataset\",\"evidence_span\":\"Synthesis quality was evaluated on 1,127 same-speaker, cross-sentence pairs from F5-TTS [ 1 ] (LibriSpeech-PC test-clean [ 14 ] ).\",\"rationale\":\"The citing paper uses evaluation pairs from F5-TTS/LibriSpeech-PC test-clean as a benchmark for synthesis quality, indicating dataset/benchmark reuse rather than using or extending the F5-TTS model itself.\",\"confidence\":\"high\"}",
+  "usage": {
+    "input_tokens": 45,
+    "output_tokens": 1155,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

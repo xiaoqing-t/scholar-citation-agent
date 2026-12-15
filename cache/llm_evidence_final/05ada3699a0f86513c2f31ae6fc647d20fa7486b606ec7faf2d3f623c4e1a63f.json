@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "05ada3699a0f86513c2f31ae6fc647d20fa7486b606ec7faf2d3f623c4e1a63f",
+  "created_at": "2026-12-15T02:34:13+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F015-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For the strong-to-weak and single-teacher scenarios, we use the DeepMath-103K He et al. (2025b) dataset filtered to difficulty level 6, following Yang et al. (2026b) .\", \"rationale\": \"The citing paper explicitly uses the target DeepMath-103K dataset, filtered by difficulty, as training data in its experimental scenarios.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 11,
+    "output_tokens": 278,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

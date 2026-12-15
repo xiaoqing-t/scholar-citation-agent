@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "91102eaaf7b11d5604b244dbb32ac10a75bc679127d5ef0efa561ef0b1bdbbb3",
+  "created_at": "2026-12-15T02:31:46+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F063-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Additionally, we compared the open-sourced TTS model MaskGCT (Wang et al., 2024), F5-TTS (Chen et al., 2024b), and VALL-E (Wang et al., 2023), which were trained on large-scale data.\", \"rationale\": \"The citing paper lists F5-TTS as one of several open-sourced TTS models used for comparison; there is no indication that it is adopted as a component, extended, or used as a resource for data generation/evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1214,
+    "output_tokens": 283,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

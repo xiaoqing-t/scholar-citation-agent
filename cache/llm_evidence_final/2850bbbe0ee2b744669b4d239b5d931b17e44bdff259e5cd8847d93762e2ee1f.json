@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "2850bbbe0ee2b744669b4d239b5d931b17e44bdff259e5cd8847d93762e2ee1f",
+  "created_at": "2026-12-15T02:34:15+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F021-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For difficulty diversity, we adopt the open-source Deepmath-103K corpus [ 18 ] , which contains 10 difficulty levels and covers diverse mathematical subdomains.\", \"rationale\": \"The citing paper explicitly adopts and samples from DeepMath-103K as a dataset for training/validation data, so the target is used as a resource dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 99,
+    "output_tokens": 290,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

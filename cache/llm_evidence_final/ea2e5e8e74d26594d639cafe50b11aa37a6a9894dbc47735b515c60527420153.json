@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "ea2e5e8e74d26594d639cafe50b11aa37a6a9894dbc47735b515c60527420153",
+  "created_at": "2026-12-15T02:34:23+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F050-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"Using DeepMath-103K ( He et al., 2026 ) , we construct two correctness-controlled subsets of 7,000 prompts each\", \"rationale\": \"The citing paper uses the target dataset, DeepMath-103K, to construct correctness-controlled prompt subsets for its experiments. This is a dataset use rather than a model, code, or baseline-only mention.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 78,
+    "output_tokens": 272,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

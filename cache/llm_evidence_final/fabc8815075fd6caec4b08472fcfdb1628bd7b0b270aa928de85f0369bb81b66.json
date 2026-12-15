@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "fabc8815075fd6caec4b08472fcfdb1628bd7b0b270aa928de85f0369bb81b66",
+  "created_at": "2026-12-15T02:31:59+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F072-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To evaluate the efficiency of the method against TTS and VC methods, we generated data using the following open-source generative models: Vosk 1 1 1 https://pypi.org/project/vosk-tts , Silero 2 2 2 https://pypi.org/project/silero-tts , Coqui XTTS-v2 3 3 3 https://huggingface.co/coqui/XTTS-v2 [ 1 ] , f5-TTS [ 52 ] , CosyVoice 4 4 4 https://github.com/FunAudioLLM/CosyVoice , and proprietary models of ElevenLabs 5 5 5 https://elevenlabs.io and Finevoice 6 6 6 https://finevoice.ai .\", \"rationale\": \"The citing paper uses F5-TTS as one of several open-source generative models to generate speech data for evaluating its anti-spoofing verification method. This is off-the-shelf model use for producing evaluation material for a different task, so it is resource_model rather than component or baseline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 106,
+    "output_tokens": 1001,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

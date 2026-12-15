@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "8c6e957c98d5826948dcca4487b9b44b77901f538c42b6ccc8622e3517acc6b5",
+  "created_at": "2026-12-15T02:34:10+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F010-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"we use DeepMath-103K ( He et al., 2025 ) for training\", \"rationale\": \"The citing paper explicitly states that it uses the target dataset DeepMath-103K for training, making this a dataset resource use.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 35,
+    "output_tokens": 259,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

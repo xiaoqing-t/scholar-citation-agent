@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "a7f2f03e331de7e9592aa684b57412bf34c1f174477acf47cadbe1a1f91c21c0",
+  "created_at": "2026-12-15T02:31:11+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F017-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Our baseline is open-sourced F5-TTS-Base [ 9 ] , which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings.\", \"rationale\": \"The window explicitly states that F5-TTS-Base is the baseline model used for comparison; no explicit adoption as a backbone or extension is stated in this window.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 40,
+    "output_tokens": 1173,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b084a29d7f950df21d4eb74a9adffd751583b33e5500eba7e3785f9cb3514bf6",
+  "created_at": "2026-12-15T02:34:12+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F006-Q1\", \"relation\": \"no_use\", \"polarity\": \"unclear\", \"resource_kind\": \"na\", \"evidence_span\": \"GRPO ( He et al., 2025 ) , and its variants, including GSPO ( Zheng et al., 2025 ) in the Qwen series and DAPO ( Yu et al., 2025 ) , have achieved great success in replacing value functions with group sampling and average-advantage baselines for coarse-grained estimation of advantages.\", \"rationale\": \"The only window discusses GRPO and related RL methods; it does not mention or use DeepMath-103K, so there is no evidence of dataset/model/code use or evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1391,
+    "output_tokens": 696,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

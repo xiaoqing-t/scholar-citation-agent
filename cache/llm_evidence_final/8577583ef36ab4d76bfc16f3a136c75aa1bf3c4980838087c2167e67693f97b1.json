@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "8577583ef36ab4d76bfc16f3a136c75aa1bf3c4980838087c2167e67693f97b1",
+  "created_at": "2026-12-15T02:29:51+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C005-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and science [ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ] .\", \"rationale\": \"The target is cited only as part of a generic related-work list of prior evaluation work, with no specific mention or adoption of SciEval.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1341,
+    "output_tokens": 933,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

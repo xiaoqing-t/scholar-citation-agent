@@ -1,0 +1,353 @@
+{
+  "schema_version": "0.8",
+  "phase": "phase5_auto",
+  "description": "由 bootstrap_config.py 从「学者信息 + 调查范围」自动生成的配置候选；别名/代表作/关键词均需人工确认。",
+  "generated_at": "2026-12-10T01:50:21+08:00",
+  "bootstrap": {
+    "tool": "bootstrap_config.py",
+    "input": {
+      "scholar": "Kai Yu",
+      "institution": "Shanghai Jiao Tong University",
+      "author_ids": [
+        "A5043098653"
+      ],
+      "orcid": "",
+      "homepage": ""
+    },
+    "author_resolution": {
+      "route": "author_id",
+      "selected": {
+        "id": "A5043098653",
+        "name": "Kai Yu",
+        "orcid": "https://orcid.org/0000-0002-7102-9826",
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 540,
+        "cited_by_count": 14967
+      },
+      "notes": [
+        "已用作者传入的 OpenAlex author id 消歧"
+      ]
+    },
+    "enrich_cache": {
+      "works_request": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\openalex_79e55aa9a0f47a14a6c3458d.json",
+      "cache_hit": true,
+      "enriched": 30
+    },
+    "selection_rule": "auto_top_cited",
+    "works_total": 200,
+    "candidates_considered": 20,
+    "excluded": [
+      {
+        "title": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+        "year": 2025,
+        "cited_by_count": 43,
+        "reason": "按标题去重，保留被引更高的版本"
+      },
+      {
+        "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching",
+        "year": 2021,
+        "cited_by_count": 19,
+        "reason": "按标题去重，保留被引更高的版本"
+      },
+      {
+        "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+        "year": 2009,
+        "cited_by_count": 563,
+        "reason": "年份 2009 < 2010"
+      },
+      {
+        "title": "Towards a new generation of artificial intelligence in China",
+        "year": 2020,
+        "cited_by_count": 365,
+        "reason": "无摘要且标题无方法/实验对象信号（疑似评论/政策文章）"
+      },
+      {
+        "title": "Spoken language understanding from unaligned data using discriminative classification models",
+        "year": 2009,
+        "cited_by_count": 127,
+        "reason": "年份 2009 < 2010"
+      },
+      {
+        "title": "Training LVCSR Systems on Thousands of Hours of Data",
+        "year": 2006,
+        "cited_by_count": 65,
+        "reason": "年份 2006 < 2010"
+      },
+      {
+        "title": "k-nearest neighbor Monte-Carlo control algorithm for POMDP-based dialogue systems",
+        "year": 2009,
+        "cited_by_count": 41,
+        "reason": "年份 2009 < 2010"
+      },
+      {
+        "title": "Training and evaluation of the HIS POMDP dialogue system in noise",
+        "year": 2008,
+        "cited_by_count": 40,
+        "reason": "年份 2008 < 2010"
+      },
+      {
+        "title": "Evaluating semantic-level confidence scores with multiple hypotheses",
+        "year": 2008,
+        "cited_by_count": 31,
+        "reason": "年份 2008 < 2010"
+      },
+      {
+        "title": "Generating and evaluating segmentations for automatic speech recognition of conversational telephone speech",
+        "year": 2004,
+        "cited_by_count": 27,
+        "reason": "年份 2004 < 2010"
+      },
+      {
+        "title": "Discriminative cluster adaptive training",
+        "year": 2006,
+        "cited_by_count": 26,
+        "reason": "年份 2006 < 2010"
+      },
+      {
+        "title": "Unsupervised Adaptation With Discriminative Mapping Transforms",
+        "year": 2009,
+        "cited_by_count": 24,
+        "reason": "年份 2009 < 2010"
+      },
+      {
+        "title": "Bayesian Adaptive Inference and Adaptive Training",
+        "year": 2007,
+        "cited_by_count": 24,
+        "reason": "年份 2007 < 2010"
+      },
+      {
+        "title": "Transformation-based learning for semantic parsing",
+        "year": 2009,
+        "cited_by_count": 23,
+        "reason": "年份 2009 < 2010"
+      },
+      {
+        "title": "Probablistic modelling of F0 in unvoiced regions in HMM based speech synthesis",
+        "year": 2009,
+        "cited_by_count": 22,
+        "reason": "年份 2009 < 2010"
+      },
+      {
+        "title": "Development of a phonetic system for large vocabulary Arabic speech recognition",
+        "year": 2007,
+        "cited_by_count": 22,
+        "reason": "年份 2007 < 2010"
+      },
+      {
+        "title": "Speech Recognition System Combination for Machine Translation",
+        "year": 2007,
+        "cited_by_count": 21,
+        "reason": "年份 2007 < 2010"
+      }
+    ],
+    "warnings": [
+      "自动别名可能漏掉领域社区昵称（例如 VGG）；通用词黑名单会主动排除 VGG/CNN/LLM 等。",
+      "自动关键词只是候选；报告中的方向性判断仍需人工确认。",
+      "自动代表作按被引数排序，不等于组内认可的代表作；报告需说明筛选规则。"
+    ]
+  },
+  "scholar": {
+    "name": "Kai Yu",
+    "name_en": "Kai Yu",
+    "institution": "Shanghai Jiao Tong University",
+    "homepage": "",
+    "author_ids": [
+      "A5043098653"
+    ],
+    "orcid": "https://orcid.org/0000-0002-7102-9826",
+    "disambiguation": {
+      "route": "author_id",
+      "evidence": [
+        "已用作者传入的 OpenAlex author id 消歧"
+      ],
+      "candidates_considered": [
+        {
+          "id": "A5043098653",
+          "name": "Kai Yu",
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "works_count": 540,
+          "cited_by_count": 14967,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "needs_manual_confirmation": true
+    }
+  },
+  "scope": {
+    "cap": 1000,
+    "year_from": 2010,
+    "year_to": 2026,
+    "random_seed": 20261209,
+    "max_requests_per_source": 40,
+    "max_fulltext_downloads": 60,
+    "s2_min_interval_sec": 3.0,
+    "openalex_min_interval_sec": 0.2,
+    "orcid_min_interval_sec": 0.2,
+    "openalex_mailto": "citation-demo@example.com",
+    "selection_rule": "auto_top_cited",
+    "selection_notes": [
+      "按 cited_by_count 降序；年份过滤；标题去重；排除非研究条目。",
+      "非研究判定：OpenAlex type 不在 article/conference-paper/preprint/review/book-chapter，或标题含 editorial/correction 等标记，或既无摘要又无方法/实验对象信号。",
+      "自动结果需人工确认，尤其是社区昵称、中文姓名与机构。"
+    ]
+  },
+  "budget_per_work": 7,
+  "budget": {
+    "finding_cue_context": 4,
+    "estimation_coverage": 2,
+    "estimation_random": 1
+  },
+  "focus_areas": [],
+  "field_keywords": [
+    "Speech Recognition and Synthesis",
+    "Speech and Audio Processing",
+    "Voice and Speech Disorders",
+    "Phonetics and Phonology Research",
+    "Topic Modeling",
+    "Advanced Graph Neural Networks",
+    "Natural Language Processing Techniques",
+    "noise",
+    "aurora4",
+    "lstm-rnn"
+  ],
+  "roster_path": "configs/roster_v0.5.json",
+  "llm": {
+    "enabled": true,
+    "rubric": "v0.6.1",
+    "input_fields": [
+      "quote",
+      "context",
+      "citing_title",
+      "venue",
+      "work_type",
+      "aliases"
+    ],
+    "fallback": "rule"
+  },
+  "cache": {
+    "v3": "cache",
+    "demo": "../scholar_cite_agent_v2/cache"
+  },
+  "output_dir": "out/phase5_auto",
+  "seed_works": [
+    {
+      "work_key": "F5-TTS",
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "arxiv": "2410.06885",
+      "aliases": [
+        "F5-TTS"
+      ],
+      "alias_meta": [
+        {
+          "alias": "F5-TTS",
+          "alias_source": "title_colon_prefix",
+          "alias_confidence": "high"
+        }
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT).",
+      "field_keywords": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Voice and Speech Disorders"
+      ],
+      "selection_rule": "auto_top_cited",
+      "selection_reason": "OpenAlex author id A5043098653 下按 cited_by_count 降序，年份 2010-2026，排除非研究条目后第 1 篇（cited_by_count=756）",
+      "citation_count": 756,
+      "openalex_id": "W4412945617"
+    },
+    {
+      "work_key": "VDCNN",
+      "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+      "year": 2016,
+      "doi": "10.1109/taslp.2016.2602884",
+      "arxiv": "",
+      "aliases": [
+        "very deep CNN",
+        "Very Deep Convolutional Neural Networks",
+        "VDCNN"
+      ],
+      "alias_meta": [
+        {
+          "alias": "very deep CNN",
+          "alias_source": "proposed_architecture",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "Very Deep Convolutional Neural Networks",
+          "alias_source": "title_leading_phrase",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "VDCNN",
+          "alias_source": "title_acronym",
+          "alias_confidence": "low"
+        }
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "In the proposed very deep CNN architecture, we study the best configuration for the sizes of filters, pooling, and input feature maps: the sizes of filters and poolings are reduced and dimensions of input features are extended to allow f...",
+      "field_keywords": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Phonetics and Phonology Research",
+        "noise",
+        "aurora4",
+        "lstm-rnn"
+      ],
+      "selection_rule": "auto_top_cited",
+      "selection_reason": "OpenAlex author id A5043098653 下按 cited_by_count 降序，年份 2010-2026，排除非研究条目后第 2 篇（cited_by_count=373）",
+      "citation_count": 373,
+      "openalex_id": "W2515753980"
+    },
+    {
+      "work_key": "LGESQL",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "doi": "10.18653/v1/2021.acl-long.198",
+      "arxiv": "2106.01093",
+      "aliases": [
+        "LGESQL",
+        "Line Graph Enhanced Text-to-SQL"
+      ],
+      "alias_meta": [
+        {
+          "alias": "LGESQL",
+          "alias_source": "title_colon_prefix",
+          "alias_confidence": "high"
+        },
+        {
+          "alias": "Line Graph Enhanced Text-to-SQL",
+          "alias_source": "proposed_name",
+          "alias_confidence": "medium"
+        }
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "To this end, we propose a Line Graph Enhanced Text-to-SQL (LGESQL) model to mine the underlying relational features without constructing meta-paths.",
+      "field_keywords": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Natural Language Processing Techniques",
+        "graph",
+        "text-to-sql",
+        "line",
+        "local",
+        "non-local",
+        "relations",
+        "enhanced"
+      ],
+      "selection_rule": "auto_top_cited",
+      "selection_reason": "OpenAlex author id A5043098653 下按 cited_by_count 降序，年份 2010-2026，排除非研究条目后第 3 篇（cited_by_count=282）",
+      "citation_count": 282,
+      "openalex_id": "W3175488485"
+    }
+  ]
+}

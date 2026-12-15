@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "c7a875d5495d95f4be8373add620e8438e8157f014f07c35bc9d333fa6665192",
+  "created_at": "2026-12-15T02:34:21+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F041-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"negative\", \"resource_kind\": \"dataset\", \"evidence_span\": \"When fine-tuning the base model on DeepMath-103K, supervised fine-tuning (SFT) leads to a notable performance drop (e.g., on AIME 2025, accuracy decreases from 66.20% to 53.33%).\", \"rationale\": \"The citing paper fine-tunes a base model on the target dataset, DeepMath-103K, and reports a performance drop linked to that fine-tuning, supporting resource_dataset with negative polarity.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 53,
+    "output_tokens": 432,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

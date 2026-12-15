@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "ecb45abbed11863344bc1b132366889c16c5a7f8255b9efad30bc5de6314d38a",
+  "created_at": "2026-12-15T02:31:37+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F053-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For TTS task, we compare against MaskGCT Wang et al. (2024b) , E2-TTS Eskimez et al. (2024) , F5-TTS Chen et al. (2024) , ZipVoice Zhu et al. (2025) , M3-TTS Wang et al. (2025e) , and CosyVoice2 Du et al. (2024b) .\", \"rationale\": \"F5-TTS is explicitly listed only as one of the compared TTS methods. The window reports it in a comparison/baseline context and does not show adoption, extension, or resource use.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1778,
+    "output_tokens": 456,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "3bbeeb0197d83e77d090473f2f089d7649c8a48459ee4187ffce938daf68bd74",
+  "created_at": "2026-12-15T02:31:14+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F005-Q1\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.\", \"rationale\": \"The citing paper uses LGESQL as one of three off-the-shelf semantic parsing models to evaluate the quality and diversity of its new dataset, rather than using it as its own backbone. LGESQL is also reported to deliver the highest structural accuracy, supporting a positive polarity.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 35,
+    "output_tokens": 995,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

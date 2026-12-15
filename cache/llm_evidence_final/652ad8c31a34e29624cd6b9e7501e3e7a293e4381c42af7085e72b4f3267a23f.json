@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "652ad8c31a34e29624cd6b9e7501e3e7a293e4381c42af7085e72b4f3267a23f",
+  "created_at": "2026-12-15T02:31:17+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F032-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"In this paper, we introduce F5R-TTS which is a novel TTS system adapting GRPO to flow-matching models through two key innovations. First, we reformulate the deterministic outputs of a flow-matching based model into probabilistic sequences, where F5-TTS [ 7 ] is adopted as the backbone for our modifications.\", \"rationale\": \"The citing paper explicitly adopts F5-TTS as the backbone for its own TTS modifications, indicating component use rather than mere baseline or external evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 71,
+    "output_tokens": 663,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

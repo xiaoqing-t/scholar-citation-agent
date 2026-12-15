@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6ad258262a28576abcaea888e6c66edcb0c8309fd179623022514f7b6e3fe4d7",
+  "created_at": "2026-12-15T02:31:00+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F012-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"we follow the speaker conditioning strategy adopted in F5-TTS [ 1 ] and E2-TTS [ 3 ]\", \"rationale\": \"The citing paper explicitly adopts the speaker conditioning strategy from F5-TTS in its architecture, indicating use of the target as a method component rather than mere background or baseline comparison.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 62,
+    "output_tokens": 965,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

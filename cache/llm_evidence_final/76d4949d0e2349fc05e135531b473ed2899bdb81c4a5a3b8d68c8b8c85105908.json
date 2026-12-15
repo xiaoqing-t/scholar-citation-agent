@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "76d4949d0e2349fc05e135531b473ed2899bdb81c4a5a3b8d68c8b8c85105908",
+  "created_at": "2026-12-15T02:34:16+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F026-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We selected 51k samples from the DeepMath-103k ( He et al., 2025b ) dataset for reinforcement learning training.\", \"rationale\": \"The citing paper explicitly samples from the target dataset and uses those samples for reinforcement learning training, so the target is used as a dataset resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 36,
+    "output_tokens": 283,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

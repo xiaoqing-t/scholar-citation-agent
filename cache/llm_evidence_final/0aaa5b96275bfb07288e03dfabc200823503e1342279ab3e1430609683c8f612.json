@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "0aaa5b96275bfb07288e03dfabc200823503e1342279ab3e1430609683c8f612",
+  "created_at": "2026-12-15T02:32:49+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F103-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"For emotional speech generation, we utilize three advanced expressive TTS systems, that are Microsoft Azure [ 16 ] , CosyVoice2 [ 17 ] , and F5-TTS [ 18 ] , as the synthesizer.\", \"rationale\": \"The citing paper uses F5-TTS as one of several off-the-shelf TTS synthesizers to generate emotional speech data for its ECD-TSE dataset, not as its own core speech-editing backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 35,
+    "output_tokens": 373,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

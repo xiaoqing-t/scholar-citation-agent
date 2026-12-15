@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "eb5e87833beecae515d823316224bc15cc5fcfa2538b5b297d996d2ee6d0f4e6",
+  "created_at": "2026-12-15T02:31:26+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F029-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Since we focus on human=centric joint audio-video generation, we first generate audio using F5-TTS [ 4 ] , then generate video from audio with state-of-the-art OmniAvatar [ 17 ] and Wan-S2V [ 18 ] .\", \"rationale\": \"F5-TTS is used off-the-shelf to synthesize audio for a two-stage comparison pipeline in a different audio-video generation task, not as the citing paper's core generator or backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 44,
+    "output_tokens": 1253,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "2481c227bfd351ba8ac128cad9720a4be5693656f494ff98acfb60da272d18b3",
+  "created_at": "2026-12-15T02:31:51+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F065-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To address these challenges, our approach combines: (1) speech enhancement to improve training data quality, (2) non-autoregressive architectures (F5-TTS [ 1 ] and StyleTTS2 [ 9 ] ) with flexible duration modeling, and (3) systematic analysis of inference parameters (prompt quality and length) to maximize audio quality and intelligibility.\", \"rationale\": \"The citing paper is a TTS system and states that its approach combines non-autoregressive architectures including F5-TTS, indicating F5-TTS is used as part of its own TTS architecture rather than merely as a baseline or external data generator.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 96,
+    "output_tokens": 724,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

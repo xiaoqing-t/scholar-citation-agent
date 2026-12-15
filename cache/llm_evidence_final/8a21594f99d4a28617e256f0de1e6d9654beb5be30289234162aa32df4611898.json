@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "8a21594f99d4a28617e256f0de1e6d9654beb5be30289234162aa32df4611898",
+  "created_at": "2026-12-15T02:34:30+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C005-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"One analysis finds that 52–88% of chain-of-thought tokens are produced after the answer is already recoverable from a partial prefix ( Wang and Zhu, 2026 )\", \"rationale\": \"The target is cited as an analysis/finding about redundant reasoning tokens to motivate the citing paper's work. It is not used as a component, extended, evaluated, or adopted as a resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 522,
+    "output_tokens": 988,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

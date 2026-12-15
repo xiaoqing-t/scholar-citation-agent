@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e2403a073127ef02b51e4f58e30781bbb5b427dcc2fd224406afa0de42407de7",
+  "created_at": "2026-12-15T02:34:10+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F001-Q3\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We train on DeepMath-103K ( He et al., 2025 ) training split, a large-scale dataset of approximately 103 103 K problems curated specifically for mathematical reasoning RL.\", \"rationale\": \"The citing paper explicitly states that it trains on the DeepMath-103K training split, so the target dataset is used as a training resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 100,
+    "output_tokens": 347,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

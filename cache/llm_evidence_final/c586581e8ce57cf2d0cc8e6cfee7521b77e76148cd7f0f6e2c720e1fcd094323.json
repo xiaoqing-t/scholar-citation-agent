@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "c586581e8ce57cf2d0cc8e6cfee7521b77e76148cd7f0f6e2c720e1fcd094323",
+  "created_at": "2026-12-15T02:33:02+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C012-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].\", \"rationale\": \"The target is mentioned only in a related-work overview alongside other graph encoders. There is no evidence that the citing paper uses, extends, evaluates, or adopts LGESQL as a component, resource, or testbed.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1456,
+    "output_tokens": 410,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

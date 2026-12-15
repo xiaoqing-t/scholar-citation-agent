@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "0930bed3538932fb182f0fc0d5f62c3d141818c99c14c3078314b8cb4f2a0b60",
+  "created_at": "2026-12-15T02:34:10+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F009-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We use DeepMath-103k with offline reference solutions ( He et al., 2026 ) as our training set.\", \"rationale\": \"The citing paper explicitly states that it uses the target DeepMath-103K as its training set, which is direct use of the target dataset for training.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 98,
+    "output_tokens": 198,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

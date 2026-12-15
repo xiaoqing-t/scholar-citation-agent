@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "96b476251cf270c07ce006681a037843137b0934eed228751f69891d24140fe1",
+  "created_at": "2026-12-15T02:31:42+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F055-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We selected four text-to-speech systems — GLM-TTS, F5-TTS v1 Chen et al. (2024) , XTTS v2 Casanova and others (2024) , and CosyVoice 3 Du et al. (2024) — with distinct vocoder families and distributed the 16 16 target speakers across them, with the intent of forcing any opposing detector to recognize four vocoder fingerprints simultaneously rather than one\", \"rationale\": \"The citing paper selects F5-TTS as one of four off-the-shelf TTS systems to generate/synthesize audio for a deepfake detection study, not as its own core TTS backbone or for extension.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 104,
+    "output_tokens": 778,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

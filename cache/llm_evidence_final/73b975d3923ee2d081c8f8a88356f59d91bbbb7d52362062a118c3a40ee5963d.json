@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "73b975d3923ee2d081c8f8a88356f59d91bbbb7d52362062a118c3a40ee5963d",
+  "created_at": "2026-12-15T02:31:46+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F050-Q1\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"For generating deepfake speech, we use publicly available pretrained synthesizers due to their high quality of synthesis and efficient use of available resources. We employed two TTS models (XTTSv2 [ 6 ] , F5-TTS [ 7 ] ) and two VC models (Open Voice v2 [ 8 ] , DDDM-VC [ 9 ] ).\", \"rationale\": \"The citing paper builds a deepfake speech dataset and uses F5-TTS as an off-the-shelf pretrained TTS model to generate synthetic/deepfake speech data, not as its own core system or backbone. The surrounding text positively characterizes the selected synthesizers as high-quality/state-of-the-art.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 98,
+    "output_tokens": 1475,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

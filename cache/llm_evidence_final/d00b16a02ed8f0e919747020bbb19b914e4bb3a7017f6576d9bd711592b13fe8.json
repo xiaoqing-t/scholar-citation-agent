@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d00b16a02ed8f0e919747020bbb19b914e4bb3a7017f6576d9bd711592b13fe8",
+  "created_at": "2026-12-15T02:34:29+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C009-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) .\", \"rationale\": \"The citing paper uses a subset of prompts from DeepMath-103K as part of its training data, so the target dataset is used as a resource_dataset. There is no explicit positive evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 100,
+    "output_tokens": 342,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "ad06c33045501cc0ddaf89d9b16bea4de54e005c675e43897823d564e50b362e",
+  "created_at": "2026-12-15T02:31:07+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F021-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We adopt DiT blocks following the F5-TTS design [ 2 ] , with a zero-initialized adaptive Layer Normalization (adaLN-zero) module as the final modulation mechanism.\", \"rationale\": \"The citing paper adopts DiT blocks following the F5-TTS design and integrates this architectural component into its own flow matching model, indicating component use rather than baseline comparison or evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 83,
+    "output_tokens": 760,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

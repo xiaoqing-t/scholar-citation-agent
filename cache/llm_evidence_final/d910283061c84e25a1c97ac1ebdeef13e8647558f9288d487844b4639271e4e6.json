@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d910283061c84e25a1c97ac1ebdeef13e8647558f9288d487844b4639271e4e6",
+  "created_at": "2026-12-15T02:34:26+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C001-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Recent studies have explored various aspects of reasoning behavior: Large Reasoning Models have shown emergent behaviors such as discrepancy between thought traces and final answers ( 28 , 29 ) as well as efficiency concerns through what researchers term the “overthinking phenomenon” ( 30 , 31 , 32 , 33 ) , where models produce verbose, redundant outputs, even after finding the solution, creating significant inference computational overhead. In this work, we systematically analyze how much the model thinks with respect to task complexity.\", \"rationale\": \"The target is cited only in a related-work sentence as part of a group of references on the overthinking phenomenon. The window gives no specific use, extension, evaluation, or dataset/model reuse of the target.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 245,
+    "output_tokens": 400,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

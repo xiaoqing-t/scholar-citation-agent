@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王瑞（Rui Wang）引用影响力调研报告</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0 auto; max-width: 1100px; padding: 2rem 1.2rem 4rem;
+       font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI",
+       "Noto Sans SC", "Microsoft YaHei", sans-serif; color: #1f2328; background: #fff; }
+h1 { font-size: 1.75rem; line-height: 1.3; border-bottom: 1px solid #d0d7de; padding-bottom: .55rem; }
+h2 { font-size: 1.3rem; margin-top: 2.2rem; border-bottom: 1px solid #eaeef2; padding-bottom: .35rem; }
+h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+p { margin: .55rem 0; }
+ul { margin: .45rem 0 .8rem 1.3rem; padding: 0; }
+li { margin: .2rem 0; }
+blockquote { margin: .6rem 0; padding: .55rem .9rem; border-left: 3px solid #8c959f;
+             background: #f6f8fa; color: #30363d; }
+table { border-collapse: collapse; width: 100%; margin: .7rem 0 1.1rem; font-size: .93rem; }
+th, td { border: 1px solid #d0d7de; padding: .38rem .5rem; vertical-align: top; text-align: left; }
+th { background: #f6f8fa; font-weight: 600; }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em;
+       background: #f6f8fa; padding: .1em .3em; border-radius: 3px; }
+pre { background: #f6f8fa; padding: .8rem; overflow-x: auto; border-radius: 6px; }
+pre code { background: none; padding: 0; }
+a { color: #0969da; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e6edf3; background: #0d1117; }
+  h1, h2 { border-color: #30363d; }
+  th, td { border-color: #30363d; }
+  th, pre, code, blockquote { background: #161b22; }
+  blockquote { color: #c9d1d9; border-left-color: #6e7681; }
+  a { color: #58a6ff; }
+}
+</style>
+</head>
+<body>
+<h1>王瑞（Rui Wang）引用影响力调研报告</h1>
+<ul>
+<li>生成时间：2026-12-15T02:42:01+08:00</li>
+<li>run_id：20261212-143037-phase4</li>
+<li>spec：2.8.1</li>
+<li>输入：configs/input_wangrui.json</li>
+<li>数据源：S2 / OpenAlex / Crossref / Unpaywall / Europe PMC / arXiv / OA / 出版社付费墙 / Crossref-only / 其他/未知</li>
+<li>人工配置项：0</li>
+</ul>
+<p>&gt; 阶段：input-only。只给 scholar + scope；代表作、别名、field keywords、身份门全部自动生成；pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。</p>
+<h2>摘要</h2>
+<p>本次调研覆盖 3 篇代表作、69 条证据；60 条完成正文定位，55 条候选正向。</p>
+<p>逐篇摘要见 §4；本次未生成代表作摘要。</p>
+<p>所有结论限定于实际核查材料；not_cited、paywalled、context_only、needs_review 单独记录，不当作「没有引用」。</p>
+<h2>0. 输入与范围</h2>
+<table><thead><tr>
+<th>字段</th>
+<th>值</th>
+</tr></thead><tbody>
+<tr>
+<td>学者</td>
+<td>王瑞（Rui Wang）</td>
+</tr>
+<tr>
+<td>机构</td>
+<td>上海交通大学</td>
+</tr>
+<tr>
+<td>主页</td>
+<td>https://wangruinlp.github.io/</td>
+</tr>
+<tr>
+<td>ORCID</td>
+<td>0000-0001-8007-2503</td>
+</tr>
+<tr>
+<td>scope 年份</td>
+<td>2015–2026</td>
+</tr>
+<tr>
+<td>scope 数据源</td>
+<td>openalex, semantic_scholar</td>
+</tr>
+<tr>
+<td>focus</td>
+<td>—</td>
+</tr>
+<tr>
+<td>代表作上限</td>
+<td>3</td>
+</tr>
+<tr>
+<td>每篇施引论文上限</td>
+<td>cue 候选全读（上限 200）；无 cue 篇 6 条覆盖</td>
+</tr>
+<tr>
+<td>预算</td>
+<td>请求/源 80；全文下载 100；分钟 60</td>
+</tr>
+<tr>
+<td>人工配置项</td>
+<td>0</td>
+</tr>
+</tbody></table>
+<p>输入文件：<code>configs/input_wangrui.json</code>；阶段：input-only。所有输入均来自该文件，未读取 <code>priority_citers</code> / <code>identity_overrides</code> / 手填代表作。</p>
+<h2>1. 身份门</h2>
+<table><thead><tr>
+<th>author id</th>
+<th>姓名</th>
+<th>状态</th>
+<th>ORCID</th>
+<th>机构</th>
+<th>依据</th>
+</tr></thead><tbody>
+<tr>
+<td><code>A5100431149</code></td>
+<td>Rui Wang</td>
+<td>accepted</td>
+<td>0000-0001-8007-2503</td>
+<td>Huaqiao University; Shanghai Jiao Tong University</td>
+<td>display_name=&#x27;Rui Wang&#x27; 与输入姓名匹配；输入无 ORCID，跳过 ORCID 校验；last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University；作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）；top 10 作品中 10 篇有 topics，与领域剖面 [&#x27;Topic Modeling&#x27;, &#x27;Natural Language Processing Techniques&#x27;, &#x27;Multimodal Machine Learning Applications&#x27;] 有重合的 9 篇（90%；outlier 阈值 &lt; 20%）；判定 accepted：last_known_institutions 与输入机构一致</td>
+</tr>
+<tr>
+<td><code>A5092029646</code></td>
+<td>Rui Wang</td>
+<td>accepted</td>
+<td>0000-0002-2006-7742</td>
+<td>Shanghai Jiao Tong University; Peking University</td>
+<td>display_name=&#x27;Rui Wang&#x27; 与输入姓名匹配；输入无 ORCID，跳过 ORCID 校验；last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University；作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）；top 4 作品中 2 篇有 topics，与领域剖面 [&#x27;Topic Modeling&#x27;, &#x27;Natural Language Processing Techniques&#x27;, &#x27;Multimodal Machine Learning Applications&#x27;] 有重合的 2 篇（100%；outlier 阈值 &lt; 20%）；判定 accepted：last_known_institutions 与输入机构一致</td>
+</tr>
+<tr>
+<td><code>A5092013127</code></td>
+<td>Rui Wang</td>
+<td>accepted</td>
+<td>0009-0003-0840-7008</td>
+<td>Shanghai Jiao Tong University</td>
+<td>display_name=&#x27;Rui Wang&#x27; 与输入姓名匹配；输入无 ORCID，跳过 ORCID 校验；last_known_institutions 含目标机构：Shanghai Jiao Tong University；作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）；top 5 作品中 3 篇有 topics，与领域剖面 [&#x27;Topic Modeling&#x27;, &#x27;Natural Language Processing Techniques&#x27;, &#x27;Multimodal Machine Learning Applications&#x27;] 有重合的 3 篇（100%；outlier 阈值 &lt; 20%）；判定 accepted：last_known_institutions 与输入机构一致</td>
+</tr>
+</tbody></table>
+<ul>
+<li>accepted：—</li>
+<li>rejected：—</li>
+<li>suspect：—</li>
+<li>身份路线：author_id_identity_gate；状态：resolved</li>
+</ul>
+<h2>2. 代表作</h2>
+<table><thead><tr>
+<th>work_key</th>
+<th>标题</th>
+<th>年份</th>
+<th>被引</th>
+<th>type</th>
+<th>selection_rule</th>
+<th>选择理由</th>
+</tr></thead><tbody>
+<tr>
+<td><code>Do-NOT-Think-That-Much</code></td>
+<td>Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs</td>
+<td>2025</td>
+<td>785</td>
+<td>method</td>
+<td>auto_top_cited_soft_diverse</td>
+<td>被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 1，type=method（方法），cited_by_count=785，year=2025</td>
+</tr>
+<tr>
+<td><code>DeepMath-103K</code></td>
+<td>DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning</td>
+<td>2026</td>
+<td>379</td>
+<td>dataset</td>
+<td>auto_top_cited_soft_diverse</td>
+<td>被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 2，type=dataset（数据集），cited_by_count=379，year=2026</td>
+</tr>
+<tr>
+<td><code>EHTS</code></td>
+<td>Exploring Human-Like Translation Strategy with Large Language Models</td>
+<td>2024</td>
+<td>297</td>
+<td>model</td>
+<td>auto_top_cited_soft_diverse</td>
+<td>被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 3，type=model（模型/系统），cited_by_count=297，year=2024</td>
+</tr>
+</tbody></table>
+<p>候选池：9 篇；selection_rule：<code>auto_top_cited_soft_diverse</code>。代表作按被引 + 类型软多样性自动选择，不是组内人工认定。</p>
+<h2>3. 证据与覆盖</h2>
+<table><thead><tr>
+<th>指标</th>
+<th>数量</th>
+<th>口径</th>
+</tr></thead><tbody>
+<tr>
+<td>selected（选中施引论文）</td>
+<td>73</td>
+<td>manifest.totals.selected</td>
+</tr>
+<tr>
+<td>evidence（证据行）</td>
+<td>69</td>
+<td>finding + estimation evidence_rows</td>
+</tr>
+<tr>
+<td>finding（发现层）</td>
+<td>55</td>
+<td>evidence_finding.json</td>
+</tr>
+<tr>
+<td>estimation（覆盖层）</td>
+<td>14</td>
+<td>evidence_estimation.json</td>
+</tr>
+<tr>
+<td>located（全文定位）</td>
+<td>60</td>
+<td>text_status=fulltext_located</td>
+</tr>
+<tr>
+<td>positive</td>
+<td>55</td>
+<td>polarity=positive</td>
+</tr>
+<tr>
+<td>context_only</td>
+<td>6</td>
+<td>只有 S2 context</td>
+</tr>
+<tr>
+<td>paywalled</td>
+<td>1</td>
+<td>fulltext_sources 分布</td>
+</tr>
+<tr>
+<td>needs_review（证据行）</td>
+<td>7</td>
+<td>行级 needs_review</td>
+</tr>
+<tr>
+<td>finding：located / positive</td>
+<td>49 / 53</td>
+<td>finding 单独口径</td>
+</tr>
+<tr>
+<td>estimation：located / positive</td>
+<td>11 / 2</td>
+<td>estimation 只作覆盖</td>
+</tr>
+</tbody></table>
+<p>selected 共 73 条，其中 69 条落到证据行；全文源覆盖 73 条。finding 与 estimation 分开计数，不把 estimation 的 positive 并入 finding 的正向率。</p>
+<p>正向行去重：55 条正向行对应 55 篇唯一施引论文；没有跨代表作重复。</p>
+<h2>4. finding（逐篇证据）</h2>
+<p>逐篇给出 finding 证据数、located、positive 与 E 编号；每条 E 再列 quote / section / version / identity。</p>
+<h3>Do-NOT-Think-That-Much · Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs</h3>
+<ul>
+<li>证据数：0；located：0；positive：0</li>
+<li>E 编号：—</li>
+</ul>
+<h3>DeepMath-103K · DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning</h3>
+<ul>
+<li>证据数：55；located：49；positive：53</li>
+<li>E 编号：F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014, F015, F016, F017, F018, F019, F020, F021, F022, F023, F024, F025, F026, F027, F028, F029, F030, F031, F032, F033, F034, F035, F036, F037, F038, F039, F040, F041, F042, F043, F044, F045, F046, F047, F048, F049, F050, F051, F052, F053, F054, F055</li>
+</ul>
+<h3>F001 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Sequential Beats Joint: On the Interplay between On-Policy Distillation and RLVR</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：A.1.2 Mathematical Reasoning Task；version：https://arxiv.org/html/2609.04108</li>
+<li>identity：partial / Xi Ye / — / —</li>
+</ul>
+<blockquote>We train on DeepMath-103K ( He et al., 2025 ) training split, a large-scale dataset of approximately 103 103 K problems curated specifically for mathematical reasoning RL.</blockquote>
+<h3>F002 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：3.1 Experimental Setting；version：https://arxiv.org/html/2510.19669</li>
+<li>identity：partial / Eunsol Choi / — / —</li>
+</ul>
+<blockquote>Dataset We use DeepMath-103K dataset ( He et al., 2025 ) , a large-scale, challenging, decontaminated, and verifiable mathematical dataset designed for advancing reasoning capabilities.</blockquote>
+<h3>F003 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Staying in the Sweet Spot: Responsive Reasoning Evolution via Capability-Adaptive Hint Scaffolding</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
+<li>section：—；version：Crossref-only</li>
+<li>identity：partial / Zhi-Hong Deng / — / —</li>
+</ul>
+<blockquote>We use DeepMath-103K (He et al., 2025) as the initial dataset.</blockquote>
+<h3>F004 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Datasets and Base Models.；version：https://arxiv.org/html/2509.25454</li>
+<li>identity：partial / Ye-Jin Choi / — / —</li>
+</ul>
+<blockquote>We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks.</blockquote>
+<h3>F005 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Unpacking the Compute Efficiency of Strong-to-Weak OPD against GRPO</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Data.；version：https://arxiv.org/html/2611.08453</li>
+<li>identity：partial / Semih Yavuz / — / —</li>
+</ul>
+<blockquote>For math we train on DAPO-Math-17K ( Yu et al., 2025 ) and DeepMath-103k ( He et al., 2025 ) .</blockquote>
+<h3>F006 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Asymmetric Proximal Policy Optimization: mini-critics boost LLM reasoning</li>
+<li>polarity：unclear；impact_type：unclear；text_status：fulltext_located</li>
+<li>section：1 Introduction；version：https://arxiv.org/html/2510.01656</li>
+<li>identity：partial / Ling Pan / — / —</li>
+</ul>
+<blockquote>GRPO ( He et al., 2025 ) , and its variants, including GSPO ( Zheng et al., 2025 ) in the Qwen series and DAPO ( Yu et al., 2025 ) , have achieved great success in replacing value functions with group sampling and average-advantage baselines for coarse-grained estimation of advantages.</blockquote>
+<h3>F007 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Learning to Revise Reasoning with Segment-wise On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：A.4 Details of Datasets；version：https://arxiv.org/html/2610.02703</li>
+<li>identity：partial / Tian-Xiang Zhao / — / —</li>
+</ul>
+<blockquote>Following ( Cai et al., 2026 ) , we fully leverage domain-specialized capabilities by training the model on DeepMath-103K ( He et al., 2025b ) for mathematical reasoning and Eurus-RL-Code ( Cui et al., 2025 ) for competitive programming. After filtering, the training datasets contain 57,046 DeepMath-103K problems and 25,276 Eurus-RL-Code problems, covering a wide range of topics and difficulty levels.</blockquote>
+<h3>F008 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：From Abstract to Contextual: What LLMs Still Cannot Do in Mathematics</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5.1 End-to-End Training；version：https://arxiv.org/html/2601.23048</li>
+<li>identity：partial / Fu-Ru Wei / — / —</li>
+</ul>
+<blockquote>(i) Original Data : We use DeepMath-103K ( He et al., 2025 ) , a large-scale dataset of challenging mathematical problems spanning Algebra, Calculus, and Geometry.</blockquote>
+<h3>F009 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Balancing Reference Guidance and Free Generation in Trajectory Rollouts for Reasoning RL</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5.1 Experimental Setting；version：https://arxiv.org/html/2610.11128</li>
+<li>identity：partial / Vaishnav Tadiparthi / — / —</li>
+</ul>
+<blockquote>We use DeepMath-103k with offline reference solutions ( He et al., 2026 ) as our training set.</blockquote>
+<h3>F010 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：E$^2$-OPSD: Taming Entropy Overshoot in On-Policy Self-Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Models &amp; Datasets.；version：https://arxiv.org/html/2610.05048</li>
+<li>identity：partial / Zhang-Yang Gao / — / —</li>
+</ul>
+<blockquote>Following Pan et al. (2026) , we use DeepMath-103K ( He et al., 2025 ) for training, with a difficulty band assigned to each configuration (Appendix A.1 ).</blockquote>
+<h3>F011 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Staying in the Sweet Spot: Boost Reasoning Evolution via Responsive Rollout Difficulty Manipulation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5.1 Setup；version：https://arxiv.org/html/2509.06923</li>
+<li>identity：partial / Zhi-Hong Deng / — / —</li>
+</ul>
+<blockquote>We select DeepMath-103K as our training dataset. DeepMath-103K [ 18 ] is a large-scale, decontaminated SFT dataset featuring challenging and verifiable mathematical problems, with a strong focus on higher-difficulty problems.</blockquote>
+<h3>F012 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：DelTA: Discriminative Token Credit Assignment for Reinforcement Learning from Verifiable Rewards</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2605.21467</li>
+<li>identity：partial / Yankai Lin / — / —</li>
+</ul>
+<blockquote>We train on two backbones, Qwen3-8B-Base ( Yang et al., 2025 ) and Qwen3-14B-Base, using DeepMath-103K ( He et al., 2025 ) with VeRL ( Sheng et al., 2024 ) .</blockquote>
+<h3>F013 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5.1.1 Datasets and Models；version：https://arxiv.org/html/2611.38931</li>
+<li>identity：partial / Tuc Nguyen / — / —</li>
+</ul>
+<blockquote>We perform online RL-based finetuning using DeepMath-103k [ 12 ] .</blockquote>
+<h3>F014 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Thinking vs. NoThinking: Towards Interpreting Reasoning Mechanisms of Large Language Models via Sparse Autoencoders</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1.2 Dataset；version：https://arxiv.org/html/2608.08168</li>
+<li>identity：partial / Yuan Wu / — / —</li>
+</ul>
+<blockquote>To capture the sparse features underlying complex reasoning mechanisms, we employ DeepMath-103K ( He et al., 2025 ) as the training corpus for the sparse autoencoders. The large-scale dataset comprises 103,000 mathematical problems, primarily sourced from Math StackExchange 1 1 1 https://math.stackexchange.com , and is specifically curated to advance reasoning capabilities.</blockquote>
+<h3>F015 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Filter, Then Reweight: Rethinking Optimization Granularity in On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Training Data.；version：https://arxiv.org/html/2606.02684</li>
+<li>identity：partial / Tao Feng / — / —</li>
+</ul>
+<blockquote>For the strong-to-weak and single-teacher scenarios, we use the DeepMath-103K He et al. (2025b) dataset filtered to difficulty level 6, following Yang et al. (2026b) .</blockquote>
+<h3>F016 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4 Experiments；version：https://arxiv.org/html/2609.36058</li>
+<li>identity：partial / B. Schölkopf / — / —</li>
+</ul>
+<blockquote>We use the DeepMath-103k dataset ( He et al., 2026 ) , a large dataset of challenging math question-answer pairs spanning a wide range of topics.</blockquote>
+<h3>F017 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Unlocking Data Value in Finance: A Study on Distillation and Difficulty-Aware Training</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.3 Ablation Study on SFT Data Composition；version：https://arxiv.org/html/2603.07223</li>
+<li>identity：partial / Li-Jun Wu / — / —</li>
+</ul>
+<blockquote>We merge our domain-specific distilled CoT data with two supplementary subsets: 5k samples of mathematical reasoning from DeepMath-103K [ 11 ] to enhance calculation precision, and 5k samples of general-purpose CoT data from Ring-Light [ 30 ] to strengthen logical coherence.</blockquote>
+<h3>F018 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：A Stronger Teacher Within: Strengthening MoE Models via On-Policy Bidirectional Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：C.1 Training Datasets；version：https://arxiv.org/html/2610.23185</li>
+<li>identity：partial / Wen-Ge Rong / — / —</li>
+</ul>
+<blockquote>For mathematical reasoning, we mix 25 25 K problems from OpenMathInstruct-2 ( Toshniwal et al., 2025 ) (CC BY 4.0 license), synthesized from the GSM8K and MATH training sets and therefore easy to medium grade-school and high-school exercises, with 25 25 K samples from DeepMath-103K ( He et al., 2025 ) (MIT license), drawn from a broader pool of competition and university-level material, for a total of 50 50 K training instances.</blockquote>
+<h3>F019 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Beyond Repeated Sampling: Learning Search Policies for LLM Reasoning</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：6.1 Setup；version：https://arxiv.org/html/2609.26704</li>
+<li>identity：partial / J. Kempe / — / —</li>
+</ul>
+<blockquote>Training uses problems and ground truths from DeepMath-103k ( He et al., 2026 ) .</blockquote>
+<h3>F020 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Risk-Sensitive RL for Alleviating Exploration Dilemmas in Large Language Models</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Datasets；version：https://arxiv.org/html/2509.24261</li>
+<li>identity：partial / Lin Yan / — / —</li>
+</ul>
+<blockquote>• deepmath103k [ 22 ] : zwhe99/DeepMath-103K</blockquote>
+<h3>F021 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：On the Overscaling Curse of Parallel Thinking: System Efficacy Contradicts Sample Efficiency</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Training/Validation Data.；version：https://arxiv.org/html/2601.21619</li>
+<li>identity：partial / Rui Wang / — / —</li>
+</ul>
+<blockquote>For difficulty diversity, we adopt the open-source Deepmath-103K corpus [ 18 ] , which contains 10 difficulty levels and covers diverse mathematical subdomains.</blockquote>
+<h3>F022 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：On The Fragility of Benchmark Contamination Detection in Reasoning Models</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：D.1 Contamination Pipelines；version：https://arxiv.org/html/2510.02386</li>
+<li>identity：partial / Huan Zhang / — / —</li>
+</ul>
+<blockquote>For RL contamination, we replicate the questions in the member set 2 times, and randomly select 4096 samples from DeepMath-103K ( He et al., 2025 ) as the clean RL training set.</blockquote>
+<h3>F023 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：GIFT: Gradient Informed Filtering for Distillation Augmented Reasoning RL</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2610.30796</li>
+<li>identity：partial / Hang Yu / — / —</li>
+</ul>
+<blockquote>For mathematical reasoning, we train on the DeepMath-103K dataset ( He et al., 2025 ) , using progressively harder difficulty splits for larger models, and evaluate on the AMC23 ( math-ai, 2023 ) , AIME24 ( Zhang and Math-AI Team, 2024 ) , and AIME25 ( Zhang and Math-AI Team, 2025 ) benchmarks.</blockquote>
+<h3>F024 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：VASPO: Self-Distillation with Privileged Value Estimation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：D.1 Datasets and Models；version：https://arxiv.org/html/2610.20516</li>
+<li>identity：partial / Jun Du / — / —</li>
+</ul>
+<blockquote>We train mathematical models on the full DeepMath-103K dataset ( He et al., 2026 ) , using all 103,022 problems without filtering or reserving a development subset from this dataset.</blockquote>
+<h3>F025 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：GIFT: Reconciling Post-Training Objectives via Finite-Temperature Gibbs Initialization</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
+<li>section：—；version：—</li>
+<li>identity：partial / Wen-Tao Zhang / — / —</li>
+</ul>
+<blockquote>We utilize DeepMath-103k (He et al., 2025), a large-scale mathematical dataset specifically curated for high-difficulty reasoning tasks.</blockquote>
+<h3>F026 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Shattering the Autoregressive Curse: Dynamic Epistemic Entropy Orchestrated Erasable Reinforcement Learning for LLMs</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2606.17735</li>
+<li>identity：partial / Yi-Chao Wu / — / —</li>
+</ul>
+<blockquote>We selected 51k samples from the DeepMath-103k ( He et al., 2025b ) dataset for reinforcement learning training.</blockquote>
+<h3>F027 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Reasoning with OmniThought: A Large CoT Dataset with Verbosity and Cognitive Difficulty Annotations</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：3.1 Basic Modules: Source Collector , CoT Generator and CoT Validator；version：https://arxiv.org/html/2505.10937</li>
+<li>identity：partial / Xiangzhong Fang / — / —</li>
+</ul>
+<blockquote>For this study, we leverage OpenThoughts2-1M 6 6 6 https://huggingface.co/datasets/open-thoughts/OpenThoughts2-1M and DeepMath-103K [ 11 ] . OpenThoughts2-1M contains approximately 640K reasoning problems across various domains, such as mathematics, coding, science, and puzzles, while DeepMath-103K comprises 103K mathematical problems of varying difficulty levels.</blockquote>
+<h3>F028 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2609.39223</li>
+<li>identity：partial / B. Athiwaratkun / — / —</li>
+</ul>
+<blockquote>For reinforcement learning, we train Qwen3-8B-Base [ Yang et al., 2025 ] on DeepMath-103K [ He et al., 2026 ] for 1,024 steps using GRPO [ Shao et al., 2024 ] with the DAPO loss [ Yu et al., 2026 ] .</blockquote>
+<h3>F029 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Diverse Alternative Reasoning Traces for Hard Math Problems</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5 Post-training on mined DART traces；version：https://arxiv.org/html/2611.34928</li>
+<li>identity：partial / Sinead Williamson / — / —</li>
+</ul>
+<blockquote>We mine separate training corpora from 8k problems drawn from DeepMath-103K ( He et al., 2025 ) and 16k problems drawn from OpenMathInstruct-2 ( Toshniwal et al., 2025 ) .</blockquote>
+<h3>F030 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Rethinking Relative Policy Differences Transfer of On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Training and evaluation.；version：https://arxiv.org/html/2610.13205</li>
+<li>identity：partial / Jian-Biao Mei / — / —</li>
+</ul>
+<blockquote>We follow the prior work Fu et al. (2026) , proxy pairs are obtained by RL or SFT on DeepMath-103K He et al. (2025) for math and Eurus-RL-Code Cui et al. (2025) for code, using a ruled verifiable reward.</blockquote>
+<h3>F031 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Datasets Used；version：https://arxiv.org/html/2607.04332</li>
+<li>identity：partial / Wee-Sun Lee / — / —</li>
+</ul>
+<blockquote>For our experiments, we used the HotpotQA ( Yang et al., 2018 ) , HotpotQA-Modified (inspired by ( Damani et al., 2026 ) ), BigMath ( Albalak et al., 2025 ) and DeepMath-103K ( He et al., 2025 ) datasets.</blockquote>
+<h3>F032 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Advancing Entropy-Level Credit Assignment in RLVR via Proximal Entropy Policy Optimization</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Training.；version：https://arxiv.org/html/2609.39402</li>
+<li>identity：partial / Nojun Kwak / — / —</li>
+</ul>
+<blockquote>For the main experiments, we use the ROLL framework ( Wang et al., 2025b ) with the DeepMath-103K dataset ( He et al., 2025 ) .</blockquote>
+<h3>F033 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Advantage Scale Calibration Imbalance in Group-Relative Optimization under Low-Variance Rewards: Diagnosis and Bounded Recovery</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Empirical Results and Core Diagnostics；version：https://arxiv.org/html/2609.19164</li>
+<li>identity：partial / Fei Ding / — / —</li>
+</ul>
+<blockquote>Tables 1 – 2 separate benchmark, diagnostic, and ablation evidence. We use Qwen3-32B and Qwen3-Next-80B-A3B-Thinking; train on decontaminated DeepMath-103K and OpenCodeReasoning ( He et al. 2025 ; Ahmad et al. 2025 ) ; and evaluate on AIME25, HMMT25, and LiveCodeBench v6 ( MAA Communications 2024 ; Balunović et al. 2026 ; Jain et al. 2024 ) . All methods share five seeds, data, sampling budget, optimizer, learning rate, β kl \beta_{\mathrm{kl}} , max length, batch size, G = 16 G=16 , validation prompts, and checkpoint indices; baseline scale hyperparameters use the shared beta audit and prespecified method-specific settings documented in the supplement, with p = 90 p=90 fixed before training for the p ​ 90 p90 reference and τ res = δ res \tau_{\mathrm{res}}=\delta_{\mathrm{res}} fixed outside validation search for MaxNorm-RLOO.</blockquote>
+<h3>F034 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Reconciling Conflicting Signals in LLM Post-Training</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Training.；version：https://arxiv.org/html/2611.37385</li>
+<li>identity：partial / S. Li / — / —</li>
+</ul>
+<blockquote>For mathematics, we train on DeepMath-103K problems with difficulty scores of at least 6 ( He et al., 2025 ) , using a DAPO-style boxed-answer verifier ( Yu et al., 2025 ) .</blockquote>
+<h3>F035 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：DeepCompress: A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Model；version：https://arxiv.org/html/2510.27419</li>
+<li>identity：partial / Dong Yu / — / —</li>
+</ul>
+<blockquote>We conducted experiments on DeepMath-Zero-3B 1 1 1 https://huggingface.co/zwhe99/DeepMath-Zero-3B and DeepMath-Zero-7B 2 2 2 https://huggingface.co/zwhe99/DeepMath-Zero-7B , which are created by finetuning Qwen models on DeepMath-103K ( He et al., 2025 ) dataset via Zero RL.</blockquote>
+<h3>F036 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Proxy Exploration and Reusable Guidance: A Modular LLM Post-Training Paradigm via Proxy-Guided Update Signals</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
+<li>section：—；version：Crossref-only</li>
+<li>identity：partial / Yu Qiao / — / —</li>
+</ul>
+<blockquote>We train on DeepMath-103K [18] for the math domain (filtered following prior work) and on Eurus-RL-Code [19] for the code domain, using a rule-based verifiable reward (1 for correct answers and 0 otherwise).</blockquote>
+<h3>F037 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：ResOPD: Tail Residualization for Sparse On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2610.04882</li>
+<li>identity：partial / Yuhang Zang / — / —</li>
+</ul>
+<blockquote>Experiments cover five settings: GSM8K [ 4 ] (32 prompts) across 0.8B/4B, 4B/27B and 9B/27B pairs; all 33 HMMT26 prompts [ 5 ] (4B/27B); and 64 prompts sampled from DeepMath-103K [ 10 ] (4B/27B).</blockquote>
+<h3>F038 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：LEGO-OPD: Factorized Teacher Composition for Multimodal On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：C.5 Baseline Implementations；version：https://arxiv.org/html/2610.00333</li>
+<li>identity：partial / Jong Chul Ye / — / —</li>
+</ul>
+<blockquote>We adapt it to the multimodal setting by routing examples from our multimodal training data (the 54,840-example MMFineReason subset in Section 4.1 ) to the VLM teacher and DeepMath-103K ( He et al., 2026 ) examples to the LLM teacher at a 1 : 1 1{:}1 ratio.</blockquote>
+<h3>F039 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Spend Your Rollouts Where It Counts: Rollout Allocation for Group-Based RL Post-Training</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Data and Models；version：https://arxiv.org/html/2605.26606</li>
+<li>identity：partial / Jialu Liu / — / —</li>
+</ul>
+<blockquote>For the 1.5B model, we train on DeepMath-103K ( He et al., 2025 ) , which was extensively decontaminated against standard evaluation benchmarks.</blockquote>
+<h3>F040 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Dr. OPD: Learning What to Follow for Optimal On-Policy Distillation of Large Language Models</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5.1 Experimental setup；version：https://arxiv.org/html/2609.38025</li>
+<li>identity：partial / Yi-Fan Hu / — / —</li>
+</ul>
+<blockquote>For mathematical reasoning, we train on DeepMath-103K ( He et al., 2026 ) .</blockquote>
+<h3>F041 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Figure It Out: Improving the Frontier of Reasoning with Active Visual Thinking</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
+<li>section：—；version：Crossref-only</li>
+<li>identity：partial / Jie Zhou / — / —</li>
+</ul>
+<blockquote>When fine-tuning the base model on DeepMath-103K, supervised fine-tuning (SFT) leads to a notable performance drop (e.g., on AIME 2025, accuracy decreases from 66.20% to 53.33%).</blockquote>
+<h3>F042 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Proxy OPD: On-Policy Distillation with Transferable Relative Proxy Update</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
+<li>section：—；version：—</li>
+<li>identity：partial / Yu Qiao / — / —</li>
+</ul>
+<blockquote>For Math, we train the proxy base model Qwen3-4B with GRPO for 500 steps on DeepMath-103K [31] 1 , producing the proxy expert Qwen3-4B Math (RL).</blockquote>
+<h3>F043 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Appendix E Experiment Details；version：https://arxiv.org/html/2609.16937</li>
+<li>identity：partial / S. Li / — / —</li>
+</ul>
+<blockquote>For mathematical reasoning, we train on DeepMath-103K ( He et al., 2025 ) , retaining examples with difficulty level at least 6.</blockquote>
+<h3>F044 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Not only where, But when: Temporal Scheduling for RLVR</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2605.25381</li>
+<li>identity：partial / Jia-Qi Wang / — / —</li>
+</ul>
+<blockquote>We train our models on a challenging 30K dataset curated from OpenMathReasoning ( Moshkov et al., 2025 ) and DeepMath-103K ( He et al., 2025 ) , and processed through deduplication and difficulty filtering.</blockquote>
+<h3>F045 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Demystifying Data Organization for Enhanced LLM Training</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：C.2 Data；version：https://arxiv.org/html/2605.30334</li>
+<li>identity：partial / Scarlett Li / — / —</li>
+</ul>
+<blockquote>We utilize DeepMath-103K ( He et al., 2025 ) to assess mathematical reasoning capabilities.</blockquote>
+<h3>F046 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Datasets；version：https://arxiv.org/html/2511.16331</li>
+<li>identity：partial / Yangyang Kang / — / —</li>
+</ul>
+<blockquote>For training datasets, we randomly sample 10K pieces from DeepMath-103K ( He et al. 2025 ) following previous work ( Dai et al. 2025 ) .</blockquote>
+<h3>F047 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Agon: Competitive Cross-Model RL with Implicit Rival Grading of Reasoning</li>
+<li>polarity：unclear；impact_type：unclear；text_status：not_cited</li>
+<li>section：—；version：https://arxiv.org/html/2607.07690</li>
+<li>identity：partial / V. Beliaev / — / —</li>
+</ul>
+<blockquote>（not_cited：目标文献未被正文引用）</blockquote>
+<h3>F048 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Knowing What to Solve Before How: Preplan Empowered LLM Mathematical Reasoning</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2605.30245</li>
+<li>identity：partial / Liang Zhang / — / —</li>
+</ul>
+<blockquote>We build our training corpus from DeepMath-103K ( He et al., 2025b ) , a large-scale mathematical reasoning dataset with per-problem difficulty annotations.</blockquote>
+<h3>F049 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Confidence-Calibrated Small-Large Language Model Collaboration for Cost-Efficient Reasoning</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Models and Dataset；version：https://arxiv.org/html/2603.03752</li>
+<li>identity：partial / Yaxiao Liu / — / —</li>
+</ul>
+<blockquote>Training and In-Domain Evaluation Datasets: We construct our training and in-domain evaluation sets by randomly sampling from the DeepMath-103K He et al. (2025) dataset, a meticulously curated mathematical dataset containing 103K question-answer pairs of varying difficulty levels, which also excludes common math benchmark datasets.</blockquote>
+<h3>F050 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Distilling the Shape of Uncertainty: What On-Policy Distillation Learns and How to Predict It</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：Setup.；version：https://arxiv.org/html/2610.39020</li>
+<li>identity：partial / Angel X. Chang / — / —</li>
+</ul>
+<blockquote>Using DeepMath-103K ( He et al., 2026 ) , we construct two correctness-controlled subsets of 7,000 prompts each, where a prompt is labeled as solved by a teacher if a single sampled rollout reaches the correct final answer.</blockquote>
+<h3>F051 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection and Rollout Replay</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：LLMs and RL training datasets；version：https://arxiv.org/html/2506.05316</li>
+<li>identity：partial / Huan Zhang / — / —</li>
+</ul>
+<blockquote>We adopt four open-source datasets for training: MATH [ 13 ] , DeepScaleR-40K [ 30 ] , Open-Reasoner-Zero-57K (ORZ) [ 15 ] and DeepMath-103K [ 12 ] .</blockquote>
+<h3>F052 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：ETR: Entropy Trend Reward for Efficient Chain-of-Thought Reasoning</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：6.1 Experimental Setup；version：https://arxiv.org/html/2604.05355</li>
+<li>identity：partial / Yang Wang / — / —</li>
+</ul>
+<blockquote>Our training data consists of 7,000 problems randomly sampled from DeepMath-103K ( He et al., 2025 ) , covering difficulty levels from 5 to 10 only.</blockquote>
+<h3>F053 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Reward-Aligned Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：5.1 Experimental Settings；version：https://arxiv.org/html/2610.14572</li>
+<li>identity：partial / Vijay Lingam / — / —</li>
+</ul>
+<blockquote>Following ExOPD ( Yang et al., 2026 ) , we train on 57,046 problems from DeepMath-103K ( He et al., 2025 ) with difficulty ratings of at least 6.</blockquote>
+<h3>F054 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Parallel Test-Time Scaling with Multi-Sequence Verifiers</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2603.03417</li>
+<li>identity：partial / Juho Lee / — / —</li>
+</ul>
+<blockquote>The DeepMath-103K dataset [ 13 ] is used for training and validation of MSV and Probe, and evaluation is conducted on MATH [ 14 ] , OlympiadBench [ 12 , OB;] , AMC12, AIME, and Omni-MATH [ 9 , OM;] .</blockquote>
+<h3>F055 · DeepMath-103K</h3>
+<ul>
+<li>work：DeepMath-103K</li>
+<li>citing_title：Efficient Paths and Dense Rewards: Probabilistic Flow Reasoning for Large Language Models</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2601.09260</li>
+<li>identity：partial / Yangdong Deng / — / —</li>
+</ul>
+<blockquote>The LLM is trained on DeepMath-103K He et al. 2025 ; Liu et al. 2025c .</blockquote>
+<h3>EHTS · Exploring Human-Like Translation Strategy with Large Language Models</h3>
+<ul>
+<li>证据数：0；located：0；positive：0</li>
+<li>E 编号：—</li>
+</ul>
+<h2>5. estimation（覆盖层）</h2>
+<p>estimation 只用于覆盖/比例描述，不并入 finding 的正向结论。<code>n_h</code> 取 manifest 的层内选中数；located / unknown / positive 从 estimation 证据行现算。</p>
+<table><thead><tr>
+<th>work</th>
+<th>层</th>
+<th>n_h</th>
+<th>located</th>
+<th>unknown</th>
+<th>positive</th>
+<th>E 编号</th>
+</tr></thead><tbody>
+<tr>
+<td>Do-NOT-Think-That-Much</td>
+<td>coverage</td>
+<td>8</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>C001, C002, C003, C004, C005, C006, C007, C008</td>
+</tr>
+<tr>
+<td>DeepMath-103K</td>
+<td>coverage</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>C009</td>
+</tr>
+<tr>
+<td>DeepMath-103K</td>
+<td>random</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>C010</td>
+</tr>
+<tr>
+<td>EHTS</td>
+<td>coverage</td>
+<td>8</td>
+<td>2</td>
+<td>6</td>
+<td>0</td>
+<td>C011, C012, C015, C017</td>
+</tr>
+</tbody></table>
+<p>estimation 证据行 14 条；located 11 条，positive 2 条。unknown 含未定位全文与 unclear/off_topic。</p>
+<h3>estimation 证据明细（仅作覆盖）</h3>
+<h3>C001 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：2 Related Works；version：https://arxiv.org/html/2506.06941</li>
+<li>identity：partial / Mehrdad Farajtabar / — / —</li>
+</ul>
+<blockquote>Recent studies have explored various aspects of reasoning behavior: Large Reasoning Models have shown emergent behaviors such as discrepancy between thought traces and final answers ( 28 , 29 ) as well as efficiency concerns through what researchers term the “overthinking phenomenon” ( 30 , 31 , 32 , 33 ) , where models produce verbose, redundant outputs, even after finding the solution, creating significant inference computational overhead. In this work, we systematically analyze how much the model thinks with respect to task complexity.</blockquote>
+<h3>C002 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：O1-Pruner: Length-Harmonizing Fine-Tuning for O1-Like Reasoning Pruning</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：2 Related Work；version：https://arxiv.org/html/2501.12570</li>
+<li>identity：partial / Li Shen / — / —</li>
+</ul>
+<blockquote>Some concurrent works, such as ( Chen et al., 2024 ) , have identified the issue of overthinking in O1 reasoning and employs SimPO ( Meng et al., 2024 ) for optimization, which is based on the view of preference learning.</blockquote>
+<h3>C003 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：Understanding LLM Scientific Reasoning through Promptings and Model&#x27;s Explanation on the Answers</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：V Discussion；version：https://arxiv.org/html/2505.01482</li>
+<li>identity：partial / Venkat Bhat / — / —</li>
+</ul>
+<blockquote>The maximum number of completion token was set to 4,096 as required to explain GPQA questions [ 34 ] and to avoid mistakes caused by overthinking. [ 35 ] The multipath technique was intentionally designed to try to induce hallucination by justifying for all the provided choices before answering the questions.</blockquote>
+<h3>C004 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：DeepDiver: Adaptive Web-Search Intensity Scaling via Reinforcement Learning</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：Problem of Over-searching；version：https://arxiv.org/html/2505.24332</li>
+<li>identity：partial / Li-Feng Shang / — / —</li>
+</ul>
+<blockquote>Prior work has shown that reasoning LLMs trained in RL environments often suffer from “overthinking” [ 5 ] , generating excessively long reasoning sequences—sometimes spanning thousands of tokens—even for simple questions.</blockquote>
+<h3>C005 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：1 Introduction；version：https://arxiv.org/html/2611.40077</li>
+<li>identity：partial / M. Amini / — / —</li>
+</ul>
+<blockquote>Reasoning models often keep going after they have found the answer, re-checking results that are already settled ( Chen et al., 2024a ) .</blockquote>
+<h3>C006 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：KTAE: A Model-Free Algorithm to Key-Tokens Advantage Estimation in Mathematical Reasoning</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：I.1 Large Reasoning Language Models；version：https://arxiv.org/html/2505.16826</li>
+<li>identity：partial / Jia-Jun Zhang / — / —</li>
+</ul>
+<blockquote>At the same time, a lot of work has been done to alleviate the overthinking [ 50 , 51 , 52 , 53 , 54 , 55 ] problem of LRM and the problem of too long generation length [ 56 , 57 , 58 , 59 , 60 , 61 , 62 , 63 ] .</blockquote>
+<h3>C007 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：I Introduction；version：https://arxiv.org/html/2512.07086</li>
+<li>identity：partial / Min-Yi Guo / — / —</li>
+</ul>
+<blockquote>Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] .</blockquote>
+<h3>C008 · Do-NOT-Think-That-Much · coverage</h3>
+<ul>
+<li>work：Do-NOT-Think-That-Much；层：coverage</li>
+<li>citing_title：Efficient Test-Time Scaling via Self-Calibration</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：1 Introduction；version：https://arxiv.org/html/2503.00031</li>
+<li>identity：partial / Jia-Xin Huang / — / —</li>
+</ul>
+<blockquote>This is particularly inefficient for simple questions like “2 + 3 = ?”, where a few samples are sufficient to find the correct solution Chen et al. (2024b) , and extensive sampling is unnecessary.</blockquote>
+<h3>C009 · DeepMath-103K · coverage</h3>
+<ul>
+<li>work：DeepMath-103K；层：coverage</li>
+<li>citing_title：MOPD-Router: Rethinking Teacher Routing in Multi-Teacher On-Policy Distillation</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2609.30837</li>
+<li>identity：partial / Gang Yu / — / —</li>
+</ul>
+<blockquote>Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) .</blockquote>
+<h3>C010 · DeepMath-103K · random</h3>
+<ul>
+<li>work：DeepMath-103K；层：random</li>
+<li>citing_title：Nice Fold or Hero Call: Learning Budget-Efficient Thinking for Adaptive Reasoning</li>
+<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
+<li>section：—；version：Crossref-only</li>
+<li>identity：partial / Jun-Da Lin / — / —</li>
+</ul>
+<blockquote>Both stages train on a stratified 20K subset of DeepMath-103K [17], sampled uniformly across difficulty labels and decontaminated against all evaluation benchmarks.</blockquote>
+<h3>C011 · EHTS · coverage</h3>
+<ul>
+<li>work：EHTS；层：coverage</li>
+<li>citing_title：Advanced Sign Language Video Generation with Compressed and Quantized Multi-Condition Tokenization</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：4.1 Experimental Settings；version：https://arxiv.org/html/2506.15980</li>
+<li>identity：partial / Qing Gu / — / —</li>
+</ul>
+<blockquote>COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE.</blockquote>
+<h3>C012 · EHTS · coverage</h3>
+<ul>
+<li>work：EHTS；层：coverage</li>
+<li>citing_title：A cross-domain topic recommendation system for enhancing media-academic exchange in cybersecurity</li>
+<li>polarity：unclear；impact_type：unclear；text_status：reference_only</li>
+<li>section：—；version：https://link.springer.com/content/pdf/10.1007/s41060-026-01352-x.pdf</li>
+<li>identity：partial / Morteza Zihayat / — / —</li>
+</ul>
+<blockquote>（reference_only：只命中参考文献列表，未进入正文）</blockquote>
+<h3>C015 · EHTS · coverage</h3>
+<ul>
+<li>work：EHTS；层：coverage</li>
+<li>citing_title：CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing</li>
+<li>polarity：unclear；impact_type：unclear；text_status：not_cited</li>
+<li>section：—；version：https://arxiv.org/html/2502.01976</li>
+<li>identity：partial / Huaxiu Yao / — / —</li>
+</ul>
+<blockquote>（not_cited：目标文献未被正文引用）</blockquote>
+<h3>C017 · EHTS · coverage</h3>
+<ul>
+<li>work：EHTS；层：coverage</li>
+<li>citing_title：New Trends for Modern Machine Translation with Large Reasoning Models</li>
+<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
+<li>section：1 Introduction；version：https://arxiv.org/html/2503.10351</li>
+<li>identity：partial / Zi-Fu Shang / — / —</li>
+</ul>
+<blockquote>Unlike traditional NMT systems that rely on extensive parallel corpora, LLMs excel in zero-shot and few-shot translation scenarios, often achieving performance comparable to supervised systems [ Jiao et al., 2023 , Robinson et al., 2023 , Moslem et al., 2023 , Pang et al., 2024 , Lyu et al., 2024 , Zhang et al., 2025 ] . Beyond their translation capabilities, LLMs have demonstrated remarkable versatility in tasks such as style transfer, summarization, and question answering [ Bang et al., 2023 , Laskar et al., 2023 , Li et al., 2023a ] , opening new avenues for MT research [ He et al., 2023 , He et al., 2024 ] . However, LLMs also introduce challenges, such as privacy concerns and the need for interpretability in their decision-making processes [ Klymenko et al., 2022 , Feyisetan et al., 2022 , Li et al., 2023b ] .</blockquote>
+<h2>6. 全文源</h2>
+<p>以下计数全部从 <code>fulltext_sources.json</code> 的 <code>citing_papers</code> 现算；每篇选中施引论文一行，状态与全文源互不混淆。</p>
+<table><thead><tr>
+<th>全文源</th>
+<th>施引论文数</th>
+</tr></thead><tbody>
+<tr>
+<td>arXiv</td>
+<td>62</td>
+</tr>
+<tr>
+<td>OA</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Crossref-only</td>
+<td>6</td>
+</tr>
+<tr>
+<td>paywalled（出版社付费墙）</td>
+<td>1</td>
+</tr>
+<tr>
+<td>其他/未知</td>
+<td>3</td>
+</tr>
+</tbody></table>
+<p>citing_papers=73；located=60；positive=55；paywalled=1（publisher_paywall 源）；Crossref-only=6（Crossref 源）。arXiv、OA 为合法全文源；IEEE/ACM/T&amp;F 等出版社付费墙只记 paywalled，不抓全文。</p>
+<p>状态（互斥，来自同一文件）：located 60；context_only 6；not_cited 2；reference_only 1；paywalled 1；crossref_only 2；other 1。</p>
+<table><thead><tr>
+<th>代表作</th>
+<th>最佳源</th>
+<th>可用源</th>
+</tr></thead><tbody>
+<tr>
+<td><code>Do-NOT-Think-That-Much</code></td>
+<td>arXiv</td>
+<td>arXiv</td>
+</tr>
+<tr>
+<td><code>DeepMath-103K</code></td>
+<td>arXiv</td>
+<td>arXiv</td>
+</tr>
+<tr>
+<td><code>EHTS</code></td>
+<td>arXiv</td>
+<td>arXiv</td>
+</tr>
+</tbody></table>
+<h2>7. 失败与未知</h2>
+<table><thead><tr>
+<th>类别</th>
+<th>数量</th>
+<th>证据编号 / work</th>
+</tr></thead><tbody>
+<tr>
+<td>not_cited</td>
+<td>2</td>
+<td>F047, C015</td>
+</tr>
+<tr>
+<td>alias_fallback</td>
+<td>1</td>
+<td>C012</td>
+</tr>
+<tr>
+<td>weak_context</td>
+<td>2</td>
+<td>C001, C017</td>
+</tr>
+<tr>
+<td>marker_unverified</td>
+<td>1</td>
+<td>C012</td>
+</tr>
+<tr>
+<td>paywalled（状态）</td>
+<td>1</td>
+<td>C013</td>
+</tr>
+<tr>
+<td>publisher_paywall（全文源）</td>
+<td>1</td>
+<td>C013</td>
+</tr>
+<tr>
+<td>frame_empty</td>
+<td>0</td>
+<td>—</td>
+</tr>
+<tr>
+<td>context_only</td>
+<td>6</td>
+<td>F003, F025, F036, F041, F042, C010</td>
+</tr>
+<tr>
+<td>needs_review</td>
+<td>7</td>
+<td>F003, F025, F035, F036, F041, F042, C010</td>
+</tr>
+</tbody></table>
+<p><code>paywalled</code>、<code>not_cited</code>、<code>context_only</code> 分开列：前者是全文覆盖问题，中者是正文未引用，后者只有 S2 context；三者都不算 positive。</p>
+<h2>8. 局限</h2>
+<ul>
+<li>全文源限制：IEEE Xplore / ACM DL / T&amp;F 等出版社付费墙的登录全文不抓、不绕过；本次 paywalled 1 条（按全文源计）。</li>
+<li>全文覆盖状态：located 60/73，context_only 6 条，not_cited 2 条，reference_only 1 条，Crossref-only 2 条，其他/未知 1 条。全文不可得首先是覆盖问题，不等于「没有引用」。</li>
+<li>G1 不是 human gold：positive 标签来自规则 + 审计员候选标签，不能当独立人工 gold；报告同时保留 finding 与 estimation 的原始计数。</li>
+<li>样本量：selected 73 条，证据行 69 条（finding 55 + estimation 14）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。</li>
+<li>别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 done，命中 0。候选 435 人，T1 0 / T2 0 / T3 0。T1/T2 本次 0 命中。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。</li>
+</ul>
+<h2>9. 复现</h2>
+<pre><code>PYTHONUTF8=1 python run_input_only.py --input configs/input_wangrui.json --out-dir out/phaseG_llm/wangrui --offline
+PYTHONUTF8=1 python run_input_only.py --out-dir out/phaseG_llm/wangrui --render-only</code></pre>
+<table><thead><tr>
+<th>项</th>
+<th>值</th>
+</tr></thead><tbody>
+<tr>
+<td>输入</td>
+<td>configs/input_wangrui.json</td>
+</tr>
+<tr>
+<td>输出目录</td>
+<td>out/phaseG_llm/wangrui</td>
+</tr>
+<tr>
+<td>run_id</td>
+<td>20261212-143037-phase4</td>
+</tr>
+<tr>
+<td>spec</td>
+<td>2.8.1</td>
+</tr>
+<tr>
+<td>产物</td>
+<td>report.md / report.html / evidence_finding.json / evidence_estimation.json / run_manifest.json / run_log.jsonl / fulltext_sources.json</td>
+</tr>
+<tr>
+<td>pipeline 原始报告</td>
+<td>out/phaseG_llm/wangrui/report_pipeline.md（保留，不拼进本报告）</td>
+</tr>
+</tbody></table>
+<p>复现命令只读缓存（<code>--offline</code>）；<code>--render-only</code> 只重渲染报告，不改 evidence / frames / screen_rows。</p>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b5ee7c52164356565bf23ff03da6de684139839d349b58276af17edcbdf2a519",
+  "created_at": "2026-12-15T02:34:13+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F017-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"5k samples of mathematical reasoning from DeepMath-103K [ 11 ] to enhance calculation precision\", \"rationale\": \"The citing paper explicitly incorporates 5k samples from DeepMath-103K into its SFT data composition, so the target dataset is being used as training data.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 54,
+    "output_tokens": 404,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "a62cc537e1470a5f7b1fc22b60dbcd1a2586fad1a8a2f9267625c305e2a5af16",
+  "created_at": "2026-12-15T02:32:18+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F090-Q2\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For the speech-prompted synthesis task, we benchmark our CAST-TTS against several leading models: F5-TTS-v1 [ 1 ] , MaskGCT [ 3 ] , and the LibriTTS-trained version of ZipVoice (denoted as ZipVoice-L) [ 4 ] .\", \"rationale\": \"The window explicitly names F5-TTS-v1 as one of several models used for benchmarking/comparison against CAST-TTS. It is treated as a baseline system, not adopted as a component, extended, or used as a resource for data generation/evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1,
+    "output_tokens": 570,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

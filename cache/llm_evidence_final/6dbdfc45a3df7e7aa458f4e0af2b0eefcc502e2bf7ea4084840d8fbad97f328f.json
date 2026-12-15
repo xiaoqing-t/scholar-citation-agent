@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6dbdfc45a3df7e7aa458f4e0af2b0eefcc502e2bf7ea4084840d8fbad97f328f",
+  "created_at": "2026-12-15T02:31:20+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F036-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"For TTS model selection, we adopt the F5-TTS model [53].\", \"rationale\": \"The citing paper is an ASR study and adopts F5-TTS as an off-the-shelf TTS model, likely to generate speech data/material for its own ASR task, rather than using it as its core ASR backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 15,
+    "output_tokens": 503,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

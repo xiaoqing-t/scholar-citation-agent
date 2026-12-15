@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "63616c4d0795d62225a07bfb0cab719d8e7e57b2aae314c78f228b4c708ef3e8",
+  "created_at": "2026-12-15T02:29:38+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F009-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"5 - - - LGESQL + ELECTRA-Large [3] 38.\", \"rationale\": \"The only window lists LGESQL + ELECTRA-Large as a comparison system/table row with a score, indicating baseline comparison rather than use, extension, or evaluation of the target itself.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1176,
+    "output_tokens": 277,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

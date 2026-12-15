@@ -1,0 +1,1446 @@
+{
+  "schema_version": "2.3",
+  "phase": "phaseA_input_only",
+  "generated_at": "2026-12-12T14:28:41+08:00",
+  "scholar": {
+    "name": "俞凯",
+    "name_en": "Kai Yu",
+    "institution": "上海交通大学",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "orcid": "0000-0002-7102-9826",
+    "s2_author_id": "",
+    "author_ids": [
+      "A5043098653"
+    ],
+    "author_ids_input": [
+      "A5043098653"
+    ],
+    "author_id_audit": [
+      {
+        "id": "A5043098653",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Kai Yu' 与输入姓名匹配",
+          "ORCID 输入 0000-0002-7102-9826，record 0000-0002-7102-9826：一致",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：129/200 篇的目标姓名署名目标机构（64%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Speech Recognition and Synthesis', 'Speech and Audio Processing', 'Speech and dialogue systems', 'Topic Modeling', 'Natural Language Processing Techniques'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：ORCID 与输入一致"
+        ],
+        "display_name": "Kai Yu",
+        "orcid": "0000-0002-7102-9826",
+        "orcid_match": true,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 540,
+        "cited_by_count": 14967,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 129,
+        "work_affiliation_ratio": 0.645,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Speech Recognition and Synthesis",
+            "count": 5
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 4
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 4
+          },
+          {
+            "topic": "Speech and Audio Processing",
+            "count": 3
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 3
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 2
+          },
+          {
+            "topic": "Voice and Speech Disorders",
+            "count": 1
+          },
+          {
+            "topic": "Phonetics and Phonology Research",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+            "year": 2025,
+            "cited_by_count": 756,
+            "openalex_id": "W4412945617"
+          },
+          {
+            "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+            "year": 2016,
+            "cited_by_count": 373,
+            "openalex_id": "W2515753980"
+          },
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+            "year": 2021,
+            "cited_by_count": 282,
+            "openalex_id": "W3175488485"
+          },
+          {
+            "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+            "year": 2025,
+            "cited_by_count": 252,
+            "openalex_id": "W4417287138"
+          },
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "year": 2024,
+            "cited_by_count": 215,
+            "openalex_id": "W4393161039"
+          },
+          {
+            "title": "Developing ChemDFM as a large language foundation model for chemistry",
+            "year": 2025,
+            "cited_by_count": 200,
+            "openalex_id": "W4409485028"
+          },
+          {
+            "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+            "year": 2019,
+            "cited_by_count": 194,
+            "openalex_id": "W3010925296"
+          },
+          {
+            "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+            "year": 2020,
+            "cited_by_count": 175,
+            "openalex_id": "W2998228050"
+          },
+          {
+            "title": "Deep feature for text-dependent speaker verification",
+            "year": 2015,
+            "cited_by_count": 174,
+            "openalex_id": "W1006777433"
+          },
+          {
+            "title": "Towards Universal Dialogue State Tracking",
+            "year": 2018,
+            "cited_by_count": 171,
+            "openalex_id": "W2963641152"
+          },
+          {
+            "title": "A Survey on Speech Large Language Models for Understanding",
+            "year": 2025,
+            "cited_by_count": 162,
+            "openalex_id": "W4417002762"
+          },
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+            "year": 2023,
+            "cited_by_count": 150,
+            "openalex_id": "W4389519829"
+          },
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+            "year": 2021,
+            "cited_by_count": 147,
+            "openalex_id": "W3121976951"
+          },
+          {
+            "title": "Reshaping deep neural network for fast decoding by node-pruning",
+            "year": 2014,
+            "cited_by_count": 133,
+            "openalex_id": "W2084910356"
+          },
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+            "year": 2022,
+            "cited_by_count": 131,
+            "openalex_id": "W4385574370"
+          },
+          {
+            "title": "Recent Advances in Discrete Speech Tokens: A Review",
+            "year": 2025,
+            "cited_by_count": 102,
+            "openalex_id": "W4417305271"
+          },
+          {
+            "title": "VoiceFlow: Efficient Text-To-Speech with Rectified Flow Matching",
+            "year": 2024,
+            "cited_by_count": 101,
+            "openalex_id": "W4392904491"
+          },
+          {
+            "title": "DEPA: Self-Supervised Audio Embedding for Depression Detection",
+            "year": 2021,
+            "cited_by_count": 99,
+            "openalex_id": "W3206733826"
+          },
+          {
+            "title": "AniTalker: Animate Vivid and Diverse Talking Faces through Identity-Decoupled Facial Motion Encoding",
+            "year": 2024,
+            "cited_by_count": 94,
+            "openalex_id": "W4403791206"
+          },
+          {
+            "title": "End-to-end Monaural Multi-speaker ASR System without Pretraining",
+            "year": 2019,
+            "cited_by_count": 93,
+            "openalex_id": "W2963574857"
+          }
+        ],
+        "accepted_works_total": 129,
+        "accepted_works_truncated": true
+      }
+    ],
+    "disambiguation": {
+      "route": "author_id_identity_gate",
+      "status": "resolved",
+      "evidence": [
+        "已用输入 author id 消歧（1 个 id，合并作者作品）",
+        "身份质量门：accepted 1 / suspect 0 / rejected 0；只把 accepted id 写入 config。"
+      ],
+      "candidates_considered": [
+        {
+          "id": "A5043098653",
+          "name": "Kai Yu",
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "works_count": 540,
+          "cited_by_count": 14967,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_a074a541534ea9871d62968b.json"
+        }
+      ],
+      "needs_manual_confirmation": false,
+      "accepted_ids": [
+        "A5043098653"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "identity_gate_version": "identity_gate_v1"
+    }
+  },
+  "input": {
+    "input_path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\configs\\input_kaiyu.json",
+    "override_keys": [],
+    "manual_config_items": 0,
+    "used_seed_works": false,
+    "used_aliases": false,
+    "used_field_keywords": false,
+    "used_roster": false
+  },
+  "identity": {
+    "route": "author_id_identity_gate",
+    "status": "resolved",
+    "selected": {
+      "ids": [
+        "A5043098653"
+      ],
+      "names": [
+        "Kai Yu"
+      ],
+      "orcid": "0000-0002-7102-9826",
+      "institutions": [
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 540,
+      "cited_by_count": 14967
+    },
+    "needs_manual_choice": false,
+    "notes": [
+      "已用输入 author id 消歧（1 个 id，合并作者作品）",
+      "身份质量门：accepted 1 / suspect 0 / rejected 0；只把 accepted id 写入 config。"
+    ],
+    "accepted_ids": [
+      "A5043098653"
+    ],
+    "suspect_ids": [],
+    "rejected_ids": [],
+    "author_id_audit": [
+      {
+        "id": "A5043098653",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Kai Yu' 与输入姓名匹配",
+          "ORCID 输入 0000-0002-7102-9826，record 0000-0002-7102-9826：一致",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：129/200 篇的目标姓名署名目标机构（64%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Speech Recognition and Synthesis', 'Speech and Audio Processing', 'Speech and dialogue systems', 'Topic Modeling', 'Natural Language Processing Techniques'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：ORCID 与输入一致"
+        ],
+        "display_name": "Kai Yu",
+        "orcid": "0000-0002-7102-9826",
+        "orcid_match": true,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 540,
+        "cited_by_count": 14967,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 129,
+        "work_affiliation_ratio": 0.645,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Speech Recognition and Synthesis",
+            "count": 5
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 4
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 4
+          },
+          {
+            "topic": "Speech and Audio Processing",
+            "count": 3
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 3
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 2
+          },
+          {
+            "topic": "Voice and Speech Disorders",
+            "count": 1
+          },
+          {
+            "topic": "Phonetics and Phonology Research",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+            "year": 2025,
+            "cited_by_count": 756,
+            "openalex_id": "W4412945617"
+          },
+          {
+            "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+            "year": 2016,
+            "cited_by_count": 373,
+            "openalex_id": "W2515753980"
+          },
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+            "year": 2021,
+            "cited_by_count": 282,
+            "openalex_id": "W3175488485"
+          },
+          {
+            "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+            "year": 2025,
+            "cited_by_count": 252,
+            "openalex_id": "W4417287138"
+          },
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "year": 2024,
+            "cited_by_count": 215,
+            "openalex_id": "W4393161039"
+          },
+          {
+            "title": "Developing ChemDFM as a large language foundation model for chemistry",
+            "year": 2025,
+            "cited_by_count": 200,
+            "openalex_id": "W4409485028"
+          },
+          {
+            "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+            "year": 2019,
+            "cited_by_count": 194,
+            "openalex_id": "W3010925296"
+          },
+          {
+            "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+            "year": 2020,
+            "cited_by_count": 175,
+            "openalex_id": "W2998228050"
+          },
+          {
+            "title": "Deep feature for text-dependent speaker verification",
+            "year": 2015,
+            "cited_by_count": 174,
+            "openalex_id": "W1006777433"
+          },
+          {
+            "title": "Towards Universal Dialogue State Tracking",
+            "year": 2018,
+            "cited_by_count": 171,
+            "openalex_id": "W2963641152"
+          },
+          {
+            "title": "A Survey on Speech Large Language Models for Understanding",
+            "year": 2025,
+            "cited_by_count": 162,
+            "openalex_id": "W4417002762"
+          },
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+            "year": 2023,
+            "cited_by_count": 150,
+            "openalex_id": "W4389519829"
+          },
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+            "year": 2021,
+            "cited_by_count": 147,
+            "openalex_id": "W3121976951"
+          },
+          {
+            "title": "Reshaping deep neural network for fast decoding by node-pruning",
+            "year": 2014,
+            "cited_by_count": 133,
+            "openalex_id": "W2084910356"
+          },
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+            "year": 2022,
+            "cited_by_count": 131,
+            "openalex_id": "W4385574370"
+          },
+          {
+            "title": "Recent Advances in Discrete Speech Tokens: A Review",
+            "year": 2025,
+            "cited_by_count": 102,
+            "openalex_id": "W4417305271"
+          },
+          {
+            "title": "VoiceFlow: Efficient Text-To-Speech with Rectified Flow Matching",
+            "year": 2024,
+            "cited_by_count": 101,
+            "openalex_id": "W4392904491"
+          },
+          {
+            "title": "DEPA: Self-Supervised Audio Embedding for Depression Detection",
+            "year": 2021,
+            "cited_by_count": 99,
+            "openalex_id": "W3206733826"
+          },
+          {
+            "title": "AniTalker: Animate Vivid and Diverse Talking Faces through Identity-Decoupled Facial Motion Encoding",
+            "year": 2024,
+            "cited_by_count": 94,
+            "openalex_id": "W4403791206"
+          },
+          {
+            "title": "End-to-end Monaural Multi-speaker ASR System without Pretraining",
+            "year": 2019,
+            "cited_by_count": 93,
+            "openalex_id": "W2963574857"
+          }
+        ],
+        "accepted_works_total": 129,
+        "accepted_works_truncated": true
+      }
+    ],
+    "topic_profile": {
+      "version": "identity_gate_v1",
+      "method": "single_id",
+      "topics": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "topic_id_counts": {
+        "Speech Recognition and Synthesis": 1,
+        "Speech and Audio Processing": 1,
+        "Speech and dialogue systems": 1,
+        "Topic Modeling": 1,
+        "Natural Language Processing Techniques": 1,
+        "Music and Audio Processing": 1,
+        "Multimodal Machine Learning Applications": 1,
+        "AI in Service Interactions": 1,
+        "Biometric Identification and Security": 1,
+        "Emotion and Mood Recognition": 1,
+        "Generative Adversarial Networks and Image Synthesis": 1,
+        "Advanced Graph Neural Networks": 1,
+        "Face recognition and analysis": 1,
+        "Information Retrieval and Search Behavior": 1,
+        "Mental Health via Writing": 1,
+        "Phonetics and Phonology Research": 1,
+        "Usability and User Interface Design": 1,
+        "Voice and Speech Disorders": 1,
+        "Advanced Database Systems and Queries": 1,
+        "Advanced Neural Network Applications": 1,
+        "Handwritten Text Recognition Techniques": 1,
+        "Human Motion and Animation": 1,
+        "Machine Learning in Materials Science": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "topic_work_counts": {
+        "Speech Recognition and Synthesis": 30,
+        "Speech and Audio Processing": 26,
+        "Speech and dialogue systems": 15,
+        "Topic Modeling": 13,
+        "Natural Language Processing Techniques": 10,
+        "Music and Audio Processing": 8,
+        "Multimodal Machine Learning Applications": 6,
+        "AI in Service Interactions": 5,
+        "Biometric Identification and Security": 5,
+        "Emotion and Mood Recognition": 3,
+        "Generative Adversarial Networks and Image Synthesis": 3,
+        "Advanced Graph Neural Networks": 2,
+        "Face recognition and analysis": 2,
+        "Information Retrieval and Search Behavior": 2,
+        "Mental Health via Writing": 2,
+        "Phonetics and Phonology Research": 2,
+        "Usability and User Interface Design": 2,
+        "Voice and Speech Disorders": 2,
+        "Advanced Database Systems and Queries": 1,
+        "Advanced Neural Network Applications": 1,
+        "Handwritten Text Recognition Techniques": 1,
+        "Human Motion and Animation": 1,
+        "Machine Learning in Materials Science": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "identity_strong_works": 129,
+      "topic_works": 48,
+      "source_ids": [
+        "A5043098653"
+      ]
+    },
+    "identity_gate_version": "identity_gate_v1"
+  },
+  "works_report": {
+    "route": "openalex_author_works",
+    "author_ids": [
+      "A5043098653"
+    ],
+    "per_author": [
+      {
+        "author_id": "A5043098653",
+        "count": 200,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\openalex_79e55aa9a0f47a14a6c3458d.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5043098653&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      }
+    ],
+    "failures": [],
+    "works_collected": 200,
+    "works_before_dedupe": 200,
+    "works_by_author_counts": {
+      "A5043098653": 200
+    },
+    "s2_fallback": {},
+    "identity_gate": {
+      "accepted_ids": [
+        "A5043098653"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "topic_profile": {
+        "version": "identity_gate_v1",
+        "method": "single_id",
+        "topics": [
+          "Speech Recognition and Synthesis",
+          "Speech and Audio Processing",
+          "Speech and dialogue systems",
+          "Topic Modeling",
+          "Natural Language Processing Techniques"
+        ],
+        "topic_id_counts": {
+          "Speech Recognition and Synthesis": 1,
+          "Speech and Audio Processing": 1,
+          "Speech and dialogue systems": 1,
+          "Topic Modeling": 1,
+          "Natural Language Processing Techniques": 1,
+          "Music and Audio Processing": 1,
+          "Multimodal Machine Learning Applications": 1,
+          "AI in Service Interactions": 1,
+          "Biometric Identification and Security": 1,
+          "Emotion and Mood Recognition": 1,
+          "Generative Adversarial Networks and Image Synthesis": 1,
+          "Advanced Graph Neural Networks": 1,
+          "Face recognition and analysis": 1,
+          "Information Retrieval and Search Behavior": 1,
+          "Mental Health via Writing": 1,
+          "Phonetics and Phonology Research": 1,
+          "Usability and User Interface Design": 1,
+          "Voice and Speech Disorders": 1,
+          "Advanced Database Systems and Queries": 1,
+          "Advanced Neural Network Applications": 1,
+          "Handwritten Text Recognition Techniques": 1,
+          "Human Motion and Animation": 1,
+          "Machine Learning in Materials Science": 1,
+          "Web Data Mining and Analysis": 1
+        },
+        "topic_work_counts": {
+          "Speech Recognition and Synthesis": 30,
+          "Speech and Audio Processing": 26,
+          "Speech and dialogue systems": 15,
+          "Topic Modeling": 13,
+          "Natural Language Processing Techniques": 10,
+          "Music and Audio Processing": 8,
+          "Multimodal Machine Learning Applications": 6,
+          "AI in Service Interactions": 5,
+          "Biometric Identification and Security": 5,
+          "Emotion and Mood Recognition": 3,
+          "Generative Adversarial Networks and Image Synthesis": 3,
+          "Advanced Graph Neural Networks": 2,
+          "Face recognition and analysis": 2,
+          "Information Retrieval and Search Behavior": 2,
+          "Mental Health via Writing": 2,
+          "Phonetics and Phonology Research": 2,
+          "Usability and User Interface Design": 2,
+          "Voice and Speech Disorders": 2,
+          "Advanced Database Systems and Queries": 1,
+          "Advanced Neural Network Applications": 1,
+          "Handwritten Text Recognition Techniques": 1,
+          "Human Motion and Animation": 1,
+          "Machine Learning in Materials Science": 1,
+          "Web Data Mining and Analysis": 1
+        },
+        "identity_strong_works": 129,
+        "topic_works": 48,
+        "source_ids": [
+          "A5043098653"
+        ]
+      }
+    },
+    "work_gate": {
+      "works_total": 200,
+      "accepted": 156,
+      "rejected": 44,
+      "rejected_author_missing": 0,
+      "rejected_affiliation_mismatch": 40,
+      "rejected_topic_outlier": 4,
+      "rejected_untrusted_source": 0,
+      "accepted_work_affiliation": 128,
+      "accepted_source_topic": 10,
+      "accepted_no_affiliation_field": 18,
+      "gate_version": "identity_gate_v1"
+    },
+    "works_after_gate": 156
+  },
+  "identity_gate": {
+    "version": "identity_gate_v1",
+    "topic_profile": {
+      "version": "identity_gate_v1",
+      "method": "single_id",
+      "topics": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "topic_id_counts": {
+        "Speech Recognition and Synthesis": 1,
+        "Speech and Audio Processing": 1,
+        "Speech and dialogue systems": 1,
+        "Topic Modeling": 1,
+        "Natural Language Processing Techniques": 1,
+        "Music and Audio Processing": 1,
+        "Multimodal Machine Learning Applications": 1,
+        "AI in Service Interactions": 1,
+        "Biometric Identification and Security": 1,
+        "Emotion and Mood Recognition": 1,
+        "Generative Adversarial Networks and Image Synthesis": 1,
+        "Advanced Graph Neural Networks": 1,
+        "Face recognition and analysis": 1,
+        "Information Retrieval and Search Behavior": 1,
+        "Mental Health via Writing": 1,
+        "Phonetics and Phonology Research": 1,
+        "Usability and User Interface Design": 1,
+        "Voice and Speech Disorders": 1,
+        "Advanced Database Systems and Queries": 1,
+        "Advanced Neural Network Applications": 1,
+        "Handwritten Text Recognition Techniques": 1,
+        "Human Motion and Animation": 1,
+        "Machine Learning in Materials Science": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "topic_work_counts": {
+        "Speech Recognition and Synthesis": 30,
+        "Speech and Audio Processing": 26,
+        "Speech and dialogue systems": 15,
+        "Topic Modeling": 13,
+        "Natural Language Processing Techniques": 10,
+        "Music and Audio Processing": 8,
+        "Multimodal Machine Learning Applications": 6,
+        "AI in Service Interactions": 5,
+        "Biometric Identification and Security": 5,
+        "Emotion and Mood Recognition": 3,
+        "Generative Adversarial Networks and Image Synthesis": 3,
+        "Advanced Graph Neural Networks": 2,
+        "Face recognition and analysis": 2,
+        "Information Retrieval and Search Behavior": 2,
+        "Mental Health via Writing": 2,
+        "Phonetics and Phonology Research": 2,
+        "Usability and User Interface Design": 2,
+        "Voice and Speech Disorders": 2,
+        "Advanced Database Systems and Queries": 1,
+        "Advanced Neural Network Applications": 1,
+        "Handwritten Text Recognition Techniques": 1,
+        "Human Motion and Animation": 1,
+        "Machine Learning in Materials Science": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "identity_strong_works": 129,
+      "topic_works": 48,
+      "source_ids": [
+        "A5043098653"
+      ]
+    },
+    "author_id_audit": [
+      {
+        "id": "A5043098653",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Kai Yu' 与输入姓名匹配",
+          "ORCID 输入 0000-0002-7102-9826，record 0000-0002-7102-9826：一致",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：129/200 篇的目标姓名署名目标机构（64%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Speech Recognition and Synthesis', 'Speech and Audio Processing', 'Speech and dialogue systems', 'Topic Modeling', 'Natural Language Processing Techniques'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：ORCID 与输入一致"
+        ],
+        "display_name": "Kai Yu",
+        "orcid": "0000-0002-7102-9826",
+        "orcid_match": true,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 540,
+        "cited_by_count": 14967,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 129,
+        "work_affiliation_ratio": 0.645,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Speech Recognition and Synthesis",
+            "count": 5
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 4
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 4
+          },
+          {
+            "topic": "Speech and Audio Processing",
+            "count": 3
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 3
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 2
+          },
+          {
+            "topic": "Voice and Speech Disorders",
+            "count": 1
+          },
+          {
+            "topic": "Phonetics and Phonology Research",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+            "year": 2025,
+            "cited_by_count": 756,
+            "openalex_id": "W4412945617"
+          },
+          {
+            "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+            "year": 2016,
+            "cited_by_count": 373,
+            "openalex_id": "W2515753980"
+          },
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+            "year": 2021,
+            "cited_by_count": 282,
+            "openalex_id": "W3175488485"
+          },
+          {
+            "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+            "year": 2025,
+            "cited_by_count": 252,
+            "openalex_id": "W4417287138"
+          },
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "year": 2024,
+            "cited_by_count": 215,
+            "openalex_id": "W4393161039"
+          },
+          {
+            "title": "Developing ChemDFM as a large language foundation model for chemistry",
+            "year": 2025,
+            "cited_by_count": 200,
+            "openalex_id": "W4409485028"
+          },
+          {
+            "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+            "year": 2019,
+            "cited_by_count": 194,
+            "openalex_id": "W3010925296"
+          },
+          {
+            "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+            "year": 2020,
+            "cited_by_count": 175,
+            "openalex_id": "W2998228050"
+          },
+          {
+            "title": "Deep feature for text-dependent speaker verification",
+            "year": 2015,
+            "cited_by_count": 174,
+            "openalex_id": "W1006777433"
+          },
+          {
+            "title": "Towards Universal Dialogue State Tracking",
+            "year": 2018,
+            "cited_by_count": 171,
+            "openalex_id": "W2963641152"
+          },
+          {
+            "title": "A Survey on Speech Large Language Models for Understanding",
+            "year": 2025,
+            "cited_by_count": 162,
+            "openalex_id": "W4417002762"
+          },
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+            "year": 2023,
+            "cited_by_count": 150,
+            "openalex_id": "W4389519829"
+          },
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+            "year": 2021,
+            "cited_by_count": 147,
+            "openalex_id": "W3121976951"
+          },
+          {
+            "title": "Reshaping deep neural network for fast decoding by node-pruning",
+            "year": 2014,
+            "cited_by_count": 133,
+            "openalex_id": "W2084910356"
+          },
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+            "year": 2022,
+            "cited_by_count": 131,
+            "openalex_id": "W4385574370"
+          },
+          {
+            "title": "Recent Advances in Discrete Speech Tokens: A Review",
+            "year": 2025,
+            "cited_by_count": 102,
+            "openalex_id": "W4417305271"
+          },
+          {
+            "title": "VoiceFlow: Efficient Text-To-Speech with Rectified Flow Matching",
+            "year": 2024,
+            "cited_by_count": 101,
+            "openalex_id": "W4392904491"
+          },
+          {
+            "title": "DEPA: Self-Supervised Audio Embedding for Depression Detection",
+            "year": 2021,
+            "cited_by_count": 99,
+            "openalex_id": "W3206733826"
+          },
+          {
+            "title": "AniTalker: Animate Vivid and Diverse Talking Faces through Identity-Decoupled Facial Motion Encoding",
+            "year": 2024,
+            "cited_by_count": 94,
+            "openalex_id": "W4403791206"
+          },
+          {
+            "title": "End-to-end Monaural Multi-speaker ASR System without Pretraining",
+            "year": 2019,
+            "cited_by_count": 93,
+            "openalex_id": "W2963574857"
+          }
+        ],
+        "accepted_works_total": 129,
+        "accepted_works_truncated": true
+      }
+    ],
+    "accepted_ids": [
+      "A5043098653"
+    ],
+    "suspect_ids": [],
+    "rejected_ids": [],
+    "work_gate": {
+      "works_total": 200,
+      "accepted": 156,
+      "rejected": 44,
+      "rejected_author_missing": 0,
+      "rejected_affiliation_mismatch": 40,
+      "rejected_topic_outlier": 4,
+      "rejected_untrusted_source": 0,
+      "accepted_work_affiliation": 128,
+      "accepted_source_topic": 10,
+      "accepted_no_affiliation_field": 18,
+      "gate_version": "identity_gate_v1"
+    }
+  },
+  "works_insufficient": false,
+  "manual_config_items": 0,
+  "auto_generated": {
+    "works": [
+      "F5-TTS",
+      "very-deep-CNN",
+      "LGESQL"
+    ],
+    "aliases": {
+      "F5-TTS": [
+        "F5-TTS"
+      ],
+      "very-deep-CNN": [
+        "very deep CNN",
+        "Very Deep Convolutional Neural Networks",
+        "VDCNN"
+      ],
+      "LGESQL": [
+        "LGESQL",
+        "Line Graph Enhanced Text-to-SQL"
+      ]
+    },
+    "field_keywords": [
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing",
+      "Voice and Speech Disorders",
+      "Phonetics and Phonology Research",
+      "Topic Modeling",
+      "Advanced Graph Neural Networks",
+      "Natural Language Processing Techniques",
+      "noise",
+      "aurora4",
+      "lstm-rnn"
+    ],
+    "selection_rule": "auto_top_cited_soft_diverse",
+    "selection_audit": {
+      "rule": "auto_top_cited_soft_diverse",
+      "pool_factor": 3,
+      "soft_replace_ratio": 0.75,
+      "dataset_like_quota": 1,
+      "method_like_min": 1,
+      "pool_size": 9,
+      "pool": [
+        {
+          "global_rank": 1,
+          "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+          "type": "method",
+          "cited_by_count": 756,
+          "selection_score": 793.8,
+          "selected": true
+        },
+        {
+          "global_rank": 2,
+          "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+          "type": "model",
+          "cited_by_count": 373,
+          "selection_score": 391.65,
+          "selected": true
+        },
+        {
+          "global_rank": 3,
+          "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+          "type": "model",
+          "cited_by_count": 282,
+          "selection_score": 296.1,
+          "selected": true
+        },
+        {
+          "global_rank": 4,
+          "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+          "type": "benchmark",
+          "cited_by_count": 252,
+          "selection_score": 257.04,
+          "selected": false
+        },
+        {
+          "global_rank": 5,
+          "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+          "type": "benchmark",
+          "cited_by_count": 215,
+          "selection_score": 219.3,
+          "selected": false
+        },
+        {
+          "global_rank": 6,
+          "title": "Developing ChemDFM as a large language foundation model for chemistry",
+          "type": "model",
+          "cited_by_count": 200,
+          "selection_score": 210.0,
+          "selected": false
+        },
+        {
+          "global_rank": 7,
+          "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+          "type": "model",
+          "cited_by_count": 194,
+          "selection_score": 203.7,
+          "selected": false
+        },
+        {
+          "global_rank": 8,
+          "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+          "type": "model",
+          "cited_by_count": 175,
+          "selection_score": 183.75,
+          "selected": false
+        },
+        {
+          "global_rank": 9,
+          "title": "Deep feature for text-dependent speaker verification",
+          "type": "method",
+          "cited_by_count": 174,
+          "selection_score": 182.7,
+          "selected": false
+        }
+      ],
+      "not_selected_in_pool": [
+        {
+          "global_rank": 4,
+          "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+          "type": "benchmark",
+          "cited_by_count": 252,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 5,
+          "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+          "type": "benchmark",
+          "cited_by_count": 215,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 6,
+          "title": "Developing ChemDFM as a large language foundation model for chemistry",
+          "type": "model",
+          "cited_by_count": 200,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 7,
+          "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+          "type": "model",
+          "cited_by_count": 194,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 8,
+          "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+          "type": "model",
+          "cited_by_count": 175,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 9,
+          "title": "Deep feature for text-dependent speaker verification",
+          "type": "method",
+          "cited_by_count": 174,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        }
+      ]
+    }
+  },
+  "roster": {
+    "path": "out\\phaseF\\kaiyu\\roster\\roster_candidates.json",
+    "status": "done",
+    "candidates": 784,
+    "tiers": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 0
+    },
+    "hits": 0,
+    "top": [],
+    "note": "roster 只做身份/头衔核查，不改变证据行的 polarity。"
+  },
+  "pipeline": {
+    "exit_code": 0,
+    "evidence_total": 125,
+    "finding_evidence": 118,
+    "estimation_evidence": 7,
+    "located": 113,
+    "context_only": 11,
+    "positive": 51,
+    "unknown": 43,
+    "selected": 130,
+    "needs_review": 5,
+    "by_work": {
+      "F5-TTS": {
+        "work_key": "F5-TTS",
+        "selected": 108,
+        "finding_selected": 106,
+        "estimation_selected": 2,
+        "cue_context": 106,
+        "coverage": 1,
+        "random": 1,
+        "fills": 0,
+        "evidence_rows": 108,
+        "located": 100,
+        "context_only": 8,
+        "positive": 48,
+        "unknown": 32,
+        "unclear_or_off_topic": 32,
+        "unlocated": 0,
+        "evidence_ids": [
+          "F001",
+          "F002",
+          "F003",
+          "F004",
+          "F005",
+          "F006",
+          "F007",
+          "F008",
+          "F009",
+          "F010",
+          "F011",
+          "F012",
+          "F013",
+          "F014",
+          "F015",
+          "F016",
+          "F017",
+          "F018",
+          "F019",
+          "F020",
+          "F021",
+          "F022",
+          "F023",
+          "F024",
+          "F025",
+          "F026",
+          "F027",
+          "F028",
+          "F029",
+          "F030",
+          "F031",
+          "F032",
+          "F033",
+          "F034",
+          "F035",
+          "F036",
+          "F037",
+          "F038",
+          "F039",
+          "F040",
+          "F041",
+          "F042",
+          "F043",
+          "F044",
+          "F045",
+          "F046",
+          "F047",
+          "F048",
+          "F049",
+          "F050",
+          "F051",
+          "F052",
+          "F053",
+          "F054",
+          "F055",
+          "F056",
+          "F057",
+          "F058",
+          "F059",
+          "F060",
+          "F061",
+          "F062",
+          "F063",
+          "F064",
+          "F065",
+          "F066",
+          "F067",
+          "F068",
+          "F069",
+          "F070",
+          "F071",
+          "F072",
+          "F073",
+          "F074",
+          "F075",
+          "F076",
+          "F077",
+          "F078",
+          "F079",
+          "F080",
+          "F081",
+          "F082",
+          "F083",
+          "F084",
+          "F085",
+          "F086",
+          "F087",
+          "F088",
+          "F089",
+          "F090",
+          "F091",
+          "F092",
+          "F093",
+          "F094",
+          "F095",
+          "F096",
+          "F097",
+          "F098",
+          "F099",
+          "F100",
+          "F101",
+          "F102",
+          "F103",
+          "F104",
+          "F105",
+          "F106",
+          "C001",
+          "C002"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 108
+        },
+        "identity_status": {
+          "verified": 1,
+          "verified_manual": 0,
+          "partial": 107,
+          "unverified": 0
+        }
+      },
+      "very-deep-CNN": {
+        "work_key": "very-deep-CNN",
+        "selected": 8,
+        "finding_selected": 0,
+        "estimation_selected": 8,
+        "cue_context": 0,
+        "coverage": 8,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 3,
+        "located": 2,
+        "context_only": 1,
+        "positive": 0,
+        "unknown": 7,
+        "unclear_or_off_topic": 2,
+        "unlocated": 5,
+        "evidence_ids": [
+          "C004",
+          "C006",
+          "C008"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 3
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 3,
+          "unverified": 0
+        }
+      },
+      "LGESQL": {
+        "work_key": "LGESQL",
+        "selected": 14,
+        "finding_selected": 12,
+        "estimation_selected": 2,
+        "cue_context": 12,
+        "coverage": 1,
+        "random": 1,
+        "fills": 0,
+        "evidence_rows": 14,
+        "located": 11,
+        "context_only": 2,
+        "positive": 3,
+        "unknown": 4,
+        "unclear_or_off_topic": 4,
+        "unlocated": 0,
+        "evidence_ids": [
+          "F107",
+          "F108",
+          "F109",
+          "F110",
+          "F111",
+          "F112",
+          "F113",
+          "F114",
+          "F115",
+          "F116",
+          "F117",
+          "F118",
+          "C011",
+          "C012"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 14
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 14,
+          "unverified": 0
+        }
+      }
+    },
+    "report_numbers_match": true,
+    "llm_mode": "rule_only(--no-llm)",
+    "marker_first": true,
+    "frame_empty": false,
+    "frames_empty": [],
+    "frame_empty_work_keys": []
+  },
+  "works": [
+    {
+      "work_key": "F5-TTS",
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "kind": "method",
+      "kind_zh": "方法",
+      "type": "method",
+      "citation_count": 756,
+      "global_rank": 1,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 793.8,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 1，type=method（方法），cited_by_count=756，year=2025",
+      "aliases": [
+        "F5-TTS"
+      ],
+      "alias_meta": [
+        {
+          "alias": "F5-TTS",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "high"
+        }
+      ],
+      "field_keywords": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Voice and Speech Disorders"
+      ],
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting"
+    },
+    {
+      "work_key": "very-deep-CNN",
+      "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+      "year": 2016,
+      "kind": "model",
+      "kind_zh": "模型/系统",
+      "type": "model",
+      "citation_count": 373,
+      "global_rank": 2,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 391.65,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 2，type=model（模型/系统），cited_by_count=373，year=2016",
+      "aliases": [
+        "very deep CNN",
+        "Very Deep Convolutional Neural Networks",
+        "VDCNN"
+      ],
+      "alias_meta": [
+        {
+          "alias": "very deep CNN",
+          "alias_source": "auto:abstract",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "Very Deep Convolutional Neural Networks",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "VDCNN",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        }
+      ],
+      "field_keywords": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Phonetics and Phonology Research",
+        "noise",
+        "aurora4",
+        "lstm-rnn"
+      ],
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing"
+    },
+    {
+      "work_key": "LGESQL",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "kind": "model",
+      "kind_zh": "模型/系统",
+      "type": "model",
+      "citation_count": 282,
+      "global_rank": 3,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 296.1,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 3，type=model（模型/系统），cited_by_count=282，year=2021",
+      "aliases": [
+        "LGESQL",
+        "Line Graph Enhanced Text-to-SQL"
+      ],
+      "alias_meta": [
+        {
+          "alias": "LGESQL",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "high"
+        },
+        {
+          "alias": "Line Graph Enhanced Text-to-SQL",
+          "alias_source": "auto:abstract",
+          "alias_confidence": "medium"
+        }
+      ],
+      "field_keywords": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Natural Language Processing Techniques",
+        "graph",
+        "text-to-sql",
+        "line",
+        "local",
+        "non-local",
+        "relations",
+        "enhanced"
+      ],
+      "venue": "doi.org"
+    }
+  ]
+}

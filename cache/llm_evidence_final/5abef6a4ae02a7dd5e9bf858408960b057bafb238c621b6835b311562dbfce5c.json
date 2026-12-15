@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "5abef6a4ae02a7dd5e9bf858408960b057bafb238c621b6835b311562dbfce5c",
+  "created_at": "2026-12-15T02:34:18+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F032-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For the main experiments, we use the ROLL framework ( Wang et al., 2025b ) with the DeepMath-103K dataset ( He et al., 2025 ) .\", \"rationale\": \"The citing paper states that it uses DeepMath-103K as the dataset for its main experiments, indicating dataset use rather than mere background mention.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 6,
+    "output_tokens": 280,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

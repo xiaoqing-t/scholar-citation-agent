@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "bdda3d56f8973fec843228f4036159ff6957dcf746c387f9732a14d96b81421d",
+  "created_at": "2026-12-15T02:31:39+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F033-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"We use the F5-TTS [ 9 ] as the baseline and adopt its training setup. In our approach, the mel-spectrograms are replaced with VAE latent representations.\", \"rationale\": \"The citing paper explicitly uses F5-TTS as a baseline and adopts its training setup for comparison/setup, but does not describe using F5-TTS as its own backbone, initialization, or core component.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 24,
+    "output_tokens": 1056,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

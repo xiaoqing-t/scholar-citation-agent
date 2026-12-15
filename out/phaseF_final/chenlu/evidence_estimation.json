@@ -1,0 +1,2521 @@
+{
+  "schema_version": "0.7",
+  "phase": "phase4",
+  "source_set": "estimation",
+  "evidence_rows": [
+    {
+      "evidence_id": "C001",
+      "source_set": "estimation",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_b20c289ca731",
+        "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+        "year": 2023,
+        "venue": "arXiv.org",
+        "authors": [
+          "Aiwei Liu",
+          "Xuming Hu",
+          "Li-Jie Wen",
+          "Philip S. Yu"
+        ],
+        "doi": "10.48550/arXiv.2303.13547",
+        "arxiv": "2303.13547"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 3.7583,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=59.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.5083 (59.0/120)",
+          "list_table_penalty:-2.00 (in_list=True, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2303.13547",
+        "arxiv": "2303.13547",
+        "s2": "6034a1ed44de01ffc18cd2265223ed2bf1d216cd",
+        "openalex": "https://openalex.org/W4361019453"
+      },
+      "quotes": [
+        {
+          "quote_id": "C001-Q1",
+          "text": "Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values.",
+          "span": [
+            0,
+            408
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "3.1 Experiment Setup",
+          "page": null,
+          "block_id": "B42",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values. Instead, we primarily utilized three baselines: (1) PICARD Scholak et al. (2021) is a method for constraining auto-regressive decoders of language models through incremental parsing.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 12.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C001-Q2",
+          "text": "On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results. Since Text-to-SQL is a very complex task involving both user input questions and database structure, the robustness of the model is crucial.",
+          "span": [
+            0,
+            466
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "4 Related Work",
+          "page": null,
+          "block_id": "B71",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Text-to-SQL is an important semantic parsing task that converts natural language questions posed by users into SQL statements that can be executed on a database. On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results. Since Text-to-SQL is a very complex task involving both user input questions and database structure, the robustness of the model is crucial.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2303.13547",
+          "format": "html",
+          "fetched_at": "2026-12-06T15:54:32+08:00",
+          "content_sha256": "b8ab9825cefe5870a85e7cb376a6f60931e5d66dbbab32b3c747c8b77d5a40d5",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C001-Q1",
+          "span": [
+            0,
+            408
+          ],
+          "text_span": "Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values.",
+          "signal_refs": [
+            "baseline_context",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "medium",
+          "status": "accepted",
+          "rationale": "目标被明确写作 benchmark / baseline；同句的 SOTA/strong/outperform 不把 baseline 升级为正面评价。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": false
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C001-Q1",
+        "span": "Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values.",
+        "rationale": "目标被明确写作 benchmark / baseline；同句的 SOTA/strong/outperform 不把 baseline 升级为正面评价。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase2a1.rule.v1:baseline_priority"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "baseline_comparison",
+        "signal_refs": [
+          "baseline_context",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib3",
+      "marker": "[3]",
+      "reference_raw": "Cao et al. (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. Lgesql: line graph enhanced text-to-sql model with mixed local and non-local relations. arXiv preprint arXiv:2106.01093 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 29,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_b20c289ca731.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Philip S. Yu",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-3491-5968",
+        "institution": "University of Illinois Chicago; Tsinghua University",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5036357902",
+          "https://orcid.org/0000-0002-3491-5968"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-3491-5968",
+          "openalex_author": "Philip S. Yu",
+          "openalex_institutions": [
+            "University of Illinois Chicago",
+            "Tsinghua University"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\orcid_ffab7d88d139e1f53b9b59dd.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_917c5ab6e3268afb9e128ba7.json",
+          "orcid_person_name": "Philip Yu",
+          "orcid_employments": [
+            "University of Illinois at Chicago"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Philip Yu",
+            "author_name": "Philip S. Yu",
+            "author_tokens": [
+              "philip",
+              "s",
+              "yu"
+            ],
+            "family": "Yu",
+            "given": "Philip",
+            "family_match": true,
+            "given_match": true,
+            "reason": "family_and_given"
+          },
+          "institution_overlap_tokens": [
+            "chicago",
+            "illinois"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "medium",
+      "sources": [
+        "https://arxiv.org/html/2303.13547",
+        "https://openalex.org/W4361019453",
+        "https://www.semanticscholar.org/paper/6034a1ed44de01ffc18cd2265223ed2bf1d216cd"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\f0463111d96a09ca8f348c5627fa31959cff915b.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2303.13547",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C002",
+      "source_set": "estimation",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_eb27842ef7e6",
+        "title": "Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks",
+        "year": 2024,
+        "venue": "Journal of Advanced Computing Systems",
+        "authors": [
+          "Si-Yu Chen",
+          "Wen-Yu Su",
+          "Jacob Ma"
+        ],
+        "doi": "10.69987/jacs.2024.41107",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "estimation",
+        "selection_stratum": "random",
+        "selection_note": "",
+        "stratum_v32": "random",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.69987/jacs.2024.41107",
+        "arxiv": "",
+        "s2": "3a88b54ccf3853e850bd596e1b0f31ad2bd23d95",
+        "openalex": "https://openalex.org/W7167486588"
+      },
+      "quotes": [
+        {
+          "quote_id": "C002-Q1",
+          "text": "RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].",
+          "span": [
+            4832,
+            5186
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Software Engineering, UC Irvine, CA, USA",
+          "page": 1,
+          "block_id": "B3",
+          "matched_by": "marker:[22]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "IRNet and NatSQL bridge the mismatch between natural language and executable SQL through intermediate representations [10], [20]. RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22]. PICARD constrains auto- regressive decoding so that invalid prefixes are rejected during generation [19].",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C002-Q2",
+          "text": "Despite progress from sketch-based decoders, intermediate representations, relation-aware encoders, graph reasoning, and constrained decoding, first-pass SQL remains brittle [5], [6], [9], [10], [15], [19]-[22].",
+          "span": [
+            2961,
+            3427
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Software Engineering, UC Irvine, CA, USA",
+          "page": 1,
+          "block_id": "B3",
+          "matched_by": "marker:[22]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Despite progress from sketch-based decoders, intermediate representations, relation-aware encoders, graph reasoning, and constrained decoding, first-pass SQL remains brittle [5], [6], [9], [10], [15], [19]-[22]. Errors that look small in text can be decisive in a database: a misspelled table produces a runtime exception, a missing join changes the multiplicity of rows, a wrong aggregator returns a valid but wrong scalar, and a value typo returns an empty result.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[22]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://scipublication.com/index.php/JACS/article/download/396/364",
+          "format": "pdf",
+          "fetched_at": "2026-12-10T01:03:23+08:00",
+          "content_sha256": "e8fa3d1a8b3379e7d8c735d7c214e9bc49205e2f4c54e4b55870f4558aad5715",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C002-Q1",
+          "span": [
+            4832,
+            5186
+          ],
+          "text_span": "RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].",
+          "signal_refs": [
+            "improve",
+            "target_subject_extension",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "扩展线索的主语是目标自身（<alias> extends/improves ...），或找不到 cue 动词主语；不是施引论文在扩展目标，按背景处理，不算 positive。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": false
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C002-Q1",
+        "span": "RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].",
+        "rationale": "扩展线索的主语是目标自身（<alias> extends/improves ...），或找不到 cue 动词主语；不是施引论文在扩展目标，按背景处理，不算 positive。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:subject_guard_extension"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "improve",
+          "target_subject_extension",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "22",
+      "marker": "[22]",
+      "reference_raw": "R. Cao, L. Chen, Z. Chen, Y. Zhao, S. Zhu, and K. Yu, \"LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,\" in Proc. ACL-IJCNLP, 2021, pp. 2541-2555.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 29,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_eb27842ef7e6.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Jacob Ma",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "University of California, Irvine",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5140137266"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Jacob Ma",
+          "openalex_institutions": [
+            "University of California, Irvine"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://scipublication.com/index.php/JACS/article/download/396/364",
+        "https://openalex.org/W7167486588",
+        "https://www.semanticscholar.org/paper/3a88b54ccf3853e850bd596e1b0f31ad2bd23d95"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://scipublication.com/index.php/JACS/article/download/396/364",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "OA"
+    },
+    {
+      "evidence_id": "C003",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_39626b22b01f",
+        "title": "The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies",
+        "year": 2025,
+        "venue": "Nature",
+        "authors": [
+          "Kyle Swanson",
+          "Wesley Wu",
+          "Nash L. Bulaong",
+          "J. Pak",
+          "James Y. Zou"
+        ],
+        "doi": "10.1038/s41586-025-09442-9",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1038/s41586-025-09442-9",
+        "arxiv": "",
+        "s2": "d24e37aafcf48c76aca30430670bad9a61cd0fca",
+        "openalex": "https://openalex.org/W4412709685"
+      },
+      "quotes": [],
+      "version_reads": [
+        {
+          "url": "https://www.biorxiv.org/content/biorxiv/early/2024/11/12/2024.11.11.623004.full.pdf",
+          "format": "pdf",
+          "fetched_at": "2026-12-10T13:39:26+08:00",
+          "content_sha256": "517eede834e8fdeb412a727885d79baa8a8b92d020e735fde0a3dfa5d133afdd",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [],
+      "llm_judgment": null,
+      "rule_judgment": null,
+      "llm_mode": "none",
+      "llm_vs_rule": "fallback",
+      "llm_error": "",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "reference_only",
+      "location_method": "alias",
+      "target_ref_id": "15",
+      "marker": "[15]",
+      "reference_raw": "Sun, L. et al. SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research. Proc. AAAI Conf. Artif. Intell. 38, 19053–19061 (2024).",
+      "not_cited": false,
+      "marker_search_failed": true,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 149,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_39626b22b01f.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "reference_only",
+      "low_confidence": true,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": true,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "James Zou",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0001-8880-4764",
+        "institution": "Chan Zuckerberg Biohub San Francisco; Stanford University",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5005779176",
+          "https://orcid.org/0000-0001-8880-4764"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0001-8880-4764",
+          "openalex_author": "James Zou",
+          "openalex_institutions": [
+            "Chan Zuckerberg Biohub San Francisco",
+            "Stanford University"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_1d07b75c1213f86606efb7ed.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_1798e280dffae00700f9b170.json",
+          "orcid_person_name": "James Zou",
+          "orcid_employments": [
+            "Stanford University"
+          ],
+          "name_match_detail": {
+            "orcid_name": "James Zou",
+            "author_name": "James Zou",
+            "author_tokens": [
+              "james",
+              "zou"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [
+            "stanford"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://www.biorxiv.org/content/biorxiv/early/2024/11/12/2024.11.11.623004.full.pdf",
+        "https://openalex.org/W4412709685"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "alias fallback only matched the reference list -> reference_only",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://www.biorxiv.org/content/biorxiv/early/2024/11/12/2024.11.11.623004.full.pdf",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "目标别名只出现在参考文献列表，没有正文引用语境。",
+      "non_claim": "reference_only 不是正文学术引用证据；不能算 fulltext_located，也不能判 positive。",
+      "fulltext_source": "OA"
+    },
+    {
+      "evidence_id": "C004",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_3e66db92d767",
+        "title": "SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature",
+        "year": 2024,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "authors": [
+          "David Wadden",
+          "Kejian Shi",
+          "Jacob Daniel Morrison",
+          "Alan Li",
+          "Aakanksha Naik",
+          "Shruti Singh",
+          "Nitzan Barzilay",
+          "Kyle Lo",
+          "Tom Hope",
+          "Luca Soldaini",
+          "Shannon Zejiang Shen",
+          "Doug Downey",
+          "Hanna Hajishirzi",
+          "Arman Cohan"
+        ],
+        "doi": "10.48550/arXiv.2406.07835",
+        "arxiv": "2406.07835"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2406.07835",
+        "arxiv": "2406.07835",
+        "s2": "71303f1c03a56694d983b1c0230b432714243ba2",
+        "openalex": "https://openalex.org/W4416036698"
+      },
+      "quotes": [],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2406.07835",
+          "format": "html",
+          "fetched_at": "2026-12-10T13:39:33+08:00",
+          "content_sha256": "f2990722cf039df31d05bb6c6d6d861ec32ba8523cbcbfe3ffd91c738f49d1d4",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [],
+      "llm_judgment": null,
+      "rule_judgment": null,
+      "llm_mode": "none",
+      "llm_vs_rule": "fallback",
+      "llm_error": "",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "not_cited",
+      "location_method": "marker",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": true,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 122,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_3e66db92d767.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "target_ref_not_found",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Arman Cohan",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-8954-2724",
+        "institution": "Yale University; Allen Institute for Artificial Intelligence",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5064858748",
+          "https://orcid.org/0000-0002-8954-2724"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-8954-2724",
+          "openalex_author": "Arman Cohan",
+          "openalex_institutions": [
+            "Yale University",
+            "Allen Institute for Artificial Intelligence"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_20d89735ef82fb67b29d702d.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_f0dc826d884f7ba4e81d034a.json",
+          "orcid_person_name": "Arman Cohan",
+          "orcid_employments": [
+            "Yale University"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Arman Cohan",
+            "author_name": "Arman Cohan",
+            "author_tokens": [
+              "arman",
+              "cohan"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [
+            "yale"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2406.07835",
+        "https://openalex.org/W4416036698"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\dcf6de573f093a8149602bdd2de78320e6d01bea.html"
+      ],
+      "deep_read": {
+        "method": "reference index parsed; target entry absent -> not_cited",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2406.07835",
+        "fulltext_format": "html",
+        "offline_mode": false,
+        "references_parsed": 122,
+        "reference_cache_hit": true
+      },
+      "claim": "施引论文的参考文献列表已解析，但目标论文不在其中；按 marker-first 策略判 not_cited，不回退 alias。",
+      "non_claim": "not_cited 只表示参考文献列表中没有目标条目；不表示作者从未在别处提及目标，也不把同名词/通用别名当引用。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C005",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_b36610cbc5d3",
+        "title": "Polymath: A Challenging Multi-modal Mathematical Reasoning Benchmark",
+        "year": 2024,
+        "venue": "arXiv.org",
+        "authors": [
+          "Himanshu Gupta",
+          "Shreyas Verma",
+          "Ujjwala Anantheswaran",
+          "K. Scaria",
+          "Mihir Parmar",
+          "Swaroop Mishra",
+          "Chitta Baral"
+        ],
+        "doi": "10.48550/arXiv.2410.14702",
+        "arxiv": "2410.14702"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2410.14702",
+        "arxiv": "2410.14702",
+        "s2": "1c53ce6c7291134272a8125e13056e9bbade95a4",
+        "openalex": "https://openalex.org/W4404088350"
+      },
+      "quotes": [
+        {
+          "quote_id": "C005-Q1",
+          "text": "Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and science [ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ] .",
+          "span": [
+            0,
+            510
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Appendix A Extended Related Work",
+          "page": null,
+          "block_id": "B193",
+          "matched_by": "marker:[ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Generative foundation models like GPT-3 [ 1 ] , GPT-4 [ 108 ] , Claude [ 109 ] , LLaMA [ 3 ] , and LLaMA-Adapter [ 110 ] can solve various downstream tasks [ 111 ] without task-specific fine-tuning. Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and science [ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ] . Some work focused on specialized pretraining for improved visual math and chart reasoning, like PixStruct [ 118 ] , MatCha [ 119 ] , and UniChart [ 120 ] .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ]"
+          },
+          "primary_score": 1.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2410.14702",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:24:08+08:00",
+          "content_sha256": "36cc48d0615e8b8370bc1332474990fdcb097dbb726d520d573c5cb2d4e9cca2",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C005-Q1",
+          "span": [
+            0,
+            510
+          ],
+          "text_span": "Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and science [ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ] .",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C005-Q1",
+        "span": "Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and science [ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ] .",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib53",
+      "marker": "[114]",
+      "reference_raw": "[114] L. Sun, Y. Han, Z. Zhao, D. Ma, Z. Shen, B. Chen, L. Chen, and K. Yu (2023) SciEval: a multi-level large language model evaluation benchmark for scientific research . arXiv preprint arXiv:2308.13149 . Cited by: Appendix A .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 137,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_b36610cbc5d3.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Chitta R. Baral",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-7549-723X",
+        "institution": "Arizona State University",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5083735830",
+          "https://orcid.org/0000-0002-7549-723X"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-7549-723X",
+          "openalex_author": "Chitta R. Baral",
+          "openalex_institutions": [
+            "Arizona State University"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_a06b591e08cb9301086d2408.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_30df6d2c7e92397ab49f3b57.json",
+          "orcid_person_name": "Chitta Baral",
+          "orcid_employments": [
+            "Arizona State University"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Chitta Baral",
+            "author_name": "Chitta R. Baral",
+            "author_tokens": [
+              "chitta",
+              "r",
+              "baral"
+            ],
+            "family": "Baral",
+            "given": "Chitta",
+            "family_match": true,
+            "given_match": true,
+            "reason": "family_and_given"
+          },
+          "institution_overlap_tokens": [
+            "arizona",
+            "state"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2410.14702",
+        "https://openalex.org/W4404088350",
+        "https://www.semanticscholar.org/paper/1c53ce6c7291134272a8125e13056e9bbade95a4"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\497f69800bc80b6463b69548320d32f1c0c3e4a2.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2410.14702",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C006",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_f9b5799dad1a",
+        "title": "RxnOptBench: Benchmarking LLMs for Reaction-Condition Optimization in Organic Methodology",
+        "year": 2026,
+        "venue": "",
+        "authors": [
+          "Ling-Li Ge",
+          "Yu-Bin Wang",
+          "Jun-Yuan Gao",
+          "Jia-He Song",
+          "Jia-Xing Sun",
+          "Bo-Yu Zhu",
+          "Haote Yang",
+          "Jing-Chao Wang",
+          "Li-Xin Ma",
+          "Jiang Wu",
+          "Yu-Qiang Li",
+          "Cong-Hui He"
+        ],
+        "doi": "",
+        "arxiv": "2610.02242"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "",
+        "arxiv": "2610.02242",
+        "s2": "957c1ea10a47fb5c7019026f93ff312b92fe453a",
+        "openalex": "https://openalex.org/W7220444821"
+      },
+      "quotes": [
+        {
+          "quote_id": "C006-Q1",
+          "text": "Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] and MMSci-Eval [ 24 ] target scientific tables.",
+          "span": [
+            171,
+            671
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Chemistry LLMs and benchmarks.",
+          "page": null,
+          "block_id": "B10",
+          "matched_by": "marker:[ 13 , 21 , 22 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Domain models like ChemLLM [ 19 ] and ChemDFM [ 20 ] are pretrained on chemistry corpora, while ChemVLM [ 14 ] extends to the multimodal regime. Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] and MMSci-Eval [ 24 ] target scientific tables. A parallel line targets condition or yield prediction: MM-RCR [ 25 ] , Chemma [ 26 ] , and SynAsk [ 27 ] extend the Coley-style line [ 3 ] to LLMs, but are trained on USPTO corpora or single-template HTE screens [ 28 ] .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 13 , 21 , 22 ]"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2610.02242",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:24:13+08:00",
+          "content_sha256": "aa281ddbf952a21f1ad988b181ae4b86e39525bcd398d6d675117189e6fad2c1",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C006-Q1",
+          "span": [
+            171,
+            671
+          ],
+          "text_span": "Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] and MMSci-Eval [ 24 ] target scientific tables.",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C006-Q1",
+        "span": "Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] and MMSci-Eval [ 24 ] target scientific tables.",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib37",
+      "marker": "[21]",
+      "reference_raw": "[21] L. Sun, Y. Han, Z. Zhao, D. Ma, Z. Shen, B. Chen, L. Chen, and K. Yu (2024) SciEval: a multi-level large language model evaluation benchmark for scientific research . In Proceedings of the AAAI Conference on Artificial Intelligence , Cited by: §2 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 53,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_f9b5799dad1a.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Conghui He",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Shanghai Artificial Intelligence Laboratory",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5157618933"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Conghui He",
+          "openalex_institutions": [
+            "Shanghai Artificial Intelligence Laboratory"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2610.02242",
+        "https://openalex.org/W7220444821",
+        "https://www.semanticscholar.org/paper/957c1ea10a47fb5c7019026f93ff312b92fe453a"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\ca2b5e31df78d9f8e1998d26681b8a71d606b264.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2610.02242",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C007",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v34i05.6250",
+      "work_key": "SMDST",
+      "citing_ref": {
+        "paper_group_id": "PG_d0d7426fa476",
+        "title": "DialMed: A Dataset for Dialogue-based Medication Recommendation",
+        "year": 2022,
+        "venue": "International Conference on Computational Linguistics",
+        "authors": [
+          "Zhen-Feng He",
+          "Yuqiang Han",
+          "Zhenqiu Ouyang",
+          "Wei Gao",
+          "Hong-Xu Chen",
+          "Guan-Dong Xu",
+          "Jian Wu"
+        ],
+        "doi": "10.48550/arXiv.2203.07094",
+        "arxiv": "2203.07094"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SMDST",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2203.07094",
+        "arxiv": "2203.07094",
+        "s2": "6a8e0ff9cd12252984c78a108adb46d6eac3e91f",
+        "openalex": "https://openalex.org/W4221145956"
+      },
+      "quotes": [
+        {
+          "quote_id": "C007-Q1",
+          "text": "Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utterances, schema graphs, and previous dialogue states for dialogue state tracking.",
+          "span": [
+            0,
+            372
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Graph Neural Networks.",
+          "page": null,
+          "block_id": "B18",
+          "matched_by": "marker:Chen et al. (2020)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Recently, some works have applied GAT to the dialogue modeling. Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utterances, schema graphs, and previous dialogue states for dialogue state tracking. Qin et al. (2020) proposed a co-interactive GAT layer to simultaneously solve both dialog act recognition and sentiment classification task.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "title",
+            "detail": 6
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2203.07094",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:03:02+08:00",
+          "content_sha256": "7453b05ee6773fbfa271c02e449d0dba926f6b601ec4469ea13d100b61d36f7a",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C007-Q1",
+          "span": [
+            0,
+            372
+          ],
+          "text_span": "Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utterances, schema graphs, and previous dialogue states for dialogue state tracking.",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C007-Q1",
+        "span": "Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utterances, schema graphs, and previous dialogue states for dialogue state tracking.",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib2",
+      "marker": "[2]",
+      "reference_raw": "Chen et al. (2020) Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020. Schema-guided multi-domain dialogue state tracking with graph attention neural networks. In AAAI , volume 34, pages 7521–7528.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 38,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_d0d7426fa476.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Jian Wu",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Zhejiang University",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5165984986"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Jian Wu",
+          "openalex_institutions": [
+            "Zhejiang University"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2203.07094",
+        "https://openalex.org/W4221145956",
+        "https://www.semanticscholar.org/paper/6a8e0ff9cd12252984c78a108adb46d6eac3e91f"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\7b76b10d2dc71c6ba48420005330deb760ecc232.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2203.07094",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C011",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v34i05.6250",
+      "work_key": "SMDST",
+      "citing_ref": {
+        "paper_group_id": "PG_507ea80be0f6",
+        "title": "Contextual Data Augmentation for Task-Oriented Dialog Systems",
+        "year": 2023,
+        "venue": "PKDD/ECML Workshops",
+        "authors": [
+          "Dustin Axman",
+          "Avik Ray",
+          "Shubham Garg",
+          "Jing Huang"
+        ],
+        "doi": "10.48550/arXiv.2310.10380",
+        "arxiv": "2310.10380"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SMDST",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2310.10380",
+        "arxiv": "2310.10380",
+        "s2": "bcc00b0f56afd18a9071dc5255f5ebb2b911a41f",
+        "openalex": "https://openalex.org/W4405930281"
+      },
+      "quotes": [
+        {
+          "quote_id": "C011-Q1",
+          "text": "Task-oriented dialog models form the core technology behind these applications, which understands users’ natural language utterances [ 1 , 2 ] , keeps track of the conversation [ 3 , 4 ] , performs requested tasks (e.g. API calls) [ 5 , 6 ] , and generates appropriate meaningful response to the user [ 7 , 8 ] .",
+          "span": [
+            0,
+            496
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B3",
+          "matched_by": "marker:[ 3 , 4 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Users of commercial voice assistants and chatbots (e.g. Alexa, Siri, Google assistant) are able to accomplish various tasks by interacting with them via natural language conversation. Task-oriented dialog models form the core technology behind these applications, which understands users’ natural language utterances [ 1 , 2 ] , keeps track of the conversation [ 3 , 4 ] , performs requested tasks (e.g. API calls) [ 5 , 6 ] , and generates appropriate meaningful response to the user [ 7 , 8 ] .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 3 , 4 ]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2310.10380",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:03:16+08:00",
+          "content_sha256": "3d9517cb033c96f0253e53ac6928684bf097c8eb26ccff4eba7fa65ac111fa3a",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C011-Q1",
+          "span": [
+            0,
+            496
+          ],
+          "text_span": "Task-oriented dialog models form the core technology behind these applications, which understands users’ natural language utterances [ 1 , 2 ] , keeps track of the conversation [ 3 , 4 ] , performs requested tasks (e.g. API calls) [ 5 , 6 ] , and generates appropriate meaningful response to the user [ 7 , 8 ] .",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C011-Q1",
+        "span": "Task-oriented dialog models form the core technology behind these applications, which understands users’ natural language utterances [ 1 , 2 ] , keeps track of the conversation [ 3 , 4 ] , performs requested tasks (e.g. API calls) [ 5 , 6 ] , and generates appropriate meaningful response to the user [ 7 , 8 ] .",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib4",
+      "marker": "[4]",
+      "reference_raw": "[4] L. Chen, B. Lv, C. Wang et al. , “Schema-guided multi-domain dialogue state tracking with graph attention neural networks,” in AAAI , 2020.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 33,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_507ea80be0f6.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Jing Huang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0000-0002-3294-5725",
+        "institution": "Amazon (United States)",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5100632698",
+          "https://orcid.org/0000-0002-3294-5725"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-3294-5725",
+          "openalex_author": "Jing Huang",
+          "openalex_institutions": [
+            "Amazon (United States)"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_30bb17073f9fb359daf7b792.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_86af6073cdc825a0553d9763.json",
+          "orcid_person_name": "Jing Huang",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Jing Huang",
+            "author_name": "Jing Huang",
+            "author_tokens": [
+              "jing",
+              "huang"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2310.10380",
+        "https://openalex.org/W4405930281",
+        "https://www.semanticscholar.org/paper/bcc00b0f56afd18a9071dc5255f5ebb2b911a41f"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\5edb5bfc4aa6c5ed589755fc30e8fed8aadb5e70.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2310.10380",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C012",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v34i05.6250",
+      "work_key": "SMDST",
+      "citing_ref": {
+        "paper_group_id": "PG_868ddc114f3a",
+        "title": "Schema-Guided User Satisfaction Modeling for Task-Oriented Dialogues",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "authors": [
+          "Yue Feng",
+          "Yun-Long Jiao",
+          "Animesh Prasad",
+          "Nikolaos Aletras",
+          "Emine Yilmaz",
+          "G. Kazai"
+        ],
+        "doi": "10.48550/arXiv.2305.16798",
+        "arxiv": "2305.16798"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SMDST",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.25,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[8] clean_context_has_cue=False"
+        ],
+        "table_like": true
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2305.16798",
+        "arxiv": "2305.16798",
+        "s2": "716864897ed59877d59be830fea092c4e1bcfc8b",
+        "openalex": "https://openalex.org/W4385570526"
+      },
+      "quotes": [
+        {
+          "quote_id": "C012-Q1",
+          "text": "Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) .",
+          "span": [
+            0,
+            687
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Related Work",
+          "page": null,
+          "block_id": "B9",
+          "matched_by": "marker:Chen et al., 2020a",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Unlike chitchat dialogue systems that aim at conversing with users without specific goals, task-oriented dialogue systems assist users to accomplish certain tasks ( Feng et al., 2021 ; Eric et al., 2020 ) . Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) . To measure the effectiveness of task-oriented dialogue systems, evaluation is a crucial part of the development process.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al., 2020a"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2305.16798",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:03:22+08:00",
+          "content_sha256": "8ea8de407a25f0b2bcb5e3bcb92dc2f314b572603bcc6b899f9bb7b936d7ac1c",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C012-Q1",
+          "span": [
+            0,
+            687
+          ],
+          "text_span": "Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) .",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C012-Q1",
+        "span": "Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) .",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib4",
+      "marker": "[4]",
+      "reference_raw": "Chen et al. (2020a) Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020a. Schema-guided multi-domain dialogue state tracking with graph attention neural networks. In Proceedings of the AAAI Conference on Artificial Intelligence , volume 34, pages 7521–7528.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 50,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_868ddc114f3a.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Gabriella Kazai",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0009-0002-5158-6630",
+        "institution": "Amazon (United Kingdom)",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5078735102",
+          "https://orcid.org/0009-0002-5158-6630"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0009-0002-5158-6630",
+          "openalex_author": "Gabriella Kazai",
+          "openalex_institutions": [
+            "Amazon (United Kingdom)"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_58a3f9722f91ed9abf2c9de0.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_a9a96e8b63025f5da68a31fb.json",
+          "orcid_person_name": "Gabriella Kazai",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Gabriella Kazai",
+            "author_name": "Gabriella Kazai",
+            "author_tokens": [
+              "gabriella",
+              "kazai"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2305.16798",
+        "https://openalex.org/W4385570526",
+        "https://www.semanticscholar.org/paper/716864897ed59877d59be830fea092c4e1bcfc8b"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\822a0dff4ef0b034c7f4095388a4125e2ea8ee86.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2305.16798",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C013",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v34i05.6250",
+      "work_key": "SMDST",
+      "citing_ref": {
+        "paper_group_id": "PG_6072c50642c6",
+        "title": "Knowing What You Know: Calibrating Dialogue Belief State Distributions via Ensembles",
+        "year": 2020,
+        "venue": "Findings",
+        "authors": [
+          "Carel van Niekerk",
+          "Michael Heck",
+          "Christian Geishauser",
+          "Hsien-Chin Lin",
+          "Nurul Lubis",
+          "M. Moresi",
+          "Milica Gasic"
+        ],
+        "doi": "10.48550/arXiv.2010.02586",
+        "arxiv": "2010.02586"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SMDST",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2010.02586",
+        "arxiv": "2010.02586",
+        "s2": "11a85815235ed7d634d90818aa9e81356bb151c1",
+        "openalex": "https://openalex.org/W3092384712"
+      },
+      "quotes": [
+        {
+          "quote_id": "C013-Q1",
+          "text": "Here we see that we outperform the best performing belief tracker but the state-of-the-art (SOTA) state trackers Heck et al. (2020) ; Chen et al. (2020) ; Hosseini-Asl et al. (2020) have a significantly higher JGA.",
+          "span": [
+            1301,
+            1931
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "6 Results",
+          "page": null,
+          "block_id": "B76",
+          "matched_by": "marker:Chen et al. (2020)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "In Table 2 we compare our model to some of the best performing belief and state tracking models. Here we see that we outperform the best performing belief tracker but the state-of-the-art (SOTA) state trackers Heck et al. (2020) ; Chen et al. (2020) ; Hosseini-Asl et al. (2020) have a significantly higher JGA. However, when analysing the L2 norm 2 2 2 For a model with a given JGA we can calculate the minimum L2 that such a model can possibly achieve by assuming that it never predicts more than one slot incorrectly. we see that the uncertainty estimates of belief tracking models compensate for the lower joint goal accuracy.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al. (2020)"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2010.02586",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:24:22+08:00",
+          "content_sha256": "1435f33747cd80db80e813a9f27ebdf938a5593abd69139dba8ae319dc37ee92",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C013-Q1",
+          "span": [
+            1301,
+            1931
+          ],
+          "text_span": "Here we see that we outperform the best performing belief tracker but the state-of-the-art (SOTA) state trackers Heck et al. (2020) ; Chen et al. (2020) ; Hosseini-Asl et al. (2020) have a significantly higher JGA.",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C013-Q1",
+        "span": "Here we see that we outperform the best performing belief tracker but the state-of-the-art (SOTA) state trackers Heck et al. (2020) ; Chen et al. (2020) ; Hosseini-Asl et al. (2020) have a significantly higher JGA.",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib2",
+      "marker": "[2]",
+      "reference_raw": "Chen et al. (2020) Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020. Schema-guided multi-domain dialogue state tracking with graph attention neural networks. AAAI 2020 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 25,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_6072c50642c6.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Milica Gašić",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0000-0003-0318-9147",
+        "institution": "Heinrich Heine University Düsseldorf",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5051889115",
+          "https://orcid.org/0000-0003-0318-9147"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0003-0318-9147",
+          "openalex_author": "Milica Gašić",
+          "openalex_institutions": [
+            "Heinrich Heine University Düsseldorf"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_015e2f55002ddd2587532b16.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_3aee061c04b15bb29de06734.json",
+          "orcid_person_name": "Milica Gasic",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Milica Gasic",
+            "author_name": "Milica Gašić",
+            "author_tokens": [
+              "milica",
+              "gasic"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2010.02586",
+        "https://openalex.org/W3092384712",
+        "https://www.semanticscholar.org/paper/11a85815235ed7d634d90818aa9e81356bb151c1"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\6bc521cd0b54a97e46f959ddf2e29985f51b0c96.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2010.02586",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C014",
+      "source_set": "estimation",
+      "work_id": "10.1609/aaai.v34i05.6250",
+      "work_key": "SMDST",
+      "citing_ref": {
+        "paper_group_id": "PG_7e76f3aef8ba",
+        "title": "GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking",
+        "year": 2026,
+        "venue": "arXiv.org",
+        "authors": [
+          "Zi-Qi Zhu",
+          "A. Suresh",
+          "Tomal Deb",
+          "Iman Abbasnejad"
+        ],
+        "doi": "10.48550/arXiv.2605.04449",
+        "arxiv": "2605.04449"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SMDST",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2605.04449",
+        "arxiv": "2605.04449",
+        "s2": "89faf9c7406db50ea65f946d7705b86dfd76fd88",
+        "openalex": "https://openalex.org/W7160527000"
+      },
+      "quotes": [
+        {
+          "quote_id": "C014-Q1",
+          "text": "Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined ontologies that cannot dynamic dialogue evolution.",
+          "span": [
+            571,
+            936
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Related work",
+          "page": null,
+          "block_id": "B23",
+          "matched_by": "marker:Chen et al. 2020",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "GNNs ( Gori et al. 2005 ; Veličković et al. 2017 ; Mavromatis and Karypis 2025 ; Luo et al. 2025 ) show promise for modeling complex relational structures, yet their application to dialogue understanding remains underdeveloped. Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined ontologies that cannot dynamic dialogue evolution.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al. 2020"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2605.04449",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:24:25+08:00",
+          "content_sha256": "ac2dc0f776275387c4f00cf50654536fcf19b490c66c75bbc1f11189e3ae56a6",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "negative_critique",
+          "polarity": "negative",
+          "resource_kind": "na",
+          "quote_id": "C014-Q1",
+          "span": [
+            571,
+            936
+          ],
+          "text_span": "Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined ontologies that cannot dynamic dialogue evolution.",
+          "signal_refs": [
+            "cannot",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "medium",
+          "status": "accepted",
+          "rationale": "检测到否定/失败/局限线索，按负向批评处理。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": false
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "negative_critique",
+        "polarity": "negative",
+        "resource_kind": "na",
+        "quote_id": "C014-Q1",
+        "span": "Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined ontologies that cannot dynamic dialogue evolution.",
+        "rationale": "检测到否定/失败/局限线索，按负向批评处理。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase0.rule.v1:negative_critique"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "negative_critique",
+        "signal_refs": [
+          "cannot",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "negative_critique",
+      "polarity": "negative",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib43",
+      "marker": "[43]",
+      "reference_raw": "Chen et al. (2020) L. Chen, B. Lv, C. Wang, S. Zhu, B. Tan, and K. Yu Schema-guided multi-domain dialogue state tracking with graph attention neural networks . In Proceedings of the AAAI conference on artificial intelligence , Vol. 34 , pp. 7521–7528 . Cited by: Related work .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 54,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_7e76f3aef8ba.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Iman Abbasnejad",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0009-0005-6987-5803",
+        "institution": "Amazon (United States)",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5018214135",
+          "https://orcid.org/0009-0005-6987-5803"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0009-0005-6987-5803",
+          "openalex_author": "Iman Abbasnejad",
+          "openalex_institutions": [
+            "Amazon (United States)"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_c5c9186302b0582bff684a4f.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_8f8576b6aa35f4e53e37f396.json",
+          "orcid_person_name": "Iman Abbasnejad",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Iman Abbasnejad",
+            "author_name": "Iman Abbasnejad",
+            "author_tokens": [
+              "iman",
+              "abbasnejad"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "medium",
+      "sources": [
+        "https://arxiv.org/html/2605.04449",
+        "https://openalex.org/W7160527000",
+        "https://www.semanticscholar.org/paper/89faf9c7406db50ea65f946d7705b86dfd76fd88"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\cea69c7d2186bb2ac276715dd34a5956d0d31ac8.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2605.04449",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    }
+  ],
+  "counts": {
+    "evidence_count": 11,
+    "fulltext_located_count": 9,
+    "context_only_count": 0,
+    "not_cited_count": 1,
+    "marker_exact_count": 9,
+    "marker_fuzzy_count": 0,
+    "alias_fallback_count": 0,
+    "marker_search_failed_count": 1,
+    "marker_vs_alias_conflict_count": 1,
+    "positive_count": 0,
+    "neutral_count": 2,
+    "negative_count": 1,
+    "mixed_count": 0,
+    "unclear_count": 8,
+    "llm_mode": {
+      "llm": 0,
+      "fallback": 9
+    },
+    "llm_vs_rule": {
+      "agree": 0,
+      "disagree": 0,
+      "fallback": 11
+    },
+    "identity_status": {
+      "verified": 4,
+      "verified_manual": 0,
+      "partial": 7,
+      "unverified": 0
+    }
+  },
+  "does_not_modify_frozen_21": true
+}

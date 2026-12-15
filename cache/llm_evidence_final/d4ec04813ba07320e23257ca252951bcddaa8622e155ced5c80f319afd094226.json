@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d4ec04813ba07320e23257ca252951bcddaa8622e155ced5c80f319afd094226",
+  "created_at": "2026-12-15T02:29:38+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F010-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].\", \"rationale\": \"LGESQL is listed only as one of the methods compared against the proposed FGCSQL system, indicating a baseline/comparison role rather than use as a component, extension, resource, or testbed.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1320,
+    "output_tokens": 367,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "0a3f63aa4de4e730ab27c7ac5ad13df027ea307fdf1b34ad85b2be88cfb30a2d",
+  "created_at": "2026-12-15T02:34:24+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F053-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"Following ExOPD ( Yang et al., 2026 ) , we train on 57,046 problems from DeepMath-103K ( He et al., 2025 ) with difficulty ratings of at least 6.\", \"rationale\": \"The citing paper explicitly states that it trains on a subset of DeepMath-103K, so the target dataset is used as training data/resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 39,
+    "output_tokens": 247,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

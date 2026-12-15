@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d33ee8aa424574f077bfd64ad106547a7df0a7e3f3e73240dfc29cf3cc0d8596",
+  "created_at": "2026-12-15T02:37:46+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C011-Q2\", \"relation\": \"positive_evaluation\", \"polarity\": \"positive\", \"resource_kind\": \"na\", \"evidence_span\": \"On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results.\", \"rationale\": \"The citing paper explicitly says LGESQL, among classic works, has achieved excellent results, which is qualitative praise of the target rather than actual use or evaluation in the citing study.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 85,
+    "output_tokens": 928,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

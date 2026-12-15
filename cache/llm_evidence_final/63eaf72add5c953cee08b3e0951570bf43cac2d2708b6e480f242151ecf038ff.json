@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "63eaf72add5c953cee08b3e0951570bf43cac2d2708b6e480f242151ecf038ff",
+  "created_at": "2026-12-15T02:34:22+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F044-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We train our models on a challenging 30K dataset curated from OpenMathReasoning ( Moshkov et al., 2025 ) and DeepMath-103K ( He et al., 2025 ) , and processed through deduplication and difficulty filtering.\", \"rationale\": \"The citing paper explicitly trains its models on a curated dataset that includes DeepMath-103K, indicating use of the target as a dataset resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 77,
+    "output_tokens": 408,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

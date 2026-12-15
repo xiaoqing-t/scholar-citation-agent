@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "1099a684ec51a2859495df56c922ef14c38c9c5a639e16709a2b0a991a1ff57a",
+  "created_at": "2026-12-15T02:34:15+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F024-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We train mathematical models on the full DeepMath-103K dataset ( He et al., 2026 ) , using all 103,022 problems without filtering or reserving a development subset from this dataset.\", \"rationale\": \"The citing paper explicitly trains mathematical models on the full DeepMath-103K dataset, so the target dataset is used as training data.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 113,
+    "output_tokens": 323,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

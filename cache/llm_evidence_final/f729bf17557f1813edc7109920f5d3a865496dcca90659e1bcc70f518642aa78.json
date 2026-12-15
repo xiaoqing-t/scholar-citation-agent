@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f729bf17557f1813edc7109920f5d3a865496dcca90659e1bcc70f518642aa78",
+  "created_at": "2026-12-15T02:31:54+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F067-Q1\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"First, we use two different high-quality zero-shot TTS systems: StyleTTS2 [ 5 ] and F5-TTS [ 35 ] .\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf zero-shot TTS system in a dataset-building context for a spoken QA task, not as its own TTS backbone. The wording calls it high-quality, so polarity is positive.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 70,
+    "output_tokens": 716,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

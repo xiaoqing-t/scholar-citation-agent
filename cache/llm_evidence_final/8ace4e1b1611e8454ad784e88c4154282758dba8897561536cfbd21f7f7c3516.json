@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "8ace4e1b1611e8454ad784e88c4154282758dba8897561536cfbd21f7f7c3516",
+  "created_at": "2026-12-15T02:29:52+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C007-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utterances, schema graphs, and previous dialogue states for dialogue state tracking.\", \"rationale\": \"The window mentions the target only as related prior work applying GAT to dialogue modeling; it does not use, extend, evaluate, or adopt the target for DialMed.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 243,
+    "output_tokens": 426,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

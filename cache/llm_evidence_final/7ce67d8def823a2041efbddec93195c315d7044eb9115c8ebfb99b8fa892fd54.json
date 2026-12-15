@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "7ce67d8def823a2041efbddec93195c315d7044eb9115c8ebfb99b8fa892fd54",
+  "created_at": "2026-12-15T02:32:14+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F082-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"5 TTS+MT pipeline We fine-tuned three mono-speaker Central Kurdish TTS systems based on F5-TTS (Chen et al., 2025), one for each dataset: audiobook-M (10h51min, 6044 utterances), audiobook-F (10h54min, 5572 utterances), and studio-M (13h35min, 6055 utter- ances).\", \"rationale\": \"The citing paper explicitly fine-tunes TTS systems based on F5-TTS, using it as the starting model/backbone for its own TTS component in the speech-translation pipeline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 59,
+    "output_tokens": 764,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

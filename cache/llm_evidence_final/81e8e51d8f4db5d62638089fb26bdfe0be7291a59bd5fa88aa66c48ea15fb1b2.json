@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "81e8e51d8f4db5d62638089fb26bdfe0be7291a59bd5fa88aa66c48ea15fb1b2",
+  "created_at": "2026-12-15T02:32:41+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F102-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For instance, the F5-TTS [ 10 ] model has been trained on 100K hours of speech data, requiring massive computational resources.\", \"rationale\": \"The window merely cites F5-TTS as an example of data/model scaling in the introduction. It does not indicate that the citing paper uses, extends, evaluates, or builds on the target, so this is generic background.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1277,
+    "output_tokens": 451,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

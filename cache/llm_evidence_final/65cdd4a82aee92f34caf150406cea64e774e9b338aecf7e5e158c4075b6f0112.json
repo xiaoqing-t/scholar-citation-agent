@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "65cdd4a82aee92f34caf150406cea64e774e9b338aecf7e5e158c4075b6f0112",
+  "created_at": "2026-12-15T02:29:49+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F006-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.\", \"rationale\": \"The citing paper omits the formal definition of RGAT and directs readers to LGESQL for implementation details, indicating they reuse LGESQL's RGAT as a component in their encoder.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 34,
+    "output_tokens": 985,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

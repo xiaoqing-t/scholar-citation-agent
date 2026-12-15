@@ -796,6 +796,20 @@ def audit_author_ids(
         elif orcid_match:
             status = STATUS_ACCEPTED
             reasons.append("判定 accepted：ORCID 与输入一致")
+        elif input_orcid and record_orcid and not orcid_match:
+            if topic_outlier and not last_known_match and not institution_match:
+                status = STATUS_REJECTED
+                reasons.append(
+                    "判定 rejected：ORCID 不一致、机构不符且 top 作品主题属于另一领域"
+                )
+            else:
+                status = STATUS_SUSPECT
+                reasons.append(
+                    "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+                )
+        elif input_orcid and not record_orcid:
+            status = STATUS_SUSPECT
+            reasons.append("判定 suspect：输入有 ORCID，但 record 无 ORCID；作品保留给 work-level 复核")
         elif last_known_match:
             status = STATUS_ACCEPTED
             reasons.append("判定 accepted：last_known_institutions 与输入机构一致")

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6ec7cc7571c7cfca713710ae85cead92c491dffe92fc9d72545b249a193d568e",
+  "created_at": "2026-12-15T02:34:36+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C007-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] .\", \"rationale\": \"The window is a generic related-work categorization with citation markers only; it does not mention the target or describe any specific use, extension, evaluation, or baseline comparison involving it.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 49,
+    "output_tokens": 443,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

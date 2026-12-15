@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e3d2244b4fa75dbcf53b83097611a936f988cdfab2065afb0d0e0439ef523640",
+  "created_at": "2026-12-15T02:31:55+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F061-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"For synthesis, we select two representative SOTAZS-TTSsystems: MaskGCT [ 20 ] and F5-TTS [ 3 ] , representing two-stage and one-stage acoustic modelling, respectively.\", \"rationale\": \"The citing paper selects F5-TTS as one of two representative off-the-shelf TTS systems to synthesize speech for its subjective listening evaluation; it is used as a model resource/evaluation instrument rather than as the paper's own backbone or extended method.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 17,
+    "output_tokens": 774,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

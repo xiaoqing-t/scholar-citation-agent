@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "98e0db8d51eb60e9f5a6ab7f28b59ac29fc5f13897c3fe0e5cfd56fd900a5e66",
+  "created_at": "2026-12-15T02:31:56+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F069-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"We provide the results in Tables 7 and 8 , with comparisons to F5-TTS ( Chen et al., 2024b ) and CosyVoice3-1.5B (RL) ( Du et al., 2025 ) .\", \"rationale\": \"F5-TTS is mentioned only as a comparison system in the TTS results tables, not as a method component, dataset, code resource, or extended work.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 621,
+    "output_tokens": 618,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

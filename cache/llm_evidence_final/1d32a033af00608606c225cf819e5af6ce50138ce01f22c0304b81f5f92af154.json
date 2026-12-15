@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "1d32a033af00608606c225cf819e5af6ce50138ce01f22c0304b81f5f92af154",
+  "created_at": "2026-12-15T02:34:13+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F014-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"To capture the sparse features underlying complex reasoning mechanisms, we employ DeepMath-103K ( He et al., 2025 ) as the training corpus for the sparse autoencoders.\", \"rationale\": \"The citing paper uses the target dataset DeepMath-103K as the training corpus for its sparse autoencoders, which is direct dataset reuse rather than model/code reuse or mere background citation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 92,
+    "output_tokens": 417,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

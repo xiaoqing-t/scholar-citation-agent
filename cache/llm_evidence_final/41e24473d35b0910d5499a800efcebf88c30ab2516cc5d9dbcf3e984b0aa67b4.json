@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "41e24473d35b0910d5499a800efcebf88c30ab2516cc5d9dbcf3e984b0aa67b4",
+  "created_at": "2026-12-15T11:50:18+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F052-Q1\", \"relation\": \"testbed\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To evaluate the structural generalization of TLA-SA, we conduct experiments on both LM-based (e.g., CosyVoice [ 3 ] ) and LM-free (e.g., F5-TTS [ 7 ] ) FM-based TTS decoders.\", \"rationale\": \"The citing paper conducts experiments on F5-TTS as an LM-free FM-based TTS decoder to evaluate its TLA-SA method, indicating F5-TTS is used as an experimental system/testbed rather than merely listed as a baseline or explicitly extended.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 101,
+    "output_tokens": 1305,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

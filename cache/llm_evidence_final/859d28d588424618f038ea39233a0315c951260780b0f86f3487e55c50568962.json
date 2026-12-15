@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "859d28d588424618f038ea39233a0315c951260780b0f86f3487e55c50568962",
+  "created_at": "2026-12-15T02:29:52+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C011-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"keeps track of the conversation [ 3 , 4 ]\", \"rationale\": \"The target is cited only in a generic introduction sentence about task-oriented dialog models tracking conversations. The window does not describe any specific use, extension, evaluation, or adoption of the target model.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1345,
+    "output_tokens": 387,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

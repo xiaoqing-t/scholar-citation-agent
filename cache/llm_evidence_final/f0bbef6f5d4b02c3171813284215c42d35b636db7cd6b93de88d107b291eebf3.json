@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f0bbef6f5d4b02c3171813284215c42d35b636db7cd6b93de88d107b291eebf3",
+  "created_at": "2026-12-15T02:31:12+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F010-Q3\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"To address these challenges, we extend the F5-TTS [ 9 ] architecture with language-aware stabilization mechanisms.\", \"rationale\": \"The citing paper explicitly states that it extends the F5-TTS architecture, making this a direct extension relation rather than mere baseline or background use.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 51,
+    "output_tokens": 528,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

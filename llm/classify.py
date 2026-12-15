@@ -87,8 +87,6 @@ Work-type guard:
   "use/evaluate with X" or "X as one of the models" is method_adoption or
   baseline_comparison, NEVER dataset_or_resource_reuse. Dataset/resource reuse
   is reserved for dataset/benchmark/resource works.
-- If work_type is a dataset/benchmark/resource, "we use/evaluate on X" is
-  dataset_or_resource_reuse.
 
 Polarity values: positive, neutral, negative, mixed, unclear.
 Polarity rules:
@@ -141,20 +139,52 @@ def _norm(text: str) -> str:
 
 
 def _extract_json(text: str) -> Dict[str, Any]:
+    """从模型输出里取第一个可解析的 JSON 对象。
+
+    兼容三种情况：纯 JSON、```json 围栏、JSON 前后带解释文字；
+    另外尝试去掉对象末尾的多余逗号。
+    """
     raw = (text or "").strip()
     if raw.startswith("```"):
         raw = re.sub(r"^```(?:json)?\s*", "", raw, flags=re.I)
         raw = re.sub(r"\s*```$", "", raw)
-    try:
-        value = json.loads(raw)
-    except Exception:
-        start, end = raw.find("{"), raw.rfind("}")
-        if start < 0 or end <= start:
-            raise ValueError("llm_output_not_json")
-        value = json.loads(raw[start : end + 1])
-    if not isinstance(value, dict):
-        raise ValueError("llm_output_not_object")
-    return value
+    candidates = [raw]
+    for match in re.finditer(r"\{", raw):
+        start = match.start()
+        depth = 0
+        in_str = False
+        escape = False
+        for i in range(start, len(raw)):
+            ch = raw[i]
+            if in_str:
+                if escape:
+                    escape = False
+                elif ch == "\\":
+                    escape = True
+                elif ch == '"':
+                    in_str = False
+            else:
+                if ch == '"':
+                    in_str = True
+                elif ch == "{":
+                    depth += 1
+                elif ch == "}":
+                    depth -= 1
+                    if depth == 0:
+                        candidates.append(raw[start : i + 1])
+                        break
+    for candidate in candidates:
+        for fixed in (
+            candidate,
+            re.sub(r",\s*([}\]])", r"\1", candidate),
+        ):
+            try:
+                value = json.loads(fixed)
+            except Exception:
+                continue
+            if isinstance(value, dict):
+                return value
+    raise ValueError("llm_output_not_json")
 
 
 _BASELINE_CONTEXT = re.compile(
@@ -581,7 +611,7 @@ def classify_quote(
             "primary": rule,
             "prompt_sha256": response.prompt_sha256,
             "model": response.model,
-            "llm_error": f"parse_error:{type(exc).__name__}:{exc}",
+            "llm_error": f"parse_error:{type(exc).__name__}:{exc}; raw={response.text[:180]!r}",
         }
     agree = llm["impact_type"] == rule["impact_type"]
     return {

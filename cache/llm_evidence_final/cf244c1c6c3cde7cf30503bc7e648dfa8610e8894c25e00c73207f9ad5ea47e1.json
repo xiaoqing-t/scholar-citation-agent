@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "cf244c1c6c3cde7cf30503bc7e648dfa8610e8894c25e00c73207f9ad5ea47e1",
+  "created_at": "2026-12-15T02:34:23+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F043-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For mathematical reasoning, we train on DeepMath-103K ( He et al., 2025 ) , retaining examples with difficulty level at least 6.\", \"rationale\": \"The citing paper explicitly trains on the target dataset, filtered by difficulty, so the target is used as a resource dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1608,
+    "output_tokens": 281,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

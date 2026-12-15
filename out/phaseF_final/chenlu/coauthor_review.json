@@ -1,0 +1,326 @@
+{
+ "scholar": "陈露",
+ "scope": "补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。",
+ "directory_size": 521,
+ "verified_papers": 0,
+ "audit_gate": true,
+ "sources": {
+  "https://hai.stanford.edu/sitemap.xml": {
+   "url": "https://hai.stanford.edu/sitemap.xml",
+   "sha256": "85b0e51a9593fd904f2695e0204f0c2f4b7c52d605de3839c94b0e77cc38be1d",
+   "retrieved": "2026-12-13T07:27:49.191302+00:00",
+   "status": "cache"
+  },
+  "https://www.emma.cam.ac.uk/people": {
+   "url": "https://www.emma.cam.ac.uk/people",
+   "sha256": "eb3a38f358856a67871adc19f7b4e66a249bf282dab577f9b83eb8312d546433",
+   "retrieved": "2026-12-13T07:27:48.377313+00:00",
+   "status": "cache"
+  },
+  "https://www.isca-speech.org/ISCA-Fellow-Program": {
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program",
+   "sha256": "6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+   "retrieved": "2026-12-13T07:27:45.718474+00:00",
+   "status": "cache"
+  }
+ },
+ "results": [
+  {
+   "id": "F001",
+   "work": "LGESQL",
+   "title": "STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing",
+   "arxiv": "2210.11888",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F002",
+   "work": "LGESQL",
+   "title": "Assessing the utility of text-to-SQL approaches for satisfying software developer information needs",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F003",
+   "work": "LGESQL",
+   "title": "G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F004",
+   "work": "LGESQL",
+   "title": "TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information",
+   "arxiv": "",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F005",
+   "work": "LGESQL",
+   "title": "SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis",
+   "arxiv": "2504.04301",
+   "steps": [
+    "已有复核降级或存疑，禁止自动升级"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F006",
+   "work": "LGESQL",
+   "title": "Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing",
+   "arxiv": "2206.14017",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F007",
+   "work": "LGESQL",
+   "title": "xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph",
+   "arxiv": "2210.03768",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F008",
+   "work": "LGESQL",
+   "title": "SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset",
+   "arxiv": "2208.12711",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F009",
+   "work": "LGESQL",
+   "title": "Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F010",
+   "work": "LGESQL",
+   "title": "FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F011",
+   "work": "LGESQL",
+   "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+   "arxiv": "2305.15891",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F012",
+   "work": "LGESQL",
+   "title": "S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers",
+   "arxiv": "2203.06958",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F013",
+   "work": "SciEval",
+   "title": "The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training",
+   "arxiv": "2611.13487",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F014",
+   "work": "SciEval",
+   "title": "Environmental sustainability assessment based on accounting information audit",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F015",
+   "work": "SciEval",
+   "title": "Evolving from Tool User to Creator via Training-Free Experience Reuse in Multimodal Reasoning",
+   "arxiv": "2602.01983",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F016",
+   "work": "SciEval",
+   "title": "Demystifying Scientific Problem-Solving in LLMs by Probing Knowledge and Reasoning",
+   "arxiv": "2508.19202",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C001",
+   "work": "LGESQL",
+   "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+   "arxiv": "2303.13547",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C002",
+   "work": "LGESQL",
+   "title": "Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C003",
+   "work": "SciEval",
+   "title": "The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C004",
+   "work": "SciEval",
+   "title": "SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature",
+   "arxiv": "2406.07835",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C005",
+   "work": "SciEval",
+   "title": "Polymath: A Challenging Multi-modal Mathematical Reasoning Benchmark",
+   "arxiv": "2410.14702",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C006",
+   "work": "SciEval",
+   "title": "RxnOptBench: Benchmarking LLMs for Reaction-Condition Optimization in Organic Methodology",
+   "arxiv": "2610.02242",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C007",
+   "work": "SMDST",
+   "title": "DialMed: A Dataset for Dialogue-based Medication Recommendation",
+   "arxiv": "2203.07094",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C011",
+   "work": "SMDST",
+   "title": "Contextual Data Augmentation for Task-Oriented Dialog Systems",
+   "arxiv": "2310.10380",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C012",
+   "work": "SMDST",
+   "title": "Schema-Guided User Satisfaction Modeling for Task-Oriented Dialogues",
+   "arxiv": "2305.16798",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C013",
+   "work": "SMDST",
+   "title": "Knowing What You Know: Calibrating Dialogue Belief State Distributions via Ensembles",
+   "arxiv": "2010.02586",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C014",
+   "work": "SMDST",
+   "title": "GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking",
+   "arxiv": "2605.04449",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  }
+ ]
+}

@@ -8,6 +8,28 @@ It does **not** count citations, compute a composite score, or reproduce experim
 
 ---
 
+## Current final path (2026-12-15)
+
+The final system runs the **LLM evidence classifier** (`run_llm_system.py`) over the system's located evidence set, not the older rule-only path. A runnable UI and a local live service are included:
+
+```bash
+pip install -r requirements.txt
+PYTHONUTF8=1 python ui_demo/live_server.py
+# open http://127.0.0.1:8765/
+```
+
+Get:
+
+- `cache/llm_evidence_final/` — LLM response cache (delete to force fresh calls)
+- `out/phaseF_final/` — located evidence, configs, coauthor review used by the live runner
+- `out/phaseG_llm/` — final reports, evidence tables, manifests (134 positive / 129 high-confidence on the three teachers)
+
+The offline replay is `ui_demo/standalone.html`. See `README_RUN.md` for the package layout, environment variables (or the UI fields on the start page), and the live-server workflow.
+
+
+
+---
+
 ## Quick start
 
 Requirements: Python 3.11+.

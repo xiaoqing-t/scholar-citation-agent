@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "fa9fdfd1d059c727b899dd21278f336edae141d883b50fd85d672bd94dde8df6",
+  "created_at": "2026-12-15T02:29:57+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F011-Q3\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).\", \"rationale\": \"The citing paper explicitly follows the target LGESQL and introduces a similar auxiliary task, indicating it builds on/adapts the target's method rather than merely listing it as a baseline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 66,
+    "output_tokens": 604,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

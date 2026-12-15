@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "3e3b892706a46ef4ab0086d1fcffacfc7943761697be277fe5c265229449a7c1",
+  "created_at": "2026-12-15T02:30:56+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F006-Q2\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Specifically, we sample 289 high-quality reference speakers across 12 regions from GLOBE [ 57 ] to serve as timbre sources and employ F5-TTS model [ 9 ] to generate speech from reference captions.\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf TTS model to synthesize speech data for constructing its Speech-PEDES benchmark; it is not using F5-TTS as its own core TTS/speech backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 93,
+    "output_tokens": 834,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

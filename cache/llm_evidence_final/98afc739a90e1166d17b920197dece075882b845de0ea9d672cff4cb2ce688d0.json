@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "98afc739a90e1166d17b920197dece075882b845de0ea9d672cff4cb2ce688d0",
+  "created_at": "2026-12-15T02:33:01+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C006-Q2\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"These algorithms are of interest owing to their ability to carry out identification [16, 17], whether it be in sound waves, such as for voice recognition [18] or bird audio classification [19, 20]\", \"rationale\": \"The target is cited only as a generic example of deep learning used for voice recognition in a broad introductory context. There is no indication that the citing paper uses, extends, evaluates, or benchmarks against the target.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 551,
+    "output_tokens": 584,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

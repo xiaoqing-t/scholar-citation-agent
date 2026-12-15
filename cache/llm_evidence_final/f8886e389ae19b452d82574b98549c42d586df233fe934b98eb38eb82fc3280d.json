@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f8886e389ae19b452d82574b98549c42d586df233fe934b98eb38eb82fc3280d",
+  "created_at": "2026-12-15T02:31:41+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F057-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For text-to-speech (TTS), we evaluate against Fish Speech ( Liao et al., 2024 ) and F5-TTS ( Chen et al., 2024b ) , CosyVoice ( Du et al., 2024 ) , FireRedTTS ( Guo et al., 2024 ) .\", \"rationale\": \"F5-TTS is listed as one of several TTS systems used as an evaluation baseline; the window reports no adoption, extension, or specific positive claim about F5-TTS itself.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 429,
+    "output_tokens": 262,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

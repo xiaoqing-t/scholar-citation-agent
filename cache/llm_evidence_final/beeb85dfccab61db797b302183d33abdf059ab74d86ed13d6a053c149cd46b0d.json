@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "beeb85dfccab61db797b302183d33abdf059ab74d86ed13d6a053c149cd46b0d",
+  "created_at": "2026-12-15T02:32:29+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F086-Q2\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We build on F5-TTS [ 4 ] (Figure 1 ), a non-autoregressive text-to-speech model trained with conditional flow matching [ 16 ] on mel spectrograms.\", \"rationale\": \"The citing paper explicitly says it builds on F5-TTS, indicating extension/adaptation of the target model rather than mere baseline comparison.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 52,
+    "output_tokens": 883,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

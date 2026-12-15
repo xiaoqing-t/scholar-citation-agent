@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "3c992603c1168528c2ff39dfc23d3399c7f63f1199d525aaa3f6cf48c274409d",
+  "created_at": "2026-12-15T02:30:53+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F008-Q1\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We propose RTFree-F5 ( R eference T ranscript- Free F5 -TTS), which extends F5-TTS [ 6 ] by replacing its text-based reference conditioning with self-supervised speech representations, eliminating the need for a reference transcript at inference time.\", \"rationale\": \"The citing paper explicitly states that its proposed RTFree-F5 extends F5-TTS by replacing its reference conditioning, which is a clear extension relation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 27,
+    "output_tokens": 293,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

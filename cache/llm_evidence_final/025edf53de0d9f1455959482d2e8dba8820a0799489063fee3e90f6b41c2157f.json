@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "025edf53de0d9f1455959482d2e8dba8820a0799489063fee3e90f6b41c2157f",
+  "created_at": "2026-12-15T02:34:15+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F025-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We utilize DeepMath-103k (He et al., 2025), a large-scale mathematical dataset specifically curated for high-difficulty reasoning tasks.\", \"rationale\": \"The citing paper explicitly states that it utilizes the target dataset, indicating use as a dataset resource rather than merely mentioning it.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 37,
+    "output_tokens": 204,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

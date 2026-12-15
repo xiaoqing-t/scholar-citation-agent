@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "5e291a0a13d790e71545ad1c41124ace39960066c25cd1628246b9608affbd1b",
+  "created_at": "2026-12-15T02:29:42+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"F013-Q1\",\"relation\":\"resource_dataset\",\"polarity\":\"neutral\",\"resource_kind\":\"dataset\",\"evidence_span\":\"SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set.\",\"rationale\":\"The citing paper's experimental settings describe using SciEval's locally released test set of multiple-choice items, indicating SciEval is used as an evaluation benchmark/dataset.\",\"confidence\":\"high\"}",
+  "usage": {
+    "input_tokens": 67,
+    "output_tokens": 638,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "a3de6310fdf16918251dd1a192666c5e4fec3cb233d89f4f635cf15507d45173",
+  "created_at": "2026-12-15T02:32:33+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F093-Q3\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Building on F5-TTS [ 10 ] , we construct pseudo-bilingual examples by concatenating utterances from two distinct languages, optionally guided by speaker-embedding similarity.\", \"rationale\": \"The citing paper explicitly says it builds on F5-TTS to construct pseudo-bilingual training examples, indicating an extension/adaptation of the target method rather than mere background or baseline comparison.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 95,
+    "output_tokens": 624,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

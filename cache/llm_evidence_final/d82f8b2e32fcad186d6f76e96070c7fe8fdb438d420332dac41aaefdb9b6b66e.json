@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d82f8b2e32fcad186d6f76e96070c7fe8fdb438d420332dac41aaefdb9b6b66e",
+  "created_at": "2026-12-15T02:32:35+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F089-Q2\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To validate the effectiveness of our Nord-Parl-TTS , we train two non-autoregressive (NAR) TTS models, Matcha-TTS [ 18 ] and F5-TTS [ 5 ] , in the monolingual setting.\", \"rationale\": \"The citing dataset paper trains F5-TTS as a TTS model to validate the effectiveness of its new dataset, using the target as an evaluation instrument rather than as its own core system component.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 67,
+    "output_tokens": 1164,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "476994bf74deed4df916fbd88d989ac7c8bf9db3689d1028cae429a35e2f103f",
+  "created_at": "2026-12-15T02:31:44+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F047-Q1\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"Our chosen TTS is a pretrained F5-TTS model [ 20 ] , a flow-matching non-autoregressive TTS system based on Diffusion Transformer [ 21 ] . Trained on a 100 ​ K 100K hours multilingual dataset, F5-TTS demonstrates natural and expressive zero-shot capabilities and offers faster inference compared to other diffusion-based models.\", \"rationale\": \"The citing paper selects pretrained F5-TTS as its TTS module to synthesize aligned speech-text pairs for SGEC training, so F5-TTS is used as an off-the-shelf model to generate data for a different task rather than as the citing paper's core SGEC system. The window also positively describes its natural/expressive zero-shot capabilities and faster inference.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 41,
+    "output_tokens": 1448,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

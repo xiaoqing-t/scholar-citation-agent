@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d11200a642f5826d22483169883c76f720b1bd9db19e8a542db203850aa8fde3",
+  "created_at": "2026-12-15T02:30:37+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C006-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] and MMSci-Eval [ 24 ] target scientific tables.\", \"rationale\": \"The window is a related-work survey sentence listing benchmark suites. SciEval is not explicitly named or specifically used, extended, or evaluated; the citation is only generic background.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 57,
+    "output_tokens": 832,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

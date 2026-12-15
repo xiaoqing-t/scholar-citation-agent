@@ -1,0 +1,295 @@
+{
+  "schema_version": "0.8.0-llm-evidence",
+  "phase": "phaseG_llm_evidence",
+  "generated_at": "2026-12-15T02:42:01+08:00",
+  "offline": false,
+  "no_llm": false,
+  "seed": 20261209,
+  "config_path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\out\\phaseF_final\\wangrui\\config_auto.json",
+  "inputs": {
+    "s2_cache_dirs": [
+      "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache",
+      "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache"
+    ],
+    "roster_path": "",
+    "roster_size": 0
+  },
+  "outputs": [
+    "report.md",
+    "reusability.md",
+    "evidence.json",
+    "evidence_finding.json",
+    "evidence_estimation.json",
+    "screen_rows.json",
+    "frames.json",
+    "llm_metrics.json",
+    "run_manifest.json",
+    "run_log.jsonl"
+  ],
+  "counts": {
+    "deep_read_attempts": 69,
+    "finding_evidence": 55,
+    "estimation_evidence": 14,
+    "fulltext_located": 60,
+    "context_only": 6,
+    "needs_review": 7
+  },
+  "summary": {
+    "by_work": {
+      "Do-NOT-Think-That-Much": {
+        "work_key": "Do-NOT-Think-That-Much",
+        "selected": 8,
+        "finding_selected": 0,
+        "estimation_selected": 8,
+        "cue_context": 0,
+        "coverage": 8,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 8,
+        "located": 8,
+        "context_only": 0,
+        "positive": 0,
+        "unknown": 7,
+        "unclear_or_off_topic": 7,
+        "unlocated": 0,
+        "evidence_ids": [
+          "C001",
+          "C002",
+          "C003",
+          "C004",
+          "C005",
+          "C006",
+          "C007",
+          "C008"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 8
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 8,
+          "unverified": 0
+        },
+        "confirmed": 0
+      },
+      "DeepMath-103K": {
+        "work_key": "DeepMath-103K",
+        "selected": 57,
+        "finding_selected": 55,
+        "estimation_selected": 2,
+        "cue_context": 55,
+        "coverage": 1,
+        "random": 1,
+        "fills": 0,
+        "evidence_rows": 57,
+        "located": 50,
+        "context_only": 6,
+        "positive": 55,
+        "unknown": 10,
+        "unclear_or_off_topic": 10,
+        "unlocated": 0,
+        "evidence_ids": [
+          "F001",
+          "F002",
+          "F003",
+          "F004",
+          "F005",
+          "F006",
+          "F007",
+          "F008",
+          "F009",
+          "F010",
+          "F011",
+          "F012",
+          "F013",
+          "F014",
+          "F015",
+          "F016",
+          "F017",
+          "F018",
+          "F019",
+          "F020",
+          "F021",
+          "F022",
+          "F023",
+          "F024",
+          "F025",
+          "F026",
+          "F027",
+          "F028",
+          "F029",
+          "F030",
+          "F031",
+          "F032",
+          "F033",
+          "F034",
+          "F035",
+          "F036",
+          "F037",
+          "F038",
+          "F039",
+          "F040",
+          "F041",
+          "F042",
+          "F043",
+          "F044",
+          "F045",
+          "F046",
+          "F047",
+          "F048",
+          "F049",
+          "F050",
+          "F051",
+          "F052",
+          "F053",
+          "F054",
+          "F055",
+          "C009",
+          "C010"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 57
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 57,
+          "unverified": 0
+        },
+        "confirmed": 53
+      },
+      "EHTS": {
+        "work_key": "EHTS",
+        "selected": 8,
+        "finding_selected": 0,
+        "estimation_selected": 8,
+        "cue_context": 0,
+        "coverage": 8,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 4,
+        "located": 2,
+        "context_only": 0,
+        "positive": 0,
+        "unknown": 8,
+        "unclear_or_off_topic": 4,
+        "unlocated": 4,
+        "evidence_ids": [
+          "C011",
+          "C012",
+          "C015",
+          "C017"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 4
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 4,
+          "unverified": 0
+        },
+        "confirmed": 0
+      }
+    },
+    "totals": {
+      "selected": 73,
+      "evidence_rows": 69,
+      "located": 60,
+      "context_only": 6,
+      "positive": 55,
+      "confirmed": 53,
+      "needs_review": 7,
+      "llm_vs_rule": {
+        "agree": 39,
+        "disagree": 26,
+        "fallback": 4
+      },
+      "identity_status": {
+        "partial": 69
+      }
+    }
+  },
+  "source_stats": {
+    "cache_hits": 28,
+    "network_requests": 13,
+    "retries": 4,
+    "rate_limited": 6,
+    "fulltext_downloads": 7,
+    "by_source": {
+      "openalex": {
+        "cache_hits": 0,
+        "network_requests": 6,
+        "retries": 4,
+        "429": 6
+      },
+      "fulltext": {
+        "cache_hits": 5,
+        "network_requests": 7,
+        "retries": 0,
+        "429": 0
+      },
+      "crossref": {
+        "cache_hits": 8,
+        "network_requests": 0,
+        "retries": 0,
+        "429": 0
+      },
+      "unpaywall": {
+        "cache_hits": 8,
+        "network_requests": 0,
+        "retries": 0,
+        "429": 0
+      },
+      "europepmc": {
+        "cache_hits": 7,
+        "network_requests": 0,
+        "retries": 0,
+        "429": 0
+      }
+    }
+  },
+  "llm": {
+    "model": "DeepSeek-V4.1-Flash-1017",
+    "mode": "llm_evidence_level",
+    "rubric": "v0.8-e"
+  },
+  "does_not_modify_frozen_21": true,
+  "does_not_modify_screen_rows": true,
+  "run_id": "20261212-143037-phase4",
+  "report_spec_version": "2.8.1",
+  "input_path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\configs\\input_wangrui.json",
+  "scholar": {
+    "name": "王瑞",
+    "name_en": "Rui Wang",
+    "institution": "上海交通大学"
+  },
+  "data_sources": [
+    "S2",
+    "OpenAlex",
+    "Crossref",
+    "Unpaywall",
+    "Europe PMC",
+    "arXiv",
+    "OA",
+    "出版社付费墙",
+    "Crossref-only",
+    "其他/未知"
+  ],
+  "report_outputs": [
+    "report.md",
+    "report.html"
+  ],
+  "notes": [
+    "This run reuses the system's located evidence set; it does not read audit labels.",
+    "The LLM sees all located quotes plus their paragraphs in one call per evidence row.",
+    "Context-only positives are retained but flagged needs_review."
+  ]
+}

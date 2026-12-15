@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "c0706fb87b93920d2f1ed2e718b04a9526cc8137d69fceb7a0584407dc09b935",
+  "created_at": "2026-12-15T02:32:45+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F106-Q2\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"X-Voice is built upon F5-TTS ( Chen et al., 2025b ) , a Flow Matching model using Diffusion Transformer (DiT) ( Peebles and Xie, 2023 ) architecture, trained on the text-guided speech-infilling task.\", \"rationale\": \"The citing paper explicitly states that X-Voice is built upon F5-TTS, indicating that F5-TTS is the foundation being extended/adapted for the new system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 24,
+    "output_tokens": 537,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

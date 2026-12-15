@@ -1,0 +1,1680 @@
+{
+  "schema_version": "0.7",
+  "phase": "phase4",
+  "source_set": "estimation",
+  "evidence_rows": [
+    {
+      "evidence_id": "C001",
+      "source_set": "estimation",
+      "work_id": "10.18653/v1/2025.acl-long.313",
+      "work_key": "F5-TTS",
+      "citing_ref": {
+        "paper_group_id": "PG_31b4097256cc",
+        "title": "VoiceCraft-X: Unifying Multilingual, Voice-Cloning Speech Synthesis and Speech Editing",
+        "year": 2025,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "authors": [
+          "Zhi-Sheng Zheng",
+          "Pu-Yuan Peng",
+          "Anuj Diwan",
+          "Cong Phuoc Huynh",
+          "Xiao-Hang Sun",
+          "Zhu Liu",
+          "Vimal Bhat",
+          "David F. Harwath"
+        ],
+        "doi": "10.18653/v1/2025.emnlp-main.137",
+        "arxiv": "2511.12347"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_F5-TTS",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 3.5167,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=88.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.2667 (88.0/120)",
+          "list_table_penalty:-2.00 (in_list=True, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.18653/v1/2025.emnlp-main.137",
+        "arxiv": "2511.12347",
+        "s2": "b253a1bfd0a088be35a6c97d74d673128bc2fb8d",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C001-Q1",
+          "text": "Le et al. (2023) use flow matching for versatile speech infilling, and Peng et al. (2024) show that a neural-codec language model with token infilling can concurrently handle editing and synthesis. F5-TTS ( Chen et al., 2024b ) and MaskGCT ( Wang et al., 2024 ) extend this idea with flow-matching or diffusion, respectively.",
+          "span": [
+            362,
+            783
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2.1 Speech Editing",
+          "page": null,
+          "block_id": "B13",
+          "matched_by": "marker:Chen et al., 2024b",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Le et al. (2023) use flow matching for versatile speech infilling, and Peng et al. (2024) show that a neural-codec language model with token infilling can concurrently handle editing and synthesis. F5-TTS ( Chen et al., 2024b ) and MaskGCT ( Wang et al., 2024 ) extend this idea with flow-matching or diffusion, respectively. Despite these advances, most works are monolingual, motivating a unified multilingual solution.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "F5-TTS"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C001-Q2",
+          "text": "For the English and Chinese Zero-shot TTS tasks, we compared our model with FireRedTTS ( Guo et al., 2024 ) , MaskGCT ( Wang et al., 2024 ) , F5-TTS ( Chen et al., 2024b ) , CosyVoice ( Du et al., 2024b ) , and CosyVoice 2 ( Du et al., 2024c ) .",
+          "span": [
+            0,
+            327
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Baselines.",
+          "page": null,
+          "block_id": "B38",
+          "matched_by": "marker:Chen et al., 2024b",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "For the English and Chinese Zero-shot TTS tasks, we compared our model with FireRedTTS ( Guo et al., 2024 ) , MaskGCT ( Wang et al., 2024 ) , F5-TTS ( Chen et al., 2024b ) , CosyVoice ( Du et al., 2024b ) , and CosyVoice 2 ( Du et al., 2024c ) . For English, we also included VoiceCraft ( Peng et al., 2024 ) in our comparison.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "F5-TTS"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C001-Q3",
+          "text": "Examples include flow-matching models like VoiceBox ( Le et al., 2023 ) and diffusion-based models such as NaturalSpeech 2 ( Shen et al., 2023 ) , NaturalSpeech 3 ( Ju et al., 2024 ) , and DiTTo-TTS ( Lee et al., 2024 ) . Other notable non-AR approaches include Unicats ( Du et al., 2024a ) , SimpleSpeech ( Yang et al., 2024b ; Yang et al., 2024a ) , E2-TTS ( Eskimez et al., 2024 ) , F5-TTS ( Chen et al., 2024b ) and Mega-TTS 3 ( Jiang et al., 2025 ) .",
+          "span": [
+            560,
+            1077
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2.2 Zero-Shot Speech Synthesis",
+          "page": null,
+          "block_id": "B15",
+          "matched_by": "marker:Chen et al., 2024b",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Examples include flow-matching models like VoiceBox ( Le et al., 2023 ) and diffusion-based models such as NaturalSpeech 2 ( Shen et al., 2023 ) , NaturalSpeech 3 ( Ju et al., 2024 ) , and DiTTo-TTS ( Lee et al., 2024 ) . Other notable non-AR approaches include Unicats ( Du et al., 2024a ) , SimpleSpeech ( Yang et al., 2024b ; Yang et al., 2024a ) , E2-TTS ( Eskimez et al., 2024 ) , F5-TTS ( Chen et al., 2024b ) and Mega-TTS 3 ( Jiang et al., 2025 ) . Hybrid systems combine aspects of both AR and non-AR methods.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "F5-TTS"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C001-Q4",
+          "text": "Non-AR models include flow-matching models such as F5-TTS ( Chen et al., 2024b ) , as well as diffusion models such as NaturalSpeech 2/3 ( Shen et al., 2023 ; Ju et al., 2024 ) .",
+          "span": [
+            793,
+            1225
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B4",
+          "matched_by": "marker:Chen et al., 2024b",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "These models are able to perform voice-cloning TTS via Transformer language models’ in-context learning ability, demonstrating high-quality speech synthesis. Non-AR models include flow-matching models such as F5-TTS ( Chen et al., 2024b ) , as well as diffusion models such as NaturalSpeech 2/3 ( Shen et al., 2023 ; Ju et al., 2024 ) . These models predict all tokens representing an utterance in parallel via iterative refinement.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "F5-TTS"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2511.12347",
+          "format": "html",
+          "fetched_at": "2026-12-06T16:38:15+08:00",
+          "content_sha256": "773fd78b7ef1789997b2b7c5217251f093675048938a301ace4cd99d7d1df347",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C001-Q1",
+          "span": [
+            362,
+            783
+          ],
+          "text_span": "Le et al. (2023) use flow matching for versatile speech infilling, and Peng et al. (2024) show that a neural-codec language model with token infilling can concurrently handle editing and synthesis. F5-TTS ( Chen et al., 2024b ) and MaskGCT ( Wang et al., 2024 ) extend this idea with flow-matching or diffusion, respectively.",
+          "signal_refs": [
+            "extend",
+            "target_subject_extension",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "扩展线索的主语是目标自身（<alias> extends/improves ...），或找不到 cue 动词主语；不是施引论文在扩展目标，按背景处理，不算 positive。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": false
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C001-Q1",
+        "span": "Le et al. (2023) use flow matching for versatile speech infilling, and Peng et al. (2024) show that a neural-codec language model with token infilling can concurrently handle editing and synthesis. F5-TTS ( Chen et al., 2024b ) and MaskGCT ( Wang et al., 2024 ) extend this idea with flow-matching or diffusion, respectively.",
+        "rationale": "扩展线索的主语是目标自身（<alias> extends/improves ...），或找不到 cue 动词主语；不是施引论文在扩展目标，按背景处理，不算 positive。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:subject_guard_extension"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "extend",
+          "target_subject_extension",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib4",
+      "marker": "[4]",
+      "reference_raw": "Chen et al. (2024b) Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen F5-tts: a fairytaler that fakes fluent and faithful speech with flow matching . arXiv preprint arXiv:2410.06885 . Cited by: §1 , §2.1 , §2.2 , §4.1 , Table 1 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 58,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_31b4097256cc.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "David F. Harwath",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/b253a1bfd0a088be35a6c97d74d673128bc2fb8d"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2511.12347",
+        "",
+        "https://www.semanticscholar.org/paper/b253a1bfd0a088be35a6c97d74d673128bc2fb8d"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\62c56940cb5678f69fdc793a2a83fee3717d1388.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2511.12347",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C002",
+      "source_set": "estimation",
+      "work_id": "10.18653/v1/2025.acl-long.313",
+      "work_key": "F5-TTS",
+      "citing_ref": {
+        "paper_group_id": "PG_994a786e7c0a",
+        "title": "Traceable TTS: Toward Watermark-Free TTS with Strong Traceability",
+        "year": 2025,
+        "venue": "",
+        "authors": [
+          "Yuxiang Zhao",
+          "Yunchong Xiao",
+          "Yu-Shen Chen",
+          "Zhi-Kang Niu",
+          "Shuai Wang",
+          "Kai Yu",
+          "Xie Chen"
+        ],
+        "doi": "",
+        "arxiv": "2507.03887"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_F5-TTS",
+        "selection_set": "estimation",
+        "selection_stratum": "random",
+        "selection_note": "",
+        "stratum_v32": "random",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "",
+        "arxiv": "2507.03887",
+        "s2": "88ec9dcd3d93661aa17614965cea850bb4f127e1",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C002-Q1",
+          "text": "In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al., 2021 ) , exemplified by models such as VALL-E ( Wang et al., 2023 ) , CosyVoice ( Du et al., 2024a ) , CosyVoice 2 ( Du et al., 2024b ) , F5-TTS ( Chen et al., 2024 ) , and Spark-TTS ( Wang et al., 2025 ) , has significantly improved the quality of synthesized speech, making it more fluent and natural.",
+          "span": [
+            0,
+            636
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1. Introduction",
+          "page": null,
+          "block_id": "B3",
+          "matched_by": "marker:Chen et al., 2024",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al., 2021 ) , exemplified by models such as VALL-E ( Wang et al., 2023 ) , CosyVoice ( Du et al., 2024a ) , CosyVoice 2 ( Du et al., 2024b ) , F5-TTS ( Chen et al., 2024 ) , and Spark-TTS ( Wang et al., 2025 ) , has significantly improved the quality of synthesized speech, making it more fluent and natural. Additionally, models like ChatTTS are optimized for conversational scenarios, supporting fine-grained control over prosodic features like laughter and pauses, which enhances their suitability for virtual assistants and interactive applications.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "F5-TTS"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2507.03887",
+          "format": "html",
+          "fetched_at": "2026-12-10T01:02:34+08:00",
+          "content_sha256": "196aea87752b1079ca60f0740f6f28891194f040d215ef61c7192e6290255b0f",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C002-Q1",
+          "span": [
+            0,
+            636
+          ],
+          "text_span": "In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al., 2021 ) , exemplified by models such as VALL-E ( Wang et al., 2023 ) , CosyVoice ( Du et al., 2024a ) , CosyVoice 2 ( Du et al., 2024b ) , F5-TTS ( Chen et al., 2024 ) , and Spark-TTS ( Wang et al., 2025 ) , has significantly improved the quality of synthesized speech, making it more fluent and natural.",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C002-Q1",
+        "span": "In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al., 2021 ) , exemplified by models such as VALL-E ( Wang et al., 2023 ) , CosyVoice ( Du et al., 2024a ) , CosyVoice 2 ( Du et al., 2024b ) , F5-TTS ( Chen et al., 2024 ) , and Spark-TTS ( Wang et al., 2025 ) , has significantly improved the quality of synthesized speech, making it more fluent and natural.",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib5",
+      "marker": "[5]",
+      "reference_raw": "Chen et al . (2024) Yushen Chen, Zhikang Niu, Ziyang Ma, Keqi Deng, Chunhui Wang, Jian Zhao, Kai Yu, and Xie Chen. 2024. F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching. arXiv preprint arXiv:2410.06885 (2024).",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 42,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_994a786e7c0a.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Xie Chen",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/88ec9dcd3d93661aa17614965cea850bb4f127e1"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/2507.03887",
+        "",
+        "https://www.semanticscholar.org/paper/88ec9dcd3d93661aa17614965cea850bb4f127e1"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\bb78d1e2fdae6d54c67d9d3aa42ce7a39ab27a8e.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2507.03887",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C004",
+      "source_set": "estimation",
+      "work_id": "10.1109/taslp.2016.2602884",
+      "work_key": "very-deep-CNN",
+      "citing_ref": {
+        "paper_group_id": "PG_2770fb5c82d3",
+        "title": "Linguistic Search Optimization for Deep Learning Based LVCSR",
+        "year": 2018,
+        "venue": "arXiv.org",
+        "authors": [
+          "Zhe-Huai Chen"
+        ],
+        "doi": "10.48550/arXiv.1808.00687",
+        "arxiv": "1808.00687"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_very-deep-CNN",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.1808.00687",
+        "arxiv": "1808.00687",
+        "s2": "f539fedd63e8ea3cde8d50d8195335f2c17b0341",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C004-Q1",
+          "text": "Recent advances in more potent neural networks enable stronger modeling effects in the context and the history of the sequential modeling [ 11 , 12 , 13 , 14 , 15 ] .",
+          "span": [
+            0,
+            262
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Motivation and General Ideas",
+          "page": null,
+          "block_id": "B11",
+          "matched_by": "marker:[ 11 , 12 , 13 , 14 , 15 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Recent advances in more potent neural networks enable stronger modeling effects in the context and the history of the sequential modeling [ 11 , 12 , 13 , 14 , 15 ] . More labeled data further alleviates the sparseness and generalization problem in the modeling.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 11 , 12 , 13 , 14 , 15 ]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/1808.00687",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:10:19+08:00",
+          "content_sha256": "d55b5f77926285be950459bed651d13894413adfb95cfa40585af2cb1d437ce9",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C004-Q1",
+          "span": [
+            0,
+            262
+          ],
+          "text_span": "Recent advances in more potent neural networks enable stronger modeling effects in the context and the history of the sequential modeling [ 11 , 12 , 13 , 14 , 15 ] .",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C004-Q1",
+        "span": "Recent advances in more potent neural networks enable stronger modeling effects in the context and the history of the sequential modeling [ 11 , 12 , 13 , 14 , 15 ] .",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib12",
+      "marker": "[12]",
+      "reference_raw": "[12] Y. Qian, M. Bi, T. Tan, and K. Yu, “Very deep convolutional neural networks for noise robust speech recognition,” IEEE/ACM Transactions on Audio, Speech, and Language Processing , vol. 24, no. 12, pp. 2263–2276, 2016.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 36,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_2770fb5c82d3.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Zhe-Huai Chen",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/f539fedd63e8ea3cde8d50d8195335f2c17b0341"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://arxiv.org/html/1808.00687",
+        "",
+        "https://www.semanticscholar.org/paper/f539fedd63e8ea3cde8d50d8195335f2c17b0341"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\fe6cda49aa866d7eefddf7d2752aff6880b96173.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/1808.00687",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C006",
+      "source_set": "estimation",
+      "work_id": "10.1109/taslp.2016.2602884",
+      "work_key": "very-deep-CNN",
+      "citing_ref": {
+        "paper_group_id": "PG_ae67162a7e1a",
+        "title": "Exploring sequence transformation in magnetic resonance imaging via deep learning using data from a single asymptomatic patient",
+        "year": 2021,
+        "venue": "Journal of Physics Communications",
+        "authors": [
+          "J. Grant-Jacob",
+          "C. Everitt",
+          "R. Eason",
+          "L. King",
+          "B. Mills"
+        ],
+        "doi": "10.1088/2399-6528/ac24d8",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_very-deep-CNN",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1088/2399-6528/ac24d8",
+        "arxiv": "",
+        "s2": "a664c30b48f321c4c5858e97ba9db6003ce9d99a",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C006-Q1",
+          "text": "29 411–26 [16] Krizhevsky A, Sutskever I and Hinton G E 2012 Imagenet classification with deep convolutional neural networks Advances in neural information processing systems 60 1097–105 [17] Simonyan K and Zisserman A 2014 Very deep convolutional networks for large-scale image recognition arXiv: 1409.1556 [18] Qian Y, Bi M, Tan T and Yu K 2016 Very deep convolutional neural networks for noise robust speech recognition IEEE/ACM Trans.",
+          "span": [
+            39280,
+            39747
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "27 September 2021",
+          "page": 2,
+          "block_id": "B5",
+          "matched_by": "marker:[18]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Intell. 29 411–26 [16] Krizhevsky A, Sutskever I and Hinton G E 2012 Imagenet classification with deep convolutional neural networks Advances in neural information processing systems 60 1097–105 [17] Simonyan K and Zisserman A 2014 Very deep convolutional networks for large-scale image recognition arXiv: 1409.1556 [18] Qian Y, Bi M, Tan T and Yu K 2016 Very deep convolutional neural networks for noise robust speech recognition IEEE/ACM Trans. Audio, Speech, Lang.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "Very Deep Convolutional Neural Networks"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C006-Q2",
+          "text": "These algorithms are of interest owing to their ability to carry out identification [16, 17], whether it be in sound waves, such as for voice recognition [18] or bird audio classification [19, 20], or image processing for facial recognition [21, 22], large-scale video classification [23], OPEN ACCESS RECEIVED",
+          "span": [
+            4047,
+            4498
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "（未识别章节）",
+          "page": 1,
+          "block_id": "B1",
+          "matched_by": "marker:[18]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Owing to the increased computer graphics processing power in recent years, deep learning algorithms have gained noticable attention [13–15]. These algorithms are of interest owing to their ability to carry out identification [16, 17], whether it be in sound waves, such as for voice recognition [18] or bird audio classification [19, 20], or image processing for facial recognition [21, 22], large-scale video classification [23], OPEN ACCESS RECEIVED",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[18]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://iopscience.iop.org/article/10.1088/2399-6528/ac24d8/pdf",
+          "format": "pdf",
+          "fetched_at": "2026-12-12T14:10:26+08:00",
+          "content_sha256": "e9c655525a7c3968dd832f65a40b5cf5fa2860007c8b6c05674cc7d258d9ecaa",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "unclear",
+          "polarity": "unclear",
+          "resource_kind": "na",
+          "quote_id": "C006-Q1",
+          "span": [
+            39280,
+            39747
+          ],
+          "text_span": "29 411–26 [16] Krizhevsky A, Sutskever I and Hinton G E 2012 Imagenet classification with deep convolutional neural networks Advances in neural information processing systems 60 1097–105 [17] Simonyan K and Zisserman A 2014 Very deep convolutional networks for large-scale image recognition arXiv: 1409.1556 [18] Qian Y, Bi M, Tan T and Yu K 2016 Very deep convolutional neural networks for noise robust speech recognition IEEE/ACM Trans.",
+          "signal_refs": [
+            "marker_anchor_no_direction",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": true
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C006-Q1",
+        "span": "29 411–26 [16] Krizhevsky A, Sutskever I and Hinton G E 2012 Imagenet classification with deep convolutional neural networks Advances in neural information processing systems 60 1097–105 [17] Simonyan K and Zisserman A 2014 Very deep convolutional networks for large-scale image recognition arXiv: 1409.1556 [18] Qian Y, Bi M, Tan T and Yu K 2016 Very deep convolutional neural networks for noise robust speech recognition IEEE/ACM Trans.",
+        "rationale": "marker 指向目标参考文献，但 quote 没有可判定的采用/复用/定性评价线索；不硬判 positive，转 needs_review。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phaseE.rule.v2.7:marker_anchor_unclear"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "marker_anchor_no_direction",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": true
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "18",
+      "marker": "[18]",
+      "reference_raw": "Qian Y, Bi M, Tan T and Yu K 2016 Very deep convolutional neural networks for noise robust speech recognition IEEE/ACM Trans. Audio, Speech, Lang. Process. 24 2263–76",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 86,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_ae67162a7e1a.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "B. Mills",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/a664c30b48f321c4c5858e97ba9db6003ce9d99a"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://iopscience.iop.org/article/10.1088/2399-6528/ac24d8/pdf",
+        "",
+        "https://www.semanticscholar.org/paper/a664c30b48f321c4c5858e97ba9db6003ce9d99a"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "IOP",
+        "fulltext_url": "https://iopscience.iop.org/article/10.1088/2399-6528/ac24d8/pdf",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "IOP"
+    },
+    {
+      "evidence_id": "C008",
+      "source_set": "estimation",
+      "work_id": "10.1109/taslp.2016.2602884",
+      "work_key": "very-deep-CNN",
+      "citing_ref": {
+        "paper_group_id": "PG_00405d9ee568",
+        "title": "A Review on Deep Learning Architectures for Speech Recognition",
+        "year": 2020,
+        "venue": "",
+        "authors": [
+          "Yeşim Dokuz",
+          "Z. Tufekci"
+        ],
+        "doi": "10.31590/EJOSAT.ARACONF22",
+        "arxiv": ""
+      },
+      "selection_context": {
+        "frame_id": "F_very-deep-CNN",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "record_kind": "citation_only",
+      "external_ids": {
+        "doi": "10.31590/EJOSAT.ARACONF22",
+        "arxiv": "",
+        "s2": "764ca1f351db8bd1f422b27b140bf261f432ced9",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C008-Q1",
+          "text": "Qian et al. (2016) proposed a very deep CNN model for noise robust speech recognition and investigated best configurations for proposed deep CNN model for noise robust speech recognition.",
+          "span": [
+            0,
+            187
+          ],
+          "location_status": "context_only",
+          "location_type": "other",
+          "section": "",
+          "page": null,
+          "block_id": "",
+          "matched_by": "S2 context",
+          "is_primary": true
+        }
+      ],
+      "version_reads": [],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C008-Q1",
+          "span": [
+            0,
+            187
+          ],
+          "text_span": "Qian et al. (2016) proposed a very deep CNN model for noise robust speech recognition and investigated best configurations for proposed deep CNN model for noise robust speech recognition.",
+          "signal_refs": [
+            "alias_only"
+          ],
+          "rule_id": "phase4.rule_fallback.context_only",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": ""
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C008-Q1",
+        "span": "Qian et al. (2016) proposed a very deep CNN model for noise robust speech recognition and investigated best configurations for proposed deep CNN model for noise robust speech recognition.",
+        "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase0.rule.v1:background"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "alias_only"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "context_only",
+      "location_method": "none",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 0,
+      "reference_cache": null,
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Z. Tufekci",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/764ca1f351db8bd1f422b27b140bf261f432ced9"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://www.semanticscholar.org/paper/764ca1f351db8bd1f422b27b140bf261f432ced9"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "S2 context only; fulltext unavailable or alias not located",
+        "fulltext_source": "Crossref-only",
+        "fulltext_url": "",
+        "offline_mode": false
+      },
+      "claim": "仅有 S2 context；没有全文逐字 quote，按 citation_only 记录，不能作为 positive 证据。",
+      "non_claim": "context_only 行只说明施引论文的 S2 摘要/上下文提到目标，不证明正文使用或正面评价；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "Crossref-only"
+    },
+    {
+      "evidence_id": "C011",
+      "source_set": "estimation",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_b20c289ca731",
+        "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+        "year": 2023,
+        "venue": "arXiv.org",
+        "authors": [
+          "Aiwei Liu",
+          "Xuming Hu",
+          "Li-Jie Wen",
+          "Philip S. Yu"
+        ],
+        "doi": "10.48550/arXiv.2303.13547",
+        "arxiv": "2303.13547"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 3.7583,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=59.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.5083 (59.0/120)",
+          "list_table_penalty:-2.00 (in_list=True, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2303.13547",
+        "arxiv": "2303.13547",
+        "s2": "6034a1ed44de01ffc18cd2265223ed2bf1d216cd",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C011-Q1",
+          "text": "Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values.",
+          "span": [
+            0,
+            408
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "3.1 Experiment Setup",
+          "page": null,
+          "block_id": "B42",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values. Instead, we primarily utilized three baselines: (1) PICARD Scholak et al. (2021) is a method for constraining auto-regressive decoders of language models through incremental parsing.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 12.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C011-Q2",
+          "text": "On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results. Since Text-to-SQL is a very complex task involving both user input questions and database structure, the robustness of the model is crucial.",
+          "span": [
+            0,
+            466
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "4 Related Work",
+          "page": null,
+          "block_id": "B71",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Text-to-SQL is an important semantic parsing task that converts natural language questions posed by users into SQL statements that can be executed on a database. On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results. Since Text-to-SQL is a very complex task involving both user input questions and database structure, the robustness of the model is crucial.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2303.13547",
+          "format": "html",
+          "fetched_at": "2026-12-06T15:54:32+08:00",
+          "content_sha256": "b8ab9825cefe5870a85e7cb376a6f60931e5d66dbbab32b3c747c8b77d5a40d5",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C011-Q1",
+          "span": [
+            0,
+            408
+          ],
+          "text_span": "Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values.",
+          "signal_refs": [
+            "baseline_context",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "medium",
+          "status": "accepted",
+          "rationale": "目标被明确写作 benchmark / baseline；同句的 SOTA/strong/outperform 不把 baseline 升级为正面评价。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": false
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C011-Q1",
+        "span": "Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) , which generate only SQL skeletons without generating values.",
+        "rationale": "目标被明确写作 benchmark / baseline；同句的 SOTA/strong/outperform 不把 baseline 升级为正面评价。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase2a1.rule.v1:baseline_priority"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "baseline_comparison",
+        "signal_refs": [
+          "baseline_context",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib3",
+      "marker": "[3]",
+      "reference_raw": "Cao et al. (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. Lgesql: line graph enhanced text-to-sql model with mixed local and non-local relations. arXiv preprint arXiv:2106.01093 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 29,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_b20c289ca731.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Philip S. Yu",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/6034a1ed44de01ffc18cd2265223ed2bf1d216cd"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "medium",
+      "sources": [
+        "https://arxiv.org/html/2303.13547",
+        "",
+        "https://www.semanticscholar.org/paper/6034a1ed44de01ffc18cd2265223ed2bf1d216cd"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\f0463111d96a09ca8f348c5627fa31959cff915b.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2303.13547",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C012",
+      "source_set": "estimation",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_eb27842ef7e6",
+        "title": "Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks",
+        "year": 2024,
+        "venue": "Journal of Advanced Computing Systems",
+        "authors": [
+          "Si-Yu Chen",
+          "Wen-Yu Su",
+          "Jacob Ma"
+        ],
+        "doi": "10.69987/jacs.2024.41107",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "estimation",
+        "selection_stratum": "random",
+        "selection_note": "",
+        "stratum_v32": "random",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.69987/jacs.2024.41107",
+        "arxiv": "",
+        "s2": "3a88b54ccf3853e850bd596e1b0f31ad2bd23d95",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C012-Q1",
+          "text": "RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].",
+          "span": [
+            4832,
+            5186
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Software Engineering, UC Irvine, CA, USA",
+          "page": 1,
+          "block_id": "B3",
+          "matched_by": "marker:[22]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "IRNet and NatSQL bridge the mismatch between natural language and executable SQL through intermediate representations [10], [20]. RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22]. PICARD constrains auto- regressive decoding so that invalid prefixes are rejected during generation [19].",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C012-Q2",
+          "text": "Despite progress from sketch-based decoders, intermediate representations, relation-aware encoders, graph reasoning, and constrained decoding, first-pass SQL remains brittle [5], [6], [9], [10], [15], [19]-[22].",
+          "span": [
+            2961,
+            3427
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Software Engineering, UC Irvine, CA, USA",
+          "page": 1,
+          "block_id": "B3",
+          "matched_by": "marker:[22]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Despite progress from sketch-based decoders, intermediate representations, relation-aware encoders, graph reasoning, and constrained decoding, first-pass SQL remains brittle [5], [6], [9], [10], [15], [19]-[22]. Errors that look small in text can be decisive in a database: a misspelled table produces a runtime exception, a missing join changes the multiplicity of rows, a wrong aggregator returns a valid but wrong scalar, and a value typo returns an empty result.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[22]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://scipublication.com/index.php/JACS/article/download/396/364",
+          "format": "pdf",
+          "fetched_at": "2026-12-10T01:03:23+08:00",
+          "content_sha256": "e8fa3d1a8b3379e7d8c735d7c214e9bc49205e2f4c54e4b55870f4558aad5715",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C012-Q1",
+          "span": [
+            4832,
+            5186
+          ],
+          "text_span": "RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].",
+          "signal_refs": [
+            "improve",
+            "target_subject_extension",
+            "marker_anchor"
+          ],
+          "rule_id": "phase4.rule_fallback",
+          "model_version": "offline-rule-only",
+          "judged_by": "rule",
+          "evidence_confidence": "low",
+          "status": "accepted",
+          "rationale": "扩展线索的主语是目标自身（<alias> extends/improves ...），或找不到 cue 动词主语；不是施引论文在扩展目标，按背景处理，不算 positive。",
+          "subject": "",
+          "llm_mode": "fallback",
+          "llm_vs_rule": "fallback",
+          "llm_prompt_sha256": "",
+          "anchor_source": "marker",
+          "needs_review": false
+        }
+      ],
+      "llm_judgment": null,
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C012-Q1",
+        "span": "RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].",
+        "rationale": "扩展线索的主语是目标自身（<alias> extends/improves ...），或找不到 cue 动词主语；不是施引论文在扩展目标，按背景处理，不算 positive。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:subject_guard_extension"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "improve",
+          "target_subject_extension",
+          "marker_anchor"
+        ],
+        "anchor_source": "marker",
+        "needs_review": false
+      },
+      "llm_mode": "fallback",
+      "llm_vs_rule": "fallback",
+      "llm_error": "no_client",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "22",
+      "marker": "[22]",
+      "reference_raw": "R. Cao, L. Chen, Z. Chen, Y. Zhao, S. Zhu, and K. Yu, \"LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,\" in Proc. ACL-IJCNLP, 2021, pp. 2541-2555.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 29,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_eb27842ef7e6.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Jacob Ma",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/3a88b54ccf3853e850bd596e1b0f31ad2bd23d95"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://scipublication.com/index.php/JACS/article/download/396/364",
+        "",
+        "https://www.semanticscholar.org/paper/3a88b54ccf3853e850bd596e1b0f31ad2bd23d95"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://scipublication.com/index.php/JACS/article/download/396/364",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "OA"
+    }
+  ],
+  "counts": {
+    "evidence_count": 7,
+    "fulltext_located_count": 6,
+    "context_only_count": 1,
+    "not_cited_count": 0,
+    "marker_exact_count": 6,
+    "marker_fuzzy_count": 0,
+    "alias_fallback_count": 0,
+    "marker_search_failed_count": 0,
+    "marker_vs_alias_conflict_count": 2,
+    "positive_count": 0,
+    "neutral_count": 4,
+    "negative_count": 0,
+    "mixed_count": 0,
+    "unclear_count": 3,
+    "llm_mode": {
+      "llm": 0,
+      "fallback": 7
+    },
+    "llm_vs_rule": {
+      "agree": 0,
+      "disagree": 0,
+      "fallback": 7
+    },
+    "identity_status": {
+      "verified": 0,
+      "verified_manual": 0,
+      "partial": 7,
+      "unverified": 0
+    }
+  },
+  "does_not_modify_frozen_21": true
+}

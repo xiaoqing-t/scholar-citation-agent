@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "73538fa91cc84ec1ac7c8a2d23482b4e5649fccd326819861d97c0e488c5ba02",
+  "created_at": "2026-12-15T02:31:38+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F054-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We generate TTS candidates using CosyVoice 3 [ 8 ] , Step-Audio-EditX [ 26 ] , F5-TTS [ 6 ] , and IndexTTS2 [ 29 ] , and VC candidates using AdaptVC [ 14 ] , EZ-VC [ 13 ] , Vevo2 [ 28 ] , and FreeVC [ 15 ] .\", \"rationale\": \"F5-TTS is used as one of several off-the-shelf TTS systems to generate candidate data for the citing paper's emotion-similarity study, not as the citing paper's own speech backbone or core system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 107,
+    "output_tokens": 380,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

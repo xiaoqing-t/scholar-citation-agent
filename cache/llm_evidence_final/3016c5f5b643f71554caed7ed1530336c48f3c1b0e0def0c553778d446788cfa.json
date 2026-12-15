@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "3016c5f5b643f71554caed7ed1530336c48f3c1b0e0def0c553778d446788cfa",
+  "created_at": "2026-12-15T02:29:39+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F002-Q2\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021).\", \"rationale\": \"The citing paper selects LGESQL as one of five approaches for comparative evaluation, so the target is used as a comparison/baseline system rather than as the paper's own method component, dataset, code, or evaluation instrument for another method.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1611,
+    "output_tokens": 614,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

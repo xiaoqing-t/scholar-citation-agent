@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "7e279aa759e0c90fdbeccf52618303373192ff6ad9710a605e22a9de61330ca6",
+  "created_at": "2026-12-15T02:32:33+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F094-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"OmniVoice-Emilia surpasses all NAR baselines (F5-TTS [ 14 ] , ZipVoice [ 16 ] , MaskGCT [ 19 ] ) trained on the same Emilia corpus, verifying the effectiveness of our proposed architecture.\", \"rationale\": \"The window explicitly lists F5-TTS as one of the NAR baselines compared against OmniVoice, with no indication that F5-TTS is used as a component, extended, or evaluated positively.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1297,
+    "output_tokens": 461,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

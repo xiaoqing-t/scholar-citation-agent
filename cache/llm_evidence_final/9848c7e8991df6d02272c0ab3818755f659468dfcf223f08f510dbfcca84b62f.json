@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "9848c7e8991df6d02272c0ab3818755f659468dfcf223f08f510dbfcca84b62f",
+  "created_at": "2026-12-15T02:32:42+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F066-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For a single-speaker zero-shot TTS evaluation, we follow the F5-TTS protocol [ 22 ] and report WER, SIM-o, and UTMOS on the LibriSpeech-PC test-clean set [ 23 ] .\", \"rationale\": \"The citing paper references F5-TTS only for an evaluation protocol, not as a component, extension, model resource, dataset, code resource, baseline, or testbed. It does not use or evaluate the target itself in this window.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 19,
+    "output_tokens": 1370,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

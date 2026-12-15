@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "91bdc3905ee72635280a0c0ab2bd92224f50b5c5bed0c75100de60ebcc74fe8c",
+  "created_at": "2026-12-15T02:32:00+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F073-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Axis 1 (Synthesis model): We select 2 different synthesis models when generating the spoof dataset: HierSpeech++ [ 20 ] and F5-TTS [ 21 ] . These models reflect fundamentally different paradigms, with HierSpeech++ based on hierarchical latent factorization [ 22 ] and F5-TTS on flow-matching transport [ 23 ] .\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf synthesis model to generate spoofed audio/dataset for its audio deepfake detection benchmark, not as its own core TTS system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 16,
+    "output_tokens": 957,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

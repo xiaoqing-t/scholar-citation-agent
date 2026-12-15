@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "2cd58385b68d6515d8b67887aec4cea32469ee8895dc909c4e7dccd9213ae9d0",
+  "created_at": "2026-12-15T02:34:15+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F005-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For math we train on DAPO-Math-17K ( Yu et al., 2025 ) and DeepMath-103k ( He et al., 2025 ) .\", \"rationale\": \"The citing paper explicitly states that it trains on DeepMath-103k, indicating use of the target dataset for training.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 120,
+    "output_tokens": 237,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

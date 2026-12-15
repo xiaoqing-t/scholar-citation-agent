@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "829af9ddd7aa56285da49771b64f45e369671726f8c681355026e529a2cb7a36",
+  "created_at": "2026-12-15T02:30:07+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F005-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] .\", \"rationale\": \"The citing dataset paper uses LGESQL as one of three off-the-shelf semantic parsing models to evaluate the quality and diversity of its new dataset, not as its own backbone or core system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 41,
+    "output_tokens": 728,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

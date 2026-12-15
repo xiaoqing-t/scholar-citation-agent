@@ -1,0 +1,121 @@
+{
+  "schema_version": "0.7",
+  "phase": "phase4",
+  "description": "Phase 4 prior-free 迁移测试：只换 scholar/config，不使用 priority_citers / identity_overrides / Chen Lu G3。",
+  "scholar": {
+    "name": "俞凯",
+    "name_en": "Kai Yu",
+    "institution": "上海交通大学",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "author_ids": [
+      "A5043098653"
+    ]
+  },
+  "scope": {
+    "cap": 1000,
+    "year_from": 2015,
+    "year_to": 2026,
+    "random_seed": 20261209,
+    "max_requests_per_source": 40,
+    "max_fulltext_downloads": 60,
+    "s2_min_interval_sec": 3.0,
+    "openalex_min_interval_sec": 0.2,
+    "orcid_min_interval_sec": 0.2,
+    "openalex_mailto": "citation-demo@example.com"
+  },
+  "budget_per_work": 7,
+  "budget": {
+    "finding_cue_context": 4,
+    "estimation_coverage": 2,
+    "estimation_random": 1
+  },
+  "field_keywords": [
+    "speech recognition",
+    "speech synthesis",
+    "text-to-speech",
+    "text-to-sql",
+    "natural language processing",
+    "deep learning"
+  ],
+  "roster_path": "configs/roster_v0.5.json",
+  "llm": {
+    "enabled": true,
+    "rubric": "v0.6.1",
+    "input_fields": [
+      "quote",
+      "context",
+      "citing_title",
+      "venue",
+      "work_type",
+      "aliases"
+    ],
+    "fallback": "rule"
+  },
+  "cache": {
+    "v3": "cache",
+    "demo": "../scholar_cite_agent_v2/cache"
+  },
+  "output_dir": "out/phase4_kaiyu",
+  "seed_works": [
+    {
+      "work_key": "F5-TTS",
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "arxiv": "2410.06885",
+      "aliases": [
+        "F5-TTS"
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "flow-matching 零样本 TTS，开源 F5-TTS。",
+      "field_keywords": [
+        "text-to-speech",
+        "speech synthesis",
+        "flow matching",
+        "zero-shot tts"
+      ]
+    },
+    {
+      "work_key": "VGG",
+      "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+      "year": 2016,
+      "doi": "10.1109/taslp.2016.2602884",
+      "arxiv": "",
+      "aliases": [
+        "VGG",
+        "very deep convolutional",
+        "very deep CNN"
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "用于噪声鲁棒语音识别的 very deep CNN。",
+      "field_keywords": [
+        "speech recognition",
+        "noise robust",
+        "convolutional neural network",
+        "acoustic model"
+      ]
+    },
+    {
+      "work_key": "LGESQL",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "doi": "10.18653/v1/2021.acl-long.198",
+      "arxiv": "2106.01093",
+      "aliases": [
+        "LGESQL"
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "line-graph enhanced encoder + graph pruning，是 Spider 上的强基线。",
+      "field_keywords": [
+        "text-to-sql",
+        "schema",
+        "graph",
+        "encoder",
+        "sql"
+      ]
+    }
+  ]
+}

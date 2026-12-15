@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b8a7d620dd2123143bfe7e6203eb42f25a135c09c5a3cc7837439b806c166020",
+  "created_at": "2026-12-15T02:33:00+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C008-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Qian et al. (2016) proposed a very deep CNN model for noise robust speech recognition and investigated best configurations for proposed deep CNN model for noise robust speech recognition.\", \"rationale\": \"The citing paper is a review and merely describes the target paper's proposal; it does not use, extend, evaluate, or compare against the target in this window.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 154,
+    "output_tokens": 266,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

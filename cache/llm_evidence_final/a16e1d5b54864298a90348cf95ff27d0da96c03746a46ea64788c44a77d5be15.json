@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "a16e1d5b54864298a90348cf95ff27d0da96c03746a46ea64788c44a77d5be15",
+  "created_at": "2026-12-15T02:31:26+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F035-Q1\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"For this, we chose the F5-TTS model [ 27 ] which is a flow-matching diffusion Transformer. It generates high quality audio, from the desired text, and an audio sample to extract the speaker identity from.\", \"rationale\": \"The citing paper uses the F5-TTS model off-the-shelf as a TTS/voice-cloning system to generate synthetic L1 data from L2 data for air traffic control speech recognition. This is data generation for a different downstream task, not adopting F5-TTS as the citing paper's core TTS backbone. The window also positively describes the generated audio as high quality.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 100,
+    "output_tokens": 716,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

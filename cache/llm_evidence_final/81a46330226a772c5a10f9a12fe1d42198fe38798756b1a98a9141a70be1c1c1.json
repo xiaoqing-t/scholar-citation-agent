@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "81a46330226a772c5a10f9a12fe1d42198fe38798756b1a98a9141a70be1c1c1",
+  "created_at": "2026-12-15T02:31:49+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F062-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"After a comprehensive assessment, we select two open-source voice cloning tools: Fish-Speech [8] and F5-TTS [9], and conduct a systematic analysis of them in Table 1.\", \"rationale\": \"F5-TTS is selected as one of two open-source voice cloning tools for systematic analysis/comparison in Table 1; the window does not show it being used as the paper's backbone, extended, or used as a data-generation/evaluation resource.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 54,
+    "output_tokens": 853,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

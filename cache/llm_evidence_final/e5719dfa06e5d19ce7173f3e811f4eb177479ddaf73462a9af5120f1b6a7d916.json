@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e5719dfa06e5d19ce7173f3e811f4eb177479ddaf73462a9af5120f1b6a7d916",
+  "created_at": "2026-12-15T02:32:46+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F109-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.\", \"rationale\": \"The window explicitly treats LGESQL as a baseline model for comparison and reports that the citing paper's G3R outperforms it. It does not indicate that LGESQL is used as a component, extended, or adopted as a resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1203,
+    "output_tokens": 356,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

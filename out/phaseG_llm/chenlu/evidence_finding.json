@@ -1,0 +1,4155 @@
+{
+  "schema_version": "0.7",
+  "phase": "phase4",
+  "source_set": "finding",
+  "evidence_rows": [
+    {
+      "evidence_id": "F001",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_204b5d13fa1f",
+        "title": "STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing",
+        "year": 2022,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "authors": [
+          "Zefeng Cai",
+          "Xiangyu Li",
+          "Binyuan Hui",
+          "Min Yang",
+          "Bo-Wen Li",
+          "Bin-Hua Li",
+          "Zhen Cao",
+          "Weijie Li",
+          "Fei Huang",
+          "Luo Si",
+          "Yong-Bin Li"
+        ],
+        "doi": "10.48550/arXiv.2210.11888",
+        "arxiv": "2210.11888"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 6.1667,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=10.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.9167 (10.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2210.11888",
+        "arxiv": "2210.11888",
+        "s2": "6156d4258eba0fffad1c6a688963ed6e4de0c6af",
+        "openalex": "https://openalex.org/W4385573280"
+      },
+      "quotes": [
+        {
+          "quote_id": "F001-Q1",
+          "text": "In the experiments, we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.",
+          "span": [
+            0,
+            287
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.2 Model Comparison on Downstream Tasks",
+          "page": null,
+          "block_id": "B61",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 13.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F001-Q2",
+          "text": "Notably, the graph-based parser, e.g. , RAT-SQL Wang et al. (2020) , LGESQL Cao et al. (2021) , S 2 SQL Hui et al. (2022) , and the T5-based parser, e.g. , Picard Scholak et al. (2021) , achieving the impressive performance on Spider Yu et al. (2018) .",
+          "span": [
+            0,
+            487
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Context-dependent Text-to-SQL Parsing",
+          "page": null,
+          "block_id": "B74",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Most of previous text-to-SQL works focused on the context-independent setting. Notably, the graph-based parser, e.g. , RAT-SQL Wang et al. (2020) , LGESQL Cao et al. (2021) , S 2 SQL Hui et al. (2022) , and the T5-based parser, e.g. , Picard Scholak et al. (2021) , achieving the impressive performance on Spider Yu et al. (2018) . In recent years, context-dependent (multi-turn) text-to-SQL parsing has attracted increasing attention due to its broad applications and realistic setting.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F001-Q3",
+          "text": "Other hyperparameters are the same as in Cao et al. (2021) .",
+          "span": [
+            280,
+            393
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Appendix A More Implementation Details",
+          "page": null,
+          "block_id": "B118",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Batch size is 10 and the maximum gradient norm is 5. Other hyperparameters are the same as in Cao et al. (2021) .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al. (2021)"
+          },
+          "primary_score": 1.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2210.11888",
+          "format": "html",
+          "fetched_at": "2026-12-10T00:06:40+08:00",
+          "content_sha256": "9905e26bf12c4953e90a70205158f30718fb561275b782f74b7d479318d36660",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "method_extension",
+          "polarity": "positive",
+          "resource_kind": "model",
+          "quote_id": "F001-Q1",
+          "span": "we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.",
+          "rationale": "The citing paper explicitly adopts LGESQL as its base model and extends it from single-turn to context-dependent text-to-SQL parsing. The explicit extend clause indicates extension, and 'superior performance' supports positive polarity.",
+          "confidence": "high",
+          "relation": "extension",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "method_extension",
+        "polarity": "positive",
+        "resource_kind": "model",
+        "quote_id": "F001-Q1",
+        "span": "we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.",
+        "rationale": "The citing paper explicitly adopts LGESQL as its base model and extends it from single-turn to context-dependent text-to-SQL parsing. The explicit extend clause indicates extension, and 'superior performance' supports positive polarity.",
+        "confidence": "high",
+        "relation": "extension",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "method_adoption",
+        "polarity": "positive",
+        "resource_kind": "na",
+        "quote_id": "F001-Q1",
+        "span": "In the experiments, we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.",
+        "rationale": "检测到第一人称/被动采用线索（we choose / selected / is adopted）。",
+        "confidence": "high",
+        "notes": [
+          "rule_id:phase1.rule.v2:method_adoption"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "method_adoption",
+        "signal_refs": [
+          "we choose",
+          "adopt_alias_pattern"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "method_extension",
+      "polarity": "positive",
+      "resource_kind": "model",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib2",
+      "marker": "[2]",
+      "reference_raw": "Cao et al. (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations . In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers) , pages 2541–2555, Online. Association for Computational Linguistics.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 37,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_204b5d13fa1f.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Yongbin Li",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0009-0008-4504-2163",
+        "institution": "Alibaba DAMO Academy (China); Alibaba Group (China)",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5100644428",
+          "https://orcid.org/0009-0008-4504-2163"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0009-0008-4504-2163",
+          "openalex_author": "Yongbin Li",
+          "openalex_institutions": [
+            "Alibaba DAMO Academy (China)",
+            "Alibaba Group (China)"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\orcid_80e4b322664b2130b2c1c53a.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\orcid_b7a61cf6f369a29b720f794a.json",
+          "orcid_person_name": "Yongbin Li",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Yongbin Li",
+            "author_name": "Yongbin Li",
+            "author_tokens": [
+              "yongbin",
+              "li"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2210.11888",
+        "https://openalex.org/W4385573280",
+        "https://www.semanticscholar.org/paper/6156d4258eba0fffad1c6a688963ed6e4de0c6af"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\f9075e027ab16dd2fcc598290d2a7aa2b97defaf.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2210.11888",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "b8252cf2f8be62118667d5fae6a269d2928676a148b5a48c557de6d603b9b96e",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F002",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_7f049f6bac95",
+        "title": "Assessing the utility of text-to-SQL approaches for satisfying software developer information needs",
+        "year": 2023,
+        "venue": "Empirical Software Engineering",
+        "authors": [
+          "M. Tomova",
+          "Martin Hofmann",
+          "Constantin Hütterer",
+          "Patrick Mäder"
+        ],
+        "doi": "10.1007/s10664-023-10374-z",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 6.1583,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=11.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.9083 (11.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1007/s10664-023-10374-z",
+        "arxiv": "",
+        "s2": "07f1202447aedad79d35148ad6543b3619234539",
+        "openalex": "https://openalex.org/W4389337815"
+      },
+      "quotes": [
+        {
+          "quote_id": "F002-Q2",
+          "text": "Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021). Fig. 1 An example from the SEOSS-Queries dataset (Tomova et al. 2022) to illustrate the text-to-SQL task, in which the inputs to a text-to-SQL model are a DB schema and an utterance and the output is supposed to be a correctly predicted SQL query.",
+          "span": [
+            2151,
+            2798
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "15 Page 4 of 48",
+          "page": 4,
+          "block_id": "B6",
+          "matched_by": "marker:Cao et al. 2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "However, we performed a preliminary evaluation of OpenAI ChatGPT (2023); GitHub Copilot (2023) without fine-tuning on either Spider or the SEOSS-Queries datasets. Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021). Fig. 1 An example from the SEOSS-Queries dataset (Tomova et al. 2022) to illustrate the text-to-SQL task, in which the inputs to a text-to-SQL model are a DB schema and an utterance and the output is supposed to be a correctly predicted SQL query.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F002-Q1",
+          "text": "LGESQL (Cao et al. 2021) proposed by Cao et al. considers the topological structure of edges in a graph and employs a line graph to attend to its nodes.",
+          "span": [
+            0,
+            242
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "3.3 Text-to-SQL Method 3: LGESQL",
+          "page": 7,
+          "block_id": "B10",
+          "matched_by": "marker:Cao et al. 2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "LGESQL (Cao et al. 2021) proposed by Cao et al. considers the topological structure of edges in a graph and employs a line graph to attend to its nodes. The authors first construct an edge-centric graph (line graph) from a node-centric graph.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s10664-023-10374-z.pdf",
+          "format": "pdf",
+          "fetched_at": "2026-12-10T00:06:59+08:00",
+          "content_sha256": "5ff73732626e926e709dddcfb88d143b7d4ff5c5b745dc1835063584c4d33276",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F002-Q2",
+          "span": "Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021).",
+          "rationale": "The citing paper selects LGESQL as one of five approaches for comparative evaluation, so the target is used as a comparison/baseline system rather than as the paper's own method component, dataset, code, or evaluation instrument for another method.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F002-Q2",
+        "span": "Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021).",
+        "rationale": "The citing paper selects LGESQL as one of five approaches for comparative evaluation, so the target is used as a comparison/baseline system rather than as the paper's own method component, dataset, code, or evaluation instrument for another method.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F002-Q2",
+        "span": "Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021). Fig. 1 An example from the SEOSS-Queries dataset (Tomova et al. 2022) to illustrate the text-to-SQL task, in which the inputs to a text-to-SQL model are a DB schema and an utterance and the output is supposed to be a correctly predicted SQL query.",
+        "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase0.rule.v1:background"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "alias_only"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "9",
+      "marker": "Cao et al. 2021",
+      "reference_raw": "Cao R, Chen L, Chen Z, Zhao Y, Zhu S, Yu K (2021) LGESQL: Line graph enhanced textto- SQL model with mixed local and non-local relations. In: Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), pp. 2541–2555. Association for Computational Linguistics, Online. https:// doi.org/10.18653/v1/2021.acllong.198. https://aclanthology.org/2021.acl-long.198",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 77,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_7f049f6bac95.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": true,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Patrick Mäder",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0000-0001-6871-2707",
+        "institution": "Technische Universität Ilmenau; Friedrich Schiller University Jena",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5063243817",
+          "https://orcid.org/0000-0001-6871-2707"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0001-6871-2707",
+          "openalex_author": "Patrick Mäder",
+          "openalex_institutions": [
+            "Technische Universität Ilmenau",
+            "Friedrich Schiller University Jena"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_ec7ecf4866ace9bec1a6a745.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_22f875e83093308c594bc6b7.json",
+          "orcid_person_name": "Patrick Mäder",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Patrick Mäder",
+            "author_name": "Patrick Mäder",
+            "author_tokens": [
+              "patrick",
+              "mader"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://link.springer.com/content/pdf/10.1007/s10664-023-10374-z.pdf",
+        "https://openalex.org/W4389337815",
+        "https://www.semanticscholar.org/paper/07f1202447aedad79d35148ad6543b3619234539"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://link.springer.com/content/pdf/10.1007/s10664-023-10374-z.pdf",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "OA",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "3016c5f5b643f71554caed7ed1530336c48f3c1b0e0def0c553778d446788cfa",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F003",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_af7b89c00a98",
+        "title": "G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "authors": [
+          "Yanzheng Xiang",
+          "Qian-Wen Zhang",
+          "Xu Zhang",
+          "Zejie Liu",
+          "Yun-Bo Cao",
+          "De-Yu Zhou"
+        ],
+        "doi": "",
+        "arxiv": ""
+      },
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 6.15,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=12.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.9000 (12.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[5, 17] clean_context_has_cue=True"
+        ],
+        "table_like": true
+      },
+      "does_not_modify_frozen_21": true,
+      "record_kind": "citation_only",
+      "external_ids": {
+        "doi": "",
+        "arxiv": "",
+        "s2": "2afdd8830b85801a036cee696e9d2cb6a913f866",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "F003-Q1",
+          "text": "Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.",
+          "span": [
+            0,
+            176
+          ],
+          "location_status": "context_only",
+          "location_type": "other",
+          "section": "",
+          "page": null,
+          "block_id": "",
+          "matched_by": "S2 context",
+          "is_primary": true
+        }
+      ],
+      "version_reads": [],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F003-Q1",
+          "span": "Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.",
+          "rationale": "LGESQL is treated as a baseline/comparison system, and the window reports that the proposed G3R outperforms it; no adoption, extension, or resource use is described.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F003-Q1",
+        "span": "Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.",
+        "rationale": "LGESQL is treated as a baseline/comparison system, and the window reports that the proposed G3R outperforms it; no adoption, extension, or resource use is described.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F003-Q1",
+        "span": "Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.",
+        "rationale": "目标被明确写作 benchmark / baseline；同句的 SOTA/strong/outperform 不把 baseline 升级为正面评价。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase2a1.rule.v1:baseline_priority"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "baseline_comparison",
+        "signal_refs": [
+          "baseline_context",
+          "outperform_overridden"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "context_only",
+      "location_method": "none",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 0,
+      "reference_cache": null,
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "De-Yu Zhou",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/2afdd8830b85801a036cee696e9d2cb6a913f866"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://www.semanticscholar.org/paper/2afdd8830b85801a036cee696e9d2cb6a913f866"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "S2 context only; fulltext unavailable or alias not located",
+        "fulltext_source": "none",
+        "fulltext_url": "",
+        "offline_mode": false
+      },
+      "claim": "仅有 S2 context；没有全文逐字 quote，按 citation_only 记录，不能作为 positive 证据。",
+      "non_claim": "context_only 行只说明施引论文的 S2 摘要/上下文提到目标，不证明正文使用或正面评价；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "none",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "451fc9a5abdfd3577abe3173b92a94e72d3d1b10b1861525fa278c9a17124fd0",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F004",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_6cad4ace7201",
+        "title": "TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information",
+        "year": 2024,
+        "venue": "International Conference on Language Resources and Evaluation",
+        "authors": [
+          "Ziqiang Liu",
+          "Shujie Li",
+          "Zefeng Cai",
+          "Xiang-Yue Li",
+          "Yun-Shui Li",
+          "Cheng-Ming Li",
+          "Xi-Ping Hu",
+          "Rui-Feng Xu",
+          "Min Yang"
+        ],
+        "doi": "10.63317/3rx2tngto4r9",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 6.1333,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=14.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.8833 (14.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[0, 1, 5] clean_context_has_cue=True"
+        ],
+        "table_like": true
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.63317/3rx2tngto4r9",
+        "arxiv": "",
+        "s2": "516919a03bdf9913bf7677447d62818dd3adee61",
+        "openalex": "https://openalex.org/W7131861455"
+      },
+      "quotes": [
+        {
+          "quote_id": "F004-Q1",
+          "text": "In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream 16691 Model SParC CoSQL QM(%) IM(%) QM(%) IM(%) Previous Parsing Systems.",
+          "span": [
+            948,
+            1104
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Implementation Details",
+          "page": 5,
+          "block_id": "B10",
+          "matched_by": "marker:Cao et al., 2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 10.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F004-Q2",
+          "text": "One is graph-based parsers, e.g.RAT-SQL (Wang et al., 2020), LGESQL (Cao et al., 2021), S2SQL (Hui et al., 2022).",
+          "span": [
+            342,
+            688
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Related Work",
+          "page": 8,
+          "block_id": "B17",
+          "matched_by": "marker:Cao et al., 2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Generally, there are two mainstream ap- proaches for context-free text-to-SQL tasks. One is graph-based parsers, e.g.RAT-SQL (Wang et al., 2020), LGESQL (Cao et al., 2021), S2SQL (Hui et al., 2022). The other is T5-based parsers, e.g.PICARD (Scholak et al., 2021), T5-SR (Li et al., 2023b), which have achieved impressive perfor- mance on Spider.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf",
+          "format": "pdf",
+          "fetched_at": "2026-12-06T15:56:21+08:00",
+          "content_sha256": "2ae0fce73502773d40e4d750f5bac9be9b6902fe1b072895a662550153128c11",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "method_adoption",
+          "polarity": "positive",
+          "resource_kind": "model",
+          "quote_id": "F004-Q1",
+          "span": "In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream",
+          "rationale": "The citing paper explicitly chooses LGESQL as its downstream model/parser, indicating adoption as a core model component rather than merely listing it as related work or a baseline.",
+          "confidence": "high",
+          "relation": "component",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "method_adoption",
+        "polarity": "positive",
+        "resource_kind": "model",
+        "quote_id": "F004-Q1",
+        "span": "In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream",
+        "rationale": "The citing paper explicitly chooses LGESQL as its downstream model/parser, indicating adoption as a core model component rather than merely listing it as related work or a baseline.",
+        "confidence": "high",
+        "relation": "component",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "method_adoption",
+        "polarity": "positive",
+        "resource_kind": "na",
+        "quote_id": "F004-Q1",
+        "span": "In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream 16691 Model SParC CoSQL QM(%) IM(%) QM(%) IM(%) Previous Parsing Systems.",
+        "rationale": "检测到第一人称/被动采用线索（we choose / selected / is adopted）。",
+        "confidence": "high",
+        "notes": [
+          "rule_id:phase1.rule.v2:method_adoption"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "method_adoption",
+        "signal_refs": [
+          "we choose",
+          "as the downstream",
+          "adopt_alias_pattern"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "method_adoption",
+      "polarity": "positive",
+      "resource_kind": "model",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "5",
+      "marker": "Cao et al. 2021",
+      "reference_raw": "Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations. In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), pages 2541–2555, Online. Association for Computational Linguistics.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 33,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_6cad4ace7201.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": true,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Min Yang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Chinese Academy of Sciences; Shenzhen Institutes of Advanced Technology",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5127398738"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Min Yang",
+          "openalex_institutions": [
+            "Chinese Academy of Sciences",
+            "Shenzhen Institutes of Advanced Technology"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf",
+        "https://openalex.org/W7131861455",
+        "https://www.semanticscholar.org/paper/516919a03bdf9913bf7677447d62818dd3adee61"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "OA",
+        "fulltext_url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "OA",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "635d899ef339796f9e84d937d25cd31b951623c9b2504274cdb2181db8360870",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F005",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_cfc516b481b2",
+        "title": "SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis",
+        "year": 2023,
+        "venue": "International Conference on Machine Learning and Applications",
+        "authors": [
+          "Saleh Almohaimeed",
+          "Shen-Yang Liu",
+          "May Alsofyani",
+          "Saad Almohaimeed",
+          "Liqiang Wang"
+        ],
+        "doi": "10.1109/ICMLA58977.2023.00125",
+        "arxiv": "2504.04301"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.9167,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=40.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.6667 (40.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1109/ICMLA58977.2023.00125",
+        "arxiv": "2504.04301",
+        "s2": "8638b0dc96397d6b74b7c26f06a51f8747899004",
+        "openalex": "https://openalex.org/W4392942891"
+      },
+      "quotes": [
+        {
+          "quote_id": "F005-Q1",
+          "text": "To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.",
+          "span": [
+            0,
+            344
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B5",
+          "matched_by": "marker:[ 3 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 10.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F005-Q2",
+          "text": "We test our dataset on three models (LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] ), which are popular models in the Spider [ 23 ] dataset competition.",
+          "span": [
+            95,
+            360
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "6 Methods",
+          "page": null,
+          "block_id": "B46",
+          "matched_by": "marker:[ 3 ]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Questions and schemas will be the inputs to the models, which will then predict the five Python code components. We test our dataset on three models (LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] ), which are popular models in the Spider [ 23 ] dataset competition.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 10.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F005-Q3",
+          "text": "(2) We develop a built-in Python executor capable of executing all 44 patterns featured in our dataset. (3) Experiments are conducted on the dataset using three models: LGESQL [ 3 ] , SLSQL [ 9 ] and SmBoP [ 17 ] .",
+          "span": [
+            252,
+            466
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B6",
+          "matched_by": "marker:[ 3 ]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F005-Q4",
+          "text": "The accuracy of LGESQL with word vectors Glove [ 13 ] , LGESQL with PLM BERT [ 6 ] , and LGESQL [ 3 ] with PLM ELECTRA [ 4 ] is 69.75%, 82.50%, and 83.37%, respectively.",
+          "span": [
+            217,
+            650
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "7 Experimental Results",
+          "page": null,
+          "block_id": "B52",
+          "matched_by": "marker:[ 3 ]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "The SLSQL performs the lowest at 48.75%, due to the fact that the SLSQL base model does not well solve the issue of schema linking. The accuracy of LGESQL with word vectors Glove [ 13 ] , LGESQL with PLM BERT [ 6 ] , and LGESQL [ 3 ] with PLM ELECTRA [ 4 ] is 69.75%, 82.50%, and 83.37%, respectively. There is a problem with Glove in that it does not take into account the context of each word, which explains its lower performance.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F005-Q5",
+          "text": "[ 3 ] consists of three parts, i.e. , input, hidden, and output modules.",
+          "span": [
+            0,
+            155
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "6 Methods",
+          "page": null,
+          "block_id": "B47",
+          "matched_by": "marker:[ 3 ]",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "[ 3 ] consists of three parts, i.e. , input, hidden, and output modules. An initial embedding of the graph nodes and edges is provided by the input module.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 3 ]"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2504.04301",
+          "format": "html",
+          "fetched_at": "2026-12-09T21:33:59+08:00",
+          "content_sha256": "dd29215d1c05ce622f236af9101c6cc3e70d11c85610da1bc44e4030e5c2dcae",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F005-Q1",
+          "span": "To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.",
+          "rationale": "The citing paper uses LGESQL as one of three off-the-shelf semantic parsing models to evaluate the quality and diversity of its new dataset, rather than using it as its own backbone. LGESQL is also reported to deliver the highest structural accuracy, supporting a positive polarity.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [
+            "list_like_baseline"
+          ],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F005-Q1",
+        "span": "To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.",
+        "rationale": "The citing paper uses LGESQL as one of three off-the-shelf semantic parsing models to evaluate the quality and diversity of its new dataset, rather than using it as its own backbone. LGESQL is also reported to deliver the highest structural accuracy, supporting a positive polarity.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [
+          "list_like_baseline"
+        ],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "method_adoption",
+        "polarity": "positive",
+        "resource_kind": "na",
+        "quote_id": "F005-Q1",
+        "span": "To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.",
+        "rationale": "检测到第一人称/被动采用线索（we choose / selected / is adopted）。",
+        "confidence": "high",
+        "notes": [
+          "rule_id:phase1.rule.v2:method_adoption"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "method_adoption",
+        "signal_refs": [
+          "using"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib3",
+      "marker": "[3]",
+      "reference_raw": "[3] Cao, R., Chen, L., Chen, Z., Zhao, Y., Zhu, S., Yu, K.: Lgesql: line graph enhanced text-to-sql model with mixed local and non-local relations. arXiv preprint arXiv:2106.01093 (2021)",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 25,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_cfc516b481b2.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Liqiang Wang",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-1265-4656",
+        "institution": "University of Central Florida",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5100427863",
+          "https://orcid.org/0000-0002-1265-4656"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-1265-4656",
+          "openalex_author": "Liqiang Wang",
+          "openalex_institutions": [
+            "University of Central Florida"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_86b5ad9ac57a151483dbadf9.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_bda38e564b314db3900fdce4.json",
+          "orcid_person_name": "Liqiang Wang",
+          "orcid_employments": [
+            "University of Central Florida"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Liqiang Wang",
+            "author_name": "Liqiang Wang",
+            "author_tokens": [
+              "liqiang",
+              "wang"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [
+            "central",
+            "florida"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2504.04301",
+        "https://openalex.org/W4392942891",
+        "https://www.semanticscholar.org/paper/8638b0dc96397d6b74b7c26f06a51f8747899004"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\fb88da4bee73b8c95e58b24cb4804ea956b13688.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2504.04301",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "audit_status": "downgraded",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "3bbeeb0197d83e77d090473f2f089d7649c8a48459ee4187ffce938daf68bd74",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F006",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_08a98240fc44",
+        "title": "Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing",
+        "year": 2022,
+        "venue": "Knowledge Discovery and Data Mining",
+        "authors": [
+          "Li-Han Wang",
+          "Bowen Qin",
+          "Binyuan Hui",
+          "Bo-Wen Li",
+          "Min Yang",
+          "Bai-Lin Wang",
+          "Bin-Hua Li",
+          "Jian Sun",
+          "Fei Huang",
+          "Luo Si",
+          "Yong-Bin Li"
+        ],
+        "doi": "10.1145/3534678.3539305",
+        "arxiv": "2206.14017"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.7167,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=64.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.4667 (64.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1145/3534678.3539305",
+        "arxiv": "2206.14017",
+        "s2": "3e0f6a261aca38e9f7c8c747b7b347cc94bfbdd7",
+        "openalex": "https://openalex.org/W4283733706"
+      },
+      "quotes": [
+        {
+          "quote_id": "F006-Q1",
+          "text": "The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.",
+          "span": [
+            577,
+            728
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2.2. Encoder",
+          "page": null,
+          "block_id": "B26",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Due to the limited space, we omit the formal definition of RGAT. The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F006-Q2",
+          "text": "We analyze the errors made by previous works ( Wang et al., 2020b ; Cao et al., 2021 ) and classify them into four categories: World Knowledge Error , Semantic Understanding Error , Type Error and Inference Error .",
+          "span": [
+            0,
+            501
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.2. Schema Linking Performance Analysis",
+          "page": null,
+          "block_id": "B80",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "To have a better analysis on how Proton help capture relational knowledge from PLMs, we carefully conduct error checking in terms of schema linking on the Spider benchmark. We analyze the errors made by previous works ( Wang et al., 2020b ; Cao et al., 2021 ) and classify them into four categories: World Knowledge Error , Semantic Understanding Error , Type Error and Inference Error . We observe that Proton can successfully solve most of these bad cases which the previous methods fail to address.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al., 2021"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F006-Q3",
+          "text": "However, previous methods with PLMs still fail to capture these reference linking ( Lei et al., 2020 ; Wang et al., 2020b ; Cao et al., 2021 ) .",
+          "span": [
+            363,
+            847
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.2. Schema Linking Performance Analysis",
+          "page": null,
+          "block_id": "B81",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Theoretically, PLMs can be seen as an external knowledge resource by pre-training on large-scale corpora, and previous models with PLMs can identify that the word “ republic ” is related to “ government form ” by referring to PLMs. However, previous methods with PLMs still fail to capture these reference linking ( Lei et al., 2020 ; Wang et al., 2020b ; Cao et al., 2021 ) . This is because only using the embeddings of PLMs cannot effectively elicit relational knowledge from PLMs.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al., 2021"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F006-Q4",
+          "text": "For example, when the mention singer is replaced with its synonym musicians , the state-of-the-art parser LGESQL ( Cao et al., 2021 ) fails to handle the schema-linking relations.",
+          "span": [
+            663,
+            1097
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1. Introduction",
+          "page": null,
+          "block_id": "B5",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Many parsers ( Guo et al., 2019 ; Wang et al., 2020b ) exploit such artifacts (or shortcuts), but their good performance on Spider does not transfer to real-life settings where mentions and columns/tables are very likely to share different surface forms. For example, when the mention singer is replaced with its synonym musicians , the state-of-the-art parser LGESQL ( Cao et al., 2021 ) fails to handle the schema-linking relations.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F006-Q5",
+          "text": "The availability of benchmarks ( Zhong et al., 2017 ; Yu et al., 2018b ) has led to numerous advances in developing parsers with domain generalization ( Guo et al., 2019 ; Wang et al., 2020b ; Lei et al., 2020 ; Cao et al., 2021 , e.g.,) .",
+          "span": [
+            0,
+            595
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1. Introduction",
+          "page": null,
+          "block_id": "B4",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "One challenging goal of text-to-SQL parsing is achieving domain generalization , i.e., building parsers which can be successfully applied to new domains (or databases). The availability of benchmarks ( Zhong et al., 2017 ; Yu et al., 2018b ) has led to numerous advances in developing parsers with domain generalization ( Guo et al., 2019 ; Wang et al., 2020b ; Lei et al., 2020 ; Cao et al., 2021 , e.g.,) . Central to achieving domain generalization is schema linking – correctly aligning entity references in the NL question to the intended schema columns or tables, even on unseen databases.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al., 2021"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2206.14017",
+          "format": "html",
+          "fetched_at": "2026-12-06T15:54:46+08:00",
+          "content_sha256": "f1910627dbf3863be9e37a95f08672237f6c922d203e96e97e26318087f757f2",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F006-Q1",
+          "span": "The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.",
+          "rationale": "The citing paper omits the formal definition of RGAT and directs readers to LGESQL for implementation details, indicating they reuse LGESQL's RGAT as a component in their encoder.",
+          "confidence": "medium",
+          "relation": "background",
+          "guard_signals": [
+            "pointer_to_details"
+          ],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F006-Q1",
+        "span": "The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.",
+        "rationale": "The citing paper omits the formal definition of RGAT and directs readers to LGESQL for implementation details, indicating they reuse LGESQL's RGAT as a component in their encoder.",
+        "confidence": "medium",
+        "relation": "background",
+        "guard_signals": [
+          "pointer_to_details"
+        ],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F006-Q1",
+        "span": "The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.",
+        "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase0.rule.v1:background"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "alias_only"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib6",
+      "marker": "[6]",
+      "reference_raw": "Cao et al . (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations. In ACL .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 58,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_08a98240fc44.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Yongbin Li",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0009-0008-4504-2163",
+        "institution": "Alibaba Group (China)",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5100644428",
+          "https://orcid.org/0009-0008-4504-2163"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0009-0008-4504-2163",
+          "openalex_author": "Yongbin Li",
+          "openalex_institutions": [
+            "Alibaba Group (China)"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\orcid_80e4b322664b2130b2c1c53a.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\orcid_b7a61cf6f369a29b720f794a.json",
+          "orcid_person_name": "Yongbin Li",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Yongbin Li",
+            "author_name": "Yongbin Li",
+            "author_tokens": [
+              "yongbin",
+              "li"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "medium",
+      "sources": [
+        "https://arxiv.org/html/2206.14017",
+        "https://openalex.org/W4283733706",
+        "https://www.semanticscholar.org/paper/3e0f6a261aca38e9f7c8c747b7b347cc94bfbdd7"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\9e1a6c931fff1db15b2605b6ef85bbdd79fd7980.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2206.14017",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "65cdd4a82aee92f34caf150406cea64e774e9b338aecf7e5e158c4075b6f0112",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F007",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_d32f5a508875",
+        "title": "xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph",
+        "year": 2022,
+        "venue": "The VLDB journal",
+        "authors": [
+          "Arif Usta",
+          "A. Karakayali",
+          "Ö. Ulusoy"
+        ],
+        "doi": "10.1007/s00778-023-00809-w",
+        "arxiv": "2210.03768"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.6417,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=43.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:+0.6417 (43.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1007/s00778-023-00809-w",
+        "arxiv": "2210.03768",
+        "s2": "9d13c20358e9892c77449779e349b0467f20748d",
+        "openalex": "https://openalex.org/W4386099755"
+      },
+      "quotes": [],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2210.03768",
+          "format": "html",
+          "fetched_at": "2026-12-10T00:07:47+08:00",
+          "content_sha256": "b542f3dce8d0bf011c80ea3f96f2cbe4fcc047341535ac3fec54f1c7c1f89d65",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [],
+      "llm_judgment": null,
+      "rule_judgment": null,
+      "llm_mode": "none",
+      "llm_vs_rule": "fallback",
+      "llm_error": "",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "not_cited",
+      "location_method": "marker",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": true,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 50,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_d32f5a508875.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "target_ref_not_found",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Özgür Ulusoy",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-6887-3778",
+        "institution": "Bilkent University",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5064442733",
+          "https://orcid.org/0000-0002-6887-3778"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-6887-3778",
+          "openalex_author": "Özgür Ulusoy",
+          "openalex_institutions": [
+            "Bilkent University"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_97fa5b4681222fd46458c3c5.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_f3489ab6be4444f0d791b885.json",
+          "orcid_person_name": "Özgür Ulusoy",
+          "orcid_employments": [
+            "Bilkent Üniversitesi"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Özgür Ulusoy",
+            "author_name": "Özgür Ulusoy",
+            "author_tokens": [
+              "ozgur",
+              "ulusoy"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [
+            "bilkent"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2210.03768",
+        "https://openalex.org/W4386099755"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\e0d1cf8ee9613b1058fc56c14df26dd91cc31df0.html"
+      ],
+      "deep_read": {
+        "method": "reference index parsed; target entry absent -> not_cited",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2210.03768",
+        "fulltext_format": "html",
+        "offline_mode": false,
+        "references_parsed": 50,
+        "reference_cache_hit": true
+      },
+      "claim": "施引论文的参考文献列表已解析，但目标论文不在其中；按 marker-first 策略判 not_cited，不回退 alias。",
+      "non_claim": "not_cited 只表示参考文献列表中没有目标条目；不表示作者从未在别处提及目标，也不把同名词/通用别名当引用。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "F008",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_f1e2e824a56c",
+        "title": "SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset",
+        "year": 2022,
+        "venue": "arXiv.org",
+        "authors": [
+          "Saihao Huang",
+          "Li-Jie Wang",
+          "Zheng-Hua Li",
+          "Zeyang Liu",
+          "Chen-Hui Dou",
+          "Fu-Kang Yan",
+          "Xin-Yan Xiao",
+          "Hua Wu",
+          "Min Zhang"
+        ],
+        "doi": "10.48550/arXiv.2208.12711",
+        "arxiv": "2208.12711"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.4583,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=65.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:+0.4583 (65.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2208.12711",
+        "arxiv": "2208.12711",
+        "s2": "81c24a8167880f20c6ebf568ce796b4876c383db",
+        "openalex": "https://openalex.org/W4293566289"
+      },
+      "quotes": [
+        {
+          "quote_id": "F008-Q2",
+          "text": "In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.",
+          "span": [
+            0,
+            279
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Appendix A Benchmark Approaches",
+          "page": null,
+          "block_id": "B133",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 8.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F008-Q1",
+          "text": "We adopt several competitive models that have published the corresponding source codes as the baseline approaches, i.e., EditSQL Zhang et al. (2019) , IGSQL Cai and Wan (2020) and extended RATSQL (EX-RATSQL) Guo et al. (2021) for the context-dependent setting, as well as RATSQL Wang et al. (2020a) and LGESQL Cao et al. (2021) for the context-independent setting.",
+          "span": [
+            0,
+            464
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5 Experiments",
+          "page": null,
+          "block_id": "B85",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Benchmark approaches. We adopt several competitive models that have published the corresponding source codes as the baseline approaches, i.e., EditSQL Zhang et al. (2019) , IGSQL Cai and Wan (2020) and extended RATSQL (EX-RATSQL) Guo et al. (2021) for the context-dependent setting, as well as RATSQL Wang et al. (2020a) and LGESQL Cao et al. (2021) for the context-independent setting. Due to space limitation, we show their implementation details in Appendix A .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F008-Q3",
+          "text": "LGESQL Cao et al. (2021)",
+          "span": [
+            0,
+            24
+          ],
+          "location_status": "marker_exact",
+          "location_type": "table",
+          "section": "5 Experiments",
+          "page": null,
+          "block_id": "B90",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "primary_eligible": false,
+          "primary_excluded_reason": "too_short",
+          "target_anchor": {
+            "has_anchor": false,
+            "kind": null,
+            "detail": null
+          },
+          "primary_score": null,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2208.12711",
+          "format": "html",
+          "fetched_at": "2026-12-09T21:34:04+08:00",
+          "content_sha256": "6f9fa47b2eeb4a163dd7579d3c0954236e23bf25256e8f8180bbae43a6cc4ff1",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F008-Q2",
+          "span": "In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.",
+          "rationale": "The citing dataset paper uses LGESQL as one of several benchmark approaches and evaluates it on the dataset. It does not build on, extend, or adopt LGESQL as a component of its own system, so the relation is baseline.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F008-Q2",
+        "span": "In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.",
+        "rationale": "The citing dataset paper uses LGESQL as one of several benchmark approaches and evaluates it on the dataset. It does not build on, extend, or adopt LGESQL as a component of its own system, so the relation is baseline.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F008-Q2",
+        "span": "In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.",
+        "rationale": "目标被明确写作 benchmark / baseline；同句的 SOTA/strong/outperform 不把 baseline 升级为正面评价。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase2a1.rule.v1:baseline_priority"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "baseline_comparison",
+        "signal_refs": [
+          "baseline_context",
+          "positive_word_overridden"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib3",
+      "marker": "[3]",
+      "reference_raw": "Cao et al. (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations. In Proceedings of ACL , pages 2541–2555.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 19,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_f1e2e824a56c.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Min Zhang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "0000-0002-3895-5510",
+        "institution": "Soochow University",
+        "evidence": "ORCID 姓名匹配，但 employment 机构与 OpenAlex 机构无 token 重合；降为 partial。",
+        "sources": [
+          "https://openalex.org/A5100402911",
+          "https://orcid.org/0000-0002-3895-5510"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-3895-5510",
+          "openalex_author": "Min Zhang",
+          "openalex_institutions": [
+            "Soochow University"
+          ],
+          "name_match": true,
+          "institution_match": false,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: fail"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_b949796adabada8e728375f5.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_26d2eb30aebe651ad3cd8364.json",
+          "orcid_person_name": "Min Zhang",
+          "orcid_employments": [],
+          "name_match_detail": {
+            "orcid_name": "Min Zhang",
+            "author_name": "Min Zhang",
+            "author_tokens": [
+              "min",
+              "zhang"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [],
+          "reason": "orcid_institution_mismatch"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2208.12711",
+        "https://openalex.org/W4293566289",
+        "https://www.semanticscholar.org/paper/81c24a8167880f20c6ebf568ce796b4876c383db"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\630a0f65f9844615868df8c767d630eb5a67a15f.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2208.12711",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "0ace3e701075516ace43fda29242df49bd787863bf7e3ffbf25069f2bbf842d4",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F009",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_cec2cd8c318e",
+        "title": "Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning",
+        "year": 2023,
+        "venue": "Proc. ACM Manag. Data",
+        "authors": [
+          "Zi-Hui Gu",
+          "Ju Fan",
+          "Nan Tang",
+          "Lei Cao",
+          "Bowen Jia",
+          "Samuel Madden",
+          "Xiaoyong Du"
+        ],
+        "doi": "10.1145/3589292",
+        "arxiv": ""
+      },
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.4167,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=100.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.1667 (100.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "record_kind": "citation_only",
+      "external_ids": {
+        "doi": "10.1145/3589292",
+        "arxiv": "",
+        "s2": "c04b461cc31ea87350c4c0d2dc62d1c836b93ee4",
+        "openalex": "https://openalex.org/W4381326864"
+      },
+      "quotes": [
+        {
+          "quote_id": "F009-Q1",
+          "text": "5 - - - LGESQL + ELECTRA-Large [3] 38.",
+          "span": [
+            0,
+            38
+          ],
+          "location_status": "context_only",
+          "location_type": "other",
+          "section": "",
+          "page": null,
+          "block_id": "",
+          "matched_by": "S2 context",
+          "is_primary": true
+        }
+      ],
+      "version_reads": [],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F009-Q1",
+          "span": "5 - - - LGESQL + ELECTRA-Large [3] 38.",
+          "rationale": "The only window lists LGESQL + ELECTRA-Large as a comparison system/table row with a score, indicating baseline comparison rather than use, extension, or evaluation of the target itself.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F009-Q1",
+        "span": "5 - - - LGESQL + ELECTRA-Large [3] 38.",
+        "rationale": "The only window lists LGESQL + ELECTRA-Large as a comparison system/table row with a score, indicating baseline comparison rather than use, extension, or evaluation of the target itself.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F009-Q1",
+        "span": "5 - - - LGESQL + ELECTRA-Large [3] 38.",
+        "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase0.rule.v1:background"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "alias_only"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "context_only",
+      "location_method": "none",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 0,
+      "reference_cache": null,
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Xiaoyong Du",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-5757-9135",
+        "institution": "Renmin University of China",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5008721449",
+          "https://orcid.org/0000-0002-5757-9135"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-5757-9135",
+          "openalex_author": "Xiaoyong Du",
+          "openalex_institutions": [
+            "Renmin University of China"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\orcid_a67abd533e5f397510f62a0f.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_65d082a46f01628afce6578b.json",
+          "orcid_person_name": "Xiaoyong Du",
+          "orcid_employments": [
+            "Renmin University of China"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Xiaoyong Du",
+            "author_name": "Xiaoyong Du",
+            "author_tokens": [
+              "xiaoyong",
+              "du"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [
+            "renmin"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://www.semanticscholar.org/paper/c04b461cc31ea87350c4c0d2dc62d1c836b93ee4"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "S2 context only; fulltext unavailable or alias not located",
+        "fulltext_source": "paywalled",
+        "fulltext_url": "",
+        "offline_mode": false
+      },
+      "claim": "仅有 S2 context；没有全文逐字 quote，按 citation_only 记录，不能作为 positive 证据。",
+      "non_claim": "context_only 行只说明施引论文的 S2 摘要/上下文提到目标，不证明正文使用或正面评价；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "paywalled",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "63616c4d0795d62225a07bfb0cab719d8e7e57b2aae314c78f228b4c708ef3e8",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F010",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_04e9525c2a19",
+        "title": "FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL",
+        "year": 2025,
+        "venue": "Electronics",
+        "authors": [
+          "Guanyu Jiang",
+          "Wei-Bin Li",
+          "Chenglong Yu",
+          "Zixuan Zhu",
+          "Wei Li"
+        ],
+        "doi": "10.3390/electronics14061214",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.3917,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=73.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:+0.3917 (73.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.3390/electronics14061214",
+        "arxiv": "",
+        "s2": "1a1cb0137e2e1258d5dcfc64a5ed75403c6ab858",
+        "openalex": "https://openalex.org/W4408656140"
+      },
+      "quotes": [
+        {
+          "quote_id": "F010-Q1",
+          "text": "We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].",
+          "span": [
+            0,
+            359
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.1. Results on CSpider",
+          "page": 13,
+          "block_id": "B21",
+          "matched_by": "marker:[39]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33]. On the development set of the CSpider dataset, the performance of FGCSQL and other methods on the EM and EX evaluation metrics is shown in Table 1.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-01214/article_deploy/electronics-14-01214.pdf?version=1742395978",
+          "format": "pdf",
+          "fetched_at": "2026-12-10T00:08:15+08:00",
+          "content_sha256": "760c1b7901399148ed5ffffef2645067d4e5b58fd35a643c7939c8f22eda1945",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F010-Q1",
+          "span": "We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].",
+          "rationale": "LGESQL is listed only as one of the methods compared against the proposed FGCSQL system, indicating a baseline/comparison role rather than use as a component, extension, resource, or testbed.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F010-Q1",
+        "span": "We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].",
+        "rationale": "LGESQL is listed only as one of the methods compared against the proposed FGCSQL system, indicating a baseline/comparison role rather than use as a component, extension, resource, or testbed.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F010-Q1",
+        "span": "We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].",
+        "rationale": "目标作为 baseline/对照出现，不自动算正向。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase0.rule.v1:baseline_comparison"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "baseline_comparison",
+        "signal_refs": [
+          "compared"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "39",
+      "marker": "[39]",
+      "reference_raw": "Cao, R.; Chen, L.; Chen, Z.; Zhao, Y.; Zhu, S.; Yu, K. LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations. In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), Online, 1–6 August 2021; Zong, C., Xia, F., Li, W., Navigli, R., Eds.; Association for Computational Linguistics: Bangkok, Thailand, 2021; pp. 2541–2555. [CrossRef]",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 55,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_04e9525c2a19.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Wei Li",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Xidian University",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Wei Li",
+          "openalex_institutions": [
+            "Xidian University"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://mdpi-res.com/d_attachment/electronics/electronics-14-01214/article_deploy/electronics-14-01214.pdf?version=1742395978",
+        "https://openalex.org/W4408656140",
+        "https://www.semanticscholar.org/paper/1a1cb0137e2e1258d5dcfc64a5ed75403c6ab858"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-01214/article_deploy/electronics-14-01214.pdf?version=1742395978",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "OA",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "d4ec04813ba07320e23257ca252951bcddaa8622e155ced5c80f319afd094226",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F011",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_a5c5b08c6dd0",
+        "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "authors": [
+          "Hanchong Zhang",
+          "Jieyu Li",
+          "Lu Chen",
+          "Ruisheng Cao",
+          "Yun-Yan Zhang",
+          "Yu Huang",
+          "Yefeng Zheng",
+          "Kai Yu"
+        ],
+        "doi": "10.48550/arXiv.2305.15891",
+        "arxiv": "2305.15891"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.1,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=108.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:+0.1000 (108.0/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2305.15891",
+        "arxiv": "2305.15891",
+        "s2": "da92d6c0e1fcc15a69c7ba89392c788f92fa8b38",
+        "openalex": "https://openalex.org/W4385571878"
+      },
+      "quotes": [
+        {
+          "quote_id": "F011-Q3",
+          "text": "Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).",
+          "span": [
+            135,
+            479
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.2 Syntactic Role Prediction",
+          "page": null,
+          "block_id": "B46",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Given the natural language question and the database schema, the model is required to predict whether each schema item occurs in the SQL query. Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP). Under this task, the model is required to predict in which SQL clause each question token occurs.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al. (2021)"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F011-Q1",
+          "text": "We adopt three competitive text-to-SQL models as the baseline approaches, i.e. RATSQL ( Wang et al., 2020a ) , LGESQL ( Cao et al., 2021 ) , and PICARD ( Scholak et al., 2021 ) . RATSQL and LGESQL process given information with graph encoding and decode the abstract syntax tree (AST) of the result SQL query.",
+          "span": [
+            0,
+            309
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Baseline approaches",
+          "page": null,
+          "block_id": "B61",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F011-Q2",
+          "text": "The text-to-SQL model LGESQL ( Cao et al., 2021 ) add an auxiliary task named graph pruning in order to improve the model performance.",
+          "span": [
+            0,
+            278
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.2 Syntactic Role Prediction",
+          "page": null,
+          "block_id": "B46",
+          "matched_by": "marker:Cao et al., 2021",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "The text-to-SQL model LGESQL ( Cao et al., 2021 ) add an auxiliary task named graph pruning in order to improve the model performance. Given the natural language question and the database schema, the model is required to predict whether each schema item occurs in the SQL query.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 7.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2305.15891",
+          "format": "html",
+          "fetched_at": "2026-12-10T00:08:20+08:00",
+          "content_sha256": "1eaec015416414af68593d48398db1d4f967d868af29367f9104181a74792068",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F011-Q3",
+          "span": "Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).",
+          "rationale": "The citing paper explicitly follows the target LGESQL and introduces a similar auxiliary task, indicating it builds on/adapts the target's method rather than merely listing it as a baseline.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [
+            "extension_without_cue"
+          ],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F011-Q3",
+        "span": "Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).",
+        "rationale": "The citing paper explicitly follows the target LGESQL and introduces a similar auxiliary task, indicating it builds on/adapts the target's method rather than merely listing it as a baseline.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [
+          "extension_without_cue"
+        ],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "F011-Q3",
+        "span": "Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib2",
+      "marker": "[2]",
+      "reference_raw": "Cao et al. (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations . In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers) , pages 2541–2555, Online. Association for Computational Linguistics.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 28,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_a5c5b08c6dd0.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Kai Yu",
+        "role": "last",
+        "status": "verified",
+        "orcid": "0000-0002-7102-9826",
+        "institution": "Shanghai Jiao Tong University",
+        "evidence": "ORCID API 姓名与作者名匹配，且 employment 机构与 OpenAlex 机构 token 重合。",
+        "sources": [
+          "https://openalex.org/A5043098653",
+          "https://orcid.org/0000-0002-7102-9826"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "0000-0002-7102-9826",
+          "openalex_author": "Kai Yu",
+          "openalex_institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "name_match": true,
+          "institution_match": true,
+          "steps": [
+            "orcid_person: ok",
+            "orcid_employments: ok",
+            "name_match: pass",
+            "institution_match: pass"
+          ],
+          "orcid_person_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_f788b21d5c0104ed68dec92d.json",
+          "orcid_employments_cache": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\orcid_cb19fef851fad9e6ba819e40.json",
+          "orcid_person_name": "Kai Yu",
+          "orcid_employments": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Jiao Tong University",
+            "Shanghai Jiao Tong University"
+          ],
+          "name_match_detail": {
+            "orcid_name": "Kai Yu",
+            "author_name": "Kai Yu",
+            "author_tokens": [
+              "kai",
+              "yu"
+            ],
+            "reason": "full_name_exact"
+          },
+          "institution_overlap_tokens": [
+            "jiao",
+            "shanghai",
+            "tong"
+          ],
+          "reason": "orcid_name_and_institution"
+        }
+      },
+      "identity_confidence": "high",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2305.15891",
+        "https://openalex.org/W4385571878",
+        "https://www.semanticscholar.org/paper/da92d6c0e1fcc15a69c7ba89392c788f92fa8b38"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\0ddfafe1761b0f78498df062bda397dbdec67f4f.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2305.15891",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "fa9fdfd1d059c727b899dd21278f336edae141d883b50fd85d672bd94dde8df6",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F012",
+      "source_set": "finding",
+      "work_id": "10.18653/v1/2021.acl-long.198",
+      "work_key": "LGESQL",
+      "citing_ref": {
+        "paper_group_id": "PG_88feba9ace13",
+        "title": "S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers",
+        "year": 2022,
+        "venue": "Findings",
+        "authors": [
+          "Binyuan Hui",
+          "Ruiying Geng",
+          "Li-Han Wang",
+          "Bowen Qin",
+          "Yanyang Li",
+          "Bo-Wen Li",
+          "Jian Sun",
+          "Yong-Bin Li"
+        ],
+        "doi": "10.48550/arXiv.2203.06958",
+        "arxiv": "2203.06958"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_LGESQL",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 3.425,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=99.0)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.1750 (99.0/120)",
+          "list_table_penalty:-2.00 (in_list=False, cue_in_table=True)",
+          "table_like_contexts:[8] clean_context_has_cue=False"
+        ],
+        "table_like": true
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2203.06958",
+        "arxiv": "2203.06958",
+        "s2": "a3c18ea5548acbc885836e8d0f202852db192268",
+        "openalex": "https://openalex.org/W4221161254"
+      },
+      "quotes": [
+        {
+          "quote_id": "F012-Q1",
+          "text": "• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.",
+          "span": [
+            0,
+            202
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "3.3 Baseline Models.",
+          "page": null,
+          "block_id": "B45",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths. It was the SOTA model in the Spider leaderboard before ours.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "LGESQL"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F012-Q2",
+          "text": "Built on that, many state-of-the-art models have been further developed Chen et al. (2021) ; Cao et al. (2021) .",
+          "span": [
+            116,
+            523
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B4",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "The most effective and popular encoder architecture on Spider is the question-schema interaction graph Wang et al. (2020) . Built on that, many state-of-the-art models have been further developed Chen et al. (2021) ; Cao et al. (2021) . It jointly models natural language question and structured database schema information, and uses some pre-defined relationships to carve out the interaction between them.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al. (2021)"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F012-Q3",
+          "text": "For a detailed description of the decoder, please refer to the work of Wang et al. (2020) ; Cao et al. (2021) .",
+          "span": [
+            606,
+            771
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2.1 Problem Definition",
+          "page": null,
+          "block_id": "B14",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "In this paper we focus on improving the encoder part. For a detailed description of the decoder, please refer to the work of Wang et al. (2020) ; Cao et al. (2021) .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al. (2021)"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F012-Q4",
+          "text": "The RGAT (relational graph attention transformers) Shaw et al. (2018) ; Wang et al. (2020) ; Cao et al. (2021) models the graph 𝒢 \\mathcal{G} and computes the output representation 𝐳 \\mathbf{z} by:",
+          "span": [
+            993,
+            1346
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2.2 Question-Schema Interaction Graph",
+          "page": null,
+          "block_id": "B15",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "The edge ℛ = { R } i = 1 , j = 1 | X | , | X | \\mathcal{R}=\\{R\\}_{i=1,j=1}^{|X|,|X|} represents the known relation between two elements in the input nodes. The RGAT (relational graph attention transformers) Shaw et al. (2018) ; Wang et al. (2020) ; Cao et al. (2021) models the graph 𝒢 \\mathcal{G} and computes the output representation 𝐳 \\mathbf{z} by:",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al. (2021)"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F012-Q5",
+          "text": "The most recent approaches Wang et al. (2020) ; Cao et al. (2021) achieved the best performance through relation-aware transformer.",
+          "span": [
+            1017,
+            1381
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "4 Related Work",
+          "page": null,
+          "block_id": "B72",
+          "matched_by": "marker:Cao et al. (2021)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Besides, Hui et al. (2021a) present a dynamic graph framework that can model contextual information for context-dependent setting. The most recent approaches Wang et al. (2020) ; Cao et al. (2021) achieved the best performance through relation-aware transformer. Unlike these works, we investigated the impact of the syntactic structures during the encoding stage.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Cao et al. (2021)"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2203.06958",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:02:53+08:00",
+          "content_sha256": "d6c9af923f59e0540f4b806a10153c5606e9138ad1f1cfa90a743665899211c8",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F012-Q1",
+          "span": "• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.",
+          "rationale": "The window lists LGESQL under Baseline Models and describes it as a comparison system, with no indication that the citing paper adopts or extends it.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F012-Q1",
+        "span": "• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.",
+        "rationale": "The window lists LGESQL under Baseline Models and describes it as a comparison system, with no indication that the citing paper adopts or extends it.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F012-Q1",
+        "span": "• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.",
+        "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase0.rule.v1:background"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "alias_only"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib4",
+      "marker": "[4]",
+      "reference_raw": "Cao et al. (2021) Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu, and Kai Yu. 2021. Lgesql: Line graph enhanced text-to-sql model with mixed local and non-local relations. In ACL .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 41,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_88feba9ace13.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Yongbin Li",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Alibaba Group (China)",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Yongbin Li",
+          "openalex_institutions": [
+            "Alibaba Group (China)"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2203.06958",
+        "https://openalex.org/W4221161254",
+        "https://www.semanticscholar.org/paper/a3c18ea5548acbc885836e8d0f202852db192268"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\381740c84fe8ff0a3c92689ee8679f592902311a.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2203.06958",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "4544156a7f41c2e43e4bf001fa1b987cc81b8607317a2eb4319c6c3f6b640617",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F013",
+      "source_set": "finding",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_940560edc5cd",
+        "title": "The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training",
+        "year": 2026,
+        "venue": "",
+        "authors": [
+          "Tian-Ze Sun",
+          "Yong-Yao Duan",
+          "Sam S. Chen",
+          "Yuanjian Xu Harbin Institute of Technology",
+          "OpenCSG",
+          "Hongqiu Wang The Hong Kong University of Science",
+          "Technology"
+        ],
+        "doi": "",
+        "arxiv": "2611.13487"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.6208,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=75.5)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:+0.3708 (75.5/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "",
+        "arxiv": "2611.13487",
+        "s2": "6244351540124467b4f64ddfbe75ec1e56ac3e57",
+        "openalex": "https://openalex.org/W7225794030"
+      },
+      "quotes": [
+        {
+          "quote_id": "F013-Q1",
+          "text": "SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set.",
+          "span": [
+            818,
+            1078
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Appendix A Experimental Settings",
+          "page": null,
+          "block_id": "B256",
+          "matched_by": "marker:Sun et al., 2024",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "ScienceQA ( Lu et al., 2022 ) uses the 2,224 test items without an image. SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set. MoleculeQA ( Lu et al., 2024 ) uses its test split with the molecule given as SMILES.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "SciEval"
+          },
+          "primary_score": 5.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F013-Q2",
+          "text": "In the natural sciences, these include SciBench ( Wang et al., 2023a ) and SciEval ( Sun et al., 2024 ) for college-level and research-oriented science; ChemBench ( Mirza et al., 2024 ) , ChemVLM/MMChemBench ( Li et al., 2025 ) , and MoleculeQA ( Lu et al., 2024 ) for chemistry; OlympiadBench ( He et al., 2024 ) , PhysUniBench ( Wang et al., 2025 ) , UGPhysics ( Xu et al., 2025 ) , SeePhys ( Xiang et al., 2026 ) , and PhysReason ( Zhang et al., 2025 ) for physics; OlympicArena ( Huang et al., 2024 ) for olympiad problems across fields; and LAB-Bench ( Laurent et al., 2024 ) for biology research tasks.",
+          "span": [
+            865,
+            1473
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Appendix C Related Works",
+          "page": null,
+          "block_id": "B372",
+          "matched_by": "marker:Sun et al., 2024",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "SciEval"
+          },
+          "primary_score": 4.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F013-Q3",
+          "text": "NatTech Curriculum KG / science QA 7-node / 9-edge curriculum KG ZH ✗ ✓ ✓ ✓ SciBench Wang et al. (2023a) 972 problems NatTech College science problems 3 fields / 10 textbooks EN ✓ ✓ ✗ ✓ SciEval Sun et al. (2024) 15,901 Qs NatTech Scientific research ability 4 levels / 3 fields EN ✗ ✓ ✗ ✓ WoW (Ours) 188K inst.; 146M tok.; 76K KPs; 318K edges Comprehensive Full-cycle edu data EKG backbone ZH/EN ✓ ✓ ✓ ✓",
+          "span": [
+            6479,
+            6882
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Appendix C Related Works",
+          "page": null,
+          "block_id": "B375",
+          "matched_by": "marker:Sun et al. (2024)",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "SciEval"
+          },
+          "primary_score": 4.0,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "F013-Q4",
+          "text": "A growing family of benchmarks measures disciplinary knowledge in English and Chinese ( Hendrycks et al., 2020b ; Huang et al., 2023 ; Li et al., 2023a ; Wang et al., 2023a ; Sun et al., 2024 ) .",
+          "span": [
+            1024,
+            1770
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B3",
+          "matched_by": "marker:Sun et al., 2024",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Instruction data has followed a similar path, from aggregated task collections ( Wang et al., 2022 ; Longpre et al., 2023 ) and model-generated instructions ( Wang et al., 2023b ; Xu et al., 2024 ; Mukherjee et al., 2023 ) to instructions synthesized from raw documents ( Cheng et al., 2024b ; Cheng et al., 2024a ; Yue et al., 2024b ) and domain-specific collections for scientific reasoning ( Zhang et al., 2024a ) , molecular tasks ( Fang et al., 2024 ; Yu et al., 2024 ) , and textbook-grounded tutoring ( Wang et al., 2024 ; Dan et al., 2023 ) . A growing family of benchmarks measures disciplinary knowledge in English and Chinese ( Hendrycks et al., 2020b ; Huang et al., 2023 ; Li et al., 2023a ; Wang et al., 2023a ; Sun et al., 2024 ) .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Sun et al., 2024"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2611.13487",
+          "format": "html",
+          "fetched_at": "2026-12-06T16:04:53+08:00",
+          "content_sha256": "680dfe84dce0bdb03be97a4a944fa96c1288006dd33595a761a814e79c421a99",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "dataset_or_resource_reuse",
+          "polarity": "positive",
+          "resource_kind": "dataset",
+          "quote_id": "F013-Q1",
+          "span": "SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set.",
+          "rationale": "The citing paper's experimental settings describe using SciEval's locally released test set of multiple-choice items, indicating SciEval is used as an evaluation benchmark/dataset.",
+          "confidence": "high",
+          "relation": "resource_dataset",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "F013-Q1",
+        "span": "SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set.",
+        "rationale": "The citing paper's experimental settings describe using SciEval's locally released test set of multiple-choice items, indicating SciEval is used as an evaluation benchmark/dataset.",
+        "confidence": "high",
+        "relation": "resource_dataset",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F013-Q1",
+        "span": "SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set.",
+        "rationale": "目标别名出现，但没有采用/扩展/评价等方向性线索。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase0.rule.v1:background"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "alias_only"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "dataset_or_resource_reuse",
+      "polarity": "positive",
+      "resource_kind": "dataset",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib68",
+      "marker": "[68]",
+      "reference_raw": "Sun et al. (2024) L. Sun, Y. Han, Z. Zhao, D. Ma, Z. Shen, B. Chen, L. Chen, and K. Yu Scieval: a multi-level large language model evaluation benchmark for scientific research . In Proceedings of the AAAI Conference on Artificial Intelligence , Vol. 38 , pp. 19053–19061 . Cited by: Appendix A , Appendix C , Table 9 , §1 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": true,
+      "references_parsed": 85,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_940560edc5cd.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Yuanjian Xu",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Hong Kong University of Science and Technology",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5164430736"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Yuanjian Xu",
+          "openalex_institutions": [
+            "Hong Kong University of Science and Technology"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2611.13487",
+        "https://openalex.org/W7225794030",
+        "https://www.semanticscholar.org/paper/6244351540124467b4f64ddfbe75ec1e56ac3e57"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\8d29cdc086560ada35c72165b1a40ad0ea4658e0.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2611.13487",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "audit_status": "confirmed",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "5e291a0a13d790e71545ad1c41124ace39960066c25cd1628246b9608affbd1b",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F014",
+      "source_set": "finding",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_e9821ceb0e28",
+        "title": "Environmental sustainability assessment based on accounting information audit",
+        "year": 2026,
+        "venue": "PLoS ONE",
+        "authors": [
+          "Peng Hou",
+          "Wen Lu",
+          "Qiang Li",
+          "Qihang Wang"
+        ],
+        "doi": "10.1371/journal.pone.0345544",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.5458,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=54.5)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:+0.5458 (54.5/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1371/journal.pone.0345544",
+        "arxiv": "",
+        "s2": "2ddc41f21bbe1f9280305543f33bfd7b4fc8ca8e",
+        "openalex": "https://openalex.org/W7140853134"
+      },
+      "quotes": [
+        {
+          "quote_id": "F014-Q1",
+          "text": "In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison.",
+          "span": [
+            2748,
+            3206
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "4.3. Model comparison",
+          "page": 10,
+          "block_id": "B12",
+          "matched_by": "marker:[34]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "To further substantiate the performance advantages and application potential of the ESA module, an exhaustive per formance evaluation was conducted. In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison. As illustrated in Fig 7 and detailed in Table 3, ESA consistently outperformed the baseline methods across multiple evaluation metrics.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "SciEval"
+          },
+          "primary_score": 12.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0345544&type=printable",
+          "format": "pdf",
+          "fetched_at": "2026-12-09T21:34:51+08:00",
+          "content_sha256": "b54c693635170eb880c9efe87ccd23ac8a548c17f02b7db5d754c772c73da2e7",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "baseline_comparison",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "F014-Q1",
+          "span": "In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison.",
+          "rationale": "SciEval is listed as one of four benchmark methods selected only for comparative experiments, so it functions as a baseline/comparison rather than being adopted, extended, or used as a resource.",
+          "confidence": "high",
+          "relation": "baseline",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "baseline_comparison",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "F014-Q1",
+        "span": "In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison.",
+        "rationale": "SciEval is listed as one of four benchmark methods selected only for comparative experiments, so it functions as a baseline/comparison rather than being adopted, extended, or used as a resource.",
+        "confidence": "high",
+        "relation": "baseline",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "off_topic",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "F014-Q1",
+        "span": "In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison.",
+        "rationale": "施引论文 title/venue 与代表作领域关键词无重合，且命中无关领域词（accounting、sustainability、audit、environmental）；保留证据行，但不计入正向，转人工复核。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase2a1.rule.v1:off_topic_citation"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "off_topic_citation",
+        "signal_refs": [
+          "off_topic:accounting",
+          "off_topic:sustainability",
+          "off_topic:audit",
+          "off_topic:environmental",
+          "field_keywords_missing"
+        ],
+        "anchor_source": "alias",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "baseline_comparison",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "34",
+      "marker": "[34]",
+      "reference_raw": "Sun L, Han Y, Zhao Z, Ma D, Shen Z, Chen B, et al. SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research. AAAI. 2024;38(17):19053–61. https://doi.org/10.1609/aaai.v38i17.29872",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 36,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_e9821ceb0e28.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Qihang Wang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "Zhengzhou Technology and Business University",
+        "evidence": "OpenAlex 有作者与机构，但没有 ORCID；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5130636150"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Qihang Wang",
+          "openalex_institutions": [
+            "Zhengzhou Technology and Business University"
+          ],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_orcid_absent"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0345544&type=printable",
+        "https://openalex.org/W7140853134",
+        "https://www.semanticscholar.org/paper/2ddc41f21bbe1f9280305543f33bfd7b4fc8ca8e"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0345544&type=printable",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "OA",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "43d01e7aea6f1aa00429e4719df28125bef413230714ebea791a47d5d48bfbb0",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F015",
+      "source_set": "finding",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_8d0d39a28ac1",
+        "title": "Evolving from Tool User to Creator via Training-Free Experience Reuse in Multimodal Reasoning",
+        "year": 2026,
+        "venue": "arXiv.org",
+        "authors": [
+          "Xin-Tian Shen",
+          "Jia-Wei Chen",
+          "Li-Hao Zheng",
+          "Hao Ma",
+          "Tao Wei",
+          "Kun Zhan"
+        ],
+        "doi": "10.48550/arXiv.2602.01983",
+        "arxiv": "2602.01983"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 5.5125,
+        "cue_rank_reasons": [
+          "first_person_near_alias:+5.00 (verb_alias_distance=58.5)",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:+0.5125 (58.5/120)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=True"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2602.01983",
+        "arxiv": "2602.01983",
+        "s2": "fad0f6a0eb0ef3fdb53e529efc904002d2796716",
+        "openalex": "https://openalex.org/W7127401675"
+      },
+      "quotes": [
+        {
+          "quote_id": "F015-Q1",
+          "text": "For scientific benchmarks, we employ reasoning related qa-pairs in Scibench [ 32 ] and Scieval [ 27 ] .",
+          "span": [
+            195,
+            533
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "5.1 Experimental Settings",
+          "page": null,
+          "block_id": "B37",
+          "matched_by": "marker:[ 27 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Specifically, for mathematical reasoning, we employed four mainstream benchmarks: DynaMath [ 41 ] , MathVerse [ 39 ] , MathVista [ 16 ] , and MathVision [ 31 ] . For scientific benchmarks, we employ reasoning related qa-pairs in Scibench [ 32 ] and Scieval [ 27 ] . SimpleVQA [ 6 ] is used to measure the general VQA ability of the agent.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "SciEval"
+          },
+          "primary_score": 10.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2602.01983",
+          "format": "html",
+          "fetched_at": "2026-12-06T17:47:02+08:00",
+          "content_sha256": "030ff268e67a4ad735f78d72f95546bf05e290d896125304df556149fefe4d78",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "dataset_or_resource_reuse",
+          "polarity": "positive",
+          "resource_kind": "dataset",
+          "quote_id": "F015-Q1",
+          "span": "For scientific benchmarks, we employ reasoning related qa-pairs in Scibench [ 32 ] and Scieval [ 27 ] .",
+          "rationale": "The citing paper explicitly uses SciEval as part of its scientific benchmark evaluation by employing reasoning-related QA pairs from Scieval, indicating dataset/benchmark use.",
+          "confidence": "high",
+          "relation": "resource_dataset",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "F015-Q1",
+        "span": "For scientific benchmarks, we employ reasoning related qa-pairs in Scibench [ 32 ] and Scieval [ 27 ] .",
+        "rationale": "The citing paper explicitly uses SciEval as part of its scientific benchmark evaluation by employing reasoning-related QA pairs from Scieval, indicating dataset/benchmark use.",
+        "confidence": "high",
+        "relation": "resource_dataset",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "F015-Q1",
+        "span": "For scientific benchmarks, we employ reasoning related qa-pairs in Scibench [ 32 ] and Scieval [ 27 ] .",
+        "rationale": "数据集类工作被第一人称使用（we use <alias>），按数据/资源复用记录，而不是方法采用。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase1.rule.v2:dataset_reuse"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "dataset_or_resource_reuse",
+        "signal_refs": [
+          "benchmarks",
+          "dataset_reuse_verb"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "dataset_or_resource_reuse",
+      "polarity": "positive",
+      "resource_kind": "dataset",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib27",
+      "marker": "[27]",
+      "reference_raw": "[27] Liangtai Sun, Yang Han, Zihan Zhao, Da Ma, Zhennan Shen, Baocai Chen, Lu Chen, and Kai Yu. Scieval: A multi-level large language model evaluation benchmark for scientific research. In Proceedings of the AAAI Conference on Artificial Intelligence , volume 38, pages 19053–19061, 2024.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 41,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_8d0d39a28ac1.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Kun Zhan",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 OpenAlex 作者 ID，没有 ORCID/机构；只到 partial。",
+        "sources": [
+          "https://openalex.org/A5129746290"
+        ],
+        "identity_evidence": {
+          "route": "openalex_authorship",
+          "orcid": "",
+          "openalex_author": "Kun Zhan",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "orcid: absent"
+          ],
+          "reason": "openalex_only"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2602.01983",
+        "https://openalex.org/W7127401675",
+        "https://www.semanticscholar.org/paper/fad0f6a0eb0ef3fdb53e529efc904002d2796716"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\a02dfb87922fdbe5941f4682c3ebe5af6a83759c.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2602.01983",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "00c9ffc570bc347502a39c72491fe723b77d9efc58180ab7fb5bc8b222bdf694",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "F016",
+      "source_set": "finding",
+      "work_id": "10.1609/aaai.v38i17.29872",
+      "work_key": "SciEval",
+      "citing_ref": {
+        "paper_group_id": "PG_3630db7b6584",
+        "title": "Demystifying Scientific Problem-Solving in LLMs by Probing Knowledge and Reasoning",
+        "year": 2025,
+        "venue": "arXiv.org",
+        "authors": [
+          "Alan Li",
+          "Yi-Xin Liu",
+          "Arpan Sarkar",
+          "Doug Downey",
+          "Arman Cohan"
+        ],
+        "doi": "10.48550/arXiv.2508.19202",
+        "arxiv": "2508.19202"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_SciEval",
+        "selection_set": "finding",
+        "selection_stratum": "cue_context",
+        "selection_note": "",
+        "stratum_v32": "cue_context",
+        "cue_rank_score": 0.25,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.25",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2508.19202",
+        "arxiv": "2508.19202",
+        "s2": "34428315ad34cff27b8756da75bef782d6e8d6fa",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "F016-Q1",
+          "text": "To address this fragmentation, our study systematically incorporates 10 prominent scientific benchmarks, GPQA, MMLU-Pro ( Wang et al., 2024b ) , SuperGPQA ( Team et al., 2025b ) , LabBench, OlympiadBench ( He et al., 2024 ) , SciBench ( Wang et al., 2024a ) , SciRIFF, UGPhysics ( Xu et al., 2025 ) , SciEval ( Sun et al., 2024 ) , and SciKnowEval ( Feng et al., 2025 ) , enabling a unified, comprehensive, and reproducible evaluation suite of scientific reasoning capabilities.",
+          "span": [
+            802,
+            1506
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Related Work",
+          "page": null,
+          "block_id": "B19",
+          "matched_by": "marker:Sun et al., 2024",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Implementation-wise, benchmarks lack standardized prompts, up-to-date evaluation metrics, or consistent scoring and reporting, making reproducibility and fair comparison difficult ( Gu et al., 2025 ; Sutawika et al., 2024 ) . To address this fragmentation, our study systematically incorporates 10 prominent scientific benchmarks, GPQA, MMLU-Pro ( Wang et al., 2024b ) , SuperGPQA ( Team et al., 2025b ) , LabBench, OlympiadBench ( He et al., 2024 ) , SciBench ( Wang et al., 2024a ) , SciRIFF, UGPhysics ( Xu et al., 2025 ) , SciEval ( Sun et al., 2024 ) , and SciKnowEval ( Feng et al., 2025 ) , enabling a unified, comprehensive, and reproducible evaluation suite of scientific reasoning capabilities.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "SciEval"
+          },
+          "primary_score": 6.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2508.19202",
+          "format": "html",
+          "fetched_at": "2026-12-06T15:55:03+08:00",
+          "content_sha256": "aa8d779b13b93ce5c2a3ace15ae5c0f071cbe4321ee5dd92748ddbed15b1dad9",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "dataset_or_resource_reuse",
+          "polarity": "positive",
+          "resource_kind": "dataset",
+          "quote_id": "F016-Q1",
+          "span": "To address this fragmentation, our study systematically incorporates 10 prominent scientific benchmarks, GPQA, MMLU-Pro ( Wang et al., 2024b ) , SuperGPQA ( Team et al., 2025b ) , LabBench, OlympiadBench ( He et al., 2024 ) , SciBench ( Wang et al., 2024a ) , SciRIFF, UGPhysics ( Xu et al., 2025 ) , SciEval ( Sun et al., 2024 ) , and SciKnowEval ( Feng et al., 2025 ) , enabling a unified, comprehensive, and reproducible evaluation suite of scientific reasoning capabilities.",
+          "rationale": "The citing paper explicitly incorporates SciEval as one of the scientific benchmarks in its unified evaluation suite, indicating use of the target benchmark as an evaluation resource.",
+          "confidence": "high",
+          "relation": "resource_dataset",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "F016-Q1",
+        "span": "To address this fragmentation, our study systematically incorporates 10 prominent scientific benchmarks, GPQA, MMLU-Pro ( Wang et al., 2024b ) , SuperGPQA ( Team et al., 2025b ) , LabBench, OlympiadBench ( He et al., 2024 ) , SciBench ( Wang et al., 2024a ) , SciRIFF, UGPhysics ( Xu et al., 2025 ) , SciEval ( Sun et al., 2024 ) , and SciKnowEval ( Feng et al., 2025 ) , enabling a unified, comprehensive, and reproducible evaluation suite of scientific reasoning capabilities.",
+        "rationale": "The citing paper explicitly incorporates SciEval as one of the scientific benchmarks in its unified evaluation suite, indicating use of the target benchmark as an evaluation resource.",
+        "confidence": "high",
+        "relation": "resource_dataset",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "F016-Q1",
+        "span": "To address this fragmentation, our study systematically incorporates 10 prominent scientific benchmarks, GPQA, MMLU-Pro ( Wang et al., 2024b ) , SuperGPQA ( Team et al., 2025b ) , LabBench, OlympiadBench ( He et al., 2024 ) , SciBench ( Wang et al., 2024a ) , SciRIFF, UGPhysics ( Xu et al., 2025 ) , SciEval ( Sun et al., 2024 ) , and SciKnowEval ( Feng et al., 2025 ) , enabling a unified, comprehensive, and reproducible evaluation suite of scientific reasoning capabilities.",
+        "rationale": "本文明确把目标数据集纳入（incorporates/includes … <alias>），按 dataset_or_resource_reuse 记录。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase1.rule.v2:dataset_reuse"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "dataset_or_resource_reuse",
+        "signal_refs": [
+          "benchmarks",
+          "dataset_incorporate_pattern"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "dataset_or_resource_reuse",
+      "polarity": "positive",
+      "resource_kind": "dataset",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib44",
+      "marker": "[44]",
+      "reference_raw": "Sun et al. (2024) L. Sun, Y. Han, Z. Zhao, D. Ma, Z. Shen, B. Chen, L. Chen, and K. Yu SciEval: a multi-level large language model evaluation benchmark for scientific research . External Links: 2308.13149 , Link Cited by: §B.1 , §2 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 61,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_3630db7b6584.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Arman Cohan",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/34428315ad34cff27b8756da75bef782d6e8d6fa"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2508.19202",
+        "",
+        "https://www.semanticscholar.org/paper/34428315ad34cff27b8756da75bef782d6e8d6fa"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\1f2afadbac18b7b8c4c8f67f9d44460a2ef4b164.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2508.19202",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "0e15a9b41adf1aad05b7d50bf6112f7152999d418e4b3b265e437db0b4ccf671",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    }
+  ],
+  "counts": {
+    "evidence_count": 16,
+    "fulltext_located_count": 13,
+    "context_only_count": 2,
+    "not_cited_count": 1,
+    "marker_exact_count": 14,
+    "marker_fuzzy_count": 0,
+    "alias_fallback_count": 0,
+    "marker_search_failed_count": 0,
+    "marker_vs_alias_conflict_count": 6,
+    "positive_count": 5,
+    "neutral_count": 10,
+    "negative_count": 0,
+    "mixed_count": 0,
+    "unclear_count": 1,
+    "llm_mode": {
+      "llm": 15,
+      "none": 1
+    },
+    "llm_vs_rule": {
+      "disagree": 8,
+      "agree": 7,
+      "fallback": 1
+    },
+    "identity_status": {
+      "partial": 12,
+      "verified": 4
+    }
+  },
+  "does_not_modify_frozen_21": true
+}

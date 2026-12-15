@@ -1,0 +1,106 @@
+{
+  "spec_version": "0.2",
+  "phase": "phase1",
+  "scholar": {
+    "name": "陈露",
+    "name_en": "Lu Chen",
+    "institution": "上海交通大学",
+    "homepage": "https://coai-sjtu.github.io/",
+    "author_ids": [
+      "A5101471992",
+      "A5101046520",
+      "A5100605093",
+      "A5100432093",
+      "A5100432108"
+    ]
+  },
+  "works": [
+    {
+      "work_key": "LGESQL",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "doi": "10.18653/v1/2021.acl-long.198",
+      "arxiv": "2106.01093",
+      "aliases": ["LGESQL"],
+      "kind": "method",
+      "kind_zh": "方法",
+      "contribution": "提出 line-graph enhanced encoder + graph pruning，是 Spider 上的强基线。",
+      "selection_reason": "作者已确认的三篇代表作之一；方法类，用来观察方法采用/扩展/基线对比。",
+      "authors": [
+        "Ruisheng Cao",
+        "Lu Chen",
+        "Zhi Chen",
+        "Yanbin Zhao",
+        "Su Zhu",
+        "Kai Yu"
+      ]
+    },
+    {
+      "work_key": "SciEval",
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "year": 2024,
+      "doi": "10.1609/aaai.v38i17.29872",
+      "arxiv": "2308.13149",
+      "aliases": ["SciEval"],
+      "kind": "benchmark",
+      "kind_zh": "评测基准",
+      "contribution": "多层级科学能力评测基准，覆盖知识、应用、研究能力。",
+      "selection_reason": "作者已确认的三篇代表作之一；基准类，用来观察数据集/基准复用与评测语境。",
+      "authors": [
+        "Liangtai Sun",
+        "Yang Han",
+        "Zihan Zhao",
+        "Da Ma",
+        "Xinnan Yu",
+        "Ruikun Li",
+        "Lu Chen",
+        "Kai Yu"
+      ]
+    },
+    {
+      "work_key": "WebSRC",
+      "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+      "year": 2021,
+      "doi": "10.18653/v1/2021.emnlp-main.343",
+      "arxiv": "2101.09465",
+      "aliases": ["WebSRC"],
+      "kind": "dataset",
+      "kind_zh": "数据集",
+      "contribution": "Web 结构化阅读理解数据集（HTML + 截图 + QA）。",
+      "selection_reason": "作者已确认的三篇代表作之一；数据集类，用来观察资源复用与第三方评测。",
+      "authors": [
+        "Xingyu Chen",
+        "Zhaopeng Chen",
+        "Wenhan Zhao",
+        "Ningyu Zhang",
+        "Lei Li",
+        "Zhongyu Wei",
+        "Kang Liu",
+        "Lu Chen",
+        "Kai Yu"
+      ]
+    }
+  ],
+  "scope": {
+    "cap": 200,
+    "n_per_work": 7,
+    "quotas": {
+      "prestige": 0,
+      "context": 4,
+      "coverage": 2,
+      "random": 1
+    },
+    "year_from": 2015,
+    "year_to": 2026,
+    "random_seed": 20261209,
+    "max_fulltext_downloads": 30,
+    "max_requests_per_source": 40,
+    "s2_min_interval_sec": 3.0,
+    "openalex_min_interval_sec": 0.2,
+    "openalex_mailto": "citation-demo@example.com"
+  },
+  "cache": {
+    "v3": "cache",
+    "demo": "../scholar_cite_agent_v2/cache"
+  }
+}

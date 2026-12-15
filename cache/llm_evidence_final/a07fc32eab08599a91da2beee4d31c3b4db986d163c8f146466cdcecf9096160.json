@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "a07fc32eab08599a91da2beee4d31c3b4db986d163c8f146466cdcecf9096160",
+  "created_at": "2026-12-15T02:31:23+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F038-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We adopt the same architecture as F5-TTS [ 9 ] , which employs a diffusion transformer (DiT) as the backbone.\", \"rationale\": \"The citing paper explicitly adopts the same architecture as F5-TTS and uses a DiT backbone, so the target is used as a method/model component rather than merely cited as a baseline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 54,
+    "output_tokens": 448,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

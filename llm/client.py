@@ -56,7 +56,7 @@ class LLMClient:
         token: Optional[str] = None,
         model: Optional[str] = None,
         timeout: int = 90,
-        max_tokens: int = 600,
+        max_tokens: int = 900,
         temperature: float = 0.0,
     ) -> None:
         self.base_url = (base_url or os.environ.get("ANTHROPIC_BASE_URL") or "").rstrip("/")
@@ -98,6 +98,47 @@ class LLMClient:
     def _cache_path(self, sha: str) -> Path:
         return self.cache_dir / f"{sha}.json"
 
+    @staticmethod
+    def _looks_like_json(text: str) -> bool:
+        raw = (text or "").strip()
+        if raw.startswith("```"):
+            raw = raw.strip("`")
+            raw = raw[4:] if raw.lower().startswith("json") else raw
+        try:
+            value = json.loads(raw)
+            return isinstance(value, dict)
+        except Exception:
+            pass
+        start = raw.find("{")
+        if start < 0:
+            return False
+        depth = 0
+        in_str = False
+        escape = False
+        for i in range(start, len(raw)):
+            ch = raw[i]
+            if in_str:
+                if escape:
+                    escape = False
+                elif ch == "\\":
+                    escape = True
+                elif ch == '"':
+                    in_str = False
+            else:
+                if ch == '"':
+                    in_str = True
+                elif ch == "{":
+                    depth += 1
+                elif ch == "}":
+                    depth -= 1
+                    if depth == 0:
+                        try:
+                            value = json.loads(raw[start : i + 1])
+                            return isinstance(value, dict)
+                        except Exception:
+                            return False
+        return False
+
     def _read_cache(self, sha: str) -> Optional[LLMResponse]:
         path = self._cache_path(sha)
         if not path.exists():
@@ -106,7 +147,7 @@ class LLMClient:
             doc = json.loads(path.read_text(encoding="utf-8"))
         except Exception:
             return None
-        if not doc.get("text"):
+        if not doc.get("text") or not self._looks_like_json(str(doc.get("text") or "")):
             return None
         return LLMResponse(
             text=str(doc.get("text") or ""),
@@ -165,11 +206,13 @@ class LLMClient:
             "messages": [{"role": "user", "content": prompt}],
         }
         last_error = ""
-        for attempt in range(2):  # 初次 + 重试 1 次
+        for attempt in range(3):  # 初次 + 重试 2 次
             self.metrics["requests"] += 1
             if attempt:
                 self.metrics["retries"] += 1
                 time.sleep(1.0)
+            if attempt:
+                body["max_tokens"] = min(1600, self.max_tokens * (2 ** attempt))
             try:
                 resp = requests.post(url, headers=headers, json=body, timeout=self.timeout)
             except Exception as exc:  # noqa: BLE001
@@ -185,11 +228,30 @@ class LLMClient:
                 last_error = f"response_not_json: {exc}"
                 continue
             content = data.get("content") or []
-            text = "".join(
-                str(block.get("text") or "")
-                for block in content
-                if isinstance(block, dict) and block.get("type") == "text"
-            ).strip()
+            if isinstance(content, str):
+                text = content.strip()
+            else:
+                blocks = [b for b in content if isinstance(b, dict)]
+                text = "".join(
+                    str(b.get("text") or "")
+                    for b in blocks
+                    if b.get("type") == "text"
+                ).strip()
+                if not text:
+                    # 某些兼容端点把答案放在非 text block（例如 thinking /
+                    # reasoning），仍接受，避免把可用输出当成空返回。
+                    text = "".join(
+                        str(
+                            b.get("text")
+                            or b.get("thinking")
+                            or b.get("reasoning_content")
+                            or b.get("content")
+                            or ""
+                        )
+                        for b in blocks
+                    ).strip()
+                if not text:
+                    text = str(data.get("reasoning_content") or "").strip()
             if not text:
                 last_error = "empty_text_content"
                 continue
@@ -202,6 +264,9 @@ class LLMClient:
                 usage=usage,
                 status=resp.status_code,
             )
+            if not self._looks_like_json(text):
+                last_error = "invalid_json_content"
+                continue
             self._write_cache(sha, response)
             self.metrics["successful_calls"] += 1
             self._record_tokens(usage)

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "56b938608eca5ce9df0a5656c94490c09c343db4068409c0c399990f294ca507",
+  "created_at": "2026-12-15T02:31:22+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F028-Q1\", \"relation\": \"testbed\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To evaluate the generalizability of the Tail-Drop strategy across Transcription-to-Audio systems, we assess its performance on both MTM using P-MUSE and TTS using F5-TTS ( Chen et al. 2025 ) .\", \"rationale\": \"The citing paper uses F5-TTS as the TTS system on which to assess the generalizability of its Tail-Drop strategy, i.e., as an experimental testbed for evaluating another method rather than as its own backbone or merely as a baseline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 438,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

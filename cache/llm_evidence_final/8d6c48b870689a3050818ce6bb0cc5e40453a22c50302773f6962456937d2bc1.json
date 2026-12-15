@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "8d6c48b870689a3050818ce6bb0cc5e40453a22c50302773f6962456937d2bc1",
+  "created_at": "2026-12-15T02:31:11+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F019-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We use four open zero-shot TTS models from three families with their default inference settings: Qwen3-TTS ( Hu et al., 2026 ) (0.6B and 1.7B parameters), an autoregressive codec language model that continues the prompt and reads its transcript; F5-TTS ( Chen et al., 2025 ) (0.3B), a non-autoregressive flow-matching model that also reads the prompt transcript; and Chatterbox ( Resemble AI, 2025 ) (0.5B), which conditions on the prompt audio only.\", \"rationale\": \"F5-TTS is used off-the-shelf with default inference settings as one of several TTS models to generate synthesis outcomes for studying prompt selection, not as the citing paper's own TTS backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 71,
+    "output_tokens": 859,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "5157e5d99bb0611b3da6d6b4a5e5ce4e7e80e1603722d98cc4a788ce4a907861",
+  "created_at": "2026-12-15T02:34:13+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F016-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We use the DeepMath-103k dataset ( He et al., 2026 ) , a large dataset of challenging math question-answer pairs spanning a wide range of topics.\", \"rationale\": \"The citing paper explicitly states that it uses the DeepMath-103k dataset for offline dataset generation and online training, which is direct dataset reuse for experiments.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 93,
+    "output_tokens": 365,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

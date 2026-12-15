@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "adbaaf79cf54d61b18d4fc566e89408a28a79ef2180538ae449d843252a2a6cd",
+  "created_at": "2026-12-15T02:34:16+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F022-Q2\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For RL contamination, we replicate the questions in the member set 2 times, and randomly select 4096 samples from DeepMath-103K ( He et al., 2025 ) as the clean RL training set.\", \"rationale\": \"The citing paper explicitly samples from DeepMath-103K to construct its clean RL training set, indicating use of the target dataset for training/evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 18,
+    "output_tokens": 446,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

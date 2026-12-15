@@ -1,0 +1,2989 @@
+{
+  "schema_version": "0.7",
+  "phase": "phase4",
+  "source_set": "estimation",
+  "evidence_rows": [
+    {
+      "evidence_id": "C001",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_dfd11a7a3933",
+        "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+        "year": 2025,
+        "venue": "Neural Information Processing Systems",
+        "authors": [
+          "Parshin Shojaee",
+          "Iman Mirzadeh",
+          "Keivan Alizadeh-Vahid",
+          "Maxwell Horton",
+          "Samy Bengio",
+          "Mehrdad Farajtabar"
+        ],
+        "doi": "10.48550/arXiv.2506.06941",
+        "arxiv": "2506.06941"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2506.06941",
+        "arxiv": "2506.06941",
+        "s2": "1eab09d29fa9e7ff08e8c82166b9faf4463e84d5",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C001-Q1",
+          "text": "Recent studies have explored various aspects of reasoning behavior: Large Reasoning Models have shown emergent behaviors such as discrepancy between thought traces and final answers ( 28 , 29 ) as well as efficiency concerns through what researchers term the “overthinking phenomenon” ( 30 , 31 , 32 , 33 ) , where models produce verbose, redundant outputs, even after finding the solution, creating significant inference computational overhead. In this work, we systematically analyze how much the model thinks with respect to task complexity.",
+          "span": [
+            0,
+            544
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Related Works",
+          "page": null,
+          "block_id": "B20",
+          "matched_by": "marker:30",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": false,
+            "kind": null,
+            "detail": null
+          },
+          "primary_score": 0.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2506.06941",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:11:31+08:00",
+          "content_sha256": "9b092348c2208b6a73aea12c7a94ffca979d657d432624b2a70f9d50c147a35b",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C001-Q1",
+          "span": "Recent studies have explored various aspects of reasoning behavior: Large Reasoning Models have shown emergent behaviors such as discrepancy between thought traces and final answers ( 28 , 29 ) as well as efficiency concerns through what researchers term the “overthinking phenomenon” ( 30 , 31 , 32 , 33 ) , where models produce verbose, redundant outputs, even after finding the solution, creating significant inference computational overhead. In this work, we systematically analyze how much the model thinks with respect to task complexity.",
+          "rationale": "The target is cited only in a related-work sentence as part of a group of references on the overthinking phenomenon. The window gives no specific use, extension, evaluation, or dataset/model reuse of the target.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C001-Q1",
+        "span": "Recent studies have explored various aspects of reasoning behavior: Large Reasoning Models have shown emergent behaviors such as discrepancy between thought traces and final answers ( 28 , 29 ) as well as efficiency concerns through what researchers term the “overthinking phenomenon” ( 30 , 31 , 32 , 33 ) , where models produce verbose, redundant outputs, even after finding the solution, creating significant inference computational overhead. In this work, we systematically analyze how much the model thinks with respect to task complexity.",
+        "rationale": "The target is cited only in a related-work sentence as part of a group of references on the overthinking phenomenon. The window gives no specific use, extension, evaluation, or dataset/model reuse of the target.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C001-Q1",
+        "span": "Recent studies have explored various aspects of reasoning behavior: Large Reasoning Models have shown emergent behaviors such as discrepancy between thought traces and final answers ( 28 , 29 ) as well as efficiency concerns through what researchers term the “overthinking phenomenon” ( 30 , 31 , 32 , 33 ) , where models produce verbose, redundant outputs, even after finding the solution, creating significant inference computational overhead. In this work, we systematically analyze how much the model thinks with respect to task complexity.",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib30",
+      "marker": "[30]",
+      "reference_raw": "(30) Xingyu Chen, Jiahao Xu, Tian Liang, Zhiwei He, Jianhui Pang, Dian Yu, Linfeng Song, Qiuzhi Liu, Mengfei Zhou, Zhuosheng Zhang, et al. Do not think that much for 2+ 3=? on the overthinking of o1-like llms. arXiv preprint arXiv:2412.21187 , 2024.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 50,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_dfd11a7a3933.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": true,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "weak_context",
+      "primary_identity": {
+        "author": "Mehrdad Farajtabar",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/1eab09d29fa9e7ff08e8c82166b9faf4463e84d5"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2506.06941",
+        "",
+        "https://www.semanticscholar.org/paper/1eab09d29fa9e7ff08e8c82166b9faf4463e84d5"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\acbf3011c1498c36362aba375154cba2feb2c58d.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2506.06941",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "d910283061c84e25a1c97ac1ebdeef13e8647558f9288d487844b4639271e4e6",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C002",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_da3a8a93cc9d",
+        "title": "O1-Pruner: Length-Harmonizing Fine-Tuning for O1-Like Reasoning Pruning",
+        "year": 2025,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "authors": [
+          "Haotian Luo",
+          "Haiying He",
+          "Yi-Bo Wang",
+          "Shi-Wei Liu",
+          "Wei Li",
+          "Xiao-Chun Cao",
+          "Da-Cheng Tao",
+          "Nai-Qiang Tan",
+          "Li Shen"
+        ],
+        "doi": "10.48550/arXiv.2501.12570",
+        "arxiv": "2501.12570"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2501.12570",
+        "arxiv": "2501.12570",
+        "s2": "09cedd18546c334891df025aa3a4e21658affa23",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C002-Q1",
+          "text": "Some concurrent works, such as ( Chen et al., 2024 ) , have identified the issue of overthinking in O1 reasoning and employs SimPO ( Meng et al., 2024 ) for optimization, which is based on the view of preference learning.",
+          "span": [
+            0,
+            325
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "2 Related Work",
+          "page": null,
+          "block_id": "B17",
+          "matched_by": "marker:Chen et al., 2024",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Some concurrent works, such as ( Chen et al., 2024 ) , have identified the issue of overthinking in O1 reasoning and employs SimPO ( Meng et al., 2024 ) for optimization, which is based on the view of preference learning. And ( Team et al., 2025 ) propose long2short RL, using long-CoT techniques to improve short-CoT models.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al., 2024"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2501.12570",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:11:33+08:00",
+          "content_sha256": "a4a105e2fcc6bd26117b14752a264ee920c351472cdd08c9f0fb6169af471dc4",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C002-Q1",
+          "span": "Some concurrent works, such as ( Chen et al., 2024 ) , have identified the issue of overthinking in O1 reasoning and employs SimPO ( Meng et al., 2024 ) for optimization, which is based on the view of preference learning.",
+          "rationale": "The target is mentioned as concurrent related work that identifies overthinking and uses SimPO for optimization. The window does not show the citing paper adopting, extending, evaluating, or using the target as a model/dataset/code resource; it is a related-work citation.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C002-Q1",
+        "span": "Some concurrent works, such as ( Chen et al., 2024 ) , have identified the issue of overthinking in O1 reasoning and employs SimPO ( Meng et al., 2024 ) for optimization, which is based on the view of preference learning.",
+        "rationale": "The target is mentioned as concurrent related work that identifies overthinking and uses SimPO for optimization. The window does not show the citing paper adopting, extending, evaluating, or using the target as a model/dataset/code resource; it is a related-work citation.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C002-Q1",
+        "span": "Some concurrent works, such as ( Chen et al., 2024 ) , have identified the issue of overthinking in O1 reasoning and employs SimPO ( Meng et al., 2024 ) for optimization, which is based on the view of preference learning.",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib2",
+      "marker": "[2]",
+      "reference_raw": "Chen et al. (2024) Chen, X., Xu, J., Liang, T., He, Z., Pang, J., Yu, D., Song, L., Liu, Q., Zhou, M., Zhang, Z., Wang, R., Tu, Z., Mi, H., and Yu, D. Do not think that much for 2+3=? on the overthinking of o1-like llms, 2024. URL https://arxiv.org/abs/2412.21187 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 30,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_da3a8a93cc9d.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Li Shen",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/09cedd18546c334891df025aa3a4e21658affa23"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2501.12570",
+        "",
+        "https://www.semanticscholar.org/paper/09cedd18546c334891df025aa3a4e21658affa23"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\ff5ad3f7a70d42d5ac3d536cd8e4a176af0fc4eb.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2501.12570",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "88e07000e41160b53881b88fd0af2d575a5277b6f13bcea53f1a7a111ff9af9d",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C003",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_706fdfed356a",
+        "title": "Understanding LLM Scientific Reasoning through Promptings and Model's Explanation on the Answers",
+        "year": 2025,
+        "venue": "arXiv.org",
+        "authors": [
+          "Alice Rueda",
+          "M. Hassan",
+          "Argyrios Perivolaris",
+          "Bazen Gashaw Teferra",
+          "Reza Samavi",
+          "Sirisha Rambhatla",
+          "Yu-Qi Wu",
+          "Yan-Bo Zhang",
+          "Bo Cao",
+          "Divya Sharma",
+          "Sri Krishnan",
+          "Venkat Bhat"
+        ],
+        "doi": "10.48550/arXiv.2505.01482",
+        "arxiv": "2505.01482"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2505.01482",
+        "arxiv": "2505.01482",
+        "s2": "922c5c2eb78da92c5a5ca3b9813694756c8e53d5",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C003-Q1",
+          "text": "The maximum number of completion token was set to 4,096 as required to explain GPQA questions [ 34 ] and to avoid mistakes caused by overthinking. [ 35 ] The multipath technique was intentionally designed to try to induce hallucination by justifying for all the provided choices before answering the questions.",
+          "span": [
+            809,
+            1119
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "V Discussion",
+          "page": null,
+          "block_id": "B61",
+          "matched_by": "marker:[ 35 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 35 ]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2505.01482",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:11:35+08:00",
+          "content_sha256": "a7e138aeac8e365157b1061d4aa56d1ffad6f5eae93ef1c96d76e180081afc30",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C003-Q1",
+          "span": "The maximum number of completion token was set to 4,096 as required to explain GPQA questions [ 34 ] and to avoid mistakes caused by overthinking. [ 35 ]",
+          "rationale": "The target is only cited in support of a general point about avoiding mistakes caused by overthinking; the window does not show use, extension, evaluation, or adoption of the target.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C003-Q1",
+        "span": "The maximum number of completion token was set to 4,096 as required to explain GPQA questions [ 34 ] and to avoid mistakes caused by overthinking. [ 35 ]",
+        "rationale": "The target is only cited in support of a general point about avoiding mistakes caused by overthinking; the window does not show use, extension, evaluation, or adoption of the target.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C003-Q1",
+        "span": "The maximum number of completion token was set to 4,096 as required to explain GPQA questions [ 34 ] and to avoid mistakes caused by overthinking. [ 35 ] The multipath technique was intentionally designed to try to induce hallucination by justifying for all the provided choices before answering the questions.",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib35",
+      "marker": "[35]",
+      "reference_raw": "[35] X. Chen, J. Xu, T. Liang et al. , “Do not think that much for 2+3=? on the overthinking of o1-like llms,” 2024, published online Dec 30. [Online]. Available: http://arxiv.org/abs/2412.21187",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 35,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_706fdfed356a.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Venkat Bhat",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/922c5c2eb78da92c5a5ca3b9813694756c8e53d5"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2505.01482",
+        "",
+        "https://www.semanticscholar.org/paper/922c5c2eb78da92c5a5ca3b9813694756c8e53d5"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\bf917a4a05fe0371da55c56abef0ad846c207b6b.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2505.01482",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "36b5fce6afa26b5760cd25b6648cc4260e7e4852b373d53ef8745aa9ec846d22",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C004",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_c5806d28fd3f",
+        "title": "DeepDiver: Adaptive Web-Search Intensity Scaling via Reinforcement Learning",
+        "year": 2025,
+        "venue": "Neural Information Processing Systems",
+        "authors": [
+          "Wen-Xuan Shi",
+          "Hao-Chen Tan",
+          "Chu-Qiao Kuang",
+          "Xiao-Guang Li",
+          "Han-Ting Chen",
+          "Xiaozhen Ren",
+          "Ya-Sheng Wang",
+          "Lu Hou",
+          "Li-Feng Shang"
+        ],
+        "doi": "10.52202/085713-0554",
+        "arxiv": "2505.24332"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.52202/085713-0554",
+        "arxiv": "2505.24332",
+        "s2": "4473f7186700c6fdc7b72bb798209e4aa32c09b5",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C004-Q1",
+          "text": "Prior work has shown that reasoning LLMs trained in RL environments often suffer from “overthinking” [ 5 ] , generating excessively long reasoning sequences—sometimes spanning thousands of tokens—even for simple questions.",
+          "span": [
+            0,
+            390
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Problem of Over-searching",
+          "page": null,
+          "block_id": "B169",
+          "matched_by": "marker:[ 5 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Prior work has shown that reasoning LLMs trained in RL environments often suffer from “overthinking” [ 5 ] , generating excessively long reasoning sequences—sometimes spanning thousands of tokens—even for simple questions. We observe a similar phenomenon in our DeepDiver model, which invokes significantly more search calls compared to other baselines, even when evaluated on simple tasks.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "title",
+            "detail": 3
+          },
+          "primary_score": 2.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2505.24332",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:11:38+08:00",
+          "content_sha256": "1b25bc75e960336f2c80a81fc50a5db57404afd0cda576abfaf1aabf4cff5320",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C004-Q1",
+          "span": "Prior work has shown that reasoning LLMs trained in RL environments often suffer from “overthinking” [ 5 ] , generating excessively long reasoning sequences—sometimes spanning thousands of tokens—even for simple questions.",
+          "rationale": "The window cites the target only as prior work establishing the general overthinking phenomenon. The citing paper does not use, extend, evaluate, or adopt the target as a method, model, dataset, or code resource.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C004-Q1",
+        "span": "Prior work has shown that reasoning LLMs trained in RL environments often suffer from “overthinking” [ 5 ] , generating excessively long reasoning sequences—sometimes spanning thousands of tokens—even for simple questions.",
+        "rationale": "The window cites the target only as prior work establishing the general overthinking phenomenon. The citing paper does not use, extend, evaluate, or adopt the target as a method, model, dataset, or code resource.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C004-Q1",
+        "span": "Prior work has shown that reasoning LLMs trained in RL environments often suffer from “overthinking” [ 5 ] , generating excessively long reasoning sequences—sometimes spanning thousands of tokens—even for simple questions.",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "background_mention",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib45",
+      "marker": "[5]",
+      "reference_raw": "[5] X. Chen, J. Xu, T. Liang, Z. He, J. Pang, D. Yu, L. Song, Q. Liu, M. Zhou, Z. Zhang, R. Wang, Z. Tu, H. Mi, and D. Yu (2025) Do not think that much for 2+3=? on the overthinking of o1-like llms . External Links: 2412.21187 , Link Cited by: Appendix C .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 45,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_c5806d28fd3f.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Li-Feng Shang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/4473f7186700c6fdc7b72bb798209e4aa32c09b5"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2505.24332",
+        "",
+        "https://www.semanticscholar.org/paper/4473f7186700c6fdc7b72bb798209e4aa32c09b5"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\61f00c0056a4c4dd48a7e43a5e31a9978c9d7db4.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2505.24332",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "10421f9aa5bfa0c3ec378e1f7a4b23888f67178c72e4129e3bd9780e5ae50fca",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C005",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_0d2db91b5860",
+        "title": "Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models",
+        "year": 2026,
+        "venue": "",
+        "authors": [
+          "Md. Jueal Mia",
+          "M. Amini"
+        ],
+        "doi": "",
+        "arxiv": "2611.40077"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "",
+        "arxiv": "2611.40077",
+        "s2": "eaeeb38d415ccf46723f7481f9dcd5b92ec3ce33",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C005-Q1",
+          "text": "Reasoning models often keep going after they have found the answer, re-checking results that are already settled ( Chen et al., 2024a ) .",
+          "span": [
+            0,
+            455
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B4",
+          "matched_by": "marker:Chen et al., 2024a",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Cheaper tokens do not help much if a model writes far more of them than it needs. Reasoning models often keep going after they have found the answer, re-checking results that are already settled ( Chen et al., 2024a ) . One analysis finds that 52–88% of chain-of-thought tokens are produced after the answer is already recoverable from a partial prefix ( Wang and Zhu, 2026 ) , and long traces sometimes fall into repetitive loops ( Pipis et al., 2026 ) .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al., 2024a"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C005-Q2",
+          "text": "Reasoning models trained with reinforcement learning produce long chains of thought ( Guo et al., 2025 ) and gain accuracy from more test-time computation ( Snell et al., 2024 ) , but much of it is redundant: models re-check results they have already reached ( Chen et al., 2024a ) , a large share of the trace is written after the answer can already be recovered from it ( Wang and Zhu, 2026 ) , and long traces can fall into loops ( Pipis et al., 2026 ) .",
+          "span": [
+            0,
+            498
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "Overthinking and efficient reasoning.",
+          "page": null,
+          "block_id": "B12",
+          "matched_by": "marker:Chen et al., 2024a",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Reasoning models trained with reinforcement learning produce long chains of thought ( Guo et al., 2025 ) and gain accuracy from more test-time computation ( Snell et al., 2024 ) , but much of it is redundant: models re-check results they have already reached ( Chen et al., 2024a ) , a large share of the trace is written after the answer can already be recovered from it ( Wang and Zhu, 2026 ) , and long traces can fall into loops ( Pipis et al., 2026 ) . Existing methods fall into three groups.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al., 2024a"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2611.40077",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:11:50+08:00",
+          "content_sha256": "b55e44a7892e0095cf548716e343e75333872fc5efdaa3389f2e777f50a536d0",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C005-Q1",
+          "span": "Reasoning models often keep going after they have found the answer, re-checking results that are already settled ( Chen et al., 2024a ) .",
+          "rationale": "The target is cited as an analysis/finding about redundant reasoning tokens to motivate the citing paper's work. It is not used as a component, extended, evaluated, or adopted as a resource.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [
+            "span_repaired"
+          ],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C005-Q1",
+        "span": "Reasoning models often keep going after they have found the answer, re-checking results that are already settled ( Chen et al., 2024a ) .",
+        "rationale": "The target is cited as an analysis/finding about redundant reasoning tokens to motivate the citing paper's work. It is not used as a component, extended, evaluated, or adopted as a resource.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [
+          "span_repaired"
+        ],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C005-Q1",
+        "span": "Reasoning models often keep going after they have found the answer, re-checking results that are already settled ( Chen et al., 2024a ) .",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib19",
+      "marker": "[19]",
+      "reference_raw": "Chen et al. (2024a) X. Chen, J. Xu, T. Liang, Z. He, J. Pang, D. Yu, L. Song, Q. Liu, M. Zhou, Z. Zhang, et al. Do not think that much for 2+ 3=? on the overthinking of o1-like LLMs . arXiv preprint arXiv:2412.21187 . Cited by: §1 , §2 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 50,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_0d2db91b5860.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "M. Amini",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/eaeeb38d415ccf46723f7481f9dcd5b92ec3ce33"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2611.40077",
+        "",
+        "https://www.semanticscholar.org/paper/eaeeb38d415ccf46723f7481f9dcd5b92ec3ce33"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\32cf49a2df73a36802bbfd3c4fe89905ceb58833.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2611.40077",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "8a21594f99d4a28617e256f0de1e6d9654beb5be30289234162aa32df4611898",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C006",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_dfcf2bdf655f",
+        "title": "KTAE: A Model-Free Algorithm to Key-Tokens Advantage Estimation in Mathematical Reasoning",
+        "year": 2025,
+        "venue": "Neural Information Processing Systems",
+        "authors": [
+          "Wei Sun",
+          "Wen Yang",
+          "Pu Jian",
+          "Qianlong Du",
+          "Fuwei Cui",
+          "Shuo Ren",
+          "Jia-Jun Zhang"
+        ],
+        "doi": "10.48550/arXiv.2505.16826",
+        "arxiv": "2505.16826"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2505.16826",
+        "arxiv": "2505.16826",
+        "s2": "8c980f08927b49b441aedb5337762d9695a11ba8",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C006-Q1",
+          "text": "At the same time, a lot of work has been done to alleviate the overthinking [ 50 , 51 , 52 , 53 , 54 , 55 ] problem of LRM and the problem of too long generation length [ 56 , 57 , 58 , 59 , 60 , 61 , 62 , 63 ] .",
+          "span": [
+            747,
+            1357
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "I.1 Large Reasoning Language Models",
+          "page": null,
+          "block_id": "B184",
+          "matched_by": "marker:[ 50 , 51 , 52 , 53 , 54 , 55 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Following the success of RL training demonstrated by R1, subsequent efforts [ 11 , 19 , 28 , 27 , 25 , 49 ] have explored various RL training algorithms, predominantly focusing on the smaller Qwen2.5 series models. At the same time, a lot of work has been done to alleviate the overthinking [ 50 , 51 , 52 , 53 , 54 , 55 ] problem of LRM and the problem of too long generation length [ 56 , 57 , 58 , 59 , 60 , 61 , 62 , 63 ] . While this line of work successfully replicated the RL training paradigm in open-source models, the exploration of more fine-grained reward signals in GRPO remains an open challenge.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 50 , 51 , 52 , 53 , 54 , 55 ]"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2505.16826",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:11:58+08:00",
+          "content_sha256": "0bd53c425856830edbd1eafa153c6c497f8dc5ca93fdc94b4b3a8da139d2c7dc",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C006-Q1",
+          "span": "At the same time, a lot of work has been done to alleviate the overthinking [ 50 , 51 , 52 , 53 , 54 , 55 ] problem of LRM and the problem of too long generation length [ 56 , 57 , 58 , 59 , 60 , 61 , 62 , 63 ] .",
+          "rationale": "The target is only included in a generic related-work citation list about alleviating overthinking; the window does not describe using, extending, or evaluating the target itself.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C006-Q1",
+        "span": "At the same time, a lot of work has been done to alleviate the overthinking [ 50 , 51 , 52 , 53 , 54 , 55 ] problem of LRM and the problem of too long generation length [ 56 , 57 , 58 , 59 , 60 , 61 , 62 , 63 ] .",
+        "rationale": "The target is only included in a generic related-work citation list about alleviating overthinking; the window does not describe using, extending, or evaluating the target itself.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C006-Q1",
+        "span": "At the same time, a lot of work has been done to alleviate the overthinking [ 50 , 51 , 52 , 53 , 54 , 55 ] problem of LRM and the problem of too long generation length [ 56 , 57 , 58 , 59 , 60 , 61 , 62 , 63 ] .",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib50",
+      "marker": "[50]",
+      "reference_raw": "[50] Xingyu Chen, Jiahao Xu, Tian Liang, Zhiwei He, Jianhui Pang, Dian Yu, Linfeng Song, Qiuzhi Liu, Mengfei Zhou, Zhuosheng Zhang, et al. Do not think that much for 2+ 3=? on the overthinking of o1-like llms. arXiv preprint arXiv:2412.21187 , 2024.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 69,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_dfcf2bdf655f.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Jia-Jun Zhang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/8c980f08927b49b441aedb5337762d9695a11ba8"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2505.16826",
+        "",
+        "https://www.semanticscholar.org/paper/8c980f08927b49b441aedb5337762d9695a11ba8"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\54aeb81a036c4e6afd476cc07ef2a950c1334b04.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2505.16826",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "45527e5d09e71aa81ae19b39e17dac645f404f1325ed3749bbfff481eedc457c",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C007",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_847c4417eae6",
+        "title": "ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking",
+        "year": 2025,
+        "venue": "Network and Distributed System Security Symposium",
+        "authors": [
+          "Yun-Zhe Li",
+          "Jia-Nan Wang",
+          "Hong-Zi Zhu",
+          "James Lin",
+          "Shan Chang",
+          "Min-Yi Guo"
+        ],
+        "doi": "10.48550/arXiv.2512.07086",
+        "arxiv": "2512.07086"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2512.07086",
+        "arxiv": "2512.07086",
+        "s2": "1a09ce86a6d3d8041d49a8843501fac59e778575",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C007-Q1",
+          "text": "Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] .",
+          "span": [
+            0,
+            447
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "I Introduction",
+          "page": null,
+          "block_id": "B5",
+          "matched_by": "marker:[ 12 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] . The first category employs semantic manipulation, such as presenting the model with inherently open-ended prompts or complex tasks ( e.g. , Olympiad-level mathematics problems) to encourage extended responses [ 11 ] .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 12 ]"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2512.07086",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:29:15+08:00",
+          "content_sha256": "2c66ea6ada294c8bb0ee975847701e716a0c8288daef856bf9a1315617483e33",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C007-Q1",
+          "span": "Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] .",
+          "rationale": "The window is a generic related-work categorization with citation markers only; it does not mention the target or describe any specific use, extension, evaluation, or baseline comparison involving it.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C007-Q1",
+        "span": "Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] .",
+        "rationale": "The window is a generic related-work categorization with citation markers only; it does not mention the target or describe any specific use, extension, evaluation, or baseline comparison involving it.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C007-Q1",
+        "span": "Previous attack attempts to induce long or non-terminating outputs from LLMs can be broadly classified into three categories, i.e. , semantic-based [ 11 ] [ 12 ] , gradient-based [ 9 ] [ 13 ] , and heuristic-based [ 14 ] [ 10 ] .",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib13",
+      "marker": "[12]",
+      "reference_raw": "[12] X. Chen, J. Xu, T. Liang, Z. He, J. Pang, D. Yu, L. Song, Q. Liu, M. Zhou, Z. Zhang, et al. (2024) Do not think that much for 2+ 3=? on the overthinking of o1-like llms . arXiv preprint arXiv:2412.21187 . Cited by: §I .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 43,
+      "reference_cache": {
+        "cache_hit": false,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_847c4417eae6.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Min-Yi Guo",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/1a09ce86a6d3d8041d49a8843501fac59e778575"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2512.07086",
+        "",
+        "https://www.semanticscholar.org/paper/1a09ce86a6d3d8041d49a8843501fac59e778575"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2512.07086",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "6ec7cc7571c7cfca713710ae85cead92c491dffe92fc9d72545b249a193d568e",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C008",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2412.21187",
+      "work_key": "Do-NOT-Think-That-Much",
+      "citing_ref": {
+        "paper_group_id": "PG_3ea8d7081132",
+        "title": "Efficient Test-Time Scaling via Self-Calibration",
+        "year": 2025,
+        "venue": "arXiv.org",
+        "authors": [
+          "Chengsong Huang",
+          "Lang-Lin Huang",
+          "Jixuan Leng",
+          "Jia-Cheng Liu",
+          "Jia-Xin Huang"
+        ],
+        "doi": "10.48550/arXiv.2503.00031",
+        "arxiv": "2503.00031"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_Do-NOT-Think-That-Much",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2503.00031",
+        "arxiv": "2503.00031",
+        "s2": "c51764fef5909d3a8bb58a179961989e9652fe83",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C008-Q3",
+          "text": "This is particularly inefficient for simple questions like “2 + 3 = ?”, where a few samples are sufficient to find the correct solution Chen et al. (2024b) , and extensive sampling is unnecessary.",
+          "span": [
+            626,
+            969
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B3",
+          "matched_by": "marker:Chen et al. (2024b)",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "Although increasing the sample size generally improves performance, it also increases computational costs and inference time Amini et al. (2024) . This is particularly inefficient for simple questions like “2 + 3 = ?”, where a few samples are sufficient to find the correct solution Chen et al. (2024b) , and extensive sampling is unnecessary.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al. (2024b)"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C008-Q1",
+          "text": "Leveraging additional computation during inference can enhance the quality of responses generated by large language models (LLMs) ( Snell et al., 2024a ; Yao et al., 2023 ; Wu et al., 2024 ; Chen et al., 2025a ) .",
+          "span": [
+            0,
+            473
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B3",
+          "matched_by": "marker:Chen et al., 2025a",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Leveraging additional computation during inference can enhance the quality of responses generated by large language models (LLMs) ( Snell et al., 2024a ; Yao et al., 2023 ; Wu et al., 2024 ; Chen et al., 2025a ) . Among these methods, repeated sampling ( Brown et al., 2024 ) such as Best-of-N ( Cobbe et al., 2021a ) and Self-Consistency ( Wang et al., 2022b ) generate multiple candidate responses and select the final answer by a scoring model or a majority voting rule.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al., 2025a"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        },
+        {
+          "quote_id": "C008-Q2",
+          "text": "Scaling ( Chen et al., 2025b ; Welleck et al., 2022 ; Wang et al., 2024b ; Chen et al., 2023 ; Madaan et al., 2023 ; Aggarwal et al., 2024 ) that iteratively refines model outputs, leading to improved performance in complex tasks.",
+          "span": [
+            593,
+            1107
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "7.1 Test-Time Scaling",
+          "page": null,
+          "block_id": "B77",
+          "matched_by": "marker:Chen et al., 2025b",
+          "is_primary": false,
+          "location_method": "marker",
+          "anchor": false,
+          "full_text": "Combining different versions of the same query can also improve the final performance Huang et al. (2024) . Scaling ( Chen et al., 2025b ; Welleck et al., 2022 ; Wang et al., 2024b ; Chen et al., 2023 ; Madaan et al., 2023 ; Aggarwal et al., 2024 ) that iteratively refines model outputs, leading to improved performance in complex tasks. Muennighoff et al. (2025) proposed s1 , a simple test-time scaling method that enforces a budget constraint on inference length to optimize computational resource utilization.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "Chen et al., 2025b"
+          },
+          "primary_score": 3.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2503.00031",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:29:16+08:00",
+          "content_sha256": "eb75d0b0083fa6f9caee63e7628e9f45166bb4db13dec1f22cf2e6d93a86cbd1",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C008-Q3",
+          "span": "This is particularly inefficient for simple questions like “2 + 3 = ?”, where a few samples are sufficient to find the correct solution Chen et al. (2024b) , and extensive sampling is unnecessary.",
+          "rationale": "The target is cited only to support the motivating claim that simple questions need few samples and extensive sampling is unnecessary; there is no adoption, extension, evaluation, or resource use of the target.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C008-Q3",
+        "span": "This is particularly inefficient for simple questions like “2 + 3 = ?”, where a few samples are sufficient to find the correct solution Chen et al. (2024b) , and extensive sampling is unnecessary.",
+        "rationale": "The target is cited only to support the motivating claim that simple questions need few samples and extensive sampling is unnecessary; there is no adoption, extension, evaluation, or resource use of the target.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C008-Q3",
+        "span": "This is particularly inefficient for simple questions like “2 + 3 = ?”, where a few samples are sufficient to find the correct solution Chen et al. (2024b) , and extensive sampling is unnecessary.",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib11",
+      "marker": "[11]",
+      "reference_raw": "Chen et al. (2024b) Xingyu Chen, Jiahao Xu, Tian Liang, Zhiwei He, Jianhui Pang, Dian Yu, Linfeng Song, Qiuzhi Liu, Mengfei Zhou, Zhuosheng Zhang, Rui Wang, Zhaopeng Tu, Haitao Mi, and Dong Yu. 2024b. Do not think that much for 2+3=? on the overthinking of o1-like llms. ArXiv preprint , abs/2412.21187.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 71,
+      "reference_cache": {
+        "cache_hit": false,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_3ea8d7081132.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Jia-Xin Huang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/c51764fef5909d3a8bb58a179961989e9652fe83"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2503.00031",
+        "",
+        "https://www.semanticscholar.org/paper/c51764fef5909d3a8bb58a179961989e9652fe83"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2503.00031",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "ca9bc00bcc21071b2bf89f4f9cc09b5fd04963db08f61d45cd812e0e60b3e9df",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C009",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2504.11456",
+      "work_key": "DeepMath-103K",
+      "citing_ref": {
+        "paper_group_id": "PG_8782a8bf0f22",
+        "title": "MOPD-Router: Rethinking Teacher Routing in Multi-Teacher On-Policy Distillation",
+        "year": 2026,
+        "venue": "arXiv.org",
+        "authors": [
+          "Tian-Ze Xu",
+          "Yan-Zhao Zheng",
+          "Zhen-Tao Zhang",
+          "Yuan-Qiang Yu",
+          "Chao Ma",
+          "Ji-Huai Zhu",
+          "Le-Lun Wu",
+          "Lyumanshan Ye",
+          "Peng-Fei Liu",
+          "Bao-Hua Dong",
+          "Hang-Cheng Zhu",
+          "Ruo-Hui Huang",
+          "Gang Yu"
+        ],
+        "doi": "10.48550/arXiv.2609.30837",
+        "arxiv": "2609.30837"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_DeepMath-103K",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2609.30837",
+        "arxiv": "2609.30837",
+        "s2": "08eb5d225842ceac2aa3a8fd094703f6886118ef",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C009-Q1",
+          "text": "Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) .",
+          "span": [
+            260,
+            829
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "4.1 Experimental Setup",
+          "page": null,
+          "block_id": "B51",
+          "matched_by": "marker:He et al., 2025",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "It lacks teacher-assignment labels and thus cannot directly use domain-label hard routing. Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) . It represents the conventional MOPD setting, where each prompt is assigned to its corresponding teacher; MOPD-Router ignores these labels and routes over all teachers using only its token-level metric.",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "alias",
+            "detail": "DeepMath-103K"
+          },
+          "primary_score": 9.0,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2609.30837",
+          "format": "html",
+          "fetched_at": "2026-12-10T13:40:22+08:00",
+          "content_sha256": "a510f284ce47405092cc6fe9f9c412f7c55bccd55e3710ba42f4d9a709410ce1",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "dataset_or_resource_reuse",
+          "polarity": "positive",
+          "resource_kind": "dataset",
+          "quote_id": "C009-Q1",
+          "span": "Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) .",
+          "rationale": "The citing paper uses a subset of prompts from DeepMath-103K as part of its training data, so the target dataset is used as a resource_dataset. There is no explicit positive evaluation.",
+          "confidence": "high",
+          "relation": "resource_dataset",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "C009-Q1",
+        "span": "Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) .",
+        "rationale": "The citing paper uses a subset of prompts from DeepMath-103K as part of its training data, so the target dataset is used as a resource_dataset. There is no explicit positive evaluation.",
+        "confidence": "high",
+        "relation": "resource_dataset",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "C009-Q1",
+        "span": "Our second training set is a domain-labeled post-training dataset comprising 25K mathematics prompts from DeepMath-103K ( He et al., 2025 ) , 25K code prompts from Eurus-RL-Code ( Cui et al., 2025 ) , and 16K instruction-following prompts from HiR-16K ( Zhang et al., 2025 ) .",
+        "rationale": "正文明确说数据/样例/提示来自目标数据集（prompts/data from <alias>），按 dataset_or_resource_reuse 记录。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase1.rule.v2:dataset_reuse"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "dataset_or_resource_reuse",
+        "signal_refs": [
+          "dataset",
+          "dataset",
+          "dataset_from_pattern"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "dataset_or_resource_reuse",
+      "polarity": "positive",
+      "resource_kind": "dataset",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib30",
+      "marker": "[30]",
+      "reference_raw": "He et al. (2025) Z. He, T. Liang, J. Xu, Q. Liu, X. Chen, Y. Wang, L. Song, D. Yu, Z. Liang, W. Wang, Z. Zhang, R. Wang, Z. Tu, H. Mi, and D. Yu DeepMath-103K: a large-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing reasoning . arXiv preprint arXiv:2504.11456 . External Links: 2504.11456 Cited by: §4.1 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 41,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_8782a8bf0f22.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Gang Yu",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/08eb5d225842ceac2aa3a8fd094703f6886118ef"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2609.30837",
+        "",
+        "https://www.semanticscholar.org/paper/08eb5d225842ceac2aa3a8fd094703f6886118ef"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\9d57f0db713e5dfc51ce8cb9da70a05a050b088a.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2609.30837",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "d00b16a02ed8f0e919747020bbb19b914e4bb3a7017f6576d9bd711592b13fe8",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C010",
+      "source_set": "estimation",
+      "work_id": "10.48550/arxiv.2504.11456",
+      "work_key": "DeepMath-103K",
+      "citing_ref": {
+        "paper_group_id": "PG_b95c880a896d",
+        "title": "Nice Fold or Hero Call: Learning Budget-Efficient Thinking for Adaptive Reasoning",
+        "year": 2026,
+        "venue": "arXiv.org",
+        "authors": [
+          "Zhaomeng Zhou",
+          "Lan Zhang",
+          "Jun-Yang Wang",
+          "Mu Yuan",
+          "Jun-Da Lin"
+        ],
+        "doi": "10.48550/arXiv.2605.11625",
+        "arxiv": ""
+      },
+      "selection_context": {
+        "frame_id": "F_DeepMath-103K",
+        "selection_set": "estimation",
+        "selection_stratum": "random",
+        "selection_note": "",
+        "stratum_v32": "random",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "record_kind": "citation_only",
+      "external_ids": {
+        "doi": "10.48550/arXiv.2605.11625",
+        "arxiv": "",
+        "s2": "6a96b3ea0f6df217aa1f663bad219009a642414a",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C010-Q1",
+          "text": "Both stages train on a stratified 20K subset of DeepMath-103K [17], sampled uniformly across difficulty labels and decontaminated against all evaluation benchmarks.",
+          "span": [
+            0,
+            164
+          ],
+          "location_status": "context_only",
+          "location_type": "other",
+          "section": "",
+          "page": null,
+          "block_id": "",
+          "matched_by": "S2 context",
+          "is_primary": true
+        }
+      ],
+      "version_reads": [],
+      "nature_judgments": [
+        {
+          "impact_type": "dataset_or_resource_reuse",
+          "polarity": "positive",
+          "resource_kind": "dataset",
+          "quote_id": "C010-Q1",
+          "span": "Both stages train on a stratified 20K subset of DeepMath-103K [17], sampled uniformly across difficulty labels and decontaminated against all evaluation benchmarks.",
+          "rationale": "The citing paper explicitly trains on a subset of the target dataset, so the target is used as a dataset resource.",
+          "confidence": "high",
+          "relation": "resource_dataset",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "C010-Q1",
+        "span": "Both stages train on a stratified 20K subset of DeepMath-103K [17], sampled uniformly across difficulty labels and decontaminated against all evaluation benchmarks.",
+        "rationale": "The citing paper explicitly trains on a subset of the target dataset, so the target is used as a dataset resource.",
+        "confidence": "high",
+        "relation": "resource_dataset",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "dataset_or_resource_reuse",
+        "polarity": "positive",
+        "resource_kind": "dataset",
+        "quote_id": "C010-Q1",
+        "span": "Both stages train on a stratified 20K subset of DeepMath-103K [17], sampled uniformly across difficulty labels and decontaminated against all evaluation benchmarks.",
+        "rationale": "在目标数据集/基准上做了评测、实验、消融或微调，或报告了在其上的性能提升；按 dataset_or_resource_reuse 记录。",
+        "confidence": "medium",
+        "notes": [
+          "rule_id:phase1.rule.v2:dataset_reuse"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "dataset_or_resource_reuse",
+        "signal_refs": [
+          "benchmarks",
+          "dataset_use_pattern",
+          "third_party"
+        ],
+        "anchor_source": "alias",
+        "needs_review": false
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "agree",
+      "llm_error": "",
+      "primary_impact_type": "dataset_or_resource_reuse",
+      "polarity": "positive",
+      "resource_kind": "dataset",
+      "text_status": "context_only",
+      "location_method": "none",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 0,
+      "reference_cache": null,
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "",
+      "weak_context": false,
+      "needs_review": true,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Jun-Da Lin",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/6a96b3ea0f6df217aa1f663bad219009a642414a"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://www.semanticscholar.org/paper/6a96b3ea0f6df217aa1f663bad219009a642414a"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "S2 context only; fulltext unavailable or alias not located",
+        "fulltext_source": "Crossref-only",
+        "fulltext_url": "",
+        "offline_mode": false
+      },
+      "claim": "仅有 S2 context；没有全文逐字 quote，按 citation_only 记录，不能作为 positive 证据。",
+      "non_claim": "context_only 行只说明施引论文的 S2 摘要/上下文提到目标，不证明正文使用或正面评价；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "Crossref-only",
+      "audit_status": "confirmed",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "c52a6842e1cda83bdd77725630319cc07b870673fccd8bf76f57caec07471886",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C011",
+      "source_set": "estimation",
+      "work_id": "10.1162/tacl_a_00642",
+      "work_key": "EHTS",
+      "citing_ref": {
+        "paper_group_id": "PG_75fd6d5a239e",
+        "title": "Advanced Sign Language Video Generation with Compressed and Quantized Multi-Condition Tokenization",
+        "year": 2025,
+        "venue": "Neural Information Processing Systems",
+        "authors": [
+          "Cong Wang",
+          "Zexuan Deng",
+          "Zhiwei Jiang",
+          "Yafeng Yin",
+          "Fei Shen",
+          "Zi-Feng Cheng",
+          "Shiping Ge",
+          "Shi-Wei Gan",
+          "Qing Gu"
+        ],
+        "doi": "10.48550/arXiv.2506.15980",
+        "arxiv": "2506.15980"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_EHTS",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2506.15980",
+        "arxiv": "2506.15980",
+        "s2": "42081fa0362909c848343117c4d71e3ad7f41e81",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C011-Q1",
+          "text": "COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE.",
+          "span": [
+            341,
+            777
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "4.1 Experimental Settings",
+          "page": null,
+          "block_id": "B52",
+          "matched_by": "marker:[ 19 , 1 , 24 ]",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "full_text": "To provide a more comprehensive evaluation of back-translated texts, we further employ the COMET [ 51 , 52 ] metric, which is specifically designed to predict human judgments of machine translation quality. COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE. To evaluate the video quality, we employ FID [ 26 ] , CLIP-FID , FVD [ 74 ] , and Identity Similarity (IDS) .",
+          "text_trimmed": true,
+          "primary_eligible": true,
+          "target_anchor": {
+            "has_anchor": true,
+            "kind": "marker",
+            "detail": "[ 19 , 1 , 24 ]"
+          },
+          "primary_score": 6.5,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2506.15980",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:20:50+08:00",
+          "content_sha256": "1014603a3cdf8fd2c743cd66aa5f672bd045c3c243be47499ec1e6df52a6ade1",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C011-Q1",
+          "span": "COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE.",
+          "rationale": "The window is a generic citation supporting a statement about the COMET metric; the target is not named, used, extended, evaluated, or otherwise connected to the citing paper's method.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C011-Q1",
+        "span": "COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE.",
+        "rationale": "The window is a generic citation supporting a statement about the COMET metric; the target is not named, used, extended, evaluated, or otherwise connected to the citing paper's method.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C011-Q1",
+        "span": "COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE.",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib87",
+      "marker": "[24]",
+      "reference_raw": "[24] Z. He, T. Liang, W. Jiao, Z. Zhang, Y. Yang, R. Wang, Z. Tu, S. Shi, and X. Wang (2024) Exploring human-like translation strategy with large language models . Transactions of the Association for Computational Linguistics 12 , pp. 229–246 . Cited by: §4.1 .",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 91,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_75fd6d5a239e.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "marker",
+      "primary_identity": {
+        "author": "Qing Gu",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/42081fa0362909c848343117c4d71e3ad7f41e81"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2506.15980",
+        "",
+        "https://www.semanticscholar.org/paper/42081fa0362909c848343117c4d71e3ad7f41e81"
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\fulltext\\7ec73f1caf498d2195969041c2051e3ca2dd64e9.html"
+      ],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2506.15980",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "e9f0ce390c727c83d56e86edb71c70ce1d81b1f8ac4c3f72207fdd8f73da0af0",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "evidence_id": "C012",
+      "source_set": "estimation",
+      "work_id": "10.1162/tacl_a_00642",
+      "work_key": "EHTS",
+      "citing_ref": {
+        "paper_group_id": "PG_2397e056eb9d",
+        "title": "A cross-domain topic recommendation system for enhancing media-academic exchange in cybersecurity",
+        "year": 2026,
+        "venue": "International Journal of Data Science and Analysis",
+        "authors": [
+          "Ling-Ling Zhang",
+          "A. Mashatan",
+          "Xing-Wei Yang",
+          "Morteza Zihayat"
+        ],
+        "doi": "10.1007/s41060-026-01352-x",
+        "arxiv": ""
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_EHTS",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.1007/s41060-026-01352-x",
+        "arxiv": "",
+        "s2": "2c1a760d40bd4e65550d9e18a12c3b721ae7c73f",
+        "openalex": ""
+      },
+      "quotes": [],
+      "version_reads": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s41060-026-01352-x.pdf",
+          "format": "pdf",
+          "fetched_at": "2026-12-12T13:24:02+08:00",
+          "content_sha256": "82fa825d2fd7d8ec3f9a251be8ca0b73c1777bbe171353477b4b26b2bba6e2b0",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [],
+      "llm_judgment": null,
+      "rule_judgment": null,
+      "llm_mode": "none",
+      "llm_vs_rule": "fallback",
+      "llm_error": "",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "reference_only",
+      "location_method": "alias",
+      "target_ref_id": "42",
+      "marker": "He et al. 2024",
+      "reference_raw": "42. He, Z., Liang, T., Jiao, W., Zhang, Z., Yang, Y., Wang, R., Tu, Z., Shi, S., Wang, X.: Exploring human-like translation strategy with large language models. Transact. Association Comput. Linguistics 12, 229–246 (2024)",
+      "not_cited": false,
+      "marker_search_failed": true,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 56,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_2397e056eb9d.json",
+        "parser": "marker_locate.parse_pdf_references",
+        "format": "pdf"
+      },
+      "fallback_reason": "reference_only",
+      "low_confidence": true,
+      "fulltext_format": "pdf",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": true,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": true,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Morteza Zihayat",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/2c1a760d40bd4e65550d9e18a12c3b721ae7c73f"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "low",
+      "sources": [
+        "https://link.springer.com/content/pdf/10.1007/s41060-026-01352-x.pdf",
+        ""
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "alias fallback only matched the reference list -> reference_only",
+        "fulltext_source": "OA",
+        "fulltext_url": "https://link.springer.com/content/pdf/10.1007/s41060-026-01352-x.pdf",
+        "fulltext_format": "pdf",
+        "offline_mode": false
+      },
+      "claim": "目标别名只出现在参考文献列表，没有正文引用语境。",
+      "non_claim": "reference_only 不是正文学术引用证据；不能算 fulltext_located，也不能判 positive。",
+      "fulltext_source": "OA"
+    },
+    {
+      "evidence_id": "C015",
+      "source_set": "estimation",
+      "work_id": "10.1162/tacl_a_00642",
+      "work_key": "EHTS",
+      "citing_ref": {
+        "paper_group_id": "PG_24fa07d6278b",
+        "title": "CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing",
+        "year": 2025,
+        "venue": "arXiv.org",
+        "authors": [
+          "Wenhao Zheng",
+          "Yi-Xiao Chen",
+          "Weitong Zhang",
+          "Souvik Kundu",
+          "Yun Li",
+          "Zhengzhong Liu",
+          "E. Xing",
+          "Hong-Yi Wang",
+          "Huaxiu Yao"
+        ],
+        "doi": "10.48550/arXiv.2502.01976",
+        "arxiv": "2502.01976"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_EHTS",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2502.01976",
+        "arxiv": "2502.01976",
+        "s2": "cc1adc975d62a3559fa363fed4f8338bb0d05397",
+        "openalex": ""
+      },
+      "quotes": [],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2502.01976",
+          "format": "html",
+          "fetched_at": "2026-12-06T16:39:02+08:00",
+          "content_sha256": "8569581417d22ddd8ceb7dd6df0157ff307a2e3826ba0391484f40bf02492ad0",
+          "status": 200,
+          "source": "cache"
+        }
+      ],
+      "nature_judgments": [],
+      "llm_judgment": null,
+      "rule_judgment": null,
+      "llm_mode": "none",
+      "llm_vs_rule": "fallback",
+      "llm_error": "",
+      "primary_impact_type": "unclear",
+      "polarity": "unclear",
+      "resource_kind": "na",
+      "text_status": "not_cited",
+      "location_method": "marker",
+      "target_ref_id": null,
+      "marker": null,
+      "reference_raw": null,
+      "not_cited": true,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 54,
+      "reference_cache": {
+        "cache_hit": true,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_24fa07d6278b.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "target_ref_not_found",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": false,
+      "needs_review": false,
+      "primary_source": "",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "",
+      "primary_identity": {
+        "author": "Huaxiu Yao",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/cc1adc975d62a3559fa363fed4f8338bb0d05397"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2502.01976",
+        ""
+      ],
+      "cache_refs": [
+        "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\..\\scholar_cite_agent_v2\\cache\\fulltext\\5621911824b0ccbef57200c56d98d1a4c1521e26.html"
+      ],
+      "deep_read": {
+        "method": "reference index parsed; target entry absent -> not_cited",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2502.01976",
+        "fulltext_format": "html",
+        "offline_mode": false,
+        "references_parsed": 54,
+        "reference_cache_hit": true
+      },
+      "claim": "施引论文的参考文献列表已解析，但目标论文不在其中；按 marker-first 策略判 not_cited，不回退 alias。",
+      "non_claim": "not_cited 只表示参考文献列表中没有目标条目；不表示作者从未在别处提及目标，也不把同名词/通用别名当引用。",
+      "fulltext_source": "arXiv"
+    },
+    {
+      "evidence_id": "C017",
+      "source_set": "estimation",
+      "work_id": "10.1162/tacl_a_00642",
+      "work_key": "EHTS",
+      "citing_ref": {
+        "paper_group_id": "PG_c7269efcf4c3",
+        "title": "New Trends for Modern Machine Translation with Large Reasoning Models",
+        "year": 2025,
+        "venue": "International Conference on Language Resources and Evaluation",
+        "authors": [
+          "Sinuo Liu",
+          "Chenyang Lyu",
+          "Minghao Wu",
+          "Long-Yue Wang",
+          "Wei-Hua Luo",
+          "Kai-Fu Zhang",
+          "Zi-Fu Shang"
+        ],
+        "doi": "10.48550/arXiv.2503.10351",
+        "arxiv": "2503.10351"
+      },
+      "record_kind": "evidence",
+      "selection_context": {
+        "frame_id": "F_EHTS",
+        "selection_set": "estimation",
+        "selection_stratum": "coverage",
+        "selection_note": "",
+        "stratum_v32": "coverage",
+        "cue_rank_score": 0.0,
+        "cue_rank_reasons": [
+          "first_person_near_alias:0.00",
+          "passive_near_alias:0.00",
+          "section:0.00 (no detectable heading)",
+          "s2_is_influential:+0.00",
+          "alias_distance:0.0000 (no first-person/passive cue)",
+          "list_table_penalty:+0.00 (in_list=False, cue_in_table=False)",
+          "table_like_contexts:[] clean_context_has_cue=False"
+        ],
+        "table_like": false
+      },
+      "does_not_modify_frozen_21": true,
+      "external_ids": {
+        "doi": "10.48550/arXiv.2503.10351",
+        "arxiv": "2503.10351",
+        "s2": "e8cd808fff182325de7627e79a51b2709742ee85",
+        "openalex": ""
+      },
+      "quotes": [
+        {
+          "quote_id": "C017-Q1",
+          "text": "Unlike traditional NMT systems that rely on extensive parallel corpora, LLMs excel in zero-shot and few-shot translation scenarios, often achieving performance comparable to supervised systems [ Jiao et al., 2023 , Robinson et al., 2023 , Moslem et al., 2023 , Pang et al., 2024 , Lyu et al., 2024 , Zhang et al., 2025 ] . Beyond their translation capabilities, LLMs have demonstrated remarkable versatility in tasks such as style transfer, summarization, and question answering [ Bang et al., 2023 , Laskar et al., 2023 , Li et al., 2023a ] , opening new avenues for MT research [ He et al., 2023 , He et al., 2024 ] . However, LLMs also introduce challenges, such as privacy concerns and the need for interpretability in their decision-making processes [ Klymenko et al., 2022 , Feyisetan et al., 2022 , Li et al., 2023b ] .",
+          "span": [
+            278,
+            1104
+          ],
+          "location_status": "marker_exact",
+          "location_type": "body",
+          "section": "1 Introduction",
+          "page": null,
+          "block_id": "B4",
+          "matched_by": "marker:He et al., 2023",
+          "is_primary": true,
+          "location_method": "marker",
+          "anchor": true,
+          "primary_eligible": false,
+          "primary_excluded_reason": "too_long",
+          "target_anchor": {
+            "has_anchor": false,
+            "kind": null,
+            "detail": null
+          },
+          "primary_score": null,
+          "primary_source": "marker"
+        }
+      ],
+      "version_reads": [
+        {
+          "url": "https://arxiv.org/html/2503.10351",
+          "format": "html",
+          "fetched_at": "2026-12-12T14:30:36+08:00",
+          "content_sha256": "aab2eb52acced7e59c7d8ff7d235d0dc261dc2614523cefa3469b076388fe417",
+          "status": 200,
+          "source": "cache_or_network"
+        }
+      ],
+      "nature_judgments": [
+        {
+          "impact_type": "background_mention",
+          "polarity": "neutral",
+          "resource_kind": "na",
+          "quote_id": "C017-Q1",
+          "span": "Unlike traditional NMT systems that rely on extensive parallel corpora, LLMs excel in zero-shot and few-shot translation scenarios, often achieving performance comparable to supervised systems [ Jiao et al., 2023 , Robinson et al., 2023 , Moslem et al., 2023 , Pang et al., 2024 , Lyu et al., 2024 , Zhang et al., 2025 ] .",
+          "rationale": "The target appears only within a generic citation list supporting a broad claim about LLM translation capabilities. The window does not describe any specific use, extension, evaluation, or adoption of the target work.",
+          "confidence": "high",
+          "relation": "background",
+          "guard_signals": [],
+          "judged_by": "llm"
+        }
+      ],
+      "llm_judgment": {
+        "impact_type": "background_mention",
+        "polarity": "neutral",
+        "resource_kind": "na",
+        "quote_id": "C017-Q1",
+        "span": "Unlike traditional NMT systems that rely on extensive parallel corpora, LLMs excel in zero-shot and few-shot translation scenarios, often achieving performance comparable to supervised systems [ Jiao et al., 2023 , Robinson et al., 2023 , Moslem et al., 2023 , Pang et al., 2024 , Lyu et al., 2024 , Zhang et al., 2025 ] .",
+        "rationale": "The target appears only within a generic citation list supporting a broad claim about LLM translation capabilities. The window does not describe any specific use, extension, evaluation, or adoption of the target work.",
+        "confidence": "high",
+        "relation": "background",
+        "guard_signals": [],
+        "judged_by": "llm"
+      },
+      "rule_judgment": {
+        "impact_type": "unclear",
+        "polarity": "unclear",
+        "resource_kind": "na",
+        "quote_id": "C017-Q1",
+        "span": "Unlike traditional NMT systems that rely on extensive parallel corpora, LLMs excel in zero-shot and few-shot translation scenarios, often achieving performance comparable to supervised systems [ Jiao et al., 2023 , Robinson et al., 2023 , Moslem et al., 2023 , Pang et al., 2024 , Lyu et al., 2024 , Zhang et al., 2025 ] . Beyond their translation capabilities, LLMs have demonstrated remarkable versatility in tasks such as style transfer, summarization, and question answering [ Bang et al., 2023 , Laskar et al., 2023 , Li et al., 2023a ] , opening new avenues for MT research [ He et al., 2023 , He et al., 2024 ] . However, LLMs also introduce challenges, such as privacy concerns and the need for interpretability in their decision-making processes [ Klymenko et al., 2022 , Feyisetan et al., 2022 , Li et al., 2023b ] .",
+        "rationale": "quote 中没有目标别名，不判采用/扩展/评价。",
+        "confidence": "low",
+        "notes": [
+          "rule_id:phase1.rule.v2:no_alias_guard"
+        ],
+        "judged_by": "rule",
+        "raw_rule_impact_type": "other",
+        "signal_refs": [
+          "no_target_alias",
+          "weak_context"
+        ],
+        "anchor_source": "weak_context",
+        "needs_review": true
+      },
+      "llm_mode": "llm",
+      "llm_vs_rule": "disagree",
+      "llm_error": "",
+      "primary_impact_type": "background_mention",
+      "polarity": "neutral",
+      "resource_kind": "na",
+      "text_status": "fulltext_located",
+      "location_method": "marker",
+      "target_ref_id": "bib.bib12",
+      "marker": "[12]",
+      "reference_raw": "He et al. [2023] Z. He, T. Liang, W. Jiao, Z. Zhang, Y. Yang, R. Wang, Z. Tu, S. Shi, and X. Wang. Exploring human-like translation strategy with large language models. arXiv preprint arXiv:2305.04118 , 2023.",
+      "not_cited": false,
+      "marker_search_failed": false,
+      "marker_vs_alias_conflict": false,
+      "references_parsed": 52,
+      "reference_cache": {
+        "cache_hit": false,
+        "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\refs\\PG_c7269efcf4c3.json",
+        "parser": "marker_locate.parse_html_references",
+        "format": "html"
+      },
+      "fallback_reason": "",
+      "low_confidence": false,
+      "fulltext_format": "html",
+      "weak_context": true,
+      "needs_review": false,
+      "primary_source": "marker",
+      "marker_rejected": false,
+      "marker_rejected_value": null,
+      "marker_unverified": false,
+      "marker_invalid": false,
+      "reference_concatenated": false,
+      "reference_only": false,
+      "anchor_source": "weak_context",
+      "primary_identity": {
+        "author": "Zi-Fu Shang",
+        "role": "last",
+        "status": "partial",
+        "orcid": "",
+        "institution": "",
+        "evidence": "只有 S2 作者名单，没有 OpenAlex/ORCID 核验；只到 partial。",
+        "sources": [
+          "https://www.semanticscholar.org/paper/e8cd808fff182325de7627e79a51b2709742ee85"
+        ],
+        "identity_evidence": {
+          "route": "s2_authorship_only",
+          "orcid": "",
+          "openalex_author": "",
+          "openalex_institutions": [],
+          "name_match": null,
+          "institution_match": null,
+          "steps": [
+            "openalex_authorship: absent",
+            "s2_author_names: ok",
+            "orcid: absent"
+          ],
+          "reason": "s2_only_name"
+        }
+      },
+      "identity_confidence": "medium",
+      "identity_note": "ok",
+      "roster_matches": [],
+      "evidence_confidence": "high",
+      "sources": [
+        "https://arxiv.org/html/2503.10351",
+        "",
+        "https://www.semanticscholar.org/paper/e8cd808fff182325de7627e79a51b2709742ee85"
+      ],
+      "cache_refs": [],
+      "deep_read": {
+        "method": "marker-first locate (HTML anchor > text marker > alias fallback) + LLM rubric; rule baseline in parallel",
+        "fulltext_source": "arXiv",
+        "fulltext_url": "https://arxiv.org/html/2503.10351",
+        "fulltext_format": "html",
+        "offline_mode": false
+      },
+      "claim": "7 条/篇预算选中的施引者；marker-first 先解析参考文献并定位目标标记，只在解析失败/标记找不到时回退 alias；再由 LLM rubric 判定引用性质。",
+      "non_claim": "不是人工 gold；finding 行只说明“找到这些条”，不代表总体率；estimation 行只用于覆盖/比例。",
+      "fulltext_source": "arXiv",
+      "judged_by": "llm",
+      "llm_prompt_sha256": "7f1a271445f8c0c02bb56c7c698eeeb3915770032a76cec9fa8c391114dfe610",
+      "model_version": "DeepSeek-V4.1-Flash-1017"
+    }
+  ],
+  "counts": {
+    "evidence_count": 14,
+    "fulltext_located_count": 11,
+    "context_only_count": 1,
+    "not_cited_count": 1,
+    "marker_exact_count": 12,
+    "marker_fuzzy_count": 0,
+    "alias_fallback_count": 1,
+    "marker_search_failed_count": 0,
+    "marker_vs_alias_conflict_count": 0,
+    "positive_count": 2,
+    "neutral_count": 10,
+    "negative_count": 0,
+    "mixed_count": 0,
+    "unclear_count": 2,
+    "llm_mode": {
+      "llm": 12,
+      "none": 2
+    },
+    "llm_vs_rule": {
+      "agree": 4,
+      "disagree": 8,
+      "fallback": 2
+    },
+    "identity_status": {
+      "partial": 14
+    }
+  },
+  "does_not_modify_frozen_21": true
+}

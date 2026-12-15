@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "9e082962299c82fa5e6e38506a225989a439683455582383ca9b573cb76a43f0",
+  "created_at": "2026-12-15T02:32:31+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F092-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"we adopt F5-TTS [ 27 ] with approximately 300M parameters, trained for 2M steps on the Emilia dataset\", \"rationale\": \"The citing paper explicitly adopts F5-TTS as its teacher model and follows its training configuration, indicating use as a model component/starting point rather than only a baseline or off-the-shelf evaluation tool.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 99,
+    "output_tokens": 836,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "dbfcb071ef55812344bd65998fb9a0f21d03f4c18a49b91555dd5f867dac33d6",
+  "created_at": "2026-12-15T02:32:45+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F081-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"The four audio customization methods—YourTTS [ 9 ] , xTTS [ 10 ] , VALL-E-X [ 70 ] , and F5-TTS [ 13 ] were used in MovieBench for evaluation. We performed direct zero-shot testing without any additional training, with F5-TTS achieving the best performance, as shown in Table 7 .\", \"rationale\": \"F5-TTS is used off-the-shelf as one of the audio customization models evaluated in MovieBench via zero-shot testing, rather than as the citing paper's own core system. The mention of best performance is a quantitative evaluation result, not explicit qualitative praise.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 120,
+    "output_tokens": 1095,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

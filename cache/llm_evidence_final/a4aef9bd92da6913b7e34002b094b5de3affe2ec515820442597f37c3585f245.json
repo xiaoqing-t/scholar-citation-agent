@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "a4aef9bd92da6913b7e34002b094b5de3affe2ec515820442597f37c3585f245",
+  "created_at": "2026-12-15T02:32:38+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F099-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Speech synthesis quality is evaluated on SEEDTTS test-zh by comparing the VISAGENT synthesis component with GPT-SoVITS, F5-TTS, fish-speech, and CosyVoice 2 ( RVC-Boss, 2023 ; Chen et al., 2024 ; Liao et al., 2024 ; Du et al., 2024 ) .\", \"rationale\": \"F5-TTS is listed only as one of several comparison systems in an evaluation of the VISAGENT synthesis component, so the target is used as a baseline/comparison rather than as a component, resource, or extended method.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 94,
+    "output_tokens": 366,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

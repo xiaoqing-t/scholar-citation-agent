@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "204c6718c16de6d7bc11e53bc665c5d5f34746121ac1410cba13a05a5738ee18",
+  "created_at": "2026-12-15T02:33:31+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F112-Q3\", \"relation\": \"baseline\", \"polarity\": \"negative\", \"resource_kind\": \"na\", \"evidence_span\": \"However, previous methods with PLMs still fail to capture these reference linking ( Lei et al., 2020 ; Wang et al., 2020b ; Cao et al., 2021 ) .\", \"rationale\": \"The citing paper treats LGESQL, cited as Cao et al., 2021, as one of the previous methods that fails to capture certain schema-linking relations; it is used as a comparison/previous method rather than as a component, dataset, code resource, or testbed.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 40,
+    "output_tokens": 1259,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

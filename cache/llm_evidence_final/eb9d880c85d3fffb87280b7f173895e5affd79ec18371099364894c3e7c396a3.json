@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "eb9d880c85d3fffb87280b7f173895e5affd79ec18371099364894c3e7c396a3",
+  "created_at": "2026-12-15T02:34:21+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F039-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For the 1.5B model, we train on DeepMath-103K ( He et al., 2025 ) , which was extensively decontaminated against standard evaluation benchmarks.\", \"rationale\": \"The citing paper explicitly states that it trains on the target dataset DeepMath-103K, so the target is used as a training dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 124,
+    "output_tokens": 311,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

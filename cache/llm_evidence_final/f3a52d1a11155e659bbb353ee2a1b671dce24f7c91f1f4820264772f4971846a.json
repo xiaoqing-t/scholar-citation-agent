@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f3a52d1a11155e659bbb353ee2a1b671dce24f7c91f1f4820264772f4971846a",
+  "created_at": "2026-12-15T02:31:12+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F020-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We use the publicly released F5-TTS base model ( Chen et al., 2025 ) with its default inference recipe: 32 32 ODE solver steps, CFG ( Ho and Salimans, 2021 ) scale 2.0 2.0 , and sway sampling.\", \"rationale\": \"The citing paper uses the released F5-TTS base model as an off-the-shelf generator to produce Best-of-N TTS candidates for an evaluation study, not as its own TTS backbone or core system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 125,
+    "output_tokens": 668,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1792
+  }
+}

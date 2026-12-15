@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "7cb291aa98c42a18cd2c423f1aacccbf9360356e12f693b35b93607425123d86",
+  "created_at": "2026-12-15T02:34:25+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F051-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We adopt four open-source datasets for training: MATH [ 13 ] , DeepScaleR-40K [ 30 ] , Open-Reasoner-Zero-57K (ORZ) [ 15 ] and DeepMath-103K [ 12 ] .\", \"rationale\": \"The citing paper explicitly adopts DeepMath-103K as one of the open-source datasets used for training, so the target dataset is used as training data.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 15,
+    "output_tokens": 573,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

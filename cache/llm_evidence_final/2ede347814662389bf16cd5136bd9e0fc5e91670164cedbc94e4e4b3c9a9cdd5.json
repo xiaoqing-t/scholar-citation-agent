@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "2ede347814662389bf16cd5136bd9e0fc5e91670164cedbc94e4e4b3c9a9cdd5",
+  "created_at": "2026-12-15T02:32:41+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F104-Q2\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We utilize F5-TTS ( Chen et al. 2024 ) to synthesize speech from CNN/DailyMail summarization ( Nallapati et al. 2016 ) , with 43018 samples.\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf speech synthesis model to generate synthetic speech data for its dataset construction, not as its own core speech/TTS backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 42,
+    "output_tokens": 310,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "652e198451f424e480a74710f786bd1e5118a4c0ce0741bbbfd24333025bf15d",
+  "created_at": "2026-12-15T02:31:11+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F018-Q3\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"For speech generation, we use state-of-the-art F5-TTS [ 6 ] , where the vocoder is trained on 24kHz.\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf TTS model to generate speech data for its benchmark/dataset, not as its own core speech system or backbone. The phrase 'state-of-the-art' gives a positive evaluation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 72,
+    "output_tokens": 1103,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

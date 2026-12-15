@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "5aa1cc685b6d1f12f3576d282c3477ef1bf787469703a8b52144f9c6751b9d1e",
+  "created_at": "2026-12-15T02:34:12+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F007-Q2\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"we fully leverage domain-specialized capabilities by training the model on DeepMath-103K ( He et al., 2025b ) for mathematical reasoning\", \"rationale\": \"The citing paper explicitly trains its model on DeepMath-103K as the mathematical reasoning training dataset, so the target is used as a dataset resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 107,
+    "output_tokens": 646,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

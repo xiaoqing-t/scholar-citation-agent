@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "5cc9e98800f39784ca9cce91e96bc9666306d2d3917b516adf794b8056f54670",
+  "created_at": "2026-12-15T02:31:31+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F048-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To obtain interventional data over these variables, we synthesise speech using a zero-shot tts model, F5-TTS [ 24 ] .\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf zero-shot TTS model to synthesize speech for constructing interventional data, not as its own core backbone or for extending F5-TTS.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 74,
+    "output_tokens": 330,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6043017b72cf0bcc6517c3cadfd251e138b13ec91a319103ef5b947428ecdcf8",
+  "created_at": "2026-12-15T02:34:18+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F031-Q2\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For our experiments, we used the HotpotQA ( Yang et al., 2018 ) , HotpotQA-Modified (inspired by ( Damani et al., 2026 ) ), BigMath ( Albalak et al., 2025 ) and DeepMath-103K ( He et al., 2025 ) datasets.\", \"rationale\": \"The citing paper explicitly states that it used DeepMath-103K as one of the datasets for its experiments, so the target is being used as an experimental dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 116,
+    "output_tokens": 433,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

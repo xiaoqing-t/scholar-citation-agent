@@ -1,0 +1,875 @@
+{
+ "scholar": "王瑞",
+ "scope": "补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。",
+ "directory_size": 521,
+ "verified_papers": 1,
+ "audit_gate": true,
+ "sources": {
+  "https://arxiv.org/abs/2509.25454": {
+   "url": "https://arxiv.org/abs/2509.25454",
+   "sha256": "04f130b6f38f9de6eb1632fab296faa1d3f96c15e7c6f32a3c8dcff13b3d2f14",
+   "retrieved": "2026-12-13T07:27:59.142535+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/abs/2610.23185": {
+   "url": "https://arxiv.org/abs/2610.23185",
+   "sha256": "e98359516c78bcc5aa1ad6990a4e13c15434df3b4292154571f0c6ab9d23fc26",
+   "retrieved": "2026-12-13T07:28:04.120038+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/abs/2611.37385": {
+   "url": "https://arxiv.org/abs/2611.37385",
+   "sha256": "75dde1ec7d21b62bf427486f460acb7462ba9bfd6a78fc7d71720b8539397b68",
+   "retrieved": "2026-12-13T07:28:07.098579+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/html/2509.25454": {
+   "url": "https://arxiv.org/html/2509.25454",
+   "sha256": "ca3cf85db9b123b81b3683e9bd7404c2250976a73c7f5ed6ae31ed426a422f06",
+   "retrieved": "2026-12-13T07:28:00.297087+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/html/2610.23185": {
+   "url": "https://arxiv.org/html/2610.23185",
+   "sha256": "91f14ae0bbfc080fc8ccf276678b7873a02df2144f87624d1bc128bda3764457",
+   "retrieved": "2026-12-13T07:28:05.164209+00:00",
+   "status": "cache"
+  },
+  "https://arxiv.org/html/2611.37385": {
+   "url": "https://arxiv.org/html/2611.37385",
+   "sha256": "678b3764ab3ba7b1b2393351e7c906693d4cdedbe22c31e789ad9511499108a2",
+   "retrieved": "2026-12-13T07:28:07.506607+00:00",
+   "status": "cache"
+  },
+  "https://hai.stanford.edu/people/yejin-choi": {
+   "url": "https://hai.stanford.edu/people/yejin-choi",
+   "sha256": "c2c687ff2bed296ca245c49ba2c52042e586127b217bd9b45e75ef0433acb36d",
+   "retrieved": "2026-12-13T07:28:02.655786+00:00",
+   "status": "cache"
+  },
+  "https://hai.stanford.edu/sitemap.xml": {
+   "url": "https://hai.stanford.edu/sitemap.xml",
+   "sha256": "85b0e51a9593fd904f2695e0204f0c2f4b7c52d605de3839c94b0e77cc38be1d",
+   "retrieved": "2026-12-13T07:27:49.191302+00:00",
+   "status": "cache"
+  },
+  "https://www.emma.cam.ac.uk/people": {
+   "url": "https://www.emma.cam.ac.uk/people",
+   "sha256": "eb3a38f358856a67871adc19f7b4e66a249bf282dab577f9b83eb8312d546433",
+   "retrieved": "2026-12-13T07:27:48.377313+00:00",
+   "status": "cache"
+  },
+  "https://www.isca-speech.org/ISCA-Fellow-Program": {
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program",
+   "sha256": "6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+   "retrieved": "2026-12-13T07:27:45.718474+00:00",
+   "status": "cache"
+  }
+ },
+ "results": [
+  {
+   "id": "F001",
+   "work": "DeepMath-103K",
+   "title": "Sequential Beats Joint: On the Interplay between On-Policy Distillation and RLVR",
+   "arxiv": "2609.04108",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F002",
+   "work": "DeepMath-103K",
+   "title": "DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference",
+   "arxiv": "2510.19669",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F003",
+   "work": "DeepMath-103K",
+   "title": "Staying in the Sweet Spot: Responsive Reasoning Evolution via Capability-Adaptive Hint Scaffolding",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F004",
+   "work": "DeepMath-103K",
+   "title": "DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search",
+   "arxiv": "2509.25454",
+   "steps": [
+    "正文已有采用或复用线索，逐一检查所有署名，名单仅作候选",
+    "Ye-Jin Choi · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · Ye-Jin Choi → Yejin Choi",
+    "原文段落与参考条目 bib.bib48 均匹配目标论文",
+    "核对署名绑定的机构 · Affiliation: Stanford University",
+    "机构主页确认 · Yejin Choi / MacArthur Fellow",
+    "共同署名团队证据成立，仅说明论文层面的使用，不推断个人评价或独立增益"
+   ],
+   "matches": [
+    {
+     "alias": "Ye-Jin Choi",
+     "author": "Yejin Choi",
+     "institution": "Stanford University",
+     "profile": "https://hai.stanford.edu/people/yejin-choi",
+     "honors": [
+      "MacArthur Fellow"
+     ],
+     "society": []
+    }
+   ],
+   "status": "verified_team",
+   "url": "https://arxiv.org/html/2509.25454",
+   "section": "Datasets and Base Models.",
+   "quote": "We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks.",
+   "impact": "dataset_or_resource_reuse",
+   "bib": "He et al. (2025c) Z. He, T. Liang, J. Xu, Q. Liu, X. Chen, Y. Wang, L. Song, D. Yu, Z. Liang, W. Wang, et al. Deepmath-103k: a large-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing reasoning . arXiv preprint arXiv:2504.11456 . Cited by: §A.1 , §5.1 .",
+   "marker": "bib.bib48"
+  },
+  {
+   "id": "F005",
+   "work": "DeepMath-103K",
+   "title": "Unpacking the Compute Efficiency of Strong-to-Weak OPD against GRPO",
+   "arxiv": "2611.08453",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F006",
+   "work": "DeepMath-103K",
+   "title": "Asymmetric Proximal Policy Optimization: mini-critics boost LLM reasoning",
+   "arxiv": "2510.01656",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F007",
+   "work": "DeepMath-103K",
+   "title": "Learning to Revise Reasoning with Segment-wise On-Policy Distillation",
+   "arxiv": "2610.02703",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F008",
+   "work": "DeepMath-103K",
+   "title": "From Abstract to Contextual: What LLMs Still Cannot Do in Mathematics",
+   "arxiv": "2601.23048",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F009",
+   "work": "DeepMath-103K",
+   "title": "Balancing Reference Guidance and Free Generation in Trajectory Rollouts for Reasoning RL",
+   "arxiv": "2610.11128",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F010",
+   "work": "DeepMath-103K",
+   "title": "E$^2$-OPSD: Taming Entropy Overshoot in On-Policy Self-Distillation",
+   "arxiv": "2610.05048",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F011",
+   "work": "DeepMath-103K",
+   "title": "Staying in the Sweet Spot: Boost Reasoning Evolution via Responsive Rollout Difficulty Manipulation",
+   "arxiv": "2509.06923",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F012",
+   "work": "DeepMath-103K",
+   "title": "DelTA: Discriminative Token Credit Assignment for Reinforcement Learning from Verifiable Rewards",
+   "arxiv": "2605.21467",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F013",
+   "work": "DeepMath-103K",
+   "title": "Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning",
+   "arxiv": "2611.38931",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F014",
+   "work": "DeepMath-103K",
+   "title": "Thinking vs. NoThinking: Towards Interpreting Reasoning Mechanisms of Large Language Models via Sparse Autoencoders",
+   "arxiv": "2608.08168",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F015",
+   "work": "DeepMath-103K",
+   "title": "Filter, Then Reweight: Rethinking Optimization Granularity in On-Policy Distillation",
+   "arxiv": "2606.02684",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F016",
+   "work": "DeepMath-103K",
+   "title": "ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards",
+   "arxiv": "2609.36058",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F017",
+   "work": "DeepMath-103K",
+   "title": "Unlocking Data Value in Finance: A Study on Distillation and Difficulty-Aware Training",
+   "arxiv": "2603.07223",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F018",
+   "work": "DeepMath-103K",
+   "title": "A Stronger Teacher Within: Strengthening MoE Models via On-Policy Bidirectional Distillation",
+   "arxiv": "2610.23185",
+   "steps": [
+    "正文已有采用或复用线索，逐一检查所有署名，名单仅作候选",
+    "Yang Liu · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · Yang Liu → Yang Liu",
+    "原文段落与参考条目 bib.bib21 均匹配目标论文",
+    "查到学会名单 · Yang Liu / ISCA Fellow 2021，继续核对机构",
+    "未形成完整身份依据，仅保留原始引用判断"
+   ],
+   "matches": [],
+   "status": "unresolved",
+   "url": "https://arxiv.org/html/2610.23185",
+   "section": "5.1 Experimental Setup",
+   "quote": "For mathematics we use OpenMathInstruct-2 ( Toshniwal et al., 2025 ) and DeepMath-103K ( He et al., 2025 ) , for code generation we use the code split of Eurus-2-RL-Data ( Cui et al., 2026 ) , and for ScienceQA we use the MMLU auxiliary training set ( Hendrycks et al., 2021a ) .",
+   "impact": "dataset_or_resource_reuse",
+   "bib": "He et al. (2025) Z. He, T. Liang, J. Xu, Q. Liu, X. Chen, Y. Wang, L. Song, D. Yu, Z. Liang, W. Wang, Z. Zhang, R. Wang, Z. Tu, H. Mi, and D. Yu DeepMath-103k: A large-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing reasoning . CoRR abs/2504.11456 . External Links: Link , Document , 2504.11456 Cited by: §C.1 , §5.1 , §5.1 .",
+   "marker": "bib.bib21"
+  },
+  {
+   "id": "F019",
+   "work": "DeepMath-103K",
+   "title": "Beyond Repeated Sampling: Learning Search Policies for LLM Reasoning",
+   "arxiv": "2609.26704",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F020",
+   "work": "DeepMath-103K",
+   "title": "Risk-Sensitive RL for Alleviating Exploration Dilemmas in Large Language Models",
+   "arxiv": "2509.24261",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F021",
+   "work": "DeepMath-103K",
+   "title": "On the Overscaling Curse of Parallel Thinking: System Efficacy Contradicts Sample Efficiency",
+   "arxiv": "2601.21619",
+   "steps": [
+    "出现目标作者同名署名，独立性待核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F022",
+   "work": "DeepMath-103K",
+   "title": "On The Fragility of Benchmark Contamination Detection in Reasoning Models",
+   "arxiv": "2510.02386",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F023",
+   "work": "DeepMath-103K",
+   "title": "GIFT: Gradient Informed Filtering for Distillation Augmented Reasoning RL",
+   "arxiv": "2610.30796",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F024",
+   "work": "DeepMath-103K",
+   "title": "VASPO: Self-Distillation with Privileged Value Estimation",
+   "arxiv": "2610.20516",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F025",
+   "work": "DeepMath-103K",
+   "title": "GIFT: Reconciling Post-Training Objectives via Finite-Temperature Gibbs Initialization",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F026",
+   "work": "DeepMath-103K",
+   "title": "Shattering the Autoregressive Curse: Dynamic Epistemic Entropy Orchestrated Erasable Reinforcement Learning for LLMs",
+   "arxiv": "2606.17735",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F027",
+   "work": "DeepMath-103K",
+   "title": "Reasoning with OmniThought: A Large CoT Dataset with Verbosity and Cognitive Difficulty Annotations",
+   "arxiv": "2505.10937",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F028",
+   "work": "DeepMath-103K",
+   "title": "QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs",
+   "arxiv": "2609.39223",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F029",
+   "work": "DeepMath-103K",
+   "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+   "arxiv": "2611.34928",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F030",
+   "work": "DeepMath-103K",
+   "title": "Rethinking Relative Policy Differences Transfer of On-Policy Distillation",
+   "arxiv": "2610.13205",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F031",
+   "work": "DeepMath-103K",
+   "title": "On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models",
+   "arxiv": "2607.04332",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F032",
+   "work": "DeepMath-103K",
+   "title": "Advancing Entropy-Level Credit Assignment in RLVR via Proximal Entropy Policy Optimization",
+   "arxiv": "2609.39402",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F033",
+   "work": "DeepMath-103K",
+   "title": "Advantage Scale Calibration Imbalance in Group-Relative Optimization under Low-Variance Rewards: Diagnosis and Bounded Recovery",
+   "arxiv": "2609.19164",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F034",
+   "work": "DeepMath-103K",
+   "title": "Reconciling Conflicting Signals in LLM Post-Training",
+   "arxiv": "2611.37385",
+   "steps": [
+    "正文已有采用或复用线索，逐一检查所有署名，名单仅作候选",
+    "Kai Yu · 原核查记录：OpenAlex 未找到同名作者记录",
+    "核对 arXiv 署名 · Kai Yu → Kai Yu",
+    "原文段落与参考条目 bib.bib10 均匹配目标论文",
+    "查到学会名单 · Kai Yu / ISCA Fellow 2025，继续核对机构",
+    "未形成完整身份依据，仅保留原始引用判断"
+   ],
+   "matches": [],
+   "status": "unresolved",
+   "url": "https://arxiv.org/html/2611.37385",
+   "section": "Training.",
+   "quote": "For mathematics, we train on DeepMath-103K problems with difficulty scores of at least 6 ( He et al., 2025 ) , using a DAPO-style boxed-answer verifier ( Yu et al., 2025 ) .",
+   "impact": "dataset_or_resource_reuse",
+   "bib": "He et al. (2025) He, Z., Liang, T., Xu, J., Liu, Q., Chen, X., Wang, Y., Song, L., Yu, D., Liang, Z., Wang, W., Zhang, Z., Wang, R., Tu, Z., Mi, H., and Yu, D. DeepMath-103K: A large-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing reasoning. arXiv preprint arXiv:2504.11456 , 2025.",
+   "marker": "bib.bib10"
+  },
+  {
+   "id": "F035",
+   "work": "DeepMath-103K",
+   "title": "DeepCompress: A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains",
+   "arxiv": "2510.27419",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F036",
+   "work": "DeepMath-103K",
+   "title": "Proxy Exploration and Reusable Guidance: A Modular LLM Post-Training Paradigm via Proxy-Guided Update Signals",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F037",
+   "work": "DeepMath-103K",
+   "title": "ResOPD: Tail Residualization for Sparse On-Policy Distillation",
+   "arxiv": "2610.04882",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F038",
+   "work": "DeepMath-103K",
+   "title": "LEGO-OPD: Factorized Teacher Composition for Multimodal On-Policy Distillation",
+   "arxiv": "2610.00333",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F039",
+   "work": "DeepMath-103K",
+   "title": "Spend Your Rollouts Where It Counts: Rollout Allocation for Group-Based RL Post-Training",
+   "arxiv": "2605.26606",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F040",
+   "work": "DeepMath-103K",
+   "title": "Dr. OPD: Learning What to Follow for Optimal On-Policy Distillation of Large Language Models",
+   "arxiv": "2609.38025",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F041",
+   "work": "DeepMath-103K",
+   "title": "Figure It Out: Improving the Frontier of Reasoning with Active Visual Thinking",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F042",
+   "work": "DeepMath-103K",
+   "title": "Proxy OPD: On-Policy Distillation with Transferable Relative Proxy Update",
+   "arxiv": "",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F043",
+   "work": "DeepMath-103K",
+   "title": "Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation",
+   "arxiv": "2609.16937",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F044",
+   "work": "DeepMath-103K",
+   "title": "Not only where, But when: Temporal Scheduling for RLVR",
+   "arxiv": "2605.25381",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F045",
+   "work": "DeepMath-103K",
+   "title": "Demystifying Data Organization for Enhanced LLM Training",
+   "arxiv": "2605.30334",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F046",
+   "work": "DeepMath-103K",
+   "title": "Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement",
+   "arxiv": "2511.16331",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F047",
+   "work": "DeepMath-103K",
+   "title": "Agon: Competitive Cross-Model RL with Implicit Rival Grading of Reasoning",
+   "arxiv": "2607.07690",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F048",
+   "work": "DeepMath-103K",
+   "title": "Knowing What to Solve Before How: Preplan Empowered LLM Mathematical Reasoning",
+   "arxiv": "2605.30245",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F049",
+   "work": "DeepMath-103K",
+   "title": "Confidence-Calibrated Small-Large Language Model Collaboration for Cost-Efficient Reasoning",
+   "arxiv": "2603.03752",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F050",
+   "work": "DeepMath-103K",
+   "title": "Distilling the Shape of Uncertainty: What On-Policy Distillation Learns and How to Predict It",
+   "arxiv": "2610.39020",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F051",
+   "work": "DeepMath-103K",
+   "title": "Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection and Rollout Replay",
+   "arxiv": "2506.05316",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F052",
+   "work": "DeepMath-103K",
+   "title": "ETR: Entropy Trend Reward for Efficient Chain-of-Thought Reasoning",
+   "arxiv": "2604.05355",
+   "steps": [
+    "没有同时满足正向与正文定位，保留原记录"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F053",
+   "work": "DeepMath-103K",
+   "title": "Reward-Aligned Distillation",
+   "arxiv": "2610.14572",
+   "steps": [
+    "补充目录未匹配或来源不可用，身份待查"
+   ],
+   "matches": [],
+   "status": "unresolved"
+  },
+  {
+   "id": "F054",
+   "work": "DeepMath-103K",
+   "title": "Parallel Test-Time Scaling with Multi-Sequence Verifiers",
+   "arxiv": "2603.03417",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "F055",
+   "work": "DeepMath-103K",
+   "title": "Efficient Paths and Dense Rewards: Probabilistic Flow Reasoning for Large Language Models",
+   "arxiv": "2601.09260",
+   "steps": [
+    "缺少清晰的采用或复用语句、主锚点，或原判待复核"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C001",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+   "arxiv": "2506.06941",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C002",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "O1-Pruner: Length-Harmonizing Fine-Tuning for O1-Like Reasoning Pruning",
+   "arxiv": "2501.12570",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C003",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "Understanding LLM Scientific Reasoning through Promptings and Model's Explanation on the Answers",
+   "arxiv": "2505.01482",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C004",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "DeepDiver: Adaptive Web-Search Intensity Scaling via Reinforcement Learning",
+   "arxiv": "2505.24332",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C005",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models",
+   "arxiv": "2611.40077",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C006",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "KTAE: A Model-Free Algorithm to Key-Tokens Advantage Estimation in Mathematical Reasoning",
+   "arxiv": "2505.16826",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C007",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking",
+   "arxiv": "2512.07086",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C008",
+   "work": "Do-NOT-Think-That-Much",
+   "title": "Efficient Test-Time Scaling via Self-Calibration",
+   "arxiv": "2503.00031",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C009",
+   "work": "DeepMath-103K",
+   "title": "MOPD-Router: Rethinking Teacher Routing in Multi-Teacher On-Policy Distillation",
+   "arxiv": "2609.30837",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C010",
+   "work": "DeepMath-103K",
+   "title": "Nice Fold or Hero Call: Learning Budget-Efficient Thinking for Adaptive Reasoning",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C011",
+   "work": "EHTS",
+   "title": "Advanced Sign Language Video Generation with Compressed and Quantized Multi-Condition Tokenization",
+   "arxiv": "2506.15980",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C012",
+   "work": "EHTS",
+   "title": "A cross-domain topic recommendation system for enhancing media-academic exchange in cybersecurity",
+   "arxiv": "",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C015",
+   "work": "EHTS",
+   "title": "CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing",
+   "arxiv": "2502.01976",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  },
+  {
+   "id": "C017",
+   "work": "EHTS",
+   "title": "New Trends for Modern Machine Translation with Large Reasoning Models",
+   "arxiv": "2503.10351",
+   "steps": [
+    "覆盖样本不并入发现层"
+   ],
+   "matches": [],
+   "status": "stop"
+  }
+ ]
+}

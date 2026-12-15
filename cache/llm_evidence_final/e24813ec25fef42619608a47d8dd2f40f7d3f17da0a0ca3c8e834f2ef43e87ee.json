@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e24813ec25fef42619608a47d8dd2f40f7d3f17da0a0ca3c8e834f2ef43e87ee",
+  "created_at": "2026-12-15T02:31:44+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F059-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"For the Flow Matching component, we employ the Diffusion Transformer (DiT) architecture from F5-TTS [ 3 ] , comprising approximately 300 million parameters.\", \"rationale\": \"The citing paper explicitly employs the DiT architecture from F5-TTS as the Flow Matching component of its own system, indicating component/backbone use rather than a baseline or external tool.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 45,
+    "output_tokens": 348,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "91957435c7a46bee080fdfc0fa829429b0056c5a102dcebcbf099423b91fd957",
+  "created_at": "2026-12-15T02:34:22+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F046-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For training datasets, we randomly sample 10K pieces from DeepMath-103K ( He et al. 2025 ) following previous work ( Dai et al. 2025 ) .\", \"rationale\": \"The citing paper explicitly samples training data from DeepMath-103K, so the target dataset is used as a training resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 36,
+    "output_tokens": 231,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

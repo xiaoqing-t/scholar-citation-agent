@@ -648,10 +648,31 @@ def build_report(out_dir: Path) -> _Doc:
             f"人工配置项：{manual_items}",
         ]
     )
+    pipeline_note = (
+        "pipeline 为 marker-first + 规则判定（`--no-llm`）。"
+        if manifest.get("no_llm")
+        else "pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。"
+    )
     doc.p(
         f"> 阶段：{_phase_label(config, manifest)}。只给 scholar + scope；"
         "代表作、别名、field keywords、身份门全部自动生成；"
-        "pipeline 为 marker-first + 规则判定（`--no-llm`）。"
+        + pipeline_note
+    )
+
+    doc.h2("摘要")
+    doc.p(
+        f"本次调研覆盖 {len(works)} 篇代表作、{len(rows)} 条证据；"
+        f"{counting['located']} 条完成正文定位，{counting['positive']} 条候选正向。"
+    )
+    summaries_top = _read_json(out_dir / "work_summaries.json", []) or []
+    if summaries_top:
+        for item in summaries_top:
+            doc.p(f"**{item.get('work_key') or '—'}**：{item.get('summary') or '—'}")
+    else:
+        doc.p("逐篇摘要见 §4；本次未生成代表作摘要。")
+    doc.p(
+        "所有结论限定于实际核查材料；not_cited、paywalled、context_only、needs_review "
+        "单独记录，不当作「没有引用」。"
     )
 
     # 0 ------------------------------------------------------------------
@@ -952,17 +973,25 @@ def build_report(out_dir: Path) -> _Doc:
         "以下计数全部从 `fulltext_sources.json` 的 `citing_papers` 现算；"
         "每篇选中施引论文一行，状态与全文源互不混淆。"
     )
-    dist_rows = [
-        [FULLTEXT_SOURCE_LABELS[key], _as_int(ft["sources"].get(key))]
-        for key in CANONICAL_FULLTEXT_SOURCES
-    ]
+    dist_rows = []
+    observed_legal = []
+    for key in CANONICAL_FULLTEXT_SOURCES:
+        count = _as_int(ft["sources"].get(key))
+        if count <= 0:
+            continue
+        dist_rows.append([FULLTEXT_SOURCE_LABELS[key], count])
+        if key not in ("none", "publisher_paywall", "Crossref"):
+            observed_legal.append(FULLTEXT_SOURCE_LABELS[key])
+    if not dist_rows:
+        dist_rows = [["其他/未知", 0]]
     doc.table(["全文源", "施引论文数"], dist_rows)
     statuses = ft["statuses"]
+    legal_text = "、".join(observed_legal) or "作者主页 / arXiv / OA"
     doc.p(
         f"citing_papers={ft['selected']}；located={ft['located']}；positive={ft['positive']}；"
         f"paywalled={ft['paywalled']}（publisher_paywall 源）；"
         f"Crossref-only={ft['crossref_only']}（Crossref 源）。"
-        "BCMI / 作者主页 / arXiv / IOP / OA 为合法全文源；"
+        f"{legal_text} 为合法全文源；"
         "IEEE/ACM/T&F 等出版社付费墙只记 paywalled，不抓全文。"
     )
     doc.p(

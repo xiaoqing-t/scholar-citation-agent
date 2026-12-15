@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "635d899ef339796f9e84d937d25cd31b951623c9b2504274cdb2181db8360870",
+  "created_at": "2026-12-15T02:29:50+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F004-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream\", \"rationale\": \"The citing paper explicitly chooses LGESQL as its downstream model/parser, indicating adoption as a core model component rather than merely listing it as related work or a baseline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 112,
+    "output_tokens": 1235,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

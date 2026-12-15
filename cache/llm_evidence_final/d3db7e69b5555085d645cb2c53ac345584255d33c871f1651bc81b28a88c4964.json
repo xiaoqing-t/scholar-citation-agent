@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d3db7e69b5555085d645cb2c53ac345584255d33c871f1651bc81b28a88c4964",
+  "created_at": "2026-12-15T02:32:36+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F096-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We train a shared phoneme-based TTS model from scratch with the F5-TTS architecture [2] on naturally recorded Arabic, French, Italian, and Portuguese speech.\", \"rationale\": \"The citing paper explicitly uses the F5-TTS architecture as the architecture for its own trained TTS model, indicating component/backbone use rather than a baseline or external resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 34,
+    "output_tokens": 528,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

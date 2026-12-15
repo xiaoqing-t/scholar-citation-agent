@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e9f0ce390c727c83d56e86edb71c70ce1d81b1f8ac4c3f72207fdd8f73da0af0",
+  "created_at": "2026-12-15T02:34:33+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C011-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"COMET is widely used for machine translation tasks [ 19 , 1 , 24 ] and is considered more suitable than BLEU and ROUGE.\", \"rationale\": \"The window is a generic citation supporting a statement about the COMET metric; the target is not named, used, extended, evaluated, or otherwise connected to the citing paper's method.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1298,
+    "output_tokens": 1079,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

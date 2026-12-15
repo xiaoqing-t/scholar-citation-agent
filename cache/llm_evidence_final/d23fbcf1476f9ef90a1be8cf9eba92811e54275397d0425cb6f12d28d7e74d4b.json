@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d23fbcf1476f9ef90a1be8cf9eba92811e54275397d0425cb6f12d28d7e74d4b",
+  "created_at": "2026-12-15T02:34:14+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F019-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"Training uses problems and ground truths from DeepMath-103k ( He et al., 2026 ) .\", \"rationale\": \"The citing paper explicitly states that its training uses problems and ground truths from DeepMath-103k, indicating use of the target dataset for training/evaluation material.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 54,
+    "output_tokens": 325,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

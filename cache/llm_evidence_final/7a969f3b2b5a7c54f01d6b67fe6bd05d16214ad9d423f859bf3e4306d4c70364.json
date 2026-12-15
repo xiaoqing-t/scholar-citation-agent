@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "7a969f3b2b5a7c54f01d6b67fe6bd05d16214ad9d423f859bf3e4306d4c70364",
+  "created_at": "2026-12-15T02:34:12+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F013-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We perform online RL-based finetuning using DeepMath-103k [ 12 ] .\", \"rationale\": \"The citing paper explicitly states that it performs online RL-based finetuning using DeepMath-103k, so the target dataset is used for training/finetuning rather than merely mentioned.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 23,
+    "output_tokens": 296,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

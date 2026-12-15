@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "ac8b14d603812aff2fa0f491a1179d1fe6a1d33f15efa8d60adc174394d53056",
+  "created_at": "2026-12-15T02:31:09+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F022-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"For C4, we use F5-TTS [ 25 ] to synthesize sampled sentences ( ∼ \\\\sim 2M).\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf speech synthesis model to generate sampled C4 sentences for its modality-gap study, not as its own core model or backbone.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 88,
+    "output_tokens": 340,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

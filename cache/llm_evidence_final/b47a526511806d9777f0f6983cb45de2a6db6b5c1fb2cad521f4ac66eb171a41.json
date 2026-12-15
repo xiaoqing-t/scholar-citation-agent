@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b47a526511806d9777f0f6983cb45de2a6db6b5c1fb2cad521f4ac66eb171a41",
+  "created_at": "2026-12-15T02:29:54+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"C012-Q1\",\"relation\":\"background\",\"polarity\":\"neutral\",\"resource_kind\":\"na\",\"evidence_span\":\"Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) .\",\"rationale\":\"The window is a generic related-work categorization of task-oriented dialogue systems; it does not specifically describe using, extending, evaluating, or adopting the target model.\",\"confidence\":\"high\"}",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 917,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

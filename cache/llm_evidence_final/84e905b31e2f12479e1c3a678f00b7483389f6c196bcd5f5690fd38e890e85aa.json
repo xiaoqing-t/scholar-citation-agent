@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "84e905b31e2f12479e1c3a678f00b7483389f6c196bcd5f5690fd38e890e85aa",
+  "created_at": "2026-12-15T02:32:56+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F075-Q1\", \"relation\": \"resource_model\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"We choose two state-of-the-art systems that showed to produce very human-like sounding speech [ 19 ] : F5-TTS [ 3 ] and StyleTTS2 [ 13 ] .\", \"rationale\": \"The citing paper selects F5-TTS as one of two off-the-shelf TTS systems whose generated speech is analyzed for speech-quality/artifact localization, rather than using it as its own backbone or extending it. The clause also describes F5-TTS positively as state-of-the-art and producing very human-like speech.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 183,
+    "output_tokens": 843,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

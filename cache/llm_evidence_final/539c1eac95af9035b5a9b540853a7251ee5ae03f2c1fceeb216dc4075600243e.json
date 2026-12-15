@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "539c1eac95af9035b5a9b540853a7251ee5ae03f2c1fceeb216dc4075600243e",
+  "created_at": "2026-12-15T02:31:59+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F071-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Based on these criteria, we select the following open-source models: StyleTTS2 [ 8 ] , XTTS [ 9 ] , GPT-SoVITS [ 10 ] , F5-TTS [ 11 ] , and VoiceCraft [ 12 ] .\", \"rationale\": \"The citing paper selects F5-TTS as one of several open-source TTS models to evaluate in a TTS human-fooling-rate study. It is used as an off-the-shelf evaluation subject/model, not as the citing paper's own component or as a baseline for a proposed system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 64,
+    "output_tokens": 680,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

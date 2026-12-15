@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "75157ecb50c2dc3c76cbea79e29e1e4527b5d8233ad5927832bdc3acb007b5f2",
+  "created_at": "2026-12-15T02:32:15+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F088-Q2\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"We selected publicly available zero-shot TTS models with full-stream or duration-control capabilities as baselines. MaskGCT [ 11 ] and F5-TTS [ 27 ] are non-autoregressive (NAR) models, while VoiceStar [ 12 ] and Spark-TTS [ 9 ] are autoregressive (AR) models with explicit duration control.\", \"rationale\": \"F5-TTS is explicitly listed among the zero-shot TTS models selected as baselines and is characterized only for comparison, not adopted as a component or extended.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 33,
+    "output_tokens": 1043,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

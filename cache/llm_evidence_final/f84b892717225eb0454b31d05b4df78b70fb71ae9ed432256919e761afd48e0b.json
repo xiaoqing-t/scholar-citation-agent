@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f84b892717225eb0454b31d05b4df78b70fb71ae9ed432256919e761afd48e0b",
+  "created_at": "2026-12-15T02:31:08+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F013-Q1\", \"relation\": \"extension\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Built upon F5-TTS [ 8 ] , a flow-matching-based zero-shot TTS framework that operates in the mel-spectrogram domain via masked audio infilling [ 7 ] , the system introduces two core components to enable environment-aware generation: an SES module (Fig. 3 ) for disentangling speaker and environment information and environment conditioning mechanism in the TTS module (Fig. 2 ) for controllable recombination.\", \"rationale\": \"The citing paper explicitly says its system is built upon F5-TTS and introduces new components for environment-aware generation, indicating that F5-TTS is the foundation being extended.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 57,
+    "output_tokens": 1099,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

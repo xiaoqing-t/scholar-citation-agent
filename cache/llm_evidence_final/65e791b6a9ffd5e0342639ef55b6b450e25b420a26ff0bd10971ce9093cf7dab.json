@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "65e791b6a9ffd5e0342639ef55b6b450e25b420a26ff0bd10971ce9093cf7dab",
+  "created_at": "2026-12-15T02:32:39+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F100-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"For TTS augmentation, we utilized the pre-trained F5-TTS-Vietnamese-100h model [15], released on Hugging Face.\", \"rationale\": \"The citing paper uses the pre-trained F5-TTS model off-the-shelf for TTS augmentation, i.e., to generate data for its spoofing-aware speaker verification task, rather than as its own core backbone or as an extension.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 31,
+    "output_tokens": 330,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

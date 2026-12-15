@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "8a954e619811dd12080774ec9ae76709ebf6880baf5d0cd361c4c329677eab1b",
+  "created_at": "2026-12-15T02:34:18+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"F034-Q1\",\"relation\":\"resource_dataset\",\"polarity\":\"neutral\",\"resource_kind\":\"dataset\",\"evidence_span\":\"For mathematics, we train on DeepMath-103K problems with difficulty scores of at least 6 ( He et al., 2025 ) , using a DAPO-style boxed-answer verifier ( Yu et al., 2025 ) .\",\"rationale\":\"The citing paper explicitly says it trains on DeepMath-103K problems, using the target dataset as a training resource.\",\"confidence\":\"high\"}",
+  "usage": {
+    "input_tokens": 83,
+    "output_tokens": 393,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

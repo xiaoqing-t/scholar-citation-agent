@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6d62d35aa6767e75273ae004c880a5eb5a8636eccc8712dd2cdcab2134cf7970",
+  "created_at": "2026-12-15T02:34:16+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F018-Q3\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"with 25 25 K samples from DeepMath-103K ( He et al., 2025 ) (MIT license), drawn from a broader pool of competition and university-level material\", \"rationale\": \"The citing paper explicitly mixes samples from DeepMath-103K with another math dataset to form its training instances, so the target dataset is used as training data.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 70,
+    "output_tokens": 695,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1920
+  }
+}

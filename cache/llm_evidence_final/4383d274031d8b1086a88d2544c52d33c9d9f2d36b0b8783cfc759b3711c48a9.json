@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "4383d274031d8b1086a88d2544c52d33c9d9f2d36b0b8783cfc759b3711c48a9",
+  "created_at": "2026-12-15T02:34:23+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F049-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We construct our training and in-domain evaluation sets by randomly sampling from the DeepMath-103K He et al. (2025) dataset\", \"rationale\": \"The citing paper explicitly samples its own training and in-domain evaluation data from the target dataset, so the target is used as a dataset resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 60,
+    "output_tokens": 277,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

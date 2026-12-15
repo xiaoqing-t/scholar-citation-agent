@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "3ba834b30357078aaa9d8b3896b1cc14bf47c066b13b6630accf8be7f06a3e89",
+  "created_at": "2026-12-15T02:34:25+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F054-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"The DeepMath-103K dataset [ 13 ] is used for training and validation of MSV and Probe, and evaluation is conducted on MATH [ 14 ] , OlympiadBench [ 12 , OB;] , AMC12, AIME, and Omni-MATH [ 9 , OM;] .\", \"rationale\": \"The citing paper explicitly uses DeepMath-103K for training and validation of its verifier components, so the target dataset functions as a training/evaluation resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 119,
+    "output_tokens": 345,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

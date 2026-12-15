@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "0eb80b2db45896a7bce457624050d5f39caa12fb1e9cf5f60c8730b0ee62be55",
+  "created_at": "2026-12-15T02:34:10+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F008-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"(i) Original Data : We use DeepMath-103K ( He et al., 2025 ) , a large-scale dataset of challenging mathematical problems spanning Algebra, Calculus, and Geometry.\", \"rationale\": \"The citing paper explicitly states that it uses DeepMath-103K as original training data for end-to-end training, so the target dataset is used as a resource dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 78,
+    "output_tokens": 221,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

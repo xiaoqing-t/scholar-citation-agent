@@ -1,0 +1,1817 @@
+{
+  "schema_version": "2.3",
+  "phase": "phaseA_input_only",
+  "generated_at": "2026-12-12T14:30:37+08:00",
+  "scholar": {
+    "name": "王瑞",
+    "name_en": "Rui Wang",
+    "institution": "上海交通大学",
+    "homepage": "https://wangruinlp.github.io/",
+    "orcid": "0000-0001-8007-2503",
+    "s2_author_id": "",
+    "author_ids": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "author_ids_input": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "author_id_audit": [
+      {
+        "id": "A5100431149",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University",
+          "作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0001-8007-2503",
+        "orcid_match": null,
+        "institutions": [
+          "Huaqiao University",
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 265,
+        "cited_by_count": 7005,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 47,
+        "work_affiliation_ratio": 0.235,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 8
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 7
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 5
+          },
+          {
+            "topic": "Sentiment Analysis and Opinion Mining",
+            "count": 2
+          },
+          {
+            "topic": "Domain Adaptation and Few-Shot Learning",
+            "count": 2
+          },
+          {
+            "topic": "Hate Speech and Cyberbullying Detection",
+            "count": 1
+          },
+          {
+            "topic": "Translation Studies and Practices",
+            "count": 1
+          },
+          {
+            "topic": "Emotion and Mood Recognition",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+            "year": 2024,
+            "cited_by_count": 297,
+            "openalex_id": "W4392616472"
+          },
+          {
+            "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+            "year": 2025,
+            "cited_by_count": 168,
+            "openalex_id": "W4407922851"
+          },
+          {
+            "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+            "year": 2014,
+            "cited_by_count": 82,
+            "openalex_id": "W1977967056"
+          },
+          {
+            "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+            "year": 2020,
+            "cited_by_count": 71,
+            "openalex_id": "W3115467422"
+          },
+          {
+            "title": "Text Compression-aided Transformer Encoding",
+            "year": 2021,
+            "cited_by_count": 60,
+            "openalex_id": "W3128933491"
+          },
+          {
+            "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+            "year": 2010,
+            "cited_by_count": 56,
+            "openalex_id": "W2157987771"
+          },
+          {
+            "title": "Universal Multimodal Representation for Language Understanding",
+            "year": 2023,
+            "cited_by_count": 53,
+            "openalex_id": "W4313591130"
+          },
+          {
+            "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+            "year": 2014,
+            "cited_by_count": 50,
+            "openalex_id": "W2121870595"
+          },
+          {
+            "title": "Bilingual Continuous-Space Language Model Growing for Statistical Machine Translation",
+            "year": 2015,
+            "cited_by_count": 32,
+            "openalex_id": "W2155173537"
+          },
+          {
+            "title": "Integrating Prior Translation Knowledge Into Neural Machine Translation",
+            "year": 2021,
+            "cited_by_count": 30,
+            "openalex_id": "W4206537707"
+          },
+          {
+            "title": "Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning",
+            "year": 2024,
+            "cited_by_count": 27,
+            "openalex_id": "W4404782168"
+          },
+          {
+            "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+            "year": 2013,
+            "cited_by_count": 26,
+            "openalex_id": "W2252186615"
+          },
+          {
+            "title": "Neural Network Language Model for Chinese Pinyin Input Method Engine.",
+            "year": 2015,
+            "cited_by_count": 22,
+            "openalex_id": "W2398174936"
+          },
+          {
+            "title": "Graph-Based Bilingual Word Embedding for Statistical Machine Translation",
+            "year": 2018,
+            "cited_by_count": 21,
+            "openalex_id": "W3121416198"
+          },
+          {
+            "title": "Leveraging Word Guessing Games to Assess the Intelligence of Large Language Models",
+            "year": 2023,
+            "cited_by_count": 20,
+            "openalex_id": "W4388184869"
+          },
+          {
+            "title": "Penalty Decoding: Well Suppress the Self-Reinforcement Effect in Open-Ended Text Generation",
+            "year": 2023,
+            "cited_by_count": 19,
+            "openalex_id": "W4389519466"
+          },
+          {
+            "title": "Connecting Phrase based Statistical Machine Translation Adaptation",
+            "year": 2016,
+            "cited_by_count": 16,
+            "openalex_id": "W2499786410"
+          },
+          {
+            "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+            "year": 2014,
+            "cited_by_count": 16,
+            "openalex_id": "W2074414901"
+          },
+          {
+            "title": "Unsupervised Sign Language Translation and Generation",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4402669800"
+          },
+          {
+            "title": "A Machine Learning Method to Distinguish Machine Translation from Human Translation",
+            "year": 2015,
+            "cited_by_count": 15,
+            "openalex_id": "W2395826315"
+          }
+        ],
+        "accepted_works_total": 47,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5092029646",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University",
+          "作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 4 作品中 2 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 2 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0002-2006-7742",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Peking University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 848,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 1,
+        "work_affiliation_ratio": 0.25,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Artificial Intelligence Applications",
+            "count": 1
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+            "year": 2025,
+            "cited_by_count": 785,
+            "openalex_id": "W4405957960"
+          }
+        ],
+        "accepted_works_total": 1,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5092013127",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 5 作品中 3 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 3 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0009-0003-0840-7008",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 687,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 3,
+        "work_affiliation_ratio": 0.6,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Mathematics, Computing, and Information Processing",
+            "count": 1
+          },
+          {
+            "topic": "Mathematics Education and Pedagogy",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Text Analysis Techniques",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2026,
+            "cited_by_count": 379,
+            "openalex_id": "W4416052877"
+          },
+          {
+            "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+            "year": 2023,
+            "cited_by_count": 169,
+            "openalex_id": "W4385572068"
+          },
+          {
+            "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+            "year": 2025,
+            "cited_by_count": 20,
+            "openalex_id": "W4414928248"
+          }
+        ],
+        "accepted_works_total": 3,
+        "accepted_works_truncated": false
+      }
+    ],
+    "disambiguation": {
+      "route": "author_id_identity_gate",
+      "status": "resolved",
+      "evidence": [
+        "已用输入 author id 消歧（3 个 id，合并作者作品）",
+        "身份质量门：accepted 3 / suspect 0 / rejected 0；只把 accepted id 写入 config。"
+      ],
+      "candidates_considered": [
+        {
+          "id": "A5100431149",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0000-0001-8007-2503",
+          "works_count": 265,
+          "cited_by_count": 7005,
+          "institutions": [
+            "Huaqiao University",
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_707d2bc2cc46bd8796aa8ec0.json"
+        },
+        {
+          "id": "A5092029646",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0000-0002-2006-7742",
+          "works_count": 5,
+          "cited_by_count": 848,
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Peking University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_d7f1134f14ea1d1ab411e2e6.json"
+        },
+        {
+          "id": "A5092013127",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0009-0003-0840-7008",
+          "works_count": 5,
+          "cited_by_count": 687,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_53cb5f692e57d58b4e29638a.json"
+        }
+      ],
+      "needs_manual_confirmation": false,
+      "accepted_ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "identity_gate_version": "identity_gate_v1"
+    }
+  },
+  "input": {
+    "input_path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\configs\\input_wangrui.json",
+    "override_keys": [],
+    "manual_config_items": 0,
+    "used_seed_works": false,
+    "used_aliases": false,
+    "used_field_keywords": false,
+    "used_roster": false
+  },
+  "identity": {
+    "route": "author_id_identity_gate",
+    "status": "resolved",
+    "selected": {
+      "ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "names": [
+        "Rui Wang"
+      ],
+      "orcid": "0000-0001-8007-2503",
+      "institutions": [
+        "Huaqiao University",
+        "Peking University",
+        "Shanghai Jiao Tong University"
+      ],
+      "works_count": 275,
+      "cited_by_count": 8540
+    },
+    "needs_manual_choice": false,
+    "notes": [
+      "已用输入 author id 消歧（3 个 id，合并作者作品）",
+      "身份质量门：accepted 3 / suspect 0 / rejected 0；只把 accepted id 写入 config。"
+    ],
+    "accepted_ids": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "suspect_ids": [],
+    "rejected_ids": [],
+    "author_id_audit": [
+      {
+        "id": "A5100431149",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University",
+          "作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0001-8007-2503",
+        "orcid_match": null,
+        "institutions": [
+          "Huaqiao University",
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 265,
+        "cited_by_count": 7005,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 47,
+        "work_affiliation_ratio": 0.235,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 8
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 7
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 5
+          },
+          {
+            "topic": "Sentiment Analysis and Opinion Mining",
+            "count": 2
+          },
+          {
+            "topic": "Domain Adaptation and Few-Shot Learning",
+            "count": 2
+          },
+          {
+            "topic": "Hate Speech and Cyberbullying Detection",
+            "count": 1
+          },
+          {
+            "topic": "Translation Studies and Practices",
+            "count": 1
+          },
+          {
+            "topic": "Emotion and Mood Recognition",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+            "year": 2024,
+            "cited_by_count": 297,
+            "openalex_id": "W4392616472"
+          },
+          {
+            "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+            "year": 2025,
+            "cited_by_count": 168,
+            "openalex_id": "W4407922851"
+          },
+          {
+            "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+            "year": 2014,
+            "cited_by_count": 82,
+            "openalex_id": "W1977967056"
+          },
+          {
+            "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+            "year": 2020,
+            "cited_by_count": 71,
+            "openalex_id": "W3115467422"
+          },
+          {
+            "title": "Text Compression-aided Transformer Encoding",
+            "year": 2021,
+            "cited_by_count": 60,
+            "openalex_id": "W3128933491"
+          },
+          {
+            "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+            "year": 2010,
+            "cited_by_count": 56,
+            "openalex_id": "W2157987771"
+          },
+          {
+            "title": "Universal Multimodal Representation for Language Understanding",
+            "year": 2023,
+            "cited_by_count": 53,
+            "openalex_id": "W4313591130"
+          },
+          {
+            "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+            "year": 2014,
+            "cited_by_count": 50,
+            "openalex_id": "W2121870595"
+          },
+          {
+            "title": "Bilingual Continuous-Space Language Model Growing for Statistical Machine Translation",
+            "year": 2015,
+            "cited_by_count": 32,
+            "openalex_id": "W2155173537"
+          },
+          {
+            "title": "Integrating Prior Translation Knowledge Into Neural Machine Translation",
+            "year": 2021,
+            "cited_by_count": 30,
+            "openalex_id": "W4206537707"
+          },
+          {
+            "title": "Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning",
+            "year": 2024,
+            "cited_by_count": 27,
+            "openalex_id": "W4404782168"
+          },
+          {
+            "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+            "year": 2013,
+            "cited_by_count": 26,
+            "openalex_id": "W2252186615"
+          },
+          {
+            "title": "Neural Network Language Model for Chinese Pinyin Input Method Engine.",
+            "year": 2015,
+            "cited_by_count": 22,
+            "openalex_id": "W2398174936"
+          },
+          {
+            "title": "Graph-Based Bilingual Word Embedding for Statistical Machine Translation",
+            "year": 2018,
+            "cited_by_count": 21,
+            "openalex_id": "W3121416198"
+          },
+          {
+            "title": "Leveraging Word Guessing Games to Assess the Intelligence of Large Language Models",
+            "year": 2023,
+            "cited_by_count": 20,
+            "openalex_id": "W4388184869"
+          },
+          {
+            "title": "Penalty Decoding: Well Suppress the Self-Reinforcement Effect in Open-Ended Text Generation",
+            "year": 2023,
+            "cited_by_count": 19,
+            "openalex_id": "W4389519466"
+          },
+          {
+            "title": "Connecting Phrase based Statistical Machine Translation Adaptation",
+            "year": 2016,
+            "cited_by_count": 16,
+            "openalex_id": "W2499786410"
+          },
+          {
+            "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+            "year": 2014,
+            "cited_by_count": 16,
+            "openalex_id": "W2074414901"
+          },
+          {
+            "title": "Unsupervised Sign Language Translation and Generation",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4402669800"
+          },
+          {
+            "title": "A Machine Learning Method to Distinguish Machine Translation from Human Translation",
+            "year": 2015,
+            "cited_by_count": 15,
+            "openalex_id": "W2395826315"
+          }
+        ],
+        "accepted_works_total": 47,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5092029646",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University",
+          "作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 4 作品中 2 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 2 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0002-2006-7742",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Peking University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 848,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 1,
+        "work_affiliation_ratio": 0.25,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Artificial Intelligence Applications",
+            "count": 1
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+            "year": 2025,
+            "cited_by_count": 785,
+            "openalex_id": "W4405957960"
+          }
+        ],
+        "accepted_works_total": 1,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5092013127",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 5 作品中 3 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 3 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0009-0003-0840-7008",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 687,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 3,
+        "work_affiliation_ratio": 0.6,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Mathematics, Computing, and Information Processing",
+            "count": 1
+          },
+          {
+            "topic": "Mathematics Education and Pedagogy",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Text Analysis Techniques",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2026,
+            "cited_by_count": 379,
+            "openalex_id": "W4416052877"
+          },
+          {
+            "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+            "year": 2023,
+            "cited_by_count": 169,
+            "openalex_id": "W4385572068"
+          },
+          {
+            "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+            "year": 2025,
+            "cited_by_count": 20,
+            "openalex_id": "W4414928248"
+          }
+        ],
+        "accepted_works_total": 3,
+        "accepted_works_truncated": false
+      }
+    ],
+    "topic_profile": {
+      "version": "identity_gate_v1",
+      "method": "cross_id",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "topic_id_counts": {
+        "Topic Modeling": 3,
+        "Natural Language Processing Techniques": 3,
+        "Multimodal Machine Learning Applications": 1,
+        "Speech Recognition and Synthesis": 1,
+        "Translation Studies and Practices": 1,
+        "Advanced MRI Techniques and Applications": 1,
+        "Advanced Text Analysis Techniques": 1,
+        "Artificial Intelligence Applications": 1,
+        "Cognitive Radio Networks and Spectrum Sensing": 1,
+        "Energy Harvesting in Wireless Networks": 1,
+        "Mathematics Education and Pedagogy": 1,
+        "Mathematics, Computing, and Information Processing": 1,
+        "Medical Image Segmentation Techniques": 1,
+        "Radar Systems and Signal Processing": 1,
+        "Retinal Imaging and Analysis": 1
+      },
+      "topic_work_counts": {
+        "Topic Modeling": 13,
+        "Natural Language Processing Techniques": 12,
+        "Multimodal Machine Learning Applications": 4,
+        "Speech Recognition and Synthesis": 4,
+        "Translation Studies and Practices": 2,
+        "Advanced MRI Techniques and Applications": 1,
+        "Advanced Text Analysis Techniques": 1,
+        "Artificial Intelligence Applications": 1,
+        "Cognitive Radio Networks and Spectrum Sensing": 1,
+        "Energy Harvesting in Wireless Networks": 1,
+        "Mathematics Education and Pedagogy": 1,
+        "Mathematics, Computing, and Information Processing": 1,
+        "Medical Image Segmentation Techniques": 1,
+        "Radar Systems and Signal Processing": 1,
+        "Retinal Imaging and Analysis": 1
+      },
+      "identity_strong_works": 51,
+      "topic_works": 15,
+      "source_ids": [
+        "A5092013127",
+        "A5092029646",
+        "A5100431149"
+      ]
+    },
+    "identity_gate_version": "identity_gate_v1"
+  },
+  "works_report": {
+    "route": "openalex_author_works",
+    "author_ids": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "per_author": [
+      {
+        "author_id": "A5100431149",
+        "count": 200,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_594382d742e8af6b27f62bba.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5100431149&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      },
+      {
+        "author_id": "A5092029646",
+        "count": 4,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_5670b012d154f5e6f43bf958.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5092029646&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      },
+      {
+        "author_id": "A5092013127",
+        "count": 5,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_16cf6f60a526741520247b5f.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5092013127&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      }
+    ],
+    "failures": [],
+    "works_collected": 209,
+    "works_before_dedupe": 209,
+    "works_by_author_counts": {
+      "A5100431149": 200,
+      "A5092029646": 4,
+      "A5092013127": 5
+    },
+    "s2_fallback": {},
+    "identity_gate": {
+      "accepted_ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "topic_profile": {
+        "version": "identity_gate_v1",
+        "method": "cross_id",
+        "topics": [
+          "Topic Modeling",
+          "Natural Language Processing Techniques",
+          "Multimodal Machine Learning Applications"
+        ],
+        "topic_id_counts": {
+          "Topic Modeling": 3,
+          "Natural Language Processing Techniques": 3,
+          "Multimodal Machine Learning Applications": 1,
+          "Speech Recognition and Synthesis": 1,
+          "Translation Studies and Practices": 1,
+          "Advanced MRI Techniques and Applications": 1,
+          "Advanced Text Analysis Techniques": 1,
+          "Artificial Intelligence Applications": 1,
+          "Cognitive Radio Networks and Spectrum Sensing": 1,
+          "Energy Harvesting in Wireless Networks": 1,
+          "Mathematics Education and Pedagogy": 1,
+          "Mathematics, Computing, and Information Processing": 1,
+          "Medical Image Segmentation Techniques": 1,
+          "Radar Systems and Signal Processing": 1,
+          "Retinal Imaging and Analysis": 1
+        },
+        "topic_work_counts": {
+          "Topic Modeling": 13,
+          "Natural Language Processing Techniques": 12,
+          "Multimodal Machine Learning Applications": 4,
+          "Speech Recognition and Synthesis": 4,
+          "Translation Studies and Practices": 2,
+          "Advanced MRI Techniques and Applications": 1,
+          "Advanced Text Analysis Techniques": 1,
+          "Artificial Intelligence Applications": 1,
+          "Cognitive Radio Networks and Spectrum Sensing": 1,
+          "Energy Harvesting in Wireless Networks": 1,
+          "Mathematics Education and Pedagogy": 1,
+          "Mathematics, Computing, and Information Processing": 1,
+          "Medical Image Segmentation Techniques": 1,
+          "Radar Systems and Signal Processing": 1,
+          "Retinal Imaging and Analysis": 1
+        },
+        "identity_strong_works": 51,
+        "topic_works": 15,
+        "source_ids": [
+          "A5092013127",
+          "A5092029646",
+          "A5100431149"
+        ]
+      }
+    },
+    "work_gate": {
+      "works_total": 209,
+      "accepted": 58,
+      "rejected": 151,
+      "rejected_author_missing": 0,
+      "rejected_affiliation_mismatch": 148,
+      "rejected_topic_outlier": 3,
+      "rejected_untrusted_source": 0,
+      "accepted_work_affiliation": 49,
+      "accepted_source_topic": 1,
+      "accepted_no_affiliation_field": 8,
+      "gate_version": "identity_gate_v1"
+    },
+    "works_after_gate": 58
+  },
+  "identity_gate": {
+    "version": "identity_gate_v1",
+    "topic_profile": {
+      "version": "identity_gate_v1",
+      "method": "cross_id",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "topic_id_counts": {
+        "Topic Modeling": 3,
+        "Natural Language Processing Techniques": 3,
+        "Multimodal Machine Learning Applications": 1,
+        "Speech Recognition and Synthesis": 1,
+        "Translation Studies and Practices": 1,
+        "Advanced MRI Techniques and Applications": 1,
+        "Advanced Text Analysis Techniques": 1,
+        "Artificial Intelligence Applications": 1,
+        "Cognitive Radio Networks and Spectrum Sensing": 1,
+        "Energy Harvesting in Wireless Networks": 1,
+        "Mathematics Education and Pedagogy": 1,
+        "Mathematics, Computing, and Information Processing": 1,
+        "Medical Image Segmentation Techniques": 1,
+        "Radar Systems and Signal Processing": 1,
+        "Retinal Imaging and Analysis": 1
+      },
+      "topic_work_counts": {
+        "Topic Modeling": 13,
+        "Natural Language Processing Techniques": 12,
+        "Multimodal Machine Learning Applications": 4,
+        "Speech Recognition and Synthesis": 4,
+        "Translation Studies and Practices": 2,
+        "Advanced MRI Techniques and Applications": 1,
+        "Advanced Text Analysis Techniques": 1,
+        "Artificial Intelligence Applications": 1,
+        "Cognitive Radio Networks and Spectrum Sensing": 1,
+        "Energy Harvesting in Wireless Networks": 1,
+        "Mathematics Education and Pedagogy": 1,
+        "Mathematics, Computing, and Information Processing": 1,
+        "Medical Image Segmentation Techniques": 1,
+        "Radar Systems and Signal Processing": 1,
+        "Retinal Imaging and Analysis": 1
+      },
+      "identity_strong_works": 51,
+      "topic_works": 15,
+      "source_ids": [
+        "A5092013127",
+        "A5092029646",
+        "A5100431149"
+      ]
+    },
+    "author_id_audit": [
+      {
+        "id": "A5100431149",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University",
+          "作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0001-8007-2503",
+        "orcid_match": null,
+        "institutions": [
+          "Huaqiao University",
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 265,
+        "cited_by_count": 7005,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 47,
+        "work_affiliation_ratio": 0.235,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 8
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 7
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 5
+          },
+          {
+            "topic": "Sentiment Analysis and Opinion Mining",
+            "count": 2
+          },
+          {
+            "topic": "Domain Adaptation and Few-Shot Learning",
+            "count": 2
+          },
+          {
+            "topic": "Hate Speech and Cyberbullying Detection",
+            "count": 1
+          },
+          {
+            "topic": "Translation Studies and Practices",
+            "count": 1
+          },
+          {
+            "topic": "Emotion and Mood Recognition",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+            "year": 2024,
+            "cited_by_count": 297,
+            "openalex_id": "W4392616472"
+          },
+          {
+            "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+            "year": 2025,
+            "cited_by_count": 168,
+            "openalex_id": "W4407922851"
+          },
+          {
+            "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+            "year": 2014,
+            "cited_by_count": 82,
+            "openalex_id": "W1977967056"
+          },
+          {
+            "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+            "year": 2020,
+            "cited_by_count": 71,
+            "openalex_id": "W3115467422"
+          },
+          {
+            "title": "Text Compression-aided Transformer Encoding",
+            "year": 2021,
+            "cited_by_count": 60,
+            "openalex_id": "W3128933491"
+          },
+          {
+            "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+            "year": 2010,
+            "cited_by_count": 56,
+            "openalex_id": "W2157987771"
+          },
+          {
+            "title": "Universal Multimodal Representation for Language Understanding",
+            "year": 2023,
+            "cited_by_count": 53,
+            "openalex_id": "W4313591130"
+          },
+          {
+            "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+            "year": 2014,
+            "cited_by_count": 50,
+            "openalex_id": "W2121870595"
+          },
+          {
+            "title": "Bilingual Continuous-Space Language Model Growing for Statistical Machine Translation",
+            "year": 2015,
+            "cited_by_count": 32,
+            "openalex_id": "W2155173537"
+          },
+          {
+            "title": "Integrating Prior Translation Knowledge Into Neural Machine Translation",
+            "year": 2021,
+            "cited_by_count": 30,
+            "openalex_id": "W4206537707"
+          },
+          {
+            "title": "Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning",
+            "year": 2024,
+            "cited_by_count": 27,
+            "openalex_id": "W4404782168"
+          },
+          {
+            "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+            "year": 2013,
+            "cited_by_count": 26,
+            "openalex_id": "W2252186615"
+          },
+          {
+            "title": "Neural Network Language Model for Chinese Pinyin Input Method Engine.",
+            "year": 2015,
+            "cited_by_count": 22,
+            "openalex_id": "W2398174936"
+          },
+          {
+            "title": "Graph-Based Bilingual Word Embedding for Statistical Machine Translation",
+            "year": 2018,
+            "cited_by_count": 21,
+            "openalex_id": "W3121416198"
+          },
+          {
+            "title": "Leveraging Word Guessing Games to Assess the Intelligence of Large Language Models",
+            "year": 2023,
+            "cited_by_count": 20,
+            "openalex_id": "W4388184869"
+          },
+          {
+            "title": "Penalty Decoding: Well Suppress the Self-Reinforcement Effect in Open-Ended Text Generation",
+            "year": 2023,
+            "cited_by_count": 19,
+            "openalex_id": "W4389519466"
+          },
+          {
+            "title": "Connecting Phrase based Statistical Machine Translation Adaptation",
+            "year": 2016,
+            "cited_by_count": 16,
+            "openalex_id": "W2499786410"
+          },
+          {
+            "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+            "year": 2014,
+            "cited_by_count": 16,
+            "openalex_id": "W2074414901"
+          },
+          {
+            "title": "Unsupervised Sign Language Translation and Generation",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4402669800"
+          },
+          {
+            "title": "A Machine Learning Method to Distinguish Machine Translation from Human Translation",
+            "year": 2015,
+            "cited_by_count": 15,
+            "openalex_id": "W2395826315"
+          }
+        ],
+        "accepted_works_total": 47,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5092029646",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University",
+          "作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 4 作品中 2 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 2 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0002-2006-7742",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Peking University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 848,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 1,
+        "work_affiliation_ratio": 0.25,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Artificial Intelligence Applications",
+            "count": 1
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+            "year": 2025,
+            "cited_by_count": 785,
+            "openalex_id": "W4405957960"
+          }
+        ],
+        "accepted_works_total": 1,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5092013127",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 5 作品中 3 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 3 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0009-0003-0840-7008",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 687,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 3,
+        "work_affiliation_ratio": 0.6,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Mathematics, Computing, and Information Processing",
+            "count": 1
+          },
+          {
+            "topic": "Mathematics Education and Pedagogy",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Text Analysis Techniques",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2026,
+            "cited_by_count": 379,
+            "openalex_id": "W4416052877"
+          },
+          {
+            "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+            "year": 2023,
+            "cited_by_count": 169,
+            "openalex_id": "W4385572068"
+          },
+          {
+            "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+            "year": 2025,
+            "cited_by_count": 20,
+            "openalex_id": "W4414928248"
+          }
+        ],
+        "accepted_works_total": 3,
+        "accepted_works_truncated": false
+      }
+    ],
+    "accepted_ids": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "suspect_ids": [],
+    "rejected_ids": [],
+    "work_gate": {
+      "works_total": 209,
+      "accepted": 58,
+      "rejected": 151,
+      "rejected_author_missing": 0,
+      "rejected_affiliation_mismatch": 148,
+      "rejected_topic_outlier": 3,
+      "rejected_untrusted_source": 0,
+      "accepted_work_affiliation": 49,
+      "accepted_source_topic": 1,
+      "accepted_no_affiliation_field": 8,
+      "gate_version": "identity_gate_v1"
+    }
+  },
+  "works_insufficient": false,
+  "manual_config_items": 0,
+  "auto_generated": {
+    "works": [
+      "Do-NOT-Think-That-Much",
+      "DeepMath-103K",
+      "EHTS"
+    ],
+    "aliases": {
+      "Do-NOT-Think-That-Much": [
+        "Do NOT Think That Much",
+        "DNTTM",
+        "DNTMOL"
+      ],
+      "DeepMath-103K": [
+        "DeepMath-103K"
+      ],
+      "EHTS": [
+        "Exploring Human-Like Translation Strategy",
+        "EHTS",
+        "EHTSLLM"
+      ]
+    },
+    "field_keywords": [
+      "Topic Modeling",
+      "Natural Language Processing Techniques",
+      "Artificial Intelligence Applications",
+      "Mathematics, Computing, and Information Processing",
+      "Mathematics Education and Pedagogy",
+      "Translation Studies and Practices",
+      "computational",
+      "overthinking",
+      "resources",
+      "o1-like"
+    ],
+    "selection_rule": "auto_top_cited_soft_diverse",
+    "selection_audit": {
+      "rule": "auto_top_cited_soft_diverse",
+      "pool_factor": 3,
+      "soft_replace_ratio": 0.75,
+      "dataset_like_quota": 1,
+      "method_like_min": 1,
+      "pool_size": 9,
+      "pool": [
+        {
+          "global_rank": 1,
+          "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+          "type": "method",
+          "cited_by_count": 785,
+          "selection_score": 824.25,
+          "selected": true
+        },
+        {
+          "global_rank": 2,
+          "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+          "type": "dataset",
+          "cited_by_count": 379,
+          "selection_score": 386.58,
+          "selected": true
+        },
+        {
+          "global_rank": 3,
+          "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+          "type": "model",
+          "cited_by_count": 297,
+          "selection_score": 311.85,
+          "selected": true
+        },
+        {
+          "global_rank": 4,
+          "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+          "type": "model",
+          "cited_by_count": 169,
+          "selection_score": 177.45,
+          "selected": false
+        },
+        {
+          "global_rank": 5,
+          "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+          "type": "method",
+          "cited_by_count": 168,
+          "selection_score": 176.4,
+          "selected": false
+        },
+        {
+          "global_rank": 6,
+          "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+          "type": "method",
+          "cited_by_count": 71,
+          "selection_score": 74.55,
+          "selected": false
+        },
+        {
+          "global_rank": 7,
+          "title": "Text Compression-aided Transformer Encoding",
+          "type": "method",
+          "cited_by_count": 60,
+          "selection_score": 63.0,
+          "selected": false
+        },
+        {
+          "global_rank": 8,
+          "title": "Universal Multimodal Representation for Language Understanding",
+          "type": "method",
+          "cited_by_count": 53,
+          "selection_score": 55.65,
+          "selected": false
+        },
+        {
+          "global_rank": 9,
+          "title": "Chunk-based Chinese Spelling Check with Global Optimization",
+          "type": "method",
+          "cited_by_count": 33,
+          "selection_score": 34.65,
+          "selected": false
+        }
+      ],
+      "not_selected_in_pool": [
+        {
+          "global_rank": 4,
+          "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+          "type": "model",
+          "cited_by_count": 169,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 5,
+          "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+          "type": "method",
+          "cited_by_count": 168,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 6,
+          "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+          "type": "method",
+          "cited_by_count": 71,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 7,
+          "title": "Text Compression-aided Transformer Encoding",
+          "type": "method",
+          "cited_by_count": 60,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 8,
+          "title": "Universal Multimodal Representation for Language Understanding",
+          "type": "method",
+          "cited_by_count": 53,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 9,
+          "title": "Chunk-based Chinese Spelling Check with Global Optimization",
+          "type": "method",
+          "cited_by_count": 33,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        }
+      ]
+    }
+  },
+  "roster": {
+    "path": "out\\phaseF\\wangrui\\roster\\roster_candidates.json",
+    "status": "done",
+    "candidates": 435,
+    "tiers": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 0
+    },
+    "hits": 0,
+    "top": [],
+    "note": "roster 只做身份/头衔核查，不改变证据行的 polarity。"
+  },
+  "pipeline": {
+    "exit_code": 0,
+    "evidence_total": 69,
+    "finding_evidence": 55,
+    "estimation_evidence": 14,
+    "located": 60,
+    "context_only": 6,
+    "positive": 35,
+    "unknown": 25,
+    "selected": 73,
+    "needs_review": 5,
+    "by_work": {
+      "Do-NOT-Think-That-Much": {
+        "work_key": "Do-NOT-Think-That-Much",
+        "selected": 8,
+        "finding_selected": 0,
+        "estimation_selected": 8,
+        "cue_context": 0,
+        "coverage": 8,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 8,
+        "located": 8,
+        "context_only": 0,
+        "positive": 0,
+        "unknown": 7,
+        "unclear_or_off_topic": 7,
+        "unlocated": 0,
+        "evidence_ids": [
+          "C001",
+          "C002",
+          "C003",
+          "C004",
+          "C005",
+          "C006",
+          "C007",
+          "C008"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 8
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 8,
+          "unverified": 0
+        }
+      },
+      "DeepMath-103K": {
+        "work_key": "DeepMath-103K",
+        "selected": 57,
+        "finding_selected": 55,
+        "estimation_selected": 2,
+        "cue_context": 55,
+        "coverage": 1,
+        "random": 1,
+        "fills": 0,
+        "evidence_rows": 57,
+        "located": 50,
+        "context_only": 6,
+        "positive": 35,
+        "unknown": 10,
+        "unclear_or_off_topic": 10,
+        "unlocated": 0,
+        "evidence_ids": [
+          "F001",
+          "F002",
+          "F003",
+          "F004",
+          "F005",
+          "F006",
+          "F007",
+          "F008",
+          "F009",
+          "F010",
+          "F011",
+          "F012",
+          "F013",
+          "F014",
+          "F015",
+          "F016",
+          "F017",
+          "F018",
+          "F019",
+          "F020",
+          "F021",
+          "F022",
+          "F023",
+          "F024",
+          "F025",
+          "F026",
+          "F027",
+          "F028",
+          "F029",
+          "F030",
+          "F031",
+          "F032",
+          "F033",
+          "F034",
+          "F035",
+          "F036",
+          "F037",
+          "F038",
+          "F039",
+          "F040",
+          "F041",
+          "F042",
+          "F043",
+          "F044",
+          "F045",
+          "F046",
+          "F047",
+          "F048",
+          "F049",
+          "F050",
+          "F051",
+          "F052",
+          "F053",
+          "F054",
+          "F055",
+          "C009",
+          "C010"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 57
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 57,
+          "unverified": 0
+        }
+      },
+      "EHTS": {
+        "work_key": "EHTS",
+        "selected": 8,
+        "finding_selected": 0,
+        "estimation_selected": 8,
+        "cue_context": 0,
+        "coverage": 8,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 4,
+        "located": 2,
+        "context_only": 0,
+        "positive": 0,
+        "unknown": 8,
+        "unclear_or_off_topic": 4,
+        "unlocated": 4,
+        "evidence_ids": [
+          "C011",
+          "C012",
+          "C015",
+          "C017"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 4
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 4,
+          "unverified": 0
+        }
+      }
+    },
+    "report_numbers_match": true,
+    "llm_mode": "rule_only(--no-llm)",
+    "marker_first": true,
+    "frame_empty": false,
+    "frames_empty": [],
+    "frame_empty_work_keys": []
+  },
+  "works": [
+    {
+      "work_key": "Do-NOT-Think-That-Much",
+      "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+      "year": 2025,
+      "kind": "method",
+      "kind_zh": "方法",
+      "type": "method",
+      "citation_count": 785,
+      "global_rank": 1,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 824.25,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 1，type=method（方法），cited_by_count=785，year=2025",
+      "aliases": [
+        "Do NOT Think That Much",
+        "DNTTM",
+        "DNTMOL"
+      ],
+      "alias_meta": [
+        {
+          "alias": "Do NOT Think That Much",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "DNTTM",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        },
+        {
+          "alias": "DNTMOL",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        }
+      ],
+      "field_keywords": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Artificial Intelligence Applications",
+        "computational",
+        "overthinking",
+        "resources",
+        "o1-like",
+        "during",
+        "processes",
+        "strategies"
+      ],
+      "venue": "International Conference on Machine Learning"
+    },
+    {
+      "work_key": "DeepMath-103K",
+      "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+      "year": 2026,
+      "kind": "dataset",
+      "kind_zh": "数据集",
+      "type": "dataset",
+      "citation_count": 379,
+      "global_rank": 2,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 386.58,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 2，type=dataset（数据集），cited_by_count=379，year=2026",
+      "aliases": [
+        "DeepMath-103K"
+      ],
+      "alias_meta": [
+        {
+          "alias": "DeepMath-103K",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "high"
+        }
+      ],
+      "field_keywords": [
+        "Topic Modeling",
+        "Mathematics, Computing, and Information Processing",
+        "Mathematics Education and Pedagogy",
+        "mathematical",
+        "large-scale",
+        "verifiable",
+        "reasoning",
+        "advancing"
+      ],
+      "venue": "International Conference on Learning Representations"
+    },
+    {
+      "work_key": "EHTS",
+      "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+      "year": 2024,
+      "kind": "model",
+      "kind_zh": "模型/系统",
+      "type": "model",
+      "citation_count": 297,
+      "global_rank": 3,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 311.85,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 3，type=model（模型/系统），cited_by_count=297，year=2024",
+      "aliases": [
+        "Exploring Human-Like Translation Strategy",
+        "EHTS",
+        "EHTSLLM"
+      ],
+      "alias_meta": [
+        {
+          "alias": "Exploring Human-Like Translation Strategy",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "EHTS",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        },
+        {
+          "alias": "EHTSLLM",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        }
+      ],
+      "field_keywords": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Translation Studies and Practices",
+        "translation",
+        "human",
+        "process",
+        "maps",
+        "have",
+        "aspects",
+        "selection"
+      ],
+      "venue": "Transactions of the Association for Computational Linguistics"
+    }
+  ]
+}

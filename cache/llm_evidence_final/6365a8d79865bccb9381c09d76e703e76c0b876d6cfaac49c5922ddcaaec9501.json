@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6365a8d79865bccb9381c09d76e703e76c0b876d6cfaac49c5922ddcaaec9501",
+  "created_at": "2026-12-15T02:34:17+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F028-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For reinforcement learning, we train Qwen3-8B-Base [ Yang et al., 2025 ] on DeepMath-103K [ He et al., 2026 ] for 1,024 steps using GRPO [ Shao et al., 2024 ] with the DAPO loss [ Yu et al., 2026 ] .\", \"rationale\": \"The citing paper explicitly states that it trains Qwen3-8B-Base on DeepMath-103K for reinforcement learning, so the target dataset is used as a training resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 76,
+    "output_tokens": 261,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

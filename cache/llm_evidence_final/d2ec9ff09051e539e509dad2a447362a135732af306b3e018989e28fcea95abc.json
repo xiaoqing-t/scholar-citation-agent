@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d2ec9ff09051e539e509dad2a447362a135732af306b3e018989e28fcea95abc",
+  "created_at": "2026-12-15T02:31:29+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F041-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"No public benchmark reports multi-reference cloning, so we extend the LibriSpeech-PC ( Meister et al., 2023 ) test-clean list of F5-TTS ( Chen et al., 2025 ) , 1,127 sentences from 39 speakers, with two more clips of each target speaker that never include the target sentence.\", \"rationale\": \"The citing paper uses and extends F5-TTS's evaluation list/benchmark for multi-reference cloning rather than using F5-TTS as a model component or extending its method.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 71,
+    "output_tokens": 945,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

@@ -46,6 +46,7 @@ from extract.marker_integration import (  # noqa: E402
 from identity import resolve_identity  # noqa: E402
 from llm.classify import classify_quote, rule_fallback  # noqa: E402
 from llm.client import LLMClient  # noqa: E402
+from llm.evidence_classify import classify_evidence  # noqa: E402
 from pipeline_config import assert_prior_free, load_pipeline_config  # noqa: E402
 from prestige.matching import AuthorRecord, match_roster_to_authors  # noqa: E402
 from prestige.roster import load_roster  # noqa: E402
@@ -952,30 +953,51 @@ def _context_only_row(
 
     quote_text = quote["text"]
     context = quote_text
-    try:
-        combined = classify_quote(
-            quote_text,
-            context,
-            quote_id=f"{evidence_id}-Q1",
-            work_aliases=aliases,
-            work_kind=str(work.get("kind") or ""),
-            client=client,
-            citing_authors=list(citing_meta.get("authors") or []),
-            citing_title=str(screen_row.get("title") or ""),
-            citing_venue=str(citing_meta.get("venue") or ""),
-            field_keywords=list(work.get("field_keywords") or []),
-        )
-    except Exception as exc:  # noqa: BLE001
-        _log("classify_error", evidence_id=evidence_id, error=f"{type(exc).__name__}: {exc}")
-        rule = rule_fallback(
-            quote_text,
-            quote_id=f"{evidence_id}-Q1",
-            work_aliases=aliases,
-            work_kind=str(work.get("kind") or ""),
-            citing_authors=list(citing_meta.get("authors") or []),
-            citing_title=str(screen_row.get("title") or ""),
-            citing_venue=str(citing_meta.get("venue") or ""),
-            field_keywords=list(work.get("field_keywords") or []),
+    evidence_result = classify_evidence(
+        row={
+            "quotes": [quote],
+            "citing_ref": {
+                "title": screen_row.get("title") or "",
+                "venue": citing_meta.get("venue") or "",
+            },
+        },
+        target=work,
+        client=client,
+    )
+    new_judgment = evidence_result.get("judgment")
+    rule = rule_fallback(
+        quote_text,
+        quote_id=f"{evidence_id}-Q1",
+        work_aliases=aliases,
+        work_kind=str(work.get("kind") or ""),
+        citing_authors=list(citing_meta.get("authors") or []),
+        citing_title=str(screen_row.get("title") or ""),
+        citing_venue=str(citing_meta.get("venue") or ""),
+        field_keywords=list(work.get("field_keywords") or []),
+    )
+    if new_judgment:
+        combined = {
+            "primary": new_judgment,
+            "llm": new_judgment,
+            "rule": rule,
+            "llm_mode": "llm",
+            "llm_vs_rule": (
+                "agree"
+                if new_judgment.get("impact_type") == rule.get("impact_type")
+                else "disagree"
+            ),
+            "model": evidence_result.get("model") or getattr(client, "model", ""),
+            "prompt_sha256": evidence_result.get("prompt_sha256") or "",
+            "llm_error": "",
+            "llm_cached": False,
+        }
+    else:
+        if hasattr(client, "record_fallback"):
+            client.record_fallback()
+        _log(
+            "classify_error",
+            evidence_id=evidence_id,
+            error=evidence_result.get("error") or "empty_judgment",
         )
         combined = {
             "primary": rule,
@@ -983,14 +1005,19 @@ def _context_only_row(
             "rule": rule,
             "llm_mode": "fallback",
             "llm_vs_rule": "fallback",
-            "model": getattr(client, "model", ""),
-            "prompt_sha256": "",
+            "model": evidence_result.get("model") or getattr(client, "model", ""),
+            "prompt_sha256": evidence_result.get("prompt_sha256") or "",
+            "llm_error": evidence_result.get("error") or "empty_judgment",
         }
     primary_judgment = dict(combined["primary"])
     notes = list(primary_judgment.get("notes") or [])
     if primary_judgment.get("polarity") == "positive":
-        primary_judgment["polarity"] = "neutral"
-        notes.append("context_only_no_fulltext_positive_guard")
+        if combined["llm_mode"] == "llm":
+            notes.append("context_only_llm_positive_needs_review")
+            primary_judgment["needs_review"] = True
+        else:
+            primary_judgment["polarity"] = "neutral"
+            notes.append("context_only_no_fulltext_positive_guard")
     primary_judgment["notes"] = notes
     judgment = {
         "impact_type": primary_judgment.get("impact_type"),
@@ -1529,6 +1556,10 @@ def _deep_read_one(
     quote_id = f"{evidence_id}-Q1"
     primary_text = str(quote_dicts[0].get("text") or "")
     context = _pick_context(contexts, aliases, primary_text)
+    # LLM 需要段落语境：把定位句所在的 block 一起给它，而不是只给一句 + S2 摘要。
+    block_context = str(quote_dicts[0].get("full_text") or "").strip()
+    if block_context and block_context not in context:
+        context = (block_context + "\n\n" + context).strip()[:4000]
     # v2.7：把 marker-first 的定位结果带进分类器。
     target_ref_id = str((marker_result or {}).get("target_ref_id") or "")
     marker_text = str((marker_result or {}).get("marker") or "")
@@ -1545,45 +1576,89 @@ def _deep_read_one(
     if (marker_result or {}).get("weak_context"):
         anchor_source = "weak_context"
 
-    try:
-        combined = classify_quote(
-            primary_text,
-            context,
-            quote_id=quote_id,
-            work_aliases=aliases,
-            work_kind=str(work.get("kind") or ""),
-            client=client,
-            citing_authors=list(citing_meta.get("authors") or []),
-            citing_title=str(screen_row.get("title") or ""),
-            citing_venue=str(citing_meta.get("venue") or ""),
-            field_keywords=list(work.get("field_keywords") or []),
-            target_ref_id=target_ref_id,
-            marker=marker_text,
-            anchor_source=anchor_source,
+    # One evidence-level LLM call sees all located quotes.  It selects the
+    # quote that actually shows the relation, which is what recovers positives
+    # that are not in the first marker window.
+    evidence_result = classify_evidence(
+        row={
+            "quotes": quote_dicts,
+            "citing_ref": {
+                "title": screen_row.get("title") or "",
+                "venue": citing_meta.get("venue") or "",
+            },
+        },
+        target=work,
+        client=client,
+    )
+    new_judgment = evidence_result.get("judgment")
+    if new_judgment:
+        selected_id = str(new_judgment.get("quote_id") or "")
+        selected_index = next(
+            (
+                index
+                for index, quote in enumerate(quote_dicts)
+                if str(quote.get("quote_id") or "") == selected_id
+            ),
+            0,
         )
-    except Exception as exc:  # noqa: BLE001
-        _log("classify_error", evidence_id=evidence_id, error=f"{type(exc).__name__}: {exc}")
-        rule = rule_fallback(
-            primary_text,
-            quote_id=quote_id,
-            work_aliases=aliases,
-            work_kind=str(work.get("kind") or ""),
-            citing_authors=list(citing_meta.get("authors") or []),
-            citing_title=str(screen_row.get("title") or ""),
-            citing_venue=str(citing_meta.get("venue") or ""),
-            field_keywords=list(work.get("field_keywords") or []),
-            target_ref_id=target_ref_id,
-            marker=marker_text,
-            anchor_source=anchor_source,
+        if selected_index:
+            quote_dicts.insert(0, quote_dicts.pop(selected_index))
+        for index, quote in enumerate(quote_dicts):
+            quote["is_primary"] = index == 0
+        primary_text = str(quote_dicts[0].get("text") or "")
+        quote_id = str(quote_dicts[0].get("quote_id") or quote_id)
+        matched_by = str(quote_dicts[0].get("matched_by") or "")
+        if matched_by.startswith("marker:"):
+            quoted_marker = matched_by.split("marker:", 1)[1].strip()
+            if quoted_marker:
+                marker_text = quoted_marker
+
+    rule_judgment = rule_fallback(
+        primary_text,
+        quote_id=quote_id,
+        work_aliases=aliases,
+        work_kind=str(work.get("kind") or ""),
+        citing_authors=list(citing_meta.get("authors") or []),
+        citing_title=str(screen_row.get("title") or ""),
+        citing_venue=str(citing_meta.get("venue") or ""),
+        field_keywords=list(work.get("field_keywords") or []),
+        target_ref_id=target_ref_id,
+        marker=marker_text,
+        anchor_source=anchor_source,
+    )
+    if new_judgment:
+        combined = {
+            "primary": new_judgment,
+            "llm": new_judgment,
+            "rule": rule_judgment,
+            "llm_mode": "llm",
+            "llm_vs_rule": (
+                "agree"
+                if new_judgment.get("impact_type") == rule_judgment.get("impact_type")
+                else "disagree"
+            ),
+            "model": evidence_result.get("model") or getattr(client, "model", ""),
+            "prompt_sha256": evidence_result.get("prompt_sha256") or "",
+            "llm_error": "",
+            "llm_cached": False,
+        }
+    else:
+        if hasattr(client, "record_fallback"):
+            client.record_fallback()
+        _log(
+            "classify_error",
+            evidence_id=evidence_id,
+            error=evidence_result.get("error") or "empty_judgment",
         )
         combined = {
-            "primary": rule,
+            "primary": rule_judgment,
             "llm": None,
-            "rule": rule,
+            "rule": rule_judgment,
             "llm_mode": "fallback",
             "llm_vs_rule": "fallback",
-            "model": getattr(client, "model", ""),
-            "prompt_sha256": "",
+            "model": evidence_result.get("model") or getattr(client, "model", ""),
+            "prompt_sha256": evidence_result.get("prompt_sha256") or "",
+            "llm_error": evidence_result.get("error") or "empty_judgment",
         }
     primary_judgment = combined["primary"]
     llm_judgment = combined.get("llm")

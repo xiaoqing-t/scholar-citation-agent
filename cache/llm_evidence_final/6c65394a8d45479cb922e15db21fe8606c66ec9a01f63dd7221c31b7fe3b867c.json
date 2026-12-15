@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6c65394a8d45479cb922e15db21fe8606c66ec9a01f63dd7221c31b7fe3b867c",
+  "created_at": "2026-12-15T02:32:55+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F107-Q1\", \"relation\": \"extension\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.\", \"rationale\": \"The citing paper explicitly adopts LGESQL as its base model and states that it extends LGESQL to the context-dependent setting. The explicit extension language determines the relation, and 'superior performance' indicates positive polarity.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 126,
+    "output_tokens": 753,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

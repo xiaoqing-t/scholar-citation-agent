@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b6b39d1612d4a91fb690469f1e3762b24b7c9d504087d24cb053d13ad9ab4df4",
+  "created_at": "2026-12-15T02:34:26+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F020-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"• deepmath103k [ 22 ] : zwhe99/DeepMath-103K\", \"rationale\": \"The target dataset is listed in the citing paper's Datasets section with its repository identifier, indicating it is used as a dataset resource; the window does not provide qualitative evaluation.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 56,
+    "output_tokens": 1027,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f07ae885fcf5a6970def5b4092ffe0dbc12ac0ff2be973d465c4bff4de0af970",
+  "created_at": "2026-12-15T02:32:30+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F091-Q3\", \"relation\": \"extension\", \"polarity\": \"positive\", \"resource_kind\": \"model\", \"evidence_span\": \"Our TruS is built upon the recent fabulous TTS model, F5-TTS [ 6 ] .\", \"rationale\": \"The citing paper explicitly states that its proposed TruS is built upon F5-TTS, indicating an extension/adaptation of the target TTS model. The same sentence also positively characterizes F5-TTS as a 'fabulous' TTS model.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 83,
+    "output_tokens": 1153,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

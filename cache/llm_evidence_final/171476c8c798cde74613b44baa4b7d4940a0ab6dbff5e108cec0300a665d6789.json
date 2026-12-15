@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "171476c8c798cde74613b44baa4b7d4940a0ab6dbff5e108cec0300a665d6789",
+  "created_at": "2026-12-15T02:34:22+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F037-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"64 prompts sampled from DeepMath-103K [ 10 ]\", \"rationale\": \"The citing paper explicitly samples prompts from the target dataset DeepMath-103K for its experimental settings, indicating use of the target as a dataset resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 127,
+    "output_tokens": 723,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

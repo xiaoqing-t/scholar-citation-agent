@@ -1,0 +1,25 @@
+{
+  "scholar": {
+    "name": "郑伟龙",
+    "name_en": "Wei-Long Zheng",
+    "institution": "上海交通大学",
+    "homepage": "https://weilongzheng.github.io/",
+    "orcid": "0000-0002-9474-6369",
+    "author_ids": [],
+    "s2_author_id": "3108302",
+    "rejected_author_ids": ["50010663"],
+    "note": "BCMI / 脑机接口；主页 https://bcmi.sjtu.edu.cn/home/zhengweilong/ 与 https://weilongzheng.github.io/；OpenAlex 当前 429，优先用 S2 author 3108302（142 篇/10,826 引）兜底；50010663 是同名不同人，已弃用。"
+  },
+  "scope": {
+    "year_from": 2010,
+    "year_to": 2026,
+    "max_works": 3,
+    "max_citing_per_work": 7,
+    "budget": {
+      "max_requests_per_source": 40,
+      "max_fulltext_downloads": 60,
+      "max_minutes": 60
+    },
+    "focus": ["EEG", "brain-computer interface", "emotion recognition", "affective computing"]
+  }
+}

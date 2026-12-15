@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "eae65b963dc1fbecca2165ca0fcd8e368dc3f02cdc3245bf6e486bc563d09520",
+  "created_at": "2026-12-15T02:34:10+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F003-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We use DeepMath-103K (He et al., 2025) as the initial dataset.\", \"rationale\": \"The citing paper explicitly states that it uses the target dataset as its initial dataset, indicating dataset reuse rather than method/model reuse.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 29,
+    "output_tokens": 217,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scholar": {
+    "name": "俞凯",
+    "name_en": "Kai Yu",
+    "institution": "上海交通大学",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "orcid": "0000-0002-7102-9826",
+    "author_ids": [
+      "A5043098653"
+    ]
+  },
+  "scope": {
+    "year_from": 2015,
+    "year_to": 2026,
+    "sources": [
+      "openalex",
+      "semantic_scholar"
+    ],
+    "max_works": 3,
+    "max_citing_per_work": 12,
+    "budget": {
+      "max_requests_per_source": 80,
+      "max_fulltext_downloads": 100,
+      "max_minutes": 60
+    }
+  }
+}

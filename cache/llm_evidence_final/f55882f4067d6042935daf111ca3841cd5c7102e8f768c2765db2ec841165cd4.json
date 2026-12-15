@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "f55882f4067d6042935daf111ca3841cd5c7102e8f768c2765db2ec841165cd4",
+  "created_at": "2026-12-15T02:34:19+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F030-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We follow the prior work Fu et al. (2026) , proxy pairs are obtained by RL or SFT on DeepMath-103K He et al. (2025) for math and Eurus-RL-Code Cui et al. (2025) for code, using a ruled verifiable reward.\", \"rationale\": \"The citing paper states that proxy pairs are obtained by RL or SFT on DeepMath-103K for math, indicating the target dataset is used in the citing paper's training/data-generation pipeline. This is a dataset use, not an evaluation or mere mention of the target.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 34,
+    "output_tokens": 502,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

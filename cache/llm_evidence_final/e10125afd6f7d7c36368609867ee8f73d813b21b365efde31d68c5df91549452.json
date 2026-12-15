@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e10125afd6f7d7c36368609867ee8f73d813b21b365efde31d68c5df91549452",
+  "created_at": "2026-12-15T02:33:07+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F118-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.\", \"rationale\": \"The selected window lists LGESQL under Baseline Models and describes it as a prior Text-to-SQL model, without indicating that the citing paper adopts, extends, or uses it as a component or resource. This is a baseline/comparison mention.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 65,
+    "output_tokens": 629,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

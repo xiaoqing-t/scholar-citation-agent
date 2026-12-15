@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "b2d8794a70f94ae7fdd8b0c3740c9ea360bb239e90f9a983186b72943db903cb",
+  "created_at": "2026-12-15T02:30:55+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F009-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Following F5-TTS [ 4 ] , we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T T and predict the mel with CFM without a duration module.\", \"rationale\": \"The citing paper explicitly follows F5-TTS and adopts its DiT-style conditional decoder and filler-token design in its own TTS architecture, indicating use of the target as a component/backbone rather than mere baseline or dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 125,
+    "output_tokens": 606,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

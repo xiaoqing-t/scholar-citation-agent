@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "6c9b8506a5f63d80ab044634713eff3cd35c564e04782620f1aae93db099ef85",
+  "created_at": "2026-12-15T02:34:20+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F042-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"For Math, we train the proxy base model Qwen3-4B with GRPO for 500 steps on DeepMath-103K [31] 1 , producing the proxy expert Qwen3-4B Math (RL).\", \"rationale\": \"The citing paper explicitly trains a model on the target dataset DeepMath-103K, so the target is used as a resource dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 52,
+    "output_tokens": 235,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

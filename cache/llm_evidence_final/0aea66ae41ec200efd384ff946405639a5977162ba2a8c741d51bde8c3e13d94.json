@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "0aea66ae41ec200efd384ff946405639a5977162ba2a8c741d51bde8c3e13d94",
+  "created_at": "2026-12-15T02:31:58+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F074-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"In total, we compare against eight systems spanning diverse architectures and training scales: Seed-TTS [ seed-tts ] , F5-TTS [ f5tts ] , FireRedTTS-2 [ fireredtts2 ] , CosyVoice-3-0.5B [ cosyvoice3 ] , VoxCPM-0.5B [ voxcpm ] , Qwen3-TTS-25Hz-0.6B [ qwen3tts ] , MiniMax-Speech [ minimax-speech ] , and VibeVoice-1.5B [ vibevoice ] .\", \"rationale\": \"F5-TTS is listed as one of eight comparison systems in the experimental setup, indicating it is used as a baseline/comparison rather than adopted as a component, extended, or used as a resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1281,
+    "output_tokens": 361,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

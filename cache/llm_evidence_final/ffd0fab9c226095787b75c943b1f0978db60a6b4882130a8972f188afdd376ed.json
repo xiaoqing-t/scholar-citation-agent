@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "ffd0fab9c226095787b75c943b1f0978db60a6b4882130a8972f188afdd376ed",
+  "created_at": "2026-12-15T02:32:56+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F085-Q1\", \"relation\": \"no_use\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"• Downstream Zero-Shot TTS : We assess the zero-shot synthesis performance on the LibriSpeech-PC test-clean set [ 24 , 12 , 27 ] .\", \"rationale\": \"The target is only one of several citations attached to the LibriSpeech-PC test-clean benchmark. The window does not explicitly use, extend, evaluate, or describe F5-TTS itself, so the citation marker alone does not support a substantive relation.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 31,
+    "output_tokens": 1058,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

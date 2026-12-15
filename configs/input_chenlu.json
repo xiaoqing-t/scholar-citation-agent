@@ -1,0 +1,31 @@
+{
+  "scholar": {
+    "name": "陈露",
+    "name_en": "Lu Chen",
+    "institution": "上海交通大学",
+    "homepage": "https://coai-sjtu.github.io/",
+    "orcid": "0000-0001-8687-4806",
+    "author_ids": [
+      "A5101471992",
+      "A5101046520",
+      "A5100605093",
+      "A5100432093",
+      "A5100432108"
+    ]
+  },
+  "scope": {
+    "year_from": 2015,
+    "year_to": 2026,
+    "sources": [
+      "openalex",
+      "semantic_scholar"
+    ],
+    "max_works": 3,
+    "max_citing_per_work": 12,
+    "budget": {
+      "max_requests_per_source": 80,
+      "max_fulltext_downloads": 100,
+      "max_minutes": 60
+    }
+  }
+}

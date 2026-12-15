@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "aff2f88299d8a3c817b424d3de88bf66f62ddf8da78510fdde2c501daa9fff40",
+  "created_at": "2026-12-15T02:34:22+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F048-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We build our training corpus from DeepMath-103K ( He et al., 2025b ) , a large-scale mathematical reasoning dataset with per-problem difficulty annotations.\", \"rationale\": \"The citing paper explicitly builds its training corpus from the target dataset and samples SFT/RL splits from it, so the target is used as a dataset resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 115,
+    "output_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-15T02:39:13+08:00",
+  "runs": [
+    {
+      "scholar": "chenlu",
+      "counts": {
+        "selected": 30,
+        "evidence_rows": 27,
+        "located": 22,
+        "context_only": 2,
+        "positive": 5,
+        "confirmed": 5,
+        "needs_review": 2,
+        "llm_vs_rule": {
+          "disagree": 14,
+          "agree": 10,
+          "fallback": 3
+        },
+        "identity_status": {
+          "partial": 19,
+          "verified": 8
+        }
+      }
+    },
+    {
+      "scholar": "kaiyu",
+      "counts": {
+        "selected": 130,
+        "evidence_rows": 125,
+        "located": 113,
+        "context_only": 11,
+        "positive": 74,
+        "confirmed": 71,
+        "needs_review": 12,
+        "llm_vs_rule": {
+          "agree": 48,
+          "disagree": 75,
+          "fallback": 2
+        },
+        "identity_status": {
+          "verified": 1,
+          "partial": 124
+        }
+      }
+    },
+    {
+      "scholar": "wangrui",
+      "counts": {
+        "selected": 73,
+        "evidence_rows": 69,
+        "located": 60,
+        "context_only": 6,
+        "positive": 55,
+        "confirmed": 53,
+        "needs_review": 7,
+        "llm_vs_rule": {
+          "agree": 39,
+          "disagree": 26,
+          "fallback": 4
+        },
+        "identity_status": {
+          "partial": 69
+        }
+      }
+    }
+  ]
+}

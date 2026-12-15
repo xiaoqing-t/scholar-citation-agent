@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "bfc2117d650c210062f82b89d0272d2f9ea16c74e60bb6b6f1750ecc9e141a8e",
+  "created_at": "2026-12-15T02:32:04+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F080-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Based on the benchmarks, we chose three models trained on the same multilingual, diverse, and open-source Emilia [28] dataset: MaskGCT [63], F5-TTS [17], and Vevo [68].\", \"rationale\": \"The citing paper selects F5-TTS as one of three off-the-shelf TTS models for its study; it is not presented as the citing paper's own backbone or as being extended. Given the citing paper is a perception study rather than a new TTS system, this is model-resource use.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 176,
+    "output_tokens": 648,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

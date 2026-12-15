@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "caea28b2c37b0be0c1588838a8c08de4eae8c70edd8311093b756d6a404075f7",
+  "created_at": "2026-12-15T02:31:11+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F024-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We use F5-TTS [ 21 ] as our backbone and the baseline.\", \"rationale\": \"The citing paper explicitly states that it uses F5-TTS as its backbone, indicating adoption as a model component despite also calling it a baseline.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 108,
+    "output_tokens": 312,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

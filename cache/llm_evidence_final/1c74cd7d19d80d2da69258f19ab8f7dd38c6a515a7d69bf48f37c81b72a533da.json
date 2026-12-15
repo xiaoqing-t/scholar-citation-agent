@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "1c74cd7d19d80d2da69258f19ab8f7dd38c6a515a7d69bf48f37c81b72a533da",
+  "created_at": "2026-12-15T02:31:34+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F049-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Our reconstruction module uses a CFM framework built upon an F5-TTS [ 20 ] architecture.\", \"rationale\": \"The citing paper states that its reconstruction module uses a CFM framework built upon the F5-TTS architecture, indicating that F5-TTS is adopted as an architectural component/backbone for the citing system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 76,
+    "output_tokens": 480,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

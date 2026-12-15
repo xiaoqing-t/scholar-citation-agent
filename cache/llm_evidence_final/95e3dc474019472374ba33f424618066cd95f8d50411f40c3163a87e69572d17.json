@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "95e3dc474019472374ba33f424618066cd95f8d50411f40c3163a87e69572d17",
+  "created_at": "2026-12-15T02:32:36+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F097-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Instead of training the TTS model from scratch, we fine-tune the well-known F5-TTS ( Chen et al., 2024a ) .\", \"rationale\": \"The citing paper explicitly fine-tunes F5-TTS as the starting point for its TTS system, which is component use as a fine-tuning starting point.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 50,
+    "output_tokens": 422,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

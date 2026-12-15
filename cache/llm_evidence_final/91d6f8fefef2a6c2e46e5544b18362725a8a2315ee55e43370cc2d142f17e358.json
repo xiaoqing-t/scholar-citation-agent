@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "91d6f8fefef2a6c2e46e5544b18362725a8a2315ee55e43370cc2d142f17e358",
+  "created_at": "2026-12-15T02:30:59+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F016-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We use generation models, GenVC Cai et al. (2025) , StyleTTS2 Li et al. (2023) , and F5-TTS Chen et al. (2025) , to generate both acted and spontaneous speech conditions.\", \"rationale\": \"The citing paper uses F5-TTS as an off-the-shelf generation model to synthesize speech conditions for its deepfake-detection benchmark, not as its own core TTS system.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 38,
+    "output_tokens": 470,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

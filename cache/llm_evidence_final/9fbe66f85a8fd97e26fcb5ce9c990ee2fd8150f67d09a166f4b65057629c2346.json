@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "9fbe66f85a8fd97e26fcb5ce9c990ee2fd8150f67d09a166f4b65057629c2346",
+  "created_at": "2026-12-15T02:34:16+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F023-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"we train on the DeepMath-103K dataset ( He et al., 2025 )\", \"rationale\": \"The citing paper explicitly says it trains on DeepMath-103K for mathematical reasoning, directly using the target dataset.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 21,
+    "output_tokens": 437,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "4e988e3bb275b62df63e291706d9ef0b2852dc538724a9a6ec1beca1d50ce76a",
+  "created_at": "2026-12-15T02:32:02+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F076-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"Additionally, we compare with cascaded pipelines that combine monaural TTS models (CosyVoice ( Du et al., 2024 ) and F5-TTS ( Chen et al., 2024 ) ) with the audio spatialization module.\", \"rationale\": \"F5-TTS is used as one monaural TTS model in a cascaded comparison pipeline; the citing paper evaluates this pipeline against its own end-to-end model, so F5-TTS is a comparison baseline rather than the paper's core component or data-generation resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 1328,
+    "output_tokens": 737,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  }
+}

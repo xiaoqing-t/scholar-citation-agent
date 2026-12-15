@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "c368ffe7c947cb9832cc12585338fca9422e7a0d290801fc9a034cb5ed6210fa",
+  "created_at": "2026-12-15T02:31:13+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F023-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Consequently, DiT has been effectively applied across multiple modalities, including text-to-image generation [ 32 , 10 , 21 ] , text-to-video generation [ 48 , 18 , 4 ] , and text-to-audio generation [ 6 , 9 ] .\", \"rationale\": \"The window is a generic related-work-style list of diffusion-model application areas. It does not name F5-TTS or describe any specific use, extension, evaluation, dataset, code, or component role for the target.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 59,
+    "output_tokens": 690,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

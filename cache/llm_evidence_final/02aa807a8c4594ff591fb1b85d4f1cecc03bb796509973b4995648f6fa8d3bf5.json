@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "02aa807a8c4594ff591fb1b85d4f1cecc03bb796509973b4995648f6fa8d3bf5",
+  "created_at": "2026-12-15T02:31:09+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F015-Q3\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We also conduct the experiments on the LibriSpeech-PC test-clean set provided by F5-TTS and the results are shown in Table 2, which also demonstrates that our method achieves state-of-the- art performance in terms of speaker similarity and speech intelligibility.\", \"rationale\": \"The citing paper explicitly evaluates on the LibriSpeech-PC test-clean set provided by F5-TTS, indicating use of the target's dataset/benchmark rather than adopting F5-TTS as a model component or extending it.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 75,
+    "output_tokens": 1076,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

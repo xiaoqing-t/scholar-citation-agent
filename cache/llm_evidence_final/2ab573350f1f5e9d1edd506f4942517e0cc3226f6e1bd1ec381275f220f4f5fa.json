@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "2ab573350f1f5e9d1edd506f4942517e0cc3226f6e1bd1ec381275f220f4f5fa",
+  "created_at": "2026-12-15T02:31:44+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F045-Q2\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For LibriSpeech-PC Subset B, baseline numbers are taken from F5-TTS [ 7 ] and DiTAR [ 23 ] where available, or measured by us using the released official checkpoints.\", \"rationale\": \"F5-TTS is cited as a baseline comparison whose numbers are used for evaluation; the citing paper does not adopt, extend, or build on it.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 60,
+    "output_tokens": 1539,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1792
+  }
+}

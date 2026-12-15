@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "e3391e992f472f83e587adbbd8e4a866768413a5031c045a74a631d0cad5b8bf",
+  "created_at": "2026-12-15T02:31:54+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F060-Q1\", \"relation\": \"resource_model\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"To evaluate Flow2GAN as a vocoder in Mel-based TTS systems, we combine it with F5-TTS Base ( Chen et al., 2025 ) , a recent zero-shot TTS model, and compare against various state-of-the-art vocoders.\", \"rationale\": \"The citing paper uses F5-TTS Base as an off-the-shelf TTS model to evaluate its own Flow2GAN vocoder in Mel-based TTS, rather than adopting F5-TTS as its core backbone or extending it. This is model resource use as an evaluation instrument/testbed, with neutral polarity.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 106,
+    "output_tokens": 1035,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

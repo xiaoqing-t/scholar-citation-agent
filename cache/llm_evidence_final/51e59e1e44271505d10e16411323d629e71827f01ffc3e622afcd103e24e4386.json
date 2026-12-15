@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "51e59e1e44271505d10e16411323d629e71827f01ffc3e622afcd103e24e4386",
+  "created_at": "2026-12-15T02:34:25+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F052-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"Our training data consists of 7,000 problems randomly sampled from DeepMath-103K ( He et al., 2025 ) , covering difficulty levels from 5 to 10 only.\", \"rationale\": \"The citing paper explicitly states that its training data is sampled from the target dataset DeepMath-103K, indicating use of the target dataset for training/evaluation experiments.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 41,
+    "output_tokens": 437,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1408
+  }
+}

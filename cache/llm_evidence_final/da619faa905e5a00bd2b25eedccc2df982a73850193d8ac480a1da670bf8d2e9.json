@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "da619faa905e5a00bd2b25eedccc2df982a73850193d8ac480a1da670bf8d2e9",
+  "created_at": "2026-12-15T02:32:59+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C002-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al., 2021 ) , exemplified by models such as VALL-E ( Wang et al., 2023 ) , CosyVoice ( Du et al., 2024a ) , CosyVoice 2 ( Du et al., 2024b ) , F5-TTS ( Chen et al., 2024 ) , and Spark-TTS ( Wang et al., 2025 ) , has significantly improved the quality of synthesized speech, making it more fluent and natural.\", \"rationale\": \"F5-TTS is only listed as one example among several TTS models in a generic related-work introduction; the window does not show use, extension, evaluation, or dataset/code adoption of the target.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 403,
+    "output_tokens": 412,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

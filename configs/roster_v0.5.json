@@ -1,0 +1,876 @@
+{
+  "schema_version": "0.5",
+  "description": "Phase 2b.1 roster：在 v0.4 的 30 人基础上扩到 45 人，新增国际 NLP/ML 学者；T1=院士，T2=学会 Fellow（主页或学会官方名单明确写出），T3=主页可核验的知名学者（不写 Fellow/院士）。",
+  "built_at": "2026-12-09",
+  "target_size": 45,
+  "minimum_size": 40,
+  "entries": [
+    {
+      "roster_id": "R001",
+      "name": "张钹",
+      "aliases": [],
+      "orcid": "",
+      "institution": "清华大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807697.html",
+      "year": 1995,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "artificial intelligence",
+        "neural networks",
+        "pattern recognition"
+      ]
+    },
+    {
+      "roster_id": "R002",
+      "name": "周志华",
+      "aliases": [
+        "Zhi-Hua Zhou",
+        "Zhi Hua Zhou"
+      ],
+      "orcid": "",
+      "institution": "南京大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/202602/t20260209_5100179.html",
+      "year": 2025,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "machine learning",
+        "data mining",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "roster_id": "R003",
+      "name": "梅宏",
+      "aliases": [
+        "Hong Mei"
+      ],
+      "orcid": "",
+      "institution": "北京大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412393.html",
+      "year": 2011,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "software engineering",
+        "system software",
+        "middleware"
+      ]
+    },
+    {
+      "roster_id": "R004",
+      "name": "冯登国",
+      "aliases": [
+        "Dengguo Feng"
+      ],
+      "orcid": "",
+      "institution": "中国科学院信息工程研究所",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724697.html",
+      "year": 2019,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "information security",
+        "cryptography",
+        "cybersecurity"
+      ]
+    },
+    {
+      "roster_id": "R005",
+      "name": "管晓宏",
+      "aliases": [
+        "Xiaohong Guan"
+      ],
+      "orcid": "",
+      "institution": "西安交通大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201711/t20171129_4625087.html",
+      "year": 2017,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "systems engineering",
+        "energy systems",
+        "optimization"
+      ]
+    },
+    {
+      "roster_id": "R006",
+      "name": "徐宗本",
+      "aliases": [
+        "Zongben Xu"
+      ],
+      "orcid": "",
+      "institution": "西安交通大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412394.html",
+      "year": 2011,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "applied mathematics",
+        "machine learning",
+        "optimization"
+      ]
+    },
+    {
+      "roster_id": "R007",
+      "name": "姚期智",
+      "aliases": [
+        "Andrew Chi-Chih Yao",
+        "Andrew Yao"
+      ],
+      "orcid": "",
+      "institution": "清华大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1808808.html",
+      "year": 2004,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "theoretical computer science",
+        "algorithms",
+        "quantum computing"
+      ]
+    },
+    {
+      "roster_id": "R008",
+      "name": "鄂维南",
+      "aliases": [
+        "Weinan E"
+      ],
+      "orcid": "",
+      "institution": "北京大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+      "year": 2011,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "applied mathematics",
+        "machine learning",
+        "scientific computing"
+      ]
+    },
+    {
+      "roster_id": "R009",
+      "name": "何积丰",
+      "aliases": [
+        "Jifeng He"
+      ],
+      "orcid": "",
+      "institution": "华东师范大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807808.html",
+      "year": 2005,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "software engineering",
+        "formal methods",
+        "trustworthy computing"
+      ]
+    },
+    {
+      "roster_id": "R010",
+      "name": "吕建",
+      "aliases": [
+        "Jian Lu",
+        "Jian Lü"
+      ],
+      "orcid": "",
+      "institution": "南京大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002033.html",
+      "year": 2013,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "software engineering",
+        "distributed systems",
+        "software architecture"
+      ]
+    },
+    {
+      "roster_id": "R011",
+      "name": "王怀民",
+      "aliases": [
+        "Huaimin Wang"
+      ],
+      "orcid": "",
+      "institution": "国防科技大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724699.html",
+      "year": 2019,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "distributed systems",
+        "software engineering",
+        "cloud computing"
+      ]
+    },
+    {
+      "roster_id": "R012",
+      "name": "吴朝晖",
+      "aliases": [
+        "Zhaohui Wu"
+      ],
+      "orcid": "",
+      "institution": "浙江大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201711/t20171129_4625090.html",
+      "year": 2017,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "artificial intelligence",
+        "service computing",
+        "brain-computer interface"
+      ]
+    },
+    {
+      "roster_id": "R013",
+      "name": "郑志明",
+      "aliases": [
+        "Zhiming Zheng"
+      ],
+      "orcid": "",
+      "institution": "北京航空航天大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/201711/t20171129_4625092.html",
+      "year": 2017,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "applied mathematics",
+        "artificial intelligence",
+        "complex systems"
+      ]
+    },
+    {
+      "roster_id": "R014",
+      "name": "陈国良",
+      "aliases": [
+        "Guoliang Chen"
+      ],
+      "orcid": "",
+      "institution": "中国科学技术大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807834.html",
+      "year": 2003,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "high performance computing",
+        "parallel computing",
+        "computer architecture"
+      ]
+    },
+    {
+      "roster_id": "R015",
+      "name": "怀进鹏",
+      "aliases": [
+        "Jinpeng Huai"
+      ],
+      "orcid": "",
+      "institution": "北京航空航天大学",
+      "honor_type": "中国科学院院士",
+      "tier": "T1",
+      "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200912/t20091203_2681394.html",
+      "year": 2009,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "software engineering",
+        "middleware",
+        "distributed systems"
+      ]
+    },
+    {
+      "roster_id": "R016",
+      "name": "高文",
+      "aliases": [
+        "Wen Gao"
+      ],
+      "orcid": "",
+      "institution": "北京大学",
+      "honor_type": "中国工程院院士",
+      "tier": "T1",
+      "source_url": "https://www.cae.cn/cae/html/main/colys/37193416.html",
+      "year": 2011,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "computer vision",
+        "multimedia",
+        "image processing"
+      ]
+    },
+    {
+      "roster_id": "R017",
+      "name": "郑纬民",
+      "aliases": [
+        "Weimin Zheng"
+      ],
+      "orcid": "",
+      "institution": "清华大学",
+      "honor_type": "中国工程院院士",
+      "tier": "T1",
+      "source_url": "https://www.cae.cn/cae/html/main/colys/93930946.html",
+      "year": 2019,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "high performance computing",
+        "storage systems",
+        "computer architecture"
+      ]
+    },
+    {
+      "roster_id": "R018",
+      "name": "吴建平",
+      "aliases": [
+        "Jianping Wu"
+      ],
+      "orcid": "",
+      "institution": "清华大学",
+      "honor_type": "中国工程院院士",
+      "tier": "T1",
+      "source_url": "https://www.cae.cn/cae/html/main/colys/95341770.html",
+      "year": 2015,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "computer networks",
+        "internet architecture",
+        "network security"
+      ]
+    },
+    {
+      "roster_id": "R019",
+      "name": "孙凝晖",
+      "aliases": [
+        "Ninghui Sun"
+      ],
+      "orcid": "",
+      "institution": "中国科学院计算技术研究所",
+      "honor_type": "中国工程院院士",
+      "tier": "T1",
+      "source_url": "https://www.cae.cn/cae/html/main/colys/55288821.html",
+      "year": 2019,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "computer architecture",
+        "high performance computing",
+        "systems"
+      ]
+    },
+    {
+      "roster_id": "R020",
+      "name": "方滨兴",
+      "aliases": [
+        "Binxing Fang"
+      ],
+      "orcid": "",
+      "institution": "广州大学",
+      "honor_type": "中国工程院院士",
+      "tier": "T1",
+      "source_url": "https://www.cae.cn/cae/html/main/colys/71871048.html",
+      "year": 2005,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "cybersecurity",
+        "information security",
+        "network security"
+      ]
+    },
+    {
+      "roster_id": "R021",
+      "name": "Kathleen McKeown",
+      "aliases": [
+        "Kathy McKeown"
+      ],
+      "orcid": "",
+      "institution": "Columbia University",
+      "honor_type": "ACM Fellow; AAAI Fellow",
+      "tier": "T2",
+      "source_url": "https://www.cs.columbia.edu/~kathy/",
+      "year": 2003,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "computational linguistics",
+        "text summarization"
+      ]
+    },
+    {
+      "roster_id": "R022",
+      "name": "Samuel Madden",
+      "aliases": [
+        "Samuel R. Madden",
+        "Sam Madden"
+      ],
+      "orcid": "0000-0002-7470-3265",
+      "institution": "Massachusetts Institute of Technology",
+      "honor_type": "知名学者（MIT 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www.eecs.mit.edu/people/samuel-madden/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "databases",
+        "data systems",
+        "sensor networks"
+      ]
+    },
+    {
+      "roster_id": "R023",
+      "name": "Trevor Darrell",
+      "aliases": [],
+      "orcid": "0000-0001-5453-8533",
+      "institution": "University of California, Berkeley",
+      "honor_type": "知名学者（UC Berkeley 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/darrell.html",
+      "year": 0,
+      "verification_status": "verified",
+      "field_keywords": [
+        "computer vision",
+        "machine learning",
+        "multimodal learning"
+      ]
+    },
+    {
+      "roster_id": "R024",
+      "name": "Jiawei Han",
+      "aliases": [
+        "Jia-Wei Han"
+      ],
+      "orcid": "",
+      "institution": "University of Illinois at Urbana-Champaign",
+      "honor_type": "知名学者（Michael Aiken Chair Professor；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://hanj.cs.illinois.edu/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "data mining",
+        "databases",
+        "text mining"
+      ]
+    },
+    {
+      "roster_id": "R025",
+      "name": "Michael Stonebraker",
+      "aliases": [
+        "Mike Stonebraker"
+      ],
+      "orcid": "",
+      "institution": "Massachusetts Institute of Technology",
+      "honor_type": "知名学者（MIT Adjunct Professor；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www.csail.mit.edu/person/michael-stonebraker",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "databases",
+        "data systems",
+        "distributed systems"
+      ]
+    },
+    {
+      "roster_id": "R026",
+      "name": "Dan Roth",
+      "aliases": [],
+      "orcid": "",
+      "institution": "University of Pennsylvania",
+      "honor_type": "知名学者（UPenn 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www.cis.upenn.edu/~danroth/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "machine learning",
+        "information extraction"
+      ]
+    },
+    {
+      "roster_id": "R027",
+      "name": "Rada Mihalcea",
+      "aliases": [],
+      "orcid": "",
+      "institution": "University of Michigan",
+      "honor_type": "知名学者（University of Michigan 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://web.eecs.umich.edu/~mihalcea/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "computational linguistics",
+        "multilingual NLP"
+      ]
+    },
+    {
+      "roster_id": "R028",
+      "name": "Claire Cardie",
+      "aliases": [],
+      "orcid": "",
+      "institution": "Cornell University",
+      "honor_type": "知名学者（Cornell 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www.cs.cornell.edu/home/cardie/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "information extraction",
+        "coreference resolution"
+      ]
+    },
+    {
+      "roster_id": "R029",
+      "name": "Ellen Riloff",
+      "aliases": [],
+      "orcid": "",
+      "institution": "University of Utah",
+      "honor_type": "知名学者（University of Utah 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www.cs.utah.edu/~riloff/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "information extraction",
+        "sentiment analysis"
+      ]
+    },
+    {
+      "roster_id": "R030",
+      "name": "Eduard Hovy",
+      "aliases": [
+        "Eduard H. Hovy"
+      ],
+      "orcid": "",
+      "institution": "Carnegie Mellon University",
+      "honor_type": "知名学者（CMU 教授；主页未见 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://www.cs.cmu.edu/~hovy/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "computational linguistics",
+        "text generation"
+      ]
+    },
+    {
+      "roster_id": "R031",
+      "name": "Mohit Bansal",
+      "aliases": [
+        "M. Bansal"
+      ],
+      "orcid": "0000-0001-5522-1351",
+      "institution": "University of North Carolina at Chapel Hill",
+      "honor_type": "ACL Fellow (2025); AAAI Fellow (2025)",
+      "tier": "T2",
+      "source_url": "https://www.cs.unc.edu/~mbansal/",
+      "year": 2025,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "multimodal learning",
+        "summarization"
+      ],
+      "verification_note": "主页明确写 PECASE Fellow, AAAI Fellow, ACL Fellow；ACL 官方 Fellow 名单 2025 亦列出。"
+    },
+    {
+      "roster_id": "R032",
+      "name": "Luke Zettlemoyer",
+      "aliases": [
+        "L. Zettlemoyer"
+      ],
+      "orcid": "",
+      "institution": "University of Washington",
+      "honor_type": "ACL Fellow (2021)",
+      "tier": "T2",
+      "source_url": "https://homes.cs.washington.edu/~lsz/",
+      "year": 2021,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "semantic parsing",
+        "representation learning"
+      ],
+      "verification_note": "主页明确写 named an ACL Fellow (2021)。"
+    },
+    {
+      "roster_id": "R033",
+      "name": "Regina Barzilay",
+      "aliases": [
+        "R. Barzilay"
+      ],
+      "orcid": "",
+      "institution": "Massachusetts Institute of Technology",
+      "honor_type": "ACL Fellow (2017); AAAI Fellow (2017)",
+      "tier": "T2",
+      "source_url": "https://people.csail.mit.edu/regina/",
+      "year": 2017,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "text generation",
+        "machine learning"
+      ],
+      "verification_note": "主页奖项列表明确写 AAAI Fellowship 2017、ACL Fellowship 2017。"
+    },
+    {
+      "roster_id": "R034",
+      "name": "Julia Hirschberg",
+      "aliases": [
+        "J. Hirschberg"
+      ],
+      "orcid": "",
+      "institution": "Columbia University",
+      "honor_type": "ACL Fellow (2011); AAAI Fellow (1994); ACM Fellow (2015); IEEE Fellow (2017)",
+      "tier": "T2",
+      "source_url": "https://www.cs.columbia.edu/~julia/",
+      "year": 2011,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "speech",
+        "computational linguistics"
+      ],
+      "verification_note": "主页明确写 AAAI fellow since 1994, founding ACL Fellow since 2011, ACM Fellow since 2015, IEEE Fellow since 2017。"
+    },
+    {
+      "roster_id": "R035",
+      "name": "Michael Collins",
+      "aliases": [
+        "M. Collins"
+      ],
+      "orcid": "",
+      "institution": "Columbia University",
+      "honor_type": "ACL Fellow (2011)",
+      "tier": "T2",
+      "source_url": "http://www.cs.columbia.edu/~mcollins/",
+      "year": 2011,
+      "verification_status": "verified_manual",
+      "year_source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "field_keywords": [
+        "natural language processing",
+        "parsing",
+        "machine learning"
+      ],
+      "verification_note": "主页 Awards 明确写 ACL fellow；年份 2011 取自 ACL 官方 Fellow 名单。"
+    },
+    {
+      "roster_id": "R036",
+      "name": "Jason Eisner",
+      "aliases": [
+        "J. Eisner"
+      ],
+      "orcid": "",
+      "institution": "Johns Hopkins University",
+      "honor_type": "ACL Fellow (2018)",
+      "tier": "T2",
+      "source_url": "https://www.cs.jhu.edu/~jason/",
+      "year": 2018,
+      "verification_status": "verified_manual",
+      "year_source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "field_keywords": [
+        "natural language processing",
+        "parsing",
+        "machine learning"
+      ],
+      "verification_note": "主页标题下明确写 ACL Fellow；年份 2018 取自 ACL 官方 Fellow 名单。"
+    },
+    {
+      "roster_id": "R037",
+      "name": "Heng Ji",
+      "aliases": [
+        "H. Ji"
+      ],
+      "orcid": "",
+      "institution": "University of Illinois at Urbana-Champaign",
+      "honor_type": "ACL Fellow (2025)",
+      "tier": "T2",
+      "source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "year": 2025,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "information extraction",
+        "multimodal learning"
+      ],
+      "verification_note": "ACL 官方 Fellow 名单 2025 列出 Heng Ji（UIUC）；主页未单列 Fellow 字样，故以学会官方名单为准。"
+    },
+    {
+      "roster_id": "R038",
+      "name": "Pascale Fung",
+      "aliases": [
+        "P. Fung"
+      ],
+      "orcid": "",
+      "institution": "Hong Kong University of Science and Technology",
+      "honor_type": "ACL Fellow (2020)",
+      "tier": "T2",
+      "source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "year": 2020,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "machine translation",
+        "speech"
+      ],
+      "verification_note": "ACL 官方 Fellow 名单 2020 列出 Pascale Fung（HKUST）。"
+    },
+    {
+      "roster_id": "R039",
+      "name": "Noah Smith",
+      "aliases": [
+        "N. A. Smith",
+        "Noah A. Smith"
+      ],
+      "orcid": "",
+      "institution": "University of Washington",
+      "honor_type": "ACL Fellow (2020)",
+      "tier": "T2",
+      "source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "year": 2020,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "computational social science",
+        "machine learning"
+      ],
+      "verification_note": "ACL 官方 Fellow 名单 2020 列出 Noah Smith（University of Washington）。"
+    },
+    {
+      "roster_id": "R040",
+      "name": "Martha Palmer",
+      "aliases": [
+        "M. Palmer"
+      ],
+      "orcid": "",
+      "institution": "University of Colorado Boulder",
+      "honor_type": "ACL Fellow (2014)",
+      "tier": "T2",
+      "source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "year": 2014,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "computational linguistics",
+        "semantics",
+        "natural language processing"
+      ],
+      "verification_note": "ACL 官方 Fellow 名单 2014 列出 Martha Palmer（University of Colorado）。"
+    },
+    {
+      "roster_id": "R041",
+      "name": "Bonnie Webber",
+      "aliases": [
+        "B. Webber",
+        "Bonnie L. Webber"
+      ],
+      "orcid": "",
+      "institution": "University of Edinburgh",
+      "honor_type": "ACL Fellow (2012)",
+      "tier": "T2",
+      "source_url": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "year": 2012,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "computational linguistics",
+        "discourse",
+        "natural language processing"
+      ],
+      "verification_note": "ACL 官方 Fellow 名单 2012 列出 Bonnie Webber（University of Edinburgh）。"
+    },
+    {
+      "roster_id": "R042",
+      "name": "Mirella Lapata",
+      "aliases": [
+        "M. Lapata"
+      ],
+      "orcid": "",
+      "institution": "University of Edinburgh",
+      "honor_type": "知名学者（Edinburgh 教授；主页未列 T1/T2 头衔）",
+      "tier": "T3",
+      "source_url": "https://homepages.inf.ed.ac.uk/mlap/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "natural language processing",
+        "text generation",
+        "machine learning"
+      ],
+      "verification_note": "主页可访问；只写 Turing AI Fellowship（项目资助），未明确写学会 Fellow/院士，按任务规则保持 T3。"
+    },
+    {
+      "roster_id": "R043",
+      "name": "Dan Jurafsky",
+      "aliases": [
+        "D. Jurafsky"
+      ],
+      "orcid": "",
+      "institution": "Stanford University",
+      "honor_type": "知名学者（Stanford 教授；麦克阿瑟奖得主）",
+      "tier": "T3",
+      "source_url": "https://web.stanford.edu/~jurafsky/",
+      "year": 0,
+      "verification_status": "verified_manual",
+      "field_keywords": [
+        "computational linguistics",
+        "natural language processing",
+        "speech"
+      ],
+      "verification_note": "主页明确写 past MacArthur Fellow；MacArthur 不是学会 Fellow，按任务规则保持 T3。"
+    },
+    {
+      "roster_id": "R044",
+      "name": "Christopher Manning",
+      "aliases": [
+        "C. D. Manning",
+        "Chris Manning"
+      ],
+      "orcid": "",
+      "institution": "Stanford University",
+      "honor_type": "知名学者（Stanford 教授；主页超时，未核验头衔）",
+      "tier": "T3",
+      "source_url": "https://nlp.stanford.edu/~manning/",
+      "year": 0,
+      "verification_status": "candidate",
+      "field_keywords": [
+        "natural language processing",
+        "machine learning",
+        "computational linguistics"
+      ],
+      "verification_note": "主页多次请求超时，未能核验 Fellow/院士字样；按任务规则标 candidate/T3，不写头衔。"
+    },
+    {
+      "roster_id": "R045",
+      "name": "Yoav Goldberg",
+      "aliases": [
+        "Y. Goldberg"
+      ],
+      "orcid": "",
+      "institution": "Bar-Ilan University",
+      "honor_type": "知名学者（Bar-Ilan 教授；主页超时，未核验头衔）",
+      "tier": "T3",
+      "source_url": "https://www.cs.bgu.ac.il/~yoavg/",
+      "year": 0,
+      "verification_status": "candidate",
+      "field_keywords": [
+        "natural language processing",
+        "parsing",
+        "machine learning"
+      ],
+      "verification_note": "主页多次请求超时/域名解析失败，未能核验 Fellow/院士字样；按任务规则标 candidate/T3，不写头衔。"
+    }
+  ]
+}

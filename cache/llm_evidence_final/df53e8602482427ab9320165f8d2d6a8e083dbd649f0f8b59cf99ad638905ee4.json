@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "df53e8602482427ab9320165f8d2d6a8e083dbd649f0f8b59cf99ad638905ee4",
+  "created_at": "2026-12-15T02:34:13+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F012-Q1\", \"relation\": \"resource_dataset\", \"polarity\": \"neutral\", \"resource_kind\": \"dataset\", \"evidence_span\": \"We train on two backbones, Qwen3-8B-Base ( Yang et al., 2025 ) and Qwen3-14B-Base, using DeepMath-103K ( He et al., 2025 ) with VeRL ( Sheng et al., 2024 ) .\", \"rationale\": \"The citing paper explicitly says it trains using DeepMath-103K, so the target dataset is used as training data/resources for the cited study.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 67,
+    "output_tokens": 454,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

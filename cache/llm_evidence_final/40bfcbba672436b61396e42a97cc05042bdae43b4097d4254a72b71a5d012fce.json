@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "40bfcbba672436b61396e42a97cc05042bdae43b4097d4254a72b71a5d012fce",
+  "created_at": "2026-12-15T02:32:59+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C001-Q2\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"For the English and Chinese Zero-shot TTS tasks, we compared our model with FireRedTTS ( Guo et al., 2024 ) , MaskGCT ( Wang et al., 2024 ) , F5-TTS ( Chen et al., 2024b ) , CosyVoice ( Du et al., 2024b ) , and CosyVoice 2 ( Du et al., 2024c ) .\", \"rationale\": \"The window explicitly lists F5-TTS among systems compared against the citing paper's model, indicating a baseline/comparison role rather than adoption, extension, or resource use.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 886,
+    "output_tokens": 676,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

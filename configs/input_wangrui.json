@@ -1,0 +1,29 @@
+{
+  "scholar": {
+    "name": "王瑞",
+    "name_en": "Rui Wang",
+    "institution": "上海交通大学",
+    "homepage": "https://wangruinlp.github.io/",
+    "orcid": "",
+    "author_ids": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ]
+  },
+  "scope": {
+    "year_from": 2015,
+    "year_to": 2026,
+    "sources": [
+      "openalex",
+      "semantic_scholar"
+    ],
+    "max_works": 3,
+    "max_citing_per_work": 12,
+    "budget": {
+      "max_requests_per_source": 80,
+      "max_fulltext_downloads": 100,
+      "max_minutes": 60
+    }
+  }
+}

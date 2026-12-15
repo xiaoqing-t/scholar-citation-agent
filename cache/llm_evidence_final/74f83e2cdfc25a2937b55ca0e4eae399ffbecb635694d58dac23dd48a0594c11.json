@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "74f83e2cdfc25a2937b55ca0e4eae399ffbecb635694d58dac23dd48a0594c11",
+  "created_at": "2026-12-15T02:32:02+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F077-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"To achieve better decoupling and controllability, we employ reference speaker embedding for timbre modeling rather than an in-context learning approach like F5-TTS ( Chen et al., 2024c ) .\", \"rationale\": \"The citing paper contrasts its speaker-embedding design with F5-TTS as an alternative approach; it does not adopt, extend, or evaluate F5-TTS as a component, dataset, code resource, or testbed.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 66,
+    "output_tokens": 515,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}

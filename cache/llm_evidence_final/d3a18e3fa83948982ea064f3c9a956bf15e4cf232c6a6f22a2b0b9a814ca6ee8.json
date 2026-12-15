@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "d3a18e3fa83948982ea064f3c9a956bf15e4cf232c6a6f22a2b0b9a814ca6ee8",
+  "created_at": "2026-12-15T02:31:30+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F042-Q1\", \"relation\": \"testbed\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"We evaluate DiTReducio on F5-TTS Chen et al. (2024b) and MegaTTS 3 Jiang et al. (2025) , both of which employ DiT for conditional flow matching.\", \"rationale\": \"The citing paper applies and evaluates its acceleration method on F5-TTS, modifying the model to implement its compression approach. F5-TTS serves as an experimental system/testbed for evaluating DiTReducio rather than as the paper's own backbone or as a dataset/code resource.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 111,
+    "output_tokens": 852,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1664
+  }
+}

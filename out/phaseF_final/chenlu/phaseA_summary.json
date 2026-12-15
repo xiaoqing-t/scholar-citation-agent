@@ -1,0 +1,3134 @@
+{
+  "schema_version": "2.3",
+  "phase": "phaseA_input_only",
+  "generated_at": "2026-12-14T19:20:25+08:00",
+  "scholar": {
+    "name": "陈露",
+    "name_en": "Lu Chen",
+    "institution": "上海交通大学",
+    "homepage": "https://coai-sjtu.github.io/",
+    "orcid": "0000-0001-8687-4806",
+    "s2_author_id": "",
+    "author_ids": [
+      "A5100605093"
+    ],
+    "author_ids_input": [
+      "A5101471992",
+      "A5101046520",
+      "A5100605093",
+      "A5100432093",
+      "A5100432108"
+    ],
+    "author_id_audit": [
+      {
+        "id": "A5101471992",
+        "status": "rejected",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0002-5284-5393：不一致",
+          "last_known_institutions 不含目标机构：Hohai University; Jiangsu University of Technology; Xizang Agricultural and Animal Husbandry University; Huazhong University of Science and Technology",
+          "作品级机构证据：2/144 篇的目标姓名署名目标机构（1%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 1 篇（10%；outlier 阈值 < 20%）",
+          "判定 rejected：ORCID 不一致、机构不符且 top 作品主题属于另一领域"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0002-5284-5393",
+        "orcid_match": false,
+        "institutions": [
+          "Hohai University",
+          "Jiangsu University of Technology",
+          "Xizang Agricultural and Animal Husbandry University",
+          "Huazhong University of Science and Technology"
+        ],
+        "works_count": 144,
+        "cited_by_count": 4622,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 2,
+        "work_affiliation_ratio": 0.0139,
+        "topic_outlier": true,
+        "topic_overlap_ratio": 0.1,
+        "top_topics": [
+          {
+            "topic": "Hydrology and Watershed Management Studies",
+            "count": 4
+          },
+          {
+            "topic": "Water resources management and optimization",
+            "count": 3
+          },
+          {
+            "topic": "Geophysics and Gravity Measurements",
+            "count": 2
+          },
+          {
+            "topic": "Hydrology and Drought Analysis",
+            "count": 2
+          },
+          {
+            "topic": "Soil Moisture and Remote Sensing",
+            "count": 2
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Graph Neural Networks",
+            "count": 1
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+            "year": 2021,
+            "cited_by_count": 282,
+            "openalex_id": "W3175488485"
+          },
+          {
+            "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+            "year": 2020,
+            "cited_by_count": 52,
+            "openalex_id": "W3034475786"
+          }
+        ],
+        "accepted_works_total": 2,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5101046520",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0009-0005-5258-5922：不一致",
+          "last_known_institutions 不含目标机构：Beijing Institute of Technology; Xijing University",
+          "作品级机构证据：4/39 篇的目标姓名署名目标机构（10%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 6 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 4 篇（67%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0009-0005-5258-5922",
+        "orcid_match": false,
+        "institutions": [
+          "Beijing Institute of Technology",
+          "Xijing University"
+        ],
+        "works_count": 39,
+        "cited_by_count": 1521,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 4,
+        "work_affiliation_ratio": 0.1026,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.6667,
+        "top_topics": [
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 3
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Reinforcement Learning in Robotics",
+            "count": 2
+          },
+          {
+            "topic": "Human Motion and Animation",
+            "count": 1
+          },
+          {
+            "topic": "3D Shape Modeling and Analysis",
+            "count": 1
+          },
+          {
+            "topic": "Generative Adversarial Networks and Image Synthesis",
+            "count": 1
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 1
+          },
+          {
+            "topic": "Space Satellite Systems and Control",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "year": 2024,
+            "cited_by_count": 215,
+            "openalex_id": "W4393161039"
+          },
+          {
+            "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+            "year": 2022,
+            "cited_by_count": 74,
+            "openalex_id": "W4385572975"
+          },
+          {
+            "title": "CAM-GUI: A Conversational Assistant on Mobile GUI",
+            "year": 2024,
+            "cited_by_count": 3,
+            "openalex_id": "W4391827406"
+          },
+          {
+            "title": "A Matheuristic Approach for the Aircraft Final Assembly Line Balancing Problem Considering Learning Curve",
+            "year": 2023,
+            "cited_by_count": 3,
+            "openalex_id": "W4391422431"
+          }
+        ],
+        "accepted_works_total": 4,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5100605093",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0001-8687-4806：一致",
+          "last_known_institutions 含目标机构：Nanchang University; Shanghai Jiao Tong University; Sir Run Run Shaw Hospital; Shanghai Innovation Institute; Zhejiang University",
+          "作品级机构证据：28/32 篇的目标姓名署名目标机构（88%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 6 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 2 篇（33%；outlier 阈值 < 20%）",
+          "判定 accepted：ORCID 与输入一致"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0001-8687-4806",
+        "orcid_match": true,
+        "institutions": [
+          "Nanchang University",
+          "Shanghai Jiao Tong University",
+          "Sir Run Run Shaw Hospital",
+          "Shanghai Innovation Institute",
+          "Zhejiang University"
+        ],
+        "works_count": 32,
+        "cited_by_count": 1246,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 28,
+        "work_affiliation_ratio": 0.875,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.3333,
+        "top_topics": [
+          {
+            "topic": "Maritime Ports and Logistics",
+            "count": 2
+          },
+          {
+            "topic": "Advanced Manufacturing and Logistics Optimization",
+            "count": 2
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Facility Location and Emergency Management",
+            "count": 2
+          },
+          {
+            "topic": "Scheduling and Optimization Algorithms",
+            "count": 1
+          },
+          {
+            "topic": "Healthcare Operations and Scheduling Optimization",
+            "count": 1
+          },
+          {
+            "topic": "Optimization and Packing Problems",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "A tabu search algorithm for the integrated scheduling problem of container handling systems in a maritime terminal",
+            "year": 2006,
+            "cited_by_count": 256,
+            "openalex_id": "W2011198146"
+          },
+          {
+            "title": "The storage location assignment problem for outbound containers in a maritime terminal",
+            "year": 2010,
+            "cited_by_count": 156,
+            "openalex_id": "W1990671509"
+          },
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+            "year": 2021,
+            "cited_by_count": 149,
+            "openalex_id": "W3121976951"
+          },
+          {
+            "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+            "year": 2021,
+            "cited_by_count": 81,
+            "openalex_id": "W3170698273"
+          },
+          {
+            "title": "A multi-compartment vehicle routing problem in cold-chain distribution",
+            "year": 2019,
+            "cited_by_count": 74,
+            "openalex_id": "W2952888867"
+          },
+          {
+            "title": "A tabu search algorithm for the relocation problem in a warehousing system",
+            "year": 2010,
+            "cited_by_count": 73,
+            "openalex_id": "W2031964435"
+          },
+          {
+            "title": "An inverse optimization approach for a capacitated vehicle routing problem",
+            "year": 2021,
+            "cited_by_count": 52,
+            "openalex_id": "W3149471625"
+          },
+          {
+            "title": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+            "year": 2019,
+            "cited_by_count": 52,
+            "openalex_id": "W2946824041"
+          },
+          {
+            "title": "Learning-Based Branch-and-Price Algorithms for the Vehicle Routing Problem with Time Windows and Two-Dimensional Loading Constraints",
+            "year": 2021,
+            "cited_by_count": 47,
+            "openalex_id": "W4205930499"
+          },
+          {
+            "title": "An energy-efficient single machine scheduling problem with machine reliability constraints",
+            "year": 2019,
+            "cited_by_count": 47,
+            "openalex_id": "W2974655128"
+          },
+          {
+            "title": "A branch-and-cut algorithm for the vehicle routing problem with two-dimensional loading constraints",
+            "year": 2022,
+            "cited_by_count": 42,
+            "openalex_id": "W4205537357"
+          },
+          {
+            "title": "RetroDFM-R: Reasoning-Driven Retrosynthesis Prediction with Large Language Models via Reinforcement Learning",
+            "year": 2025,
+            "cited_by_count": 40,
+            "openalex_id": "W4414880305"
+          },
+          {
+            "title": "A general variable neighborhood search algorithm for a parallel-machine scheduling problem considering machine health conditions and preventive maintenance",
+            "year": 2022,
+            "cited_by_count": 39,
+            "openalex_id": "W4212934617"
+          },
+          {
+            "title": "Structured Dialogue Policy with Graph Neural Networks",
+            "year": 2018,
+            "cited_by_count": 37,
+            "openalex_id": "W2882101086"
+          },
+          {
+            "title": "A re-entrant hybrid flow shop scheduling problem with machine eligibility constraints",
+            "year": 2017,
+            "cited_by_count": 35,
+            "openalex_id": "W2775472713"
+          },
+          {
+            "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 18,
+            "openalex_id": "W4385281245"
+          },
+          {
+            "title": "DFM: Dialogue foundation model for universal large-scale dialogue-oriented task learning",
+            "year": 2025,
+            "cited_by_count": 12,
+            "openalex_id": "W4411965829"
+          },
+          {
+            "title": "Hierarchical Multimodal Pre-training for Visually Rich Webpage Understanding",
+            "year": 2024,
+            "cited_by_count": 11,
+            "openalex_id": "W4392384696"
+          },
+          {
+            "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages",
+            "year": 2022,
+            "cited_by_count": 7,
+            "openalex_id": "W4280522036"
+          },
+          {
+            "title": "LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition",
+            "year": 2022,
+            "cited_by_count": 6,
+            "openalex_id": "W4224919174"
+          }
+        ],
+        "accepted_works_total": 28,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5100432093",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0002-5685-7017：不一致",
+          "last_known_institutions 不含目标机构：Kunming University of Science and Technology; Anhui Medical University; Northern Jiangsu People's Hospital; Southwest Jiaotong University; Zhejiang University; Lanzhou University; Southeast University",
+          "作品级机构证据：16/200 篇的目标姓名署名目标机构（8%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 2 篇（20%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0002-5685-7017",
+        "orcid_match": false,
+        "institutions": [
+          "Kunming University of Science and Technology",
+          "Anhui Medical University",
+          "Northern Jiangsu People's Hospital",
+          "Southwest Jiaotong University",
+          "Zhejiang University",
+          "Lanzhou University",
+          "Southeast University"
+        ],
+        "works_count": 348,
+        "cited_by_count": 6954,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 16,
+        "work_affiliation_ratio": 0.08,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.2,
+        "top_topics": [
+          {
+            "topic": "Recommender Systems and Techniques",
+            "count": 3
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 2
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 2
+          },
+          {
+            "topic": "Data Management and Algorithms",
+            "count": 2
+          },
+          {
+            "topic": "Statistical Methods and Bayesian Inference",
+            "count": 1
+          },
+          {
+            "topic": "Machine Learning and Data Classification",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+            "year": 2023,
+            "cited_by_count": 151,
+            "openalex_id": "W4389519829"
+          },
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+            "year": 2022,
+            "cited_by_count": 131,
+            "openalex_id": "W4385574370"
+          },
+          {
+            "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+            "year": 2020,
+            "cited_by_count": 73,
+            "openalex_id": "W3106495716"
+          },
+          {
+            "title": "Neural Graph Matching Networks for Chinese Short Text Matching",
+            "year": 2020,
+            "cited_by_count": 65,
+            "openalex_id": "W3035490055"
+          },
+          {
+            "title": "A Unified Game-Theoretic Interpretation of Adversarial Robustness",
+            "year": 2021,
+            "cited_by_count": 43,
+            "openalex_id": "W3212669166"
+          },
+          {
+            "title": "MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile Task Automation",
+            "year": 2025,
+            "cited_by_count": 31,
+            "openalex_id": "W4411120548"
+          },
+          {
+            "title": "HarsanyiNet: Computing Accurate Shapley Values in a Single Forward Propagation",
+            "year": 2023,
+            "cited_by_count": 30,
+            "openalex_id": "W4362655875"
+          },
+          {
+            "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL",
+            "year": 2021,
+            "cited_by_count": 27,
+            "openalex_id": "W3174921180"
+          },
+          {
+            "title": "SciDFM: A Large Language Model with Mixture-of-Experts for Science",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4403809298"
+          },
+          {
+            "title": "Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction",
+            "year": 2021,
+            "cited_by_count": 15,
+            "openalex_id": "W3213048773"
+          },
+          {
+            "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking",
+            "year": 2020,
+            "cited_by_count": 14,
+            "openalex_id": "W3088415854"
+          },
+          {
+            "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 13,
+            "openalex_id": "W4388092728"
+          },
+          {
+            "title": "Sparsity-Accelerated Training for Large Language Models",
+            "year": 2024,
+            "cited_by_count": 8,
+            "openalex_id": "W4402670252"
+          },
+          {
+            "title": "Exploring Schema Generalizability of Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 6,
+            "openalex_id": "W4385571575"
+          },
+          {
+            "title": "Evolvable dialogue state tracking for statistical dialogue management",
+            "year": 2015,
+            "cited_by_count": 6,
+            "openalex_id": "W2286478544"
+          },
+          {
+            "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+            "year": 2023,
+            "cited_by_count": 4,
+            "openalex_id": "W4385571878"
+          }
+        ],
+        "accepted_works_total": 16,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5100432108",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0003-0351-7980：不一致",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Renji Hospital; Shanghai Sixth People's Hospital",
+          "作品级机构证据：44/115 篇的目标姓名署名目标机构（38%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 1 篇（10%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0003-0351-7980",
+        "orcid_match": false,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Renji Hospital",
+          "Shanghai Sixth People's Hospital"
+        ],
+        "works_count": 115,
+        "cited_by_count": 3616,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 44,
+        "work_affiliation_ratio": 0.3826,
+        "topic_outlier": true,
+        "topic_overlap_ratio": 0.1,
+        "top_topics": [
+          {
+            "topic": "Cardiac electrophysiology and arrhythmias",
+            "count": 2
+          },
+          {
+            "topic": "Ion channel regulation and function",
+            "count": 2
+          },
+          {
+            "topic": "Cardiomyopathy and Myosin Studies",
+            "count": 2
+          },
+          {
+            "topic": "Chemotherapy-induced cardiotoxicity and mitigation",
+            "count": 2
+          },
+          {
+            "topic": "Phosphorus and nutrient management",
+            "count": 2
+          },
+          {
+            "topic": "Pharmacogenetics and Drug Metabolism",
+            "count": 1
+          },
+          {
+            "topic": "Bioactive Compounds and Antitumor Agents",
+            "count": 1
+          },
+          {
+            "topic": "Acute Lymphoblastic Leukemia research",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+            "year": 2020,
+            "cited_by_count": 175,
+            "openalex_id": "W2998228050"
+          },
+          {
+            "title": "Integrated scheduling of crane handling and truck transportation in a maritime container terminal",
+            "year": 2012,
+            "cited_by_count": 162,
+            "openalex_id": "W2049364061"
+          },
+          {
+            "title": "Synthesis of a stable magnesium-impregnated biochar and its reduction of phosphorus leaching from soil",
+            "year": 2018,
+            "cited_by_count": 121,
+            "openalex_id": "W2794128153"
+          },
+          {
+            "title": "Formulating and Optimizing a Novel Biochar-Based Fertilizer for Simultaneous Slow-Release of Nitrogen and Immobilization of Cadmium",
+            "year": 2018,
+            "cited_by_count": 110,
+            "openalex_id": "W2887579078"
+          },
+          {
+            "title": "Structural basis for the biosynthesis of lovastatin",
+            "year": 2021,
+            "cited_by_count": 89,
+            "openalex_id": "W3127183542"
+          },
+          {
+            "title": "Gastrodin exerts perioperative myocardial protection by improving mitophagy through the PINK1/Parkin pathway to reduce myocardial ischemia-reperfusion injury",
+            "year": 2024,
+            "cited_by_count": 70,
+            "openalex_id": "W4401210108"
+          },
+          {
+            "title": "Cow manure-derived biochar: Its catalytic properties and influential factors",
+            "year": 2019,
+            "cited_by_count": 57,
+            "openalex_id": "W2921444409"
+          },
+          {
+            "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders",
+            "year": 2020,
+            "cited_by_count": 56,
+            "openalex_id": "W2998235597"
+          },
+          {
+            "title": "Disparities and Trends in Birth Outcomes, Perinatal and Infant Mortality in Aboriginal vs. Non-Aboriginal Populations: A Population-Based Study in Quebec, Canada 1996–2010",
+            "year": 2015,
+            "cited_by_count": 46,
+            "openalex_id": "W2173208452"
+          },
+          {
+            "title": "Single-machine group scheduling problem considering learning, forgetting effects and preventive maintenance",
+            "year": 2014,
+            "cited_by_count": 44,
+            "openalex_id": "W1969252470"
+          },
+          {
+            "title": "The impact of right ventricular function on prognosis in patients with stage III non-small cell lung cancer after concurrent chemoradiotherapy",
+            "year": 2019,
+            "cited_by_count": 35,
+            "openalex_id": "W2931524874"
+          },
+          {
+            "title": "Engineering the Erythromycin-Producing Strain Saccharopolyspora erythraea HOE107 for the Heterologous Production of Polyketide Antibiotics",
+            "year": 2020,
+            "cited_by_count": 29,
+            "openalex_id": "W3112633230"
+          },
+          {
+            "title": "Resynchronization effects and clinical outcomes during left bundle branch area pacing with and without conduction system capture",
+            "year": 2023,
+            "cited_by_count": 26,
+            "openalex_id": "W4313488444"
+          },
+          {
+            "title": "Prognostic and Added Value of Echocardiographic Strain for Prediction of Adverse Outcomes in Patients with Locally Advanced Non-Small Cell Lung Cancer after Radiotherapy",
+            "year": 2018,
+            "cited_by_count": 26,
+            "openalex_id": "W2896973857"
+          },
+          {
+            "title": "Is Cesarean Delivery Preferable in Twin Pregnancies at >=36 Weeks Gestation?",
+            "year": 2016,
+            "cited_by_count": 24,
+            "openalex_id": "W2402536263"
+          },
+          {
+            "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+            "year": 2023,
+            "cited_by_count": 23,
+            "openalex_id": "W4317897811"
+          },
+          {
+            "title": "Enhanced recovery after surgery (ERAS) pathway optimizes outcomes and costs for minimally invasive radical prostatectomy",
+            "year": 2020,
+            "cited_by_count": 23,
+            "openalex_id": "W3029305474"
+          },
+          {
+            "title": "A new risk model of assessing left atrial appendage thrombus in patients with atrial fibrillation – Using multiple clinical and transesophageal echocardiography parameters",
+            "year": 2020,
+            "cited_by_count": 21,
+            "openalex_id": "W3016335628"
+          },
+          {
+            "title": "A Branch-and-Price-and-Cut Algorithm for the Vehicle Routing Problem with Two-Dimensional Loading Constraints",
+            "year": 2022,
+            "cited_by_count": 20,
+            "openalex_id": "W4220659795"
+          },
+          {
+            "title": "Salicylic acid-based nanomedicine with self-immunomodulatory activity facilitates microRNA therapy for metabolic skeletal disorders",
+            "year": 2021,
+            "cited_by_count": 18,
+            "openalex_id": "W3170990260"
+          }
+        ],
+        "accepted_works_total": 44,
+        "accepted_works_truncated": true
+      }
+    ],
+    "disambiguation": {
+      "route": "author_id_identity_gate",
+      "status": "resolved",
+      "evidence": [
+        "已用输入 author id 消歧（5 个 id，合并作者作品）",
+        "身份质量门：accepted 1 / suspect 3 / rejected 1；只把 accepted id 写入 config。"
+      ],
+      "candidates_considered": [
+        {
+          "id": "A5101471992",
+          "name": "Lu Chen",
+          "orcid": "https://orcid.org/0000-0002-5284-5393",
+          "works_count": 144,
+          "cited_by_count": 4622,
+          "institutions": [
+            "Hohai University",
+            "Jiangsu University of Technology",
+            "Xizang Agricultural and Animal Husbandry University",
+            "Huazhong University of Science and Technology"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_fdc25356b206528e196ec939.json"
+        },
+        {
+          "id": "A5101046520",
+          "name": "Lu Chen",
+          "orcid": "https://orcid.org/0009-0005-5258-5922",
+          "works_count": 39,
+          "cited_by_count": 1521,
+          "institutions": [
+            "Beijing Institute of Technology",
+            "Xijing University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_8c76b1bd99c2d64bee72e520.json"
+        },
+        {
+          "id": "A5100605093",
+          "name": "Lu Chen",
+          "orcid": "https://orcid.org/0000-0001-8687-4806",
+          "works_count": 32,
+          "cited_by_count": 1246,
+          "institutions": [
+            "Nanchang University",
+            "Shanghai Jiao Tong University",
+            "Sir Run Run Shaw Hospital",
+            "Shanghai Innovation Institute",
+            "Zhejiang University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_3e532b59ed5eac529b71771a.json"
+        },
+        {
+          "id": "A5100432093",
+          "name": "Lu Chen",
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "works_count": 348,
+          "cited_by_count": 6954,
+          "institutions": [
+            "Kunming University of Science and Technology",
+            "Anhui Medical University",
+            "Northern Jiangsu People's Hospital",
+            "Southwest Jiaotong University",
+            "Zhejiang University",
+            "Lanzhou University",
+            "Southeast University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_a80a40c02b8af969a139ffa0.json"
+        },
+        {
+          "id": "A5100432108",
+          "name": "Lu Chen",
+          "orcid": "https://orcid.org/0000-0003-0351-7980",
+          "works_count": 115,
+          "cited_by_count": 3616,
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Renji Hospital",
+            "Shanghai Sixth People's Hospital"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_f55bde14474b2dfdbc69ae3c.json"
+        }
+      ],
+      "needs_manual_confirmation": false,
+      "accepted_ids": [
+        "A5100605093"
+      ],
+      "suspect_ids": [
+        "A5101046520",
+        "A5100432093",
+        "A5100432108"
+      ],
+      "rejected_ids": [
+        "A5101471992"
+      ],
+      "identity_gate_version": "identity_gate_v1"
+    }
+  },
+  "input": {
+    "input_path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\configs\\input_chenlu.json",
+    "override_keys": [],
+    "manual_config_items": 0,
+    "used_seed_works": false,
+    "used_aliases": false,
+    "used_field_keywords": false,
+    "used_roster": false
+  },
+  "identity": {
+    "route": "author_id_identity_gate",
+    "status": "resolved",
+    "selected": {
+      "ids": [
+        "A5100605093"
+      ],
+      "names": [
+        "Lu Chen"
+      ],
+      "orcid": "0000-0001-8687-4806",
+      "institutions": [
+        "Nanchang University",
+        "Shanghai Innovation Institute",
+        "Shanghai Jiao Tong University",
+        "Sir Run Run Shaw Hospital",
+        "Zhejiang University"
+      ],
+      "works_count": 32,
+      "cited_by_count": 1246
+    },
+    "needs_manual_choice": false,
+    "notes": [
+      "已用输入 author id 消歧（5 个 id，合并作者作品）",
+      "身份质量门：accepted 1 / suspect 3 / rejected 1；只把 accepted id 写入 config。"
+    ],
+    "accepted_ids": [
+      "A5100605093"
+    ],
+    "suspect_ids": [
+      "A5101046520",
+      "A5100432093",
+      "A5100432108"
+    ],
+    "rejected_ids": [
+      "A5101471992"
+    ],
+    "author_id_audit": [
+      {
+        "id": "A5101471992",
+        "status": "rejected",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0002-5284-5393：不一致",
+          "last_known_institutions 不含目标机构：Hohai University; Jiangsu University of Technology; Xizang Agricultural and Animal Husbandry University; Huazhong University of Science and Technology",
+          "作品级机构证据：2/144 篇的目标姓名署名目标机构（1%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 1 篇（10%；outlier 阈值 < 20%）",
+          "判定 rejected：ORCID 不一致、机构不符且 top 作品主题属于另一领域"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0002-5284-5393",
+        "orcid_match": false,
+        "institutions": [
+          "Hohai University",
+          "Jiangsu University of Technology",
+          "Xizang Agricultural and Animal Husbandry University",
+          "Huazhong University of Science and Technology"
+        ],
+        "works_count": 144,
+        "cited_by_count": 4622,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 2,
+        "work_affiliation_ratio": 0.0139,
+        "topic_outlier": true,
+        "topic_overlap_ratio": 0.1,
+        "top_topics": [
+          {
+            "topic": "Hydrology and Watershed Management Studies",
+            "count": 4
+          },
+          {
+            "topic": "Water resources management and optimization",
+            "count": 3
+          },
+          {
+            "topic": "Geophysics and Gravity Measurements",
+            "count": 2
+          },
+          {
+            "topic": "Hydrology and Drought Analysis",
+            "count": 2
+          },
+          {
+            "topic": "Soil Moisture and Remote Sensing",
+            "count": 2
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Graph Neural Networks",
+            "count": 1
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+            "year": 2021,
+            "cited_by_count": 282,
+            "openalex_id": "W3175488485"
+          },
+          {
+            "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+            "year": 2020,
+            "cited_by_count": 52,
+            "openalex_id": "W3034475786"
+          }
+        ],
+        "accepted_works_total": 2,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5101046520",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0009-0005-5258-5922：不一致",
+          "last_known_institutions 不含目标机构：Beijing Institute of Technology; Xijing University",
+          "作品级机构证据：4/39 篇的目标姓名署名目标机构（10%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 6 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 4 篇（67%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0009-0005-5258-5922",
+        "orcid_match": false,
+        "institutions": [
+          "Beijing Institute of Technology",
+          "Xijing University"
+        ],
+        "works_count": 39,
+        "cited_by_count": 1521,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 4,
+        "work_affiliation_ratio": 0.1026,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.6667,
+        "top_topics": [
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 3
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Reinforcement Learning in Robotics",
+            "count": 2
+          },
+          {
+            "topic": "Human Motion and Animation",
+            "count": 1
+          },
+          {
+            "topic": "3D Shape Modeling and Analysis",
+            "count": 1
+          },
+          {
+            "topic": "Generative Adversarial Networks and Image Synthesis",
+            "count": 1
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 1
+          },
+          {
+            "topic": "Space Satellite Systems and Control",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "year": 2024,
+            "cited_by_count": 215,
+            "openalex_id": "W4393161039"
+          },
+          {
+            "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+            "year": 2022,
+            "cited_by_count": 74,
+            "openalex_id": "W4385572975"
+          },
+          {
+            "title": "CAM-GUI: A Conversational Assistant on Mobile GUI",
+            "year": 2024,
+            "cited_by_count": 3,
+            "openalex_id": "W4391827406"
+          },
+          {
+            "title": "A Matheuristic Approach for the Aircraft Final Assembly Line Balancing Problem Considering Learning Curve",
+            "year": 2023,
+            "cited_by_count": 3,
+            "openalex_id": "W4391422431"
+          }
+        ],
+        "accepted_works_total": 4,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5100605093",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0001-8687-4806：一致",
+          "last_known_institutions 含目标机构：Nanchang University; Shanghai Jiao Tong University; Sir Run Run Shaw Hospital; Shanghai Innovation Institute; Zhejiang University",
+          "作品级机构证据：28/32 篇的目标姓名署名目标机构（88%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 6 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 2 篇（33%；outlier 阈值 < 20%）",
+          "判定 accepted：ORCID 与输入一致"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0001-8687-4806",
+        "orcid_match": true,
+        "institutions": [
+          "Nanchang University",
+          "Shanghai Jiao Tong University",
+          "Sir Run Run Shaw Hospital",
+          "Shanghai Innovation Institute",
+          "Zhejiang University"
+        ],
+        "works_count": 32,
+        "cited_by_count": 1246,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 28,
+        "work_affiliation_ratio": 0.875,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.3333,
+        "top_topics": [
+          {
+            "topic": "Maritime Ports and Logistics",
+            "count": 2
+          },
+          {
+            "topic": "Advanced Manufacturing and Logistics Optimization",
+            "count": 2
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Facility Location and Emergency Management",
+            "count": 2
+          },
+          {
+            "topic": "Scheduling and Optimization Algorithms",
+            "count": 1
+          },
+          {
+            "topic": "Healthcare Operations and Scheduling Optimization",
+            "count": 1
+          },
+          {
+            "topic": "Optimization and Packing Problems",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "A tabu search algorithm for the integrated scheduling problem of container handling systems in a maritime terminal",
+            "year": 2006,
+            "cited_by_count": 256,
+            "openalex_id": "W2011198146"
+          },
+          {
+            "title": "The storage location assignment problem for outbound containers in a maritime terminal",
+            "year": 2010,
+            "cited_by_count": 156,
+            "openalex_id": "W1990671509"
+          },
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+            "year": 2021,
+            "cited_by_count": 149,
+            "openalex_id": "W3121976951"
+          },
+          {
+            "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+            "year": 2021,
+            "cited_by_count": 81,
+            "openalex_id": "W3170698273"
+          },
+          {
+            "title": "A multi-compartment vehicle routing problem in cold-chain distribution",
+            "year": 2019,
+            "cited_by_count": 74,
+            "openalex_id": "W2952888867"
+          },
+          {
+            "title": "A tabu search algorithm for the relocation problem in a warehousing system",
+            "year": 2010,
+            "cited_by_count": 73,
+            "openalex_id": "W2031964435"
+          },
+          {
+            "title": "An inverse optimization approach for a capacitated vehicle routing problem",
+            "year": 2021,
+            "cited_by_count": 52,
+            "openalex_id": "W3149471625"
+          },
+          {
+            "title": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+            "year": 2019,
+            "cited_by_count": 52,
+            "openalex_id": "W2946824041"
+          },
+          {
+            "title": "Learning-Based Branch-and-Price Algorithms for the Vehicle Routing Problem with Time Windows and Two-Dimensional Loading Constraints",
+            "year": 2021,
+            "cited_by_count": 47,
+            "openalex_id": "W4205930499"
+          },
+          {
+            "title": "An energy-efficient single machine scheduling problem with machine reliability constraints",
+            "year": 2019,
+            "cited_by_count": 47,
+            "openalex_id": "W2974655128"
+          },
+          {
+            "title": "A branch-and-cut algorithm for the vehicle routing problem with two-dimensional loading constraints",
+            "year": 2022,
+            "cited_by_count": 42,
+            "openalex_id": "W4205537357"
+          },
+          {
+            "title": "RetroDFM-R: Reasoning-Driven Retrosynthesis Prediction with Large Language Models via Reinforcement Learning",
+            "year": 2025,
+            "cited_by_count": 40,
+            "openalex_id": "W4414880305"
+          },
+          {
+            "title": "A general variable neighborhood search algorithm for a parallel-machine scheduling problem considering machine health conditions and preventive maintenance",
+            "year": 2022,
+            "cited_by_count": 39,
+            "openalex_id": "W4212934617"
+          },
+          {
+            "title": "Structured Dialogue Policy with Graph Neural Networks",
+            "year": 2018,
+            "cited_by_count": 37,
+            "openalex_id": "W2882101086"
+          },
+          {
+            "title": "A re-entrant hybrid flow shop scheduling problem with machine eligibility constraints",
+            "year": 2017,
+            "cited_by_count": 35,
+            "openalex_id": "W2775472713"
+          },
+          {
+            "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 18,
+            "openalex_id": "W4385281245"
+          },
+          {
+            "title": "DFM: Dialogue foundation model for universal large-scale dialogue-oriented task learning",
+            "year": 2025,
+            "cited_by_count": 12,
+            "openalex_id": "W4411965829"
+          },
+          {
+            "title": "Hierarchical Multimodal Pre-training for Visually Rich Webpage Understanding",
+            "year": 2024,
+            "cited_by_count": 11,
+            "openalex_id": "W4392384696"
+          },
+          {
+            "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages",
+            "year": 2022,
+            "cited_by_count": 7,
+            "openalex_id": "W4280522036"
+          },
+          {
+            "title": "LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition",
+            "year": 2022,
+            "cited_by_count": 6,
+            "openalex_id": "W4224919174"
+          }
+        ],
+        "accepted_works_total": 28,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5100432093",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0002-5685-7017：不一致",
+          "last_known_institutions 不含目标机构：Kunming University of Science and Technology; Anhui Medical University; Northern Jiangsu People's Hospital; Southwest Jiaotong University; Zhejiang University; Lanzhou University; Southeast University",
+          "作品级机构证据：16/200 篇的目标姓名署名目标机构（8%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 2 篇（20%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0002-5685-7017",
+        "orcid_match": false,
+        "institutions": [
+          "Kunming University of Science and Technology",
+          "Anhui Medical University",
+          "Northern Jiangsu People's Hospital",
+          "Southwest Jiaotong University",
+          "Zhejiang University",
+          "Lanzhou University",
+          "Southeast University"
+        ],
+        "works_count": 348,
+        "cited_by_count": 6954,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 16,
+        "work_affiliation_ratio": 0.08,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.2,
+        "top_topics": [
+          {
+            "topic": "Recommender Systems and Techniques",
+            "count": 3
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 2
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 2
+          },
+          {
+            "topic": "Data Management and Algorithms",
+            "count": 2
+          },
+          {
+            "topic": "Statistical Methods and Bayesian Inference",
+            "count": 1
+          },
+          {
+            "topic": "Machine Learning and Data Classification",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+            "year": 2023,
+            "cited_by_count": 151,
+            "openalex_id": "W4389519829"
+          },
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+            "year": 2022,
+            "cited_by_count": 131,
+            "openalex_id": "W4385574370"
+          },
+          {
+            "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+            "year": 2020,
+            "cited_by_count": 73,
+            "openalex_id": "W3106495716"
+          },
+          {
+            "title": "Neural Graph Matching Networks for Chinese Short Text Matching",
+            "year": 2020,
+            "cited_by_count": 65,
+            "openalex_id": "W3035490055"
+          },
+          {
+            "title": "A Unified Game-Theoretic Interpretation of Adversarial Robustness",
+            "year": 2021,
+            "cited_by_count": 43,
+            "openalex_id": "W3212669166"
+          },
+          {
+            "title": "MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile Task Automation",
+            "year": 2025,
+            "cited_by_count": 31,
+            "openalex_id": "W4411120548"
+          },
+          {
+            "title": "HarsanyiNet: Computing Accurate Shapley Values in a Single Forward Propagation",
+            "year": 2023,
+            "cited_by_count": 30,
+            "openalex_id": "W4362655875"
+          },
+          {
+            "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL",
+            "year": 2021,
+            "cited_by_count": 27,
+            "openalex_id": "W3174921180"
+          },
+          {
+            "title": "SciDFM: A Large Language Model with Mixture-of-Experts for Science",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4403809298"
+          },
+          {
+            "title": "Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction",
+            "year": 2021,
+            "cited_by_count": 15,
+            "openalex_id": "W3213048773"
+          },
+          {
+            "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking",
+            "year": 2020,
+            "cited_by_count": 14,
+            "openalex_id": "W3088415854"
+          },
+          {
+            "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 13,
+            "openalex_id": "W4388092728"
+          },
+          {
+            "title": "Sparsity-Accelerated Training for Large Language Models",
+            "year": 2024,
+            "cited_by_count": 8,
+            "openalex_id": "W4402670252"
+          },
+          {
+            "title": "Exploring Schema Generalizability of Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 6,
+            "openalex_id": "W4385571575"
+          },
+          {
+            "title": "Evolvable dialogue state tracking for statistical dialogue management",
+            "year": 2015,
+            "cited_by_count": 6,
+            "openalex_id": "W2286478544"
+          },
+          {
+            "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+            "year": 2023,
+            "cited_by_count": 4,
+            "openalex_id": "W4385571878"
+          }
+        ],
+        "accepted_works_total": 16,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5100432108",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0003-0351-7980：不一致",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Renji Hospital; Shanghai Sixth People's Hospital",
+          "作品级机构证据：44/115 篇的目标姓名署名目标机构（38%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 1 篇（10%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0003-0351-7980",
+        "orcid_match": false,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Renji Hospital",
+          "Shanghai Sixth People's Hospital"
+        ],
+        "works_count": 115,
+        "cited_by_count": 3616,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 44,
+        "work_affiliation_ratio": 0.3826,
+        "topic_outlier": true,
+        "topic_overlap_ratio": 0.1,
+        "top_topics": [
+          {
+            "topic": "Cardiac electrophysiology and arrhythmias",
+            "count": 2
+          },
+          {
+            "topic": "Ion channel regulation and function",
+            "count": 2
+          },
+          {
+            "topic": "Cardiomyopathy and Myosin Studies",
+            "count": 2
+          },
+          {
+            "topic": "Chemotherapy-induced cardiotoxicity and mitigation",
+            "count": 2
+          },
+          {
+            "topic": "Phosphorus and nutrient management",
+            "count": 2
+          },
+          {
+            "topic": "Pharmacogenetics and Drug Metabolism",
+            "count": 1
+          },
+          {
+            "topic": "Bioactive Compounds and Antitumor Agents",
+            "count": 1
+          },
+          {
+            "topic": "Acute Lymphoblastic Leukemia research",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+            "year": 2020,
+            "cited_by_count": 175,
+            "openalex_id": "W2998228050"
+          },
+          {
+            "title": "Integrated scheduling of crane handling and truck transportation in a maritime container terminal",
+            "year": 2012,
+            "cited_by_count": 162,
+            "openalex_id": "W2049364061"
+          },
+          {
+            "title": "Synthesis of a stable magnesium-impregnated biochar and its reduction of phosphorus leaching from soil",
+            "year": 2018,
+            "cited_by_count": 121,
+            "openalex_id": "W2794128153"
+          },
+          {
+            "title": "Formulating and Optimizing a Novel Biochar-Based Fertilizer for Simultaneous Slow-Release of Nitrogen and Immobilization of Cadmium",
+            "year": 2018,
+            "cited_by_count": 110,
+            "openalex_id": "W2887579078"
+          },
+          {
+            "title": "Structural basis for the biosynthesis of lovastatin",
+            "year": 2021,
+            "cited_by_count": 89,
+            "openalex_id": "W3127183542"
+          },
+          {
+            "title": "Gastrodin exerts perioperative myocardial protection by improving mitophagy through the PINK1/Parkin pathway to reduce myocardial ischemia-reperfusion injury",
+            "year": 2024,
+            "cited_by_count": 70,
+            "openalex_id": "W4401210108"
+          },
+          {
+            "title": "Cow manure-derived biochar: Its catalytic properties and influential factors",
+            "year": 2019,
+            "cited_by_count": 57,
+            "openalex_id": "W2921444409"
+          },
+          {
+            "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders",
+            "year": 2020,
+            "cited_by_count": 56,
+            "openalex_id": "W2998235597"
+          },
+          {
+            "title": "Disparities and Trends in Birth Outcomes, Perinatal and Infant Mortality in Aboriginal vs. Non-Aboriginal Populations: A Population-Based Study in Quebec, Canada 1996–2010",
+            "year": 2015,
+            "cited_by_count": 46,
+            "openalex_id": "W2173208452"
+          },
+          {
+            "title": "Single-machine group scheduling problem considering learning, forgetting effects and preventive maintenance",
+            "year": 2014,
+            "cited_by_count": 44,
+            "openalex_id": "W1969252470"
+          },
+          {
+            "title": "The impact of right ventricular function on prognosis in patients with stage III non-small cell lung cancer after concurrent chemoradiotherapy",
+            "year": 2019,
+            "cited_by_count": 35,
+            "openalex_id": "W2931524874"
+          },
+          {
+            "title": "Engineering the Erythromycin-Producing Strain Saccharopolyspora erythraea HOE107 for the Heterologous Production of Polyketide Antibiotics",
+            "year": 2020,
+            "cited_by_count": 29,
+            "openalex_id": "W3112633230"
+          },
+          {
+            "title": "Resynchronization effects and clinical outcomes during left bundle branch area pacing with and without conduction system capture",
+            "year": 2023,
+            "cited_by_count": 26,
+            "openalex_id": "W4313488444"
+          },
+          {
+            "title": "Prognostic and Added Value of Echocardiographic Strain for Prediction of Adverse Outcomes in Patients with Locally Advanced Non-Small Cell Lung Cancer after Radiotherapy",
+            "year": 2018,
+            "cited_by_count": 26,
+            "openalex_id": "W2896973857"
+          },
+          {
+            "title": "Is Cesarean Delivery Preferable in Twin Pregnancies at >=36 Weeks Gestation?",
+            "year": 2016,
+            "cited_by_count": 24,
+            "openalex_id": "W2402536263"
+          },
+          {
+            "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+            "year": 2023,
+            "cited_by_count": 23,
+            "openalex_id": "W4317897811"
+          },
+          {
+            "title": "Enhanced recovery after surgery (ERAS) pathway optimizes outcomes and costs for minimally invasive radical prostatectomy",
+            "year": 2020,
+            "cited_by_count": 23,
+            "openalex_id": "W3029305474"
+          },
+          {
+            "title": "A new risk model of assessing left atrial appendage thrombus in patients with atrial fibrillation – Using multiple clinical and transesophageal echocardiography parameters",
+            "year": 2020,
+            "cited_by_count": 21,
+            "openalex_id": "W3016335628"
+          },
+          {
+            "title": "A Branch-and-Price-and-Cut Algorithm for the Vehicle Routing Problem with Two-Dimensional Loading Constraints",
+            "year": 2022,
+            "cited_by_count": 20,
+            "openalex_id": "W4220659795"
+          },
+          {
+            "title": "Salicylic acid-based nanomedicine with self-immunomodulatory activity facilitates microRNA therapy for metabolic skeletal disorders",
+            "year": 2021,
+            "cited_by_count": 18,
+            "openalex_id": "W3170990260"
+          }
+        ],
+        "accepted_works_total": 44,
+        "accepted_works_truncated": true
+      }
+    ],
+    "topic_profile": {
+      "version": "identity_gate_v1",
+      "method": "cross_id",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "topic_id_counts": {
+        "Topic Modeling": 5,
+        "Natural Language Processing Techniques": 4,
+        "Speech and dialogue systems": 3,
+        "AI in Service Interactions": 2,
+        "Maritime Ports and Logistics": 2,
+        "Advanced Graph Neural Networks": 2,
+        "Multimodal Machine Learning Applications": 2,
+        "Scheduling and Optimization Algorithms": 2,
+        "Vehicle Routing Optimization Methods": 2,
+        "Advanced Manufacturing and Logistics Optimization": 1,
+        "Facility Location and Emergency Management": 1,
+        "Phosphorus and nutrient management": 1,
+        "Advanced Database Systems and Queries": 1,
+        "Agricultural Science and Fertilization": 1,
+        "Autophagy in Disease and Therapy": 1,
+        "Cardiac Fibrosis and Remodeling": 1,
+        "Cardiac Ischemia and Reperfusion": 1,
+        "Emotion and Mood Recognition": 1,
+        "Enzyme Structure and Function": 1,
+        "Healthcare Operations and Scheduling Optimization": 1,
+        "Information Retrieval and Search Behavior": 1,
+        "Mental Health via Writing": 1,
+        "Metaheuristic Optimization Algorithms Research": 1,
+        "Microbial Natural Products and Biosynthesis": 1,
+        "Optimization and Packing Problems": 1,
+        "Plant biochemistry and biosynthesis": 1,
+        "Polymer-Based Agricultural Enhancements": 1,
+        "Soil Carbon and Nitrogen Dynamics": 1,
+        "Soil and Water Nutrient Dynamics": 1,
+        "Urban and Freight Transport Logistics": 1,
+        "Usability and User Interface Design": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "topic_work_counts": {
+        "Topic Modeling": 8,
+        "Natural Language Processing Techniques": 5,
+        "Speech and dialogue systems": 4,
+        "AI in Service Interactions": 3,
+        "Maritime Ports and Logistics": 3,
+        "Advanced Graph Neural Networks": 2,
+        "Multimodal Machine Learning Applications": 2,
+        "Scheduling and Optimization Algorithms": 2,
+        "Vehicle Routing Optimization Methods": 2,
+        "Advanced Manufacturing and Logistics Optimization": 2,
+        "Facility Location and Emergency Management": 2,
+        "Phosphorus and nutrient management": 2,
+        "Advanced Database Systems and Queries": 1,
+        "Agricultural Science and Fertilization": 1,
+        "Autophagy in Disease and Therapy": 1,
+        "Cardiac Fibrosis and Remodeling": 1,
+        "Cardiac Ischemia and Reperfusion": 1,
+        "Emotion and Mood Recognition": 1,
+        "Enzyme Structure and Function": 1,
+        "Healthcare Operations and Scheduling Optimization": 1,
+        "Information Retrieval and Search Behavior": 1,
+        "Mental Health via Writing": 1,
+        "Metaheuristic Optimization Algorithms Research": 1,
+        "Microbial Natural Products and Biosynthesis": 1,
+        "Optimization and Packing Problems": 1,
+        "Plant biochemistry and biosynthesis": 1,
+        "Polymer-Based Agricultural Enhancements": 1,
+        "Soil Carbon and Nitrogen Dynamics": 1,
+        "Soil and Water Nutrient Dynamics": 1,
+        "Urban and Freight Transport Logistics": 1,
+        "Usability and User Interface Design": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "identity_strong_works": 94,
+      "topic_works": 19,
+      "source_ids": [
+        "A5100432093",
+        "A5100432108",
+        "A5100605093",
+        "A5101046520",
+        "A5101471992"
+      ]
+    },
+    "identity_gate_version": "identity_gate_v1"
+  },
+  "works_report": {
+    "route": "openalex_author_works",
+    "author_ids": [
+      "A5101471992",
+      "A5101046520",
+      "A5100605093",
+      "A5100432093",
+      "A5100432108"
+    ],
+    "per_author": [
+      {
+        "author_id": "A5101471992",
+        "count": 144,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_141b9dd27d6fa82868374d4f.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5101471992&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      },
+      {
+        "author_id": "A5101046520",
+        "count": 39,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_06e2b0a6fe792e366adc2fc7.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5101046520&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      },
+      {
+        "author_id": "A5100605093",
+        "count": 32,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_e6a8e948a5578fa1a1877eca.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5100605093&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      },
+      {
+        "author_id": "A5100432093",
+        "count": 200,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_5b678662114bb067c6443883.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5100432093&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      },
+      {
+        "author_id": "A5100432108",
+        "count": 115,
+        "cache_hit": true,
+        "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_0619b4c7a99def2d6e5b59f8.json",
+        "route": "cache",
+        "url": "https://api.openalex.org/works?filter=author.id%3AA5100432108&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+      }
+    ],
+    "failures": [],
+    "works_collected": 530,
+    "works_before_dedupe": 530,
+    "works_by_author_counts": {
+      "A5101471992": 144,
+      "A5101046520": 39,
+      "A5100605093": 32,
+      "A5100432093": 200,
+      "A5100432108": 115
+    },
+    "s2_fallback": {},
+    "identity_gate": {
+      "accepted_ids": [
+        "A5100605093"
+      ],
+      "suspect_ids": [
+        "A5101046520",
+        "A5100432093",
+        "A5100432108"
+      ],
+      "rejected_ids": [
+        "A5101471992"
+      ],
+      "topic_profile": {
+        "version": "identity_gate_v1",
+        "method": "cross_id",
+        "topics": [
+          "Topic Modeling",
+          "Natural Language Processing Techniques",
+          "Speech and dialogue systems"
+        ],
+        "topic_id_counts": {
+          "Topic Modeling": 5,
+          "Natural Language Processing Techniques": 4,
+          "Speech and dialogue systems": 3,
+          "AI in Service Interactions": 2,
+          "Maritime Ports and Logistics": 2,
+          "Advanced Graph Neural Networks": 2,
+          "Multimodal Machine Learning Applications": 2,
+          "Scheduling and Optimization Algorithms": 2,
+          "Vehicle Routing Optimization Methods": 2,
+          "Advanced Manufacturing and Logistics Optimization": 1,
+          "Facility Location and Emergency Management": 1,
+          "Phosphorus and nutrient management": 1,
+          "Advanced Database Systems and Queries": 1,
+          "Agricultural Science and Fertilization": 1,
+          "Autophagy in Disease and Therapy": 1,
+          "Cardiac Fibrosis and Remodeling": 1,
+          "Cardiac Ischemia and Reperfusion": 1,
+          "Emotion and Mood Recognition": 1,
+          "Enzyme Structure and Function": 1,
+          "Healthcare Operations and Scheduling Optimization": 1,
+          "Information Retrieval and Search Behavior": 1,
+          "Mental Health via Writing": 1,
+          "Metaheuristic Optimization Algorithms Research": 1,
+          "Microbial Natural Products and Biosynthesis": 1,
+          "Optimization and Packing Problems": 1,
+          "Plant biochemistry and biosynthesis": 1,
+          "Polymer-Based Agricultural Enhancements": 1,
+          "Soil Carbon and Nitrogen Dynamics": 1,
+          "Soil and Water Nutrient Dynamics": 1,
+          "Urban and Freight Transport Logistics": 1,
+          "Usability and User Interface Design": 1,
+          "Web Data Mining and Analysis": 1
+        },
+        "topic_work_counts": {
+          "Topic Modeling": 8,
+          "Natural Language Processing Techniques": 5,
+          "Speech and dialogue systems": 4,
+          "AI in Service Interactions": 3,
+          "Maritime Ports and Logistics": 3,
+          "Advanced Graph Neural Networks": 2,
+          "Multimodal Machine Learning Applications": 2,
+          "Scheduling and Optimization Algorithms": 2,
+          "Vehicle Routing Optimization Methods": 2,
+          "Advanced Manufacturing and Logistics Optimization": 2,
+          "Facility Location and Emergency Management": 2,
+          "Phosphorus and nutrient management": 2,
+          "Advanced Database Systems and Queries": 1,
+          "Agricultural Science and Fertilization": 1,
+          "Autophagy in Disease and Therapy": 1,
+          "Cardiac Fibrosis and Remodeling": 1,
+          "Cardiac Ischemia and Reperfusion": 1,
+          "Emotion and Mood Recognition": 1,
+          "Enzyme Structure and Function": 1,
+          "Healthcare Operations and Scheduling Optimization": 1,
+          "Information Retrieval and Search Behavior": 1,
+          "Mental Health via Writing": 1,
+          "Metaheuristic Optimization Algorithms Research": 1,
+          "Microbial Natural Products and Biosynthesis": 1,
+          "Optimization and Packing Problems": 1,
+          "Plant biochemistry and biosynthesis": 1,
+          "Polymer-Based Agricultural Enhancements": 1,
+          "Soil Carbon and Nitrogen Dynamics": 1,
+          "Soil and Water Nutrient Dynamics": 1,
+          "Urban and Freight Transport Logistics": 1,
+          "Usability and User Interface Design": 1,
+          "Web Data Mining and Analysis": 1
+        },
+        "identity_strong_works": 94,
+        "topic_works": 19,
+        "source_ids": [
+          "A5100432093",
+          "A5100432108",
+          "A5100605093",
+          "A5101046520",
+          "A5101471992"
+        ]
+      }
+    },
+    "work_gate": {
+      "works_total": 530,
+      "accepted": 85,
+      "rejected": 445,
+      "rejected_author_missing": 0,
+      "rejected_affiliation_mismatch": 411,
+      "rejected_topic_outlier": 9,
+      "rejected_untrusted_source": 25,
+      "accepted_work_affiliation": 85,
+      "accepted_source_topic": 0,
+      "accepted_no_affiliation_field": 0,
+      "gate_version": "identity_gate_v1"
+    },
+    "works_after_gate": 85
+  },
+  "identity_gate": {
+    "version": "identity_gate_v1",
+    "topic_profile": {
+      "version": "identity_gate_v1",
+      "method": "cross_id",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "topic_id_counts": {
+        "Topic Modeling": 5,
+        "Natural Language Processing Techniques": 4,
+        "Speech and dialogue systems": 3,
+        "AI in Service Interactions": 2,
+        "Maritime Ports and Logistics": 2,
+        "Advanced Graph Neural Networks": 2,
+        "Multimodal Machine Learning Applications": 2,
+        "Scheduling and Optimization Algorithms": 2,
+        "Vehicle Routing Optimization Methods": 2,
+        "Advanced Manufacturing and Logistics Optimization": 1,
+        "Facility Location and Emergency Management": 1,
+        "Phosphorus and nutrient management": 1,
+        "Advanced Database Systems and Queries": 1,
+        "Agricultural Science and Fertilization": 1,
+        "Autophagy in Disease and Therapy": 1,
+        "Cardiac Fibrosis and Remodeling": 1,
+        "Cardiac Ischemia and Reperfusion": 1,
+        "Emotion and Mood Recognition": 1,
+        "Enzyme Structure and Function": 1,
+        "Healthcare Operations and Scheduling Optimization": 1,
+        "Information Retrieval and Search Behavior": 1,
+        "Mental Health via Writing": 1,
+        "Metaheuristic Optimization Algorithms Research": 1,
+        "Microbial Natural Products and Biosynthesis": 1,
+        "Optimization and Packing Problems": 1,
+        "Plant biochemistry and biosynthesis": 1,
+        "Polymer-Based Agricultural Enhancements": 1,
+        "Soil Carbon and Nitrogen Dynamics": 1,
+        "Soil and Water Nutrient Dynamics": 1,
+        "Urban and Freight Transport Logistics": 1,
+        "Usability and User Interface Design": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "topic_work_counts": {
+        "Topic Modeling": 8,
+        "Natural Language Processing Techniques": 5,
+        "Speech and dialogue systems": 4,
+        "AI in Service Interactions": 3,
+        "Maritime Ports and Logistics": 3,
+        "Advanced Graph Neural Networks": 2,
+        "Multimodal Machine Learning Applications": 2,
+        "Scheduling and Optimization Algorithms": 2,
+        "Vehicle Routing Optimization Methods": 2,
+        "Advanced Manufacturing and Logistics Optimization": 2,
+        "Facility Location and Emergency Management": 2,
+        "Phosphorus and nutrient management": 2,
+        "Advanced Database Systems and Queries": 1,
+        "Agricultural Science and Fertilization": 1,
+        "Autophagy in Disease and Therapy": 1,
+        "Cardiac Fibrosis and Remodeling": 1,
+        "Cardiac Ischemia and Reperfusion": 1,
+        "Emotion and Mood Recognition": 1,
+        "Enzyme Structure and Function": 1,
+        "Healthcare Operations and Scheduling Optimization": 1,
+        "Information Retrieval and Search Behavior": 1,
+        "Mental Health via Writing": 1,
+        "Metaheuristic Optimization Algorithms Research": 1,
+        "Microbial Natural Products and Biosynthesis": 1,
+        "Optimization and Packing Problems": 1,
+        "Plant biochemistry and biosynthesis": 1,
+        "Polymer-Based Agricultural Enhancements": 1,
+        "Soil Carbon and Nitrogen Dynamics": 1,
+        "Soil and Water Nutrient Dynamics": 1,
+        "Urban and Freight Transport Logistics": 1,
+        "Usability and User Interface Design": 1,
+        "Web Data Mining and Analysis": 1
+      },
+      "identity_strong_works": 94,
+      "topic_works": 19,
+      "source_ids": [
+        "A5100432093",
+        "A5100432108",
+        "A5100605093",
+        "A5101046520",
+        "A5101471992"
+      ]
+    },
+    "author_id_audit": [
+      {
+        "id": "A5101471992",
+        "status": "rejected",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0002-5284-5393：不一致",
+          "last_known_institutions 不含目标机构：Hohai University; Jiangsu University of Technology; Xizang Agricultural and Animal Husbandry University; Huazhong University of Science and Technology",
+          "作品级机构证据：2/144 篇的目标姓名署名目标机构（1%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 1 篇（10%；outlier 阈值 < 20%）",
+          "判定 rejected：ORCID 不一致、机构不符且 top 作品主题属于另一领域"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0002-5284-5393",
+        "orcid_match": false,
+        "institutions": [
+          "Hohai University",
+          "Jiangsu University of Technology",
+          "Xizang Agricultural and Animal Husbandry University",
+          "Huazhong University of Science and Technology"
+        ],
+        "works_count": 144,
+        "cited_by_count": 4622,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 2,
+        "work_affiliation_ratio": 0.0139,
+        "topic_outlier": true,
+        "topic_overlap_ratio": 0.1,
+        "top_topics": [
+          {
+            "topic": "Hydrology and Watershed Management Studies",
+            "count": 4
+          },
+          {
+            "topic": "Water resources management and optimization",
+            "count": 3
+          },
+          {
+            "topic": "Geophysics and Gravity Measurements",
+            "count": 2
+          },
+          {
+            "topic": "Hydrology and Drought Analysis",
+            "count": 2
+          },
+          {
+            "topic": "Soil Moisture and Remote Sensing",
+            "count": 2
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Graph Neural Networks",
+            "count": 1
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+            "year": 2021,
+            "cited_by_count": 282,
+            "openalex_id": "W3175488485"
+          },
+          {
+            "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+            "year": 2020,
+            "cited_by_count": 52,
+            "openalex_id": "W3034475786"
+          }
+        ],
+        "accepted_works_total": 2,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5101046520",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0009-0005-5258-5922：不一致",
+          "last_known_institutions 不含目标机构：Beijing Institute of Technology; Xijing University",
+          "作品级机构证据：4/39 篇的目标姓名署名目标机构（10%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 6 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 4 篇（67%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0009-0005-5258-5922",
+        "orcid_match": false,
+        "institutions": [
+          "Beijing Institute of Technology",
+          "Xijing University"
+        ],
+        "works_count": 39,
+        "cited_by_count": 1521,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 4,
+        "work_affiliation_ratio": 0.1026,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.6667,
+        "top_topics": [
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 3
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Reinforcement Learning in Robotics",
+            "count": 2
+          },
+          {
+            "topic": "Human Motion and Animation",
+            "count": 1
+          },
+          {
+            "topic": "3D Shape Modeling and Analysis",
+            "count": 1
+          },
+          {
+            "topic": "Generative Adversarial Networks and Image Synthesis",
+            "count": 1
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 1
+          },
+          {
+            "topic": "Space Satellite Systems and Control",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+            "year": 2024,
+            "cited_by_count": 215,
+            "openalex_id": "W4393161039"
+          },
+          {
+            "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+            "year": 2022,
+            "cited_by_count": 74,
+            "openalex_id": "W4385572975"
+          },
+          {
+            "title": "CAM-GUI: A Conversational Assistant on Mobile GUI",
+            "year": 2024,
+            "cited_by_count": 3,
+            "openalex_id": "W4391827406"
+          },
+          {
+            "title": "A Matheuristic Approach for the Aircraft Final Assembly Line Balancing Problem Considering Learning Curve",
+            "year": 2023,
+            "cited_by_count": 3,
+            "openalex_id": "W4391422431"
+          }
+        ],
+        "accepted_works_total": 4,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5100605093",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0001-8687-4806：一致",
+          "last_known_institutions 含目标机构：Nanchang University; Shanghai Jiao Tong University; Sir Run Run Shaw Hospital; Shanghai Innovation Institute; Zhejiang University",
+          "作品级机构证据：28/32 篇的目标姓名署名目标机构（88%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 6 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 2 篇（33%；outlier 阈值 < 20%）",
+          "判定 accepted：ORCID 与输入一致"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0001-8687-4806",
+        "orcid_match": true,
+        "institutions": [
+          "Nanchang University",
+          "Shanghai Jiao Tong University",
+          "Sir Run Run Shaw Hospital",
+          "Shanghai Innovation Institute",
+          "Zhejiang University"
+        ],
+        "works_count": 32,
+        "cited_by_count": 1246,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 28,
+        "work_affiliation_ratio": 0.875,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.3333,
+        "top_topics": [
+          {
+            "topic": "Maritime Ports and Logistics",
+            "count": 2
+          },
+          {
+            "topic": "Advanced Manufacturing and Logistics Optimization",
+            "count": 2
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Facility Location and Emergency Management",
+            "count": 2
+          },
+          {
+            "topic": "Scheduling and Optimization Algorithms",
+            "count": 1
+          },
+          {
+            "topic": "Healthcare Operations and Scheduling Optimization",
+            "count": 1
+          },
+          {
+            "topic": "Optimization and Packing Problems",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "A tabu search algorithm for the integrated scheduling problem of container handling systems in a maritime terminal",
+            "year": 2006,
+            "cited_by_count": 256,
+            "openalex_id": "W2011198146"
+          },
+          {
+            "title": "The storage location assignment problem for outbound containers in a maritime terminal",
+            "year": 2010,
+            "cited_by_count": 156,
+            "openalex_id": "W1990671509"
+          },
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+            "year": 2021,
+            "cited_by_count": 149,
+            "openalex_id": "W3121976951"
+          },
+          {
+            "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+            "year": 2021,
+            "cited_by_count": 81,
+            "openalex_id": "W3170698273"
+          },
+          {
+            "title": "A multi-compartment vehicle routing problem in cold-chain distribution",
+            "year": 2019,
+            "cited_by_count": 74,
+            "openalex_id": "W2952888867"
+          },
+          {
+            "title": "A tabu search algorithm for the relocation problem in a warehousing system",
+            "year": 2010,
+            "cited_by_count": 73,
+            "openalex_id": "W2031964435"
+          },
+          {
+            "title": "An inverse optimization approach for a capacitated vehicle routing problem",
+            "year": 2021,
+            "cited_by_count": 52,
+            "openalex_id": "W3149471625"
+          },
+          {
+            "title": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+            "year": 2019,
+            "cited_by_count": 52,
+            "openalex_id": "W2946824041"
+          },
+          {
+            "title": "Learning-Based Branch-and-Price Algorithms for the Vehicle Routing Problem with Time Windows and Two-Dimensional Loading Constraints",
+            "year": 2021,
+            "cited_by_count": 47,
+            "openalex_id": "W4205930499"
+          },
+          {
+            "title": "An energy-efficient single machine scheduling problem with machine reliability constraints",
+            "year": 2019,
+            "cited_by_count": 47,
+            "openalex_id": "W2974655128"
+          },
+          {
+            "title": "A branch-and-cut algorithm for the vehicle routing problem with two-dimensional loading constraints",
+            "year": 2022,
+            "cited_by_count": 42,
+            "openalex_id": "W4205537357"
+          },
+          {
+            "title": "RetroDFM-R: Reasoning-Driven Retrosynthesis Prediction with Large Language Models via Reinforcement Learning",
+            "year": 2025,
+            "cited_by_count": 40,
+            "openalex_id": "W4414880305"
+          },
+          {
+            "title": "A general variable neighborhood search algorithm for a parallel-machine scheduling problem considering machine health conditions and preventive maintenance",
+            "year": 2022,
+            "cited_by_count": 39,
+            "openalex_id": "W4212934617"
+          },
+          {
+            "title": "Structured Dialogue Policy with Graph Neural Networks",
+            "year": 2018,
+            "cited_by_count": 37,
+            "openalex_id": "W2882101086"
+          },
+          {
+            "title": "A re-entrant hybrid flow shop scheduling problem with machine eligibility constraints",
+            "year": 2017,
+            "cited_by_count": 35,
+            "openalex_id": "W2775472713"
+          },
+          {
+            "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 18,
+            "openalex_id": "W4385281245"
+          },
+          {
+            "title": "DFM: Dialogue foundation model for universal large-scale dialogue-oriented task learning",
+            "year": 2025,
+            "cited_by_count": 12,
+            "openalex_id": "W4411965829"
+          },
+          {
+            "title": "Hierarchical Multimodal Pre-training for Visually Rich Webpage Understanding",
+            "year": 2024,
+            "cited_by_count": 11,
+            "openalex_id": "W4392384696"
+          },
+          {
+            "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages",
+            "year": 2022,
+            "cited_by_count": 7,
+            "openalex_id": "W4280522036"
+          },
+          {
+            "title": "LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition",
+            "year": 2022,
+            "cited_by_count": 6,
+            "openalex_id": "W4224919174"
+          }
+        ],
+        "accepted_works_total": 28,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5100432093",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0002-5685-7017：不一致",
+          "last_known_institutions 不含目标机构：Kunming University of Science and Technology; Anhui Medical University; Northern Jiangsu People's Hospital; Southwest Jiaotong University; Zhejiang University; Lanzhou University; Southeast University",
+          "作品级机构证据：16/200 篇的目标姓名署名目标机构（8%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 2 篇（20%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0002-5685-7017",
+        "orcid_match": false,
+        "institutions": [
+          "Kunming University of Science and Technology",
+          "Anhui Medical University",
+          "Northern Jiangsu People's Hospital",
+          "Southwest Jiaotong University",
+          "Zhejiang University",
+          "Lanzhou University",
+          "Southeast University"
+        ],
+        "works_count": 348,
+        "cited_by_count": 6954,
+        "name_match": true,
+        "institution_match": false,
+        "last_known_institution_match": false,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 16,
+        "work_affiliation_ratio": 0.08,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.2,
+        "top_topics": [
+          {
+            "topic": "Recommender Systems and Techniques",
+            "count": 3
+          },
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 2
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 2
+          },
+          {
+            "topic": "Data Management and Algorithms",
+            "count": 2
+          },
+          {
+            "topic": "Statistical Methods and Bayesian Inference",
+            "count": 1
+          },
+          {
+            "topic": "Machine Learning and Data Classification",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+            "year": 2023,
+            "cited_by_count": 151,
+            "openalex_id": "W4389519829"
+          },
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+            "year": 2022,
+            "cited_by_count": 131,
+            "openalex_id": "W4385574370"
+          },
+          {
+            "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+            "year": 2020,
+            "cited_by_count": 73,
+            "openalex_id": "W3106495716"
+          },
+          {
+            "title": "Neural Graph Matching Networks for Chinese Short Text Matching",
+            "year": 2020,
+            "cited_by_count": 65,
+            "openalex_id": "W3035490055"
+          },
+          {
+            "title": "A Unified Game-Theoretic Interpretation of Adversarial Robustness",
+            "year": 2021,
+            "cited_by_count": 43,
+            "openalex_id": "W3212669166"
+          },
+          {
+            "title": "MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile Task Automation",
+            "year": 2025,
+            "cited_by_count": 31,
+            "openalex_id": "W4411120548"
+          },
+          {
+            "title": "HarsanyiNet: Computing Accurate Shapley Values in a Single Forward Propagation",
+            "year": 2023,
+            "cited_by_count": 30,
+            "openalex_id": "W4362655875"
+          },
+          {
+            "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL",
+            "year": 2021,
+            "cited_by_count": 27,
+            "openalex_id": "W3174921180"
+          },
+          {
+            "title": "SciDFM: A Large Language Model with Mixture-of-Experts for Science",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4403809298"
+          },
+          {
+            "title": "Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction",
+            "year": 2021,
+            "cited_by_count": 15,
+            "openalex_id": "W3213048773"
+          },
+          {
+            "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking",
+            "year": 2020,
+            "cited_by_count": 14,
+            "openalex_id": "W3088415854"
+          },
+          {
+            "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 13,
+            "openalex_id": "W4388092728"
+          },
+          {
+            "title": "Sparsity-Accelerated Training for Large Language Models",
+            "year": 2024,
+            "cited_by_count": 8,
+            "openalex_id": "W4402670252"
+          },
+          {
+            "title": "Exploring Schema Generalizability of Text-to-SQL",
+            "year": 2023,
+            "cited_by_count": 6,
+            "openalex_id": "W4385571575"
+          },
+          {
+            "title": "Evolvable dialogue state tracking for statistical dialogue management",
+            "year": 2015,
+            "cited_by_count": 6,
+            "openalex_id": "W2286478544"
+          },
+          {
+            "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+            "year": 2023,
+            "cited_by_count": 4,
+            "openalex_id": "W4385571878"
+          }
+        ],
+        "accepted_works_total": 16,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5100432108",
+        "status": "suspect",
+        "reasons": [
+          "display_name='Lu Chen' 与输入姓名匹配",
+          "ORCID 输入 0000-0001-8687-4806，record 0000-0003-0351-7980：不一致",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Renji Hospital; Shanghai Sixth People's Hospital",
+          "作品级机构证据：44/115 篇的目标姓名署名目标机构（38%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Speech and dialogue systems'] 有重合的 1 篇（10%；outlier 阈值 < 20%）",
+          "判定 suspect：ORCID 与输入不一致；作品保留给 work-level 复核"
+        ],
+        "display_name": "Lu Chen",
+        "orcid": "0000-0003-0351-7980",
+        "orcid_match": false,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Renji Hospital",
+          "Shanghai Sixth People's Hospital"
+        ],
+        "works_count": 115,
+        "cited_by_count": 3616,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 44,
+        "work_affiliation_ratio": 0.3826,
+        "topic_outlier": true,
+        "topic_overlap_ratio": 0.1,
+        "top_topics": [
+          {
+            "topic": "Cardiac electrophysiology and arrhythmias",
+            "count": 2
+          },
+          {
+            "topic": "Ion channel regulation and function",
+            "count": 2
+          },
+          {
+            "topic": "Cardiomyopathy and Myosin Studies",
+            "count": 2
+          },
+          {
+            "topic": "Chemotherapy-induced cardiotoxicity and mitigation",
+            "count": 2
+          },
+          {
+            "topic": "Phosphorus and nutrient management",
+            "count": 2
+          },
+          {
+            "topic": "Pharmacogenetics and Drug Metabolism",
+            "count": 1
+          },
+          {
+            "topic": "Bioactive Compounds and Antitumor Agents",
+            "count": 1
+          },
+          {
+            "topic": "Acute Lymphoblastic Leukemia research",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+            "year": 2020,
+            "cited_by_count": 175,
+            "openalex_id": "W2998228050"
+          },
+          {
+            "title": "Integrated scheduling of crane handling and truck transportation in a maritime container terminal",
+            "year": 2012,
+            "cited_by_count": 162,
+            "openalex_id": "W2049364061"
+          },
+          {
+            "title": "Synthesis of a stable magnesium-impregnated biochar and its reduction of phosphorus leaching from soil",
+            "year": 2018,
+            "cited_by_count": 121,
+            "openalex_id": "W2794128153"
+          },
+          {
+            "title": "Formulating and Optimizing a Novel Biochar-Based Fertilizer for Simultaneous Slow-Release of Nitrogen and Immobilization of Cadmium",
+            "year": 2018,
+            "cited_by_count": 110,
+            "openalex_id": "W2887579078"
+          },
+          {
+            "title": "Structural basis for the biosynthesis of lovastatin",
+            "year": 2021,
+            "cited_by_count": 89,
+            "openalex_id": "W3127183542"
+          },
+          {
+            "title": "Gastrodin exerts perioperative myocardial protection by improving mitophagy through the PINK1/Parkin pathway to reduce myocardial ischemia-reperfusion injury",
+            "year": 2024,
+            "cited_by_count": 70,
+            "openalex_id": "W4401210108"
+          },
+          {
+            "title": "Cow manure-derived biochar: Its catalytic properties and influential factors",
+            "year": 2019,
+            "cited_by_count": 57,
+            "openalex_id": "W2921444409"
+          },
+          {
+            "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders",
+            "year": 2020,
+            "cited_by_count": 56,
+            "openalex_id": "W2998235597"
+          },
+          {
+            "title": "Disparities and Trends in Birth Outcomes, Perinatal and Infant Mortality in Aboriginal vs. Non-Aboriginal Populations: A Population-Based Study in Quebec, Canada 1996–2010",
+            "year": 2015,
+            "cited_by_count": 46,
+            "openalex_id": "W2173208452"
+          },
+          {
+            "title": "Single-machine group scheduling problem considering learning, forgetting effects and preventive maintenance",
+            "year": 2014,
+            "cited_by_count": 44,
+            "openalex_id": "W1969252470"
+          },
+          {
+            "title": "The impact of right ventricular function on prognosis in patients with stage III non-small cell lung cancer after concurrent chemoradiotherapy",
+            "year": 2019,
+            "cited_by_count": 35,
+            "openalex_id": "W2931524874"
+          },
+          {
+            "title": "Engineering the Erythromycin-Producing Strain Saccharopolyspora erythraea HOE107 for the Heterologous Production of Polyketide Antibiotics",
+            "year": 2020,
+            "cited_by_count": 29,
+            "openalex_id": "W3112633230"
+          },
+          {
+            "title": "Resynchronization effects and clinical outcomes during left bundle branch area pacing with and without conduction system capture",
+            "year": 2023,
+            "cited_by_count": 26,
+            "openalex_id": "W4313488444"
+          },
+          {
+            "title": "Prognostic and Added Value of Echocardiographic Strain for Prediction of Adverse Outcomes in Patients with Locally Advanced Non-Small Cell Lung Cancer after Radiotherapy",
+            "year": 2018,
+            "cited_by_count": 26,
+            "openalex_id": "W2896973857"
+          },
+          {
+            "title": "Is Cesarean Delivery Preferable in Twin Pregnancies at >=36 Weeks Gestation?",
+            "year": 2016,
+            "cited_by_count": 24,
+            "openalex_id": "W2402536263"
+          },
+          {
+            "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+            "year": 2023,
+            "cited_by_count": 23,
+            "openalex_id": "W4317897811"
+          },
+          {
+            "title": "Enhanced recovery after surgery (ERAS) pathway optimizes outcomes and costs for minimally invasive radical prostatectomy",
+            "year": 2020,
+            "cited_by_count": 23,
+            "openalex_id": "W3029305474"
+          },
+          {
+            "title": "A new risk model of assessing left atrial appendage thrombus in patients with atrial fibrillation – Using multiple clinical and transesophageal echocardiography parameters",
+            "year": 2020,
+            "cited_by_count": 21,
+            "openalex_id": "W3016335628"
+          },
+          {
+            "title": "A Branch-and-Price-and-Cut Algorithm for the Vehicle Routing Problem with Two-Dimensional Loading Constraints",
+            "year": 2022,
+            "cited_by_count": 20,
+            "openalex_id": "W4220659795"
+          },
+          {
+            "title": "Salicylic acid-based nanomedicine with self-immunomodulatory activity facilitates microRNA therapy for metabolic skeletal disorders",
+            "year": 2021,
+            "cited_by_count": 18,
+            "openalex_id": "W3170990260"
+          }
+        ],
+        "accepted_works_total": 44,
+        "accepted_works_truncated": true
+      }
+    ],
+    "accepted_ids": [
+      "A5100605093"
+    ],
+    "suspect_ids": [
+      "A5101046520",
+      "A5100432093",
+      "A5100432108"
+    ],
+    "rejected_ids": [
+      "A5101471992"
+    ],
+    "work_gate": {
+      "works_total": 530,
+      "accepted": 85,
+      "rejected": 445,
+      "rejected_author_missing": 0,
+      "rejected_affiliation_mismatch": 411,
+      "rejected_topic_outlier": 9,
+      "rejected_untrusted_source": 25,
+      "accepted_work_affiliation": 85,
+      "accepted_source_topic": 0,
+      "accepted_no_affiliation_field": 0,
+      "gate_version": "identity_gate_v1"
+    }
+  },
+  "works_insufficient": false,
+  "manual_config_items": 0,
+  "auto_generated": {
+    "works": [
+      "LGESQL",
+      "SciEval",
+      "SMDST"
+    ],
+    "aliases": {
+      "LGESQL": [
+        "LGESQL",
+        "Line Graph Enhanced Text-to-SQL"
+      ],
+      "SciEval": [
+        "SciEval"
+      ],
+      "SMDST": [
+        "Schema-guided multi-domain dialogue State Tracker",
+        "Schema-Guided Multi-Domain Dialogue State Tracking",
+        "SMDST"
+      ]
+    },
+    "field_keywords": [
+      "Topic Modeling",
+      "Advanced Graph Neural Networks",
+      "Natural Language Processing Techniques",
+      "Multimodal Machine Learning Applications",
+      "Speech and dialogue systems",
+      "AI in Service Interactions",
+      "graph",
+      "text-to-sql",
+      "line",
+      "local"
+    ],
+    "selection_rule": "auto_top_cited_soft_diverse",
+    "selection_audit": {
+      "rule": "auto_top_cited_soft_diverse",
+      "pool_factor": 3,
+      "soft_replace_ratio": 0.75,
+      "dataset_like_quota": 1,
+      "method_like_min": 1,
+      "pool_size": 9,
+      "pool": [
+        {
+          "global_rank": 1,
+          "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+          "type": "model",
+          "cited_by_count": 282,
+          "selection_score": 296.1,
+          "selected": true
+        },
+        {
+          "global_rank": 2,
+          "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+          "type": "benchmark",
+          "cited_by_count": 215,
+          "selection_score": 219.3,
+          "selected": true
+        },
+        {
+          "global_rank": 3,
+          "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+          "type": "model",
+          "cited_by_count": 175,
+          "selection_score": 183.75,
+          "selected": true
+        },
+        {
+          "global_rank": 4,
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+          "type": "method",
+          "cited_by_count": 151,
+          "selection_score": 158.55,
+          "selected": false
+        },
+        {
+          "global_rank": 5,
+          "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+          "type": "dataset",
+          "cited_by_count": 149,
+          "selection_score": 151.98,
+          "selected": false
+        },
+        {
+          "global_rank": 6,
+          "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+          "type": "method",
+          "cited_by_count": 131,
+          "selection_score": 137.55,
+          "selected": false
+        },
+        {
+          "global_rank": 7,
+          "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+          "type": "model",
+          "cited_by_count": 81,
+          "selection_score": 85.05,
+          "selected": false
+        },
+        {
+          "global_rank": 8,
+          "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+          "type": "dataset",
+          "cited_by_count": 74,
+          "selection_score": 75.48,
+          "selected": false
+        },
+        {
+          "global_rank": 9,
+          "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+          "type": "model",
+          "cited_by_count": 73,
+          "selection_score": 76.65,
+          "selected": false
+        }
+      ],
+      "not_selected_in_pool": [
+        {
+          "global_rank": 4,
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+          "type": "method",
+          "cited_by_count": 151,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 5,
+          "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+          "type": "dataset",
+          "cited_by_count": 149,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 6,
+          "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+          "type": "method",
+          "cited_by_count": 131,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 7,
+          "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+          "type": "model",
+          "cited_by_count": 81,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 8,
+          "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+          "type": "dataset",
+          "cited_by_count": 74,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 9,
+          "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+          "type": "model",
+          "cited_by_count": 73,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        }
+      ]
+    }
+  },
+  "roster": {
+    "path": "",
+    "status": "not_run",
+    "hits": 0,
+    "note": "本次未做 roster 自动候选；报告中的 0 命中不等于没有高声誉引用。"
+  },
+  "pipeline": {
+    "exit_code": 0,
+    "evidence_total": 27,
+    "finding_evidence": 16,
+    "estimation_evidence": 11,
+    "located": 22,
+    "context_only": 2,
+    "positive": 5,
+    "unknown": 17,
+    "selected": 30,
+    "needs_review": 4,
+    "by_work": {
+      "LGESQL": {
+        "work_key": "LGESQL",
+        "selected": 14,
+        "finding_selected": 12,
+        "estimation_selected": 2,
+        "cue_context": 12,
+        "coverage": 1,
+        "random": 1,
+        "fills": 0,
+        "evidence_rows": 14,
+        "located": 11,
+        "context_only": 2,
+        "positive": 3,
+        "unknown": 4,
+        "unclear_or_off_topic": 4,
+        "unlocated": 0,
+        "evidence_ids": [
+          "F001",
+          "F002",
+          "F003",
+          "F004",
+          "F005",
+          "F006",
+          "F007",
+          "F008",
+          "F009",
+          "F010",
+          "F011",
+          "F012",
+          "C001",
+          "C002"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 14
+        },
+        "identity_status": {
+          "verified": 5,
+          "verified_manual": 0,
+          "partial": 9,
+          "unverified": 0
+        }
+      },
+      "SciEval": {
+        "work_key": "SciEval",
+        "selected": 8,
+        "finding_selected": 4,
+        "estimation_selected": 4,
+        "cue_context": 4,
+        "coverage": 4,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 8,
+        "located": 6,
+        "context_only": 0,
+        "positive": 2,
+        "unknown": 6,
+        "unclear_or_off_topic": 6,
+        "unlocated": 0,
+        "evidence_ids": [
+          "F013",
+          "F014",
+          "F015",
+          "F016",
+          "C003",
+          "C004",
+          "C005",
+          "C006"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 8
+        },
+        "identity_status": {
+          "verified": 3,
+          "verified_manual": 0,
+          "partial": 5,
+          "unverified": 0
+        }
+      },
+      "SMDST": {
+        "work_key": "SMDST",
+        "selected": 8,
+        "finding_selected": 0,
+        "estimation_selected": 8,
+        "cue_context": 0,
+        "coverage": 8,
+        "random": 0,
+        "fills": 0,
+        "evidence_rows": 5,
+        "located": 5,
+        "context_only": 0,
+        "positive": 0,
+        "unknown": 7,
+        "unclear_or_off_topic": 4,
+        "unlocated": 3,
+        "evidence_ids": [
+          "C007",
+          "C011",
+          "C012",
+          "C013",
+          "C014"
+        ],
+        "llm_vs_rule": {
+          "agree": 0,
+          "disagree": 0,
+          "fallback": 5
+        },
+        "identity_status": {
+          "verified": 0,
+          "verified_manual": 0,
+          "partial": 5,
+          "unverified": 0
+        }
+      }
+    },
+    "report_numbers_match": true,
+    "llm_mode": "rule_only(--no-llm)",
+    "marker_first": true,
+    "frame_empty": false,
+    "frames_empty": [],
+    "frame_empty_work_keys": []
+  },
+  "works": [
+    {
+      "work_key": "LGESQL",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "kind": "model",
+      "kind_zh": "模型/系统",
+      "type": "model",
+      "citation_count": 282,
+      "global_rank": 1,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 296.1,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 1，type=model（模型/系统），cited_by_count=282，year=2021",
+      "aliases": [
+        "LGESQL",
+        "Line Graph Enhanced Text-to-SQL"
+      ],
+      "alias_meta": [
+        {
+          "alias": "LGESQL",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "high"
+        },
+        {
+          "alias": "Line Graph Enhanced Text-to-SQL",
+          "alias_source": "auto:abstract",
+          "alias_confidence": "medium"
+        }
+      ],
+      "field_keywords": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Natural Language Processing Techniques",
+        "graph",
+        "text-to-sql",
+        "line",
+        "local",
+        "non-local",
+        "relations",
+        "enhanced"
+      ],
+      "venue": "doi.org"
+    },
+    {
+      "work_key": "SciEval",
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "year": 2024,
+      "kind": "benchmark",
+      "kind_zh": "评测基准",
+      "type": "benchmark",
+      "citation_count": 215,
+      "global_rank": 2,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 219.3,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 2，type=benchmark（评测基准），cited_by_count=215，year=2024",
+      "aliases": [
+        "SciEval"
+      ],
+      "alias_meta": [
+        {
+          "alias": "SciEval",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "high"
+        }
+      ],
+      "field_keywords": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques",
+        "scientific",
+        "evaluation",
+        "research",
+        "ability",
+        "questions",
+        "there",
+        "objective"
+      ],
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+    },
+    {
+      "work_key": "SMDST",
+      "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+      "year": 2020,
+      "kind": "model",
+      "kind_zh": "模型/系统",
+      "type": "model",
+      "citation_count": 175,
+      "global_rank": 3,
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_score": 183.75,
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 3，type=model（模型/系统），cited_by_count=175，year=2020",
+      "aliases": [
+        "Schema-guided multi-domain dialogue State Tracker",
+        "Schema-Guided Multi-Domain Dialogue State Tracking",
+        "SMDST"
+      ],
+      "alias_meta": [
+        {
+          "alias": "Schema-guided multi-domain dialogue State Tracker",
+          "alias_source": "auto:abstract",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "Schema-Guided Multi-Domain Dialogue State Tracking",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "SMDST",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        }
+      ],
+      "field_keywords": [
+        "Speech and dialogue systems",
+        "AI in Service Interactions",
+        "Topic Modeling",
+        "dialogue",
+        "state",
+        "graph",
+        "multi-domain",
+        "slot",
+        "schema-guided",
+        "tracking"
+      ],
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+    }
+  ]
+}

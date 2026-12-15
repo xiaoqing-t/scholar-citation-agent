@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "ac49cba3b0a33457665ce17814a3e43f219abe2b8d18badf512b2bda06f94b60",
+  "created_at": "2026-12-15T02:31:41+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F046-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Specifically, we include NaturalSpeech 3 ( 13 ) , which represents one of the strongest FACodec-based models, F5-TTS ( 3 ) , which we retrain on LibriHeavy with a configuration comparable in size to ours, and reported results for CLaM-TTS ( 19 ) and DiTTo-TTS ( 22 ) , representing recent advances in zero-shot speech synthesis.\", \"rationale\": \"F5-TTS is included as one of several benchmark systems and retrained for comparison; it is not used as the proposed system's backbone or extended.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 74,
+    "output_tokens": 967,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1536
+  }
+}
