@@ -213,18 +213,19 @@ no_use / uncertain → unclear
 | `prestige/` | roster 与头衔匹配 |
 | `out/phaseF_final/` | 三位老师的已定位证据与配置 |
 | `out/phaseG_llm/` | 最终三份报告与证据表 |
+| `legacy/` | 早期 Phase 0–6 探索脚本（仅追溯，不被当前入口依赖） |
+| `docs/RUNNER.md` | 可运行包说明与目录 |
 | `cache/llm_evidence_final/` | LLM 响应缓存 |
-| `tests/` | 511 个单元/集成测试 |
 
 ---
 
 ## 测试
 
-```bash
-PYTHONUTF8=1 python -m pytest -q tests
-```
+仓库快照不包含旧阶段测试夹具；开发工作区的完整测试套件为 **511 passed**。当前快照可直接运行：
 
-当前：**511 passed**。
+```bash
+PYTHONUTF8=1 python smoke_test.py
+```
 
 ---
 
