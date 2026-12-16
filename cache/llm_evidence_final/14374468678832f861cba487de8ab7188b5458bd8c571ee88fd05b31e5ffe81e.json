@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "14374468678832f861cba487de8ab7188b5458bd8c571ee88fd05b31e5ffe81e",
+  "created_at": "2026-12-16T13:45:58+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"C014-Q1\",\"relation\":\"background\",\"polarity\":\"negative\",\"resource_kind\":\"na\",\"evidence_span\":\"Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined ontologies that cannot dynamic dialogue evolution.\",\"rationale\":\"The window only situates the cited work among prior graph-based DST methods in related work and notes a limitation (static predefined ontologies); it shows no adoption, extension, or experimental evaluation of the target.\",\"confidence\":\"medium\"}",
+  "usage": {
+    "input_tokens": 134,
+    "output_tokens": 599,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

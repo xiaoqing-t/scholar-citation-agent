@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "843a54a39c38d2f3ba2af3d3da70084f70a2780f8a710cc59b574cd3b888a8cd",
+  "created_at": "2026-12-16T13:46:00+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F012-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths. It was the SOTA model in the Spider leaderboard before ours.\", \"rationale\": \"LGESQL is explicitly listed under baseline models and described as prior SOTA for comparison; no adoption or positive qualitative evaluation is stated.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 193,
+    "output_tokens": 810,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

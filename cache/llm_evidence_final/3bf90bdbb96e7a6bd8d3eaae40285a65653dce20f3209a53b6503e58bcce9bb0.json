@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "3bf90bdbb96e7a6bd8d3eaae40285a65653dce20f3209a53b6503e58bcce9bb0",
+  "created_at": "2026-12-16T13:45:52+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F014-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison.\", \"rationale\": \"SciEval/Scieval is listed as one of four comparison methods; the window reports its use only as a baseline and provides no evidence of adoption, extension, or dataset/code reuse.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 251,
+    "output_tokens": 554,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

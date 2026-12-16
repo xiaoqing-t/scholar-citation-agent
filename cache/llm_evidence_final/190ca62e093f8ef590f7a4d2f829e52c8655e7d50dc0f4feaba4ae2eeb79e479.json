@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "190ca62e093f8ef590f7a4d2f829e52c8655e7d50dc0f4feaba4ae2eeb79e479",
+  "created_at": "2026-12-16T13:45:50+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"F009-Q1\",\"relation\":\"baseline\",\"polarity\":\"neutral\",\"resource_kind\":\"model\",\"evidence_span\":\"5 - - - LGESQL + ELECTRA-Large [3] 38.\",\"rationale\":\"The window only reports LGESQL's numerical result in a comparison/table row and provides no evidence of adoption, extension, or qualitative evaluation.\",\"confidence\":\"high\"}",
+  "usage": {
+    "input_tokens": 152,
+    "output_tokens": 402,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1024
+  }
+}

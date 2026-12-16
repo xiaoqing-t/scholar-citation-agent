@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "b913d54d11e0251b51407f03274da3f8f939d486b13dba478042839d8cce7c67",
+  "created_at": "2026-12-16T13:45:50+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F004-Q1\", \"relation\": \"component\", \"polarity\": \"neutral\", \"resource_kind\": \"model\", \"evidence_span\": \"In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream 16691 Model SParC CoSQL QM(%) IM(%) QM(%) IM(%) Previous Parsing Systems.\", \"rationale\": \"The citing paper explicitly selects LGESQL as its downstream model, indicating adoption as part of its text-to-SQL pipeline rather than mere related-work mention.\", \"confidence\": \"medium\"}",
+  "usage": {
+    "input_tokens": 240,
+    "output_tokens": 817,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

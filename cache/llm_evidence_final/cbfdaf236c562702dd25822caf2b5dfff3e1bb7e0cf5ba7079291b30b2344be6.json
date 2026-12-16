@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "cbfdaf236c562702dd25822caf2b5dfff3e1bb7e0cf5ba7079291b30b2344be6",
+  "created_at": "2026-12-16T13:45:57+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C013-Q1\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Here we see that we outperform the best performing belief tracker but the state-of-the-art (SOTA) state trackers Heck et al. (2020) ; Chen et al. (2020) ; Hosseini-Asl et al. (2020) have a significantly higher JGA.\", \"rationale\": \"The target is listed only among several SOTA state trackers compared against the citing paper's model, with a JGA comparison. This is a baseline/comparison use rather than adoption, extension, or specific qualitative praise of the target.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 220,
+    "output_tokens": 492,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1152
+  }
+}

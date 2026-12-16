@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "82671404a2866fd5dc19020e46cd59d5c000d4c10e19e126ad417299d242f69f",
+  "created_at": "2026-12-16T13:45:54+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"C006-Q1\", \"relation\": \"background\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning\", \"rationale\": \"SciEval is only covered by a generic citation within a related-work list of benchmark suites; the window does not indicate that the citing paper uses or evaluates the target itself.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 435,
+    "output_tokens": 410,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 896
+  }
+}

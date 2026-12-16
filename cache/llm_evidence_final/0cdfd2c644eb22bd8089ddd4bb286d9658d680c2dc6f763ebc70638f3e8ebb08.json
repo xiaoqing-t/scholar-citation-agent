@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "0cdfd2c644eb22bd8089ddd4bb286d9658d680c2dc6f763ebc70638f3e8ebb08",
+  "created_at": "2026-12-16T13:46:01+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\": \"F008-Q2\", \"relation\": \"baseline\", \"polarity\": \"neutral\", \"resource_kind\": \"na\", \"evidence_span\": \"In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.\", \"rationale\": \"LGESQL is adopted only as a benchmark baseline and evaluated on the citing paper's new dataset, rather than being reused as a component or as a resource to generate data for another task.\", \"confidence\": \"high\"}",
+  "usage": {
+    "input_tokens": 200,
+    "output_tokens": 577,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1214",
+  "prompt_sha256": "fe77b79b1304479a969ba8be83c12a95c3fac0ef7ac1060450a70d8209ff6bfa",
+  "created_at": "2026-12-16T13:45:55+08:00",
+  "status": 200,
+  "text": "{\"selected_quote_id\":\"C012-Q1\",\"relation\":\"background\",\"polarity\":\"neutral\",\"resource_kind\":\"na\",\"evidence_span\":\"Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) .\",\"rationale\":\"The target appears only as part of a generic related-work citation list categorizing task-oriented dialogue methods, with no specific use, extension, evaluation, or comparison of the target.\",\"confidence\":\"high\"}",
+  "usage": {
+    "input_tokens": 208,
+    "output_tokens": 465,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1280
+  }
+}
