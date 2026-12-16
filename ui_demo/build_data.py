@@ -8,12 +8,16 @@ roster 现算，UI 不写死任何学者。
 from __future__ import annotations
 
 import json
+import sys
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out" / "phaseG_llm"
 UI = ROOT / "ui_demo"
+
+sys.path.insert(0, str(ROOT))
+from dual_review import compare, save, summary as dual_summary
 
 SCHOLARS = [
     ("chenlu", "陈露", "NLP / Text-to-SQL"),
@@ -120,6 +124,7 @@ def build_run(key: str, label: str, domain: str) -> dict | None:
     by_work = summary.get("by_work") or {}
     counts = manifest.get("counts") or {}
     rows = rows_of(out)
+    dual = compare(key, rows)
     review = read_json(out / "coauthor_review.json", {}) or {}
     checks = {x["id"]: x for x in review.get("results", [])}
     roster = roster_of(out)
@@ -217,6 +222,7 @@ def build_run(key: str, label: str, domain: str) -> dict | None:
 
     return {
         "id": key,
+        "_dual": dual["rows"],
         "label": label,
         "in_report": key != "zhengweilong",
         "domain": domain,
@@ -239,7 +245,7 @@ def build_run(key: str, label: str, domain: str) -> dict | None:
             ),
             "verified": (totals.get("identity_status") or {}).get("verified", 0),
             "context_only": counts.get("context_only") or 0,
-            "needs_review": counts.get("needs_review") or 0,
+            "needs_review": dual["summary"]["pending"],
             "audit_positive": sum(1 for r in rows if r.get("polarity") == "positive"),
             "audit_downgraded": sum(
                 1 for r in rows
@@ -271,12 +277,21 @@ def main() -> int:
         run = build_run(key, label, domain)
         if run:
             runs.append(run)
+    items = [r for run in runs for r in run.pop("_dual")]
+    dual = {"version": "role-cls-1", "summary": dual_summary(items), "rows": items}
+    save(ROOT / "out" / "dual_review", dual)
     payload = {
+        "dual": dual,
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source": "out/phaseG_llm",
         "runs": runs,
     }
     UI.mkdir(parents=True, exist_ok=True)
+    # Local cache paths do not belong in the portable dashboard.
+    for run in runs:
+        identity = run["scholar"].get("disambiguation") or {}
+        for candidate in identity.get("candidates_considered") or []:
+            candidate.pop("cache_ref", None)
     text = json.dumps(payload, ensure_ascii=False, indent=1)
     (UI / "data.json").write_text(text, encoding="utf-8")
     (UI / "data.js").write_text("window.DATA = " + text + ";\n", encoding="utf-8")
@@ -286,6 +301,13 @@ def main() -> int:
         "<script>window.DATA = " + text.replace("<", r"\u003c") + ";</script>",
     )
     standalone = standalone.replace(
+        '<script src="dual.js"></script>',
+        "<script>" + (UI / "dual.js").read_text(encoding="utf-8") + "</script>",
+    ).replace(
+        '<link rel="stylesheet" href="dual.css">',
+        "<style>" + (UI / "dual.css").read_text(encoding="utf-8") + "</style>",
+    )
+    standalone = standalone.replace(
         '<link rel="stylesheet" href="dashboard.css">',
         "<style>" + (UI / "dashboard.css").read_text(encoding="utf-8") + "</style>",
     ).replace(
@@ -293,6 +315,10 @@ def main() -> int:
         "<script>" + (UI / "dashboard.js").read_text(encoding="utf-8") + "</script>",
     )
     (UI / "standalone.html").write_text(standalone, encoding="utf-8")
+    (OUT.parent / "dual_review" / "双模型审核.html").write_text(
+        standalone.replace('show(location.hash==="#dual"?"dual":"home");', 'show("dual");'),
+        encoding="utf-8",
+    )
     print(json.dumps({"runs": len(runs), "out": str(UI / "standalone.html")}, ensure_ascii=False))
     return 0
 

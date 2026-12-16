@@ -6,7 +6,7 @@ const impact={method_adoption:"方法采用",method_extension:"方法扩展",dat
 const pol={positive:"正向",neutral:"中性",negative:"负向",unclear:"未判定"};
 const status={fulltext_located:"正文定位",context_only:"仅有上下文",not_cited:"正文未引用",reference_only:"仅参考文献"};
 const identity={partial:"部分核验",unverified:"未核验",verified:"已核验",verified_manual:"人工核验"};
-const audit={confirmed:"系统确认",needs_human:"建议降级",uncertain:"系统待复核"};
+const audit={confirmed:"原判高置信",needs_human:"建议降级",uncertain:"系统待复核"};
 const check={verified_team:"团队已核实",stop:"停止补查",unresolved:"身份待查"};
 const groups=DATA.runs;
 const rows=groups.flatMap(g=>g.works.flatMap(w=>w.rows.map(r=>({...r,g,w}))));
@@ -14,7 +14,7 @@ rows.forEach((r,i)=>r.index=i);
 const cases=rows.filter(r=>r.check?.status==="verified_team");
 const filters={
  all:["全部证据",()=>true],located:["正文定位",r=>r.text_status==="fulltext_located"],
- positive:["LLM 正向",r=>r.polarity==="positive"],confirmed:["系统确认",r=>r.audit?.status==="confirmed"],
+ positive:["LLM 正向",r=>r.polarity==="positive"],confirmed:["原判高置信",r=>r.audit?.status==="confirmed"],
  needs_human:["建议降级",r=>r.audit?.status==="needs_human"],uncertain:["复核存疑",r=>r.audit?.status==="uncertain"],
  team:["团队已核实",r=>r.check?.status==="verified_team"],unresolved:["身份待查",r=>r.check?.status==="unresolved"],
  review:["系统待复核",r=>r.needs_review],context:["仅有上下文",r=>r.text_status==="context_only"],
@@ -35,6 +35,7 @@ function show(p){
  if(p==="home") home(runFocus);
  if(p==="library") library();
  if(p==="story") story();
+ if(p==="dual") dualView();
  window.scrollTo(0,0);
 }
 function clearRunTimer(){if(runTimer){clearInterval(runTimer);runTimer=null}}
@@ -64,7 +65,7 @@ function start(){
     <label>每篇施引<input name="max_citing" type="number" value="12" min="1" max="50"></label>
    </div>
    <div class="sourcebox"><b>数据源</b><span>OpenAlex</span><span>Semantic Scholar</span><span>arXiv / PDF / HTML</span><span>Crossref / Unpaywall</span></div>
-   <p class="formnote">系统不会要求你填代表作、别名、field keywords 或 gold 标签；这些都从姓名、机构、ORCID 和主页自动推导。</p>
+   <p class="formnote">实时演示使用三位学者已定位的证据，重新判定引用意图并对照本地 SciBERT。</p>
    <details class="llmcfg">
     <summary>LLM 接口（可选，实时模式；留空使用服务端环境）</summary>
     <div class="formgrid">
@@ -83,8 +84,9 @@ function start(){
      <li><i>2</i><div><strong>代表作</strong><span>按被引排序，再用软多样性保证方法/模型/数据集都有覆盖。</span></div></li>
      <li><i>3</i><div><strong>读施引论文</strong><span>解析参考文献，回到正文找引用句，不读目标论文的 reference list 代替。</span></div></li>
      <li><i>4</i><div><strong>LLM 逐段判定</strong><span>把原句和所在段落一起读，判采用、扩展、资源复用、基线或背景。</span></div></li>
-     <li><i>5</i><div><strong>身份复核</strong><span>对关键共同作者回读 PDF 首页、机构主页与荣誉名单。</span></div></li>
-     <li><i>6</i><div><strong>出报告</strong><span>中文报告 + JSON/CSV 证据表 + 过程记录，数字从证据现算。</span></div></li>
+     <li><i>5</i><div><strong>双模型审核</strong><span>逐项比对方法采用、基线比较和资源复用，保留有分歧的原句。</span></div></li>
+     <li><i>6</i><div><strong>身份复核</strong><span>对关键共同作者回读 PDF 首页、机构主页与荣誉名单。</span></div></li>
+     <li><i>7</i><div><strong>出报告</strong><span>中文报告 + JSON/CSV 证据表 + 过程记录，数字从证据现算。</span></div></li>
     </ol></section>
    <section class="boundary"><div class="sectionTitle"><h2>不做什么</h2></div>
     <p>不替你选代表作，不把一次引用当成总体影响力，不把 baseline 对比写成正向，不在证据不足时硬判。</p></section>
@@ -130,6 +132,7 @@ function runStages(r){
   ["全文获取","arXiv / PDF / HTML / 来源降级",`${s.located} 条正文 · ${s.context_only} 条仅上下文`],
   ["引用定位","参考文献条目 → 正文 marker",`${s.located} 条定位 · alias 仅回退`],
   ["LLM 分类","原句 + 所在段落，判影响类型",`${s.evidence} 条证据 → ${s.positive} 条正向`],
+  ["双模型审核","主方案与 SciBERT 对照",`${DATA.dual.rows.filter(x=>x.scholar===r.id&&x.state==="disagree").length} 条分歧`],
   ["身份核验","署名 → 机构 → 荣誉名单",`${s.team||0} 篇团队核实`],
   ["生成报告","中文报告 + 证据表 + 过程记录",`${s.confirmed} 条确认`],
  ];
@@ -147,11 +150,12 @@ function runView(){
  <div class="rungrid">
   <section class="stagecard">${st.map((x,i)=>`<div class="pstage ${i<runStage||runDone?"done":i===runStage?"active":"todo"}"><b>${i<runStage||runDone?"✓":i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div><em>${seen(i)?esc(x[2]):"待执行"}</em></div>`).join("")}</section>
   <section class="console"><div class="sectionTitle"><h2>过程记录</h2><small>仅显示已到达阶段</small></div><div class="log">${logs}${runDone?`<div class="logline okline"><span>✓</span>报告已写入 out/phaseG_llm/${esc(r.id)}/report.md</div>`:""}</div>
-  <div class="runmetrics">${metric("选样",r.stats.selected,2)}${metric("正文",r.stats.located,3)}${metric("正向",r.stats.positive,5)}${metric("确认",r.stats.confirmed,7)}</div>
+  <div class="runmetrics">${metric("选样",r.stats.selected,2)}${metric("正文",r.stats.located,3)}${metric("正向",r.stats.positive,5)}${metric("确认",r.stats.confirmed,8)}</div>
   <div class="runfoot">${runDone?`<button class="primary" data-finish>查看调研结果　→</button>`:`<button class="text" data-skip>跳过动画　→</button>`}</div></section>
  </div>`;
  if(!runDone&&!runTimer){
   runTimer=setInterval(()=>{
+   if(page!=="run"){clearRunTimer();return}
    if(runStage<n-1){runStage++;runView()}
    else{runDone=true;clearRunTimer();runView()}
   },1500);
@@ -161,7 +165,7 @@ function runView(){
 function liveStageState(live){
  const done=new Set((live.events||[]).filter(e=>e.event==="stage"&&e.status==="done").map(e=>e.stage));
  const started=new Set((live.events||[]).filter(e=>e.event==="stage"&&e.status==="start").map(e=>e.stage));
- const order=["identity","works","citations","fulltext","locate","classify","identity_check","report"];
+ const order=["identity","works","citations","fulltext","locate","classify","dual","identity_check","report"];
  const idx=order.findIndex(k=>!done.has(k));
  return {done,started,order,active:idx<0?order.length-1:idx};
 }
@@ -178,6 +182,7 @@ function liveView(){
   ["全文获取","arXiv / PDF / HTML / 来源降级"],
   ["引用定位","参考文献条目 → 正文 marker"],
   ["LLM 分类","原句 + 所在段落，判影响类型"],
+  ["双模型审核","对照 SciBERT 与引用意图标签"],
   ["身份核验","署名 → 机构 → 荣誉名单"],
   ["生成报告","中文报告 + 证据表 + 过程记录"],
  ];
@@ -194,7 +199,7 @@ function liveView(){
  const located=full.located||l.counts?.located||0;
  const positive=cls.positive||l.counts?.positive||lastRow.positive||0;
  const confirmed=rep.confirmed||l.counts?.confirmed||0;
- const pct=Math.round((state.done.size/8)*100);
+ const pct=Math.round((state.done.size/state.order.length)*100);
  const logs=ev.slice(-9).map(e=>{
   if(e.event==="row") return `<div class="logline"><span>LLM</span>分类 ${e.done}/${e.total} 条 · 当前正向 ${e.positive}</div>`;
   if(e.event==="done") return `<div class="logline okline"><span>✓</span>完成：${e.counts?.positive||0} 正向 / ${e.counts?.confirmed||0} 确认</div>`;
@@ -210,6 +215,7 @@ function liveView(){
   if(key==="fulltext") v=val("fulltext",`${located} 条正文`);
   if(key==="locate") v=val("locate",`${located} 条定位`);
   if(key==="classify") v=done("classify")?`${lastRow.total||0} 条证据 → ${positive} 条正向`:val("classify",`${lastRow.done||0}/${lastRow.total||0} 条`);
+  if(key==="dual") v=val("dual",(ev.find(e=>e.stage==="dual"&&e.status==="done")?.disagree??0)+" 条分歧");
   if(key==="identity_check") v=done("identity_check")?"团队核验完成":"运行中";
   if(key==="report") v=val("report",`${confirmed} 条确认`);
   return `<div class="pstage ${status}"><b>${status==="done"?"✓":i+1}</b><div><strong>${x[0]}</strong><span>${x[1]}</span></div><em>${esc(v)}</em></div>`;
@@ -221,17 +227,18 @@ function liveView(){
   <section class="stagecard">${st}</section>
   <section class="console"><div class="sectionTitle"><h2>过程记录</h2><small>实时事件流</small></div><div class="log">${logs||'<div class="logline"><span>›</span>启动中…</div>'}</div>
   <div class="runmetrics"><div><span>选样</span><b>${done("citations")?selected:"—"}</b></div><div><span>正文</span><b>${done("fulltext")?located:"—"}</b></div><div><span>正向</span><b>${done("classify")?positive:(lastRow.positive??"—")}</b></div><div><span>确认</span><b>${done("report")?confirmed:"—"}</b></div></div>
-  <div class="runfoot">${l.done?`<button class="primary" data-live-finish>查看调研结果　→</button>`:l.error?`<button class="text" data-page="start">返回修改 ↻</button>`:""}</div></section>
+  <div class="runfoot">${l.done?`${l.dual?'<button class="primary" data-dual-live>本次双模型审核 →</button>':""} <button class="text" data-live-finish>历史快照</button>`:l.error?`<button class="text" data-page="start">返回修改 ↻</button>`:""}</div></section>
  </div>`;
  if(!l.done&&!l.error&&!liveTimer){liveTimer=setInterval(pollLive,700)}
 }
 function pollLive(){
  if(!live||live.done||live.error)return;
  fetch("/api/status/"+encodeURIComponent(live.run_id)).then(r=>r.json()).then(x=>{
-  if(x.error){live.error=x.error;clearInterval(liveTimer);liveTimer=null;liveView();return}
+  if(x.error){live.error=x.error;clearInterval(liveTimer);liveTimer=null;if(page==="run")liveView();return}
   live.events=x.events||[]; live.counts=x.counts||{}; live.done=!!x.done; live.error=x.error||"";
+  if(x.dual){live.dual=x.dual;dualLive=x.dual;if(page==="run")dualSource="live"}
   if(live.done||live.error){clearInterval(liveTimer);liveTimer=null}
-  liveView();
+  if(page==="run")liveView();
  }).catch(()=>{});
 }
 
@@ -247,7 +254,7 @@ function home(focus=""){
  const count=k=>rows.filter(filters[k][1]).length;
  const nums=[selectedN,rows.length,count("located"),count("positive"),count("confirmed")];
  const keys=["sample","all","located","positive","confirmed"];
- const names=["选样记录","证据记录","正文定位","LLM 正向","系统确认"];
+ const names=["选样记录","证据记录","正文定位","LLM 正向","原判高置信"];
  const points=nums.map(n=>48*(n/(selectedN||1)));
  const colors=["#b4e4de","#83d5c6","#4ac0ab","#149d8c","#06786e"];
  const stream=points.map((a,i)=>{
@@ -259,6 +266,7 @@ function home(focus=""){
  main.innerHTML=`<div class="heading"><div><h1>学术影响力总览</h1><p>${groups.length} 位学者　/　${groups.reduce((n,g)=>n+g.works.length,0)} 项代表作记录　/　${rows.length} 条引用证据</p></div>
  <button class="primary" data-go="all">浏览全部证据　→</button></div>
  ${focusRun?`<div class="focusbar"><span>本次调研完成</span><b>${esc(focusRun.label)}</b><em>${focusRun.stats.selected} 条选样 · ${focusRun.stats.located} 条正文 · ${focusRun.stats.positive} 条正向 · ${focusRun.stats.confirmed} 条确认</em><button data-go="all" data-group="${esc(focusRun.id)}">只看这位学者　→</button></div>`:""}
+ ${dualBanner()}
  <div class="overview">
  <section><div class="sectionTitle"><h2>引用核查流程</h2><small>正文定位率　<b>${percent(nums[2],selectedN)}</b></small></div>
  <div class="flow">${nums.map((n,i)=>`<button data-go="${keys[i]}" title="${i?"查看对应证据":"查看各学者选样数"}"><span>${names[i]}</span><strong>${n}</strong><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">${stream[i]}</svg></button>`).join("")}</div>
@@ -275,7 +283,7 @@ function home(focus=""){
  <div class="casefoot">${badge(impact[r.impact],"ok")}<span>${r.check.steps.some(s=>s.includes("回读 PDF"))?"转查 PDF 首页":"核对署名机构"}</span><b>回放决策　→</b></div>
  </button>`).join("")||"当前没有核实的案例。"}</div>
  <section id="compare"><div class="sectionTitle"><h2>学者与代表作</h2><small>点击学者展开代表作，点击绿色数字查看证据</small></div>
- <div class="tablewrap"><table><thead><tr><th>调研对象</th><th>选样</th><th>证据</th><th>正文定位率</th><th>LLM 正向</th><th>系统确认</th></tr></thead>
+ <div class="tablewrap"><table><thead><tr><th>调研对象</th><th>选样</th><th>证据</th><th>正文定位率</th><th>LLM 正向</th><th>原判高置信</th></tr></thead>
  ${groups.map(g=>compareRow(g,g.stats)+g.works.map(w=>compareRow(g,w,w)).join("")).join("")}</table></div>
  <details class="part"><summary>原名单核验与重复记录</summary>${groups.map(g=>{
    const ro=g.roster||{},t=ro.tiers||{};
@@ -356,6 +364,7 @@ function detail(){
  ${r.check?`<button class="text" data-play="${r.index}">决策回放　→</button>`:""}</div>
  <h2>${esc(r.title)}</h2><p class="sub">${esc([r.year,r.venue,r.authors.join(", ")].filter(Boolean).join("　·　"))}</p>
  ${stateTag(r)} ${badge(impact[r.impact]||r.impact)} ${badge(status[r.text_status]||r.text_status)} ${r.needs_review?badge("系统待复核","warn"):""}
+ ${dualShortcut(r)}
  <div class="part"><h3>引用原句</h3>${quote(r)}${sources(r)}</div>
  ${r.audit?.reason?`<div class="part"><h3>判定依据　${stateTag(r)}</h3><p>${esc(r.audit.reason)}</p></div>`:""}
  <div class="part">${decision(r)}</div>
@@ -423,7 +432,7 @@ document.addEventListener("click",e=>{
  if(d.stage!==undefined){stage=+d.stage;story();window.scrollTo(0,0)}
  if(d.skip!==undefined){runDone=true;runStage=runStages(activeRun).length-1;clearRunTimer();runView()}
  if(d.finish!==undefined){runFocus=activeRun.id;show("home")}
- if(d.liveFinish!==undefined){runFocus=live?.scholar||"";live=null;show("home")}
+ if(d.liveFinish!==undefined){runFocus="";live=null;dualSource="snapshot";show("home")}
 });
 document.addEventListener("keydown",e=>{
  if(page!=="story"||e.altKey||e.ctrlKey||e.metaKey)return;
@@ -435,4 +444,4 @@ document.addEventListener("keydown",e=>{
 $("#fs").hidden=!document.fullscreenEnabled;
 $("#fs").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
 $("footer").textContent="LLM 逐条判定；共同署名不代表个人评价。　·　"+DATA.source+"　·　生成于 "+DATA.generated_at.slice(0,10);
-show("home");
+show(location.hash==="#dual"?"dual":"home");

@@ -94,6 +94,11 @@ def _status(run_id: str) -> Dict[str, Any]:
                 counts = {"positive": event.get("positive")}
                 break
     error = ""
+    review = None
+    if done:
+        report = run["progress"].parent / run["scholar"] / "dual_review.json"
+        if report.is_file():
+            review = json.loads(report.read_text(encoding="utf-8"))
     if exited and done is None:
         error = run.get("stderr") or "process_exited"
     return {
@@ -101,6 +106,7 @@ def _status(run_id: str) -> Dict[str, Any]:
         "scholar": run["scholar"],
         "label": run["label"],
         "events": events,
+        "dual": review,
         "counts": counts,
         "done": done is not None,
         "error": error,
