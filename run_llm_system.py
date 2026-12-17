@@ -214,15 +214,16 @@ def build_scholar(
     emit("stage", stage="locate", status="done", scholar=scholar, count=located)
     emit("stage", stage="classify", status="start", scholar=scholar, total=len(all_rows))
 
-    tasks = []
     results: Dict[str, Dict[str, Any]] = {}
     positive_so_far = 0
     done = 0
     with ThreadPoolExecutor(max_workers=10) as pool:
+        future_to_eid = {}
         for row in all_rows:
             target = target_by_key.get(str(row.get("work_key") or ""), {})
-            tasks.append((row.get("evidence_id"), pool.submit(classify_row, row, target, client)))
-        for eid, future in tasks:
+            future_to_eid[pool.submit(classify_row, row, target, client)] = str(row.get("evidence_id"))
+        for future in as_completed(future_to_eid):
+            eid = future_to_eid[future]
             try:
                 result_row = future.result()
             except Exception as exc:  # noqa: BLE001
@@ -233,7 +234,7 @@ def build_scholar(
                 result_row["polarity"] = "unclear"
                 result_row["primary_impact_type"] = "unclear"
                 result_row["needs_review"] = True
-            results[str(eid)] = result_row
+            results[eid] = result_row
             done += 1
             positive_so_far += result_row.get("polarity") == "positive"
             emit(
@@ -366,6 +367,8 @@ def main() -> int:
     out_root = Path(args.out_dir)
     cache_dir = Path(os.environ.get("LLM_CACHE_DIR") or (ROOT / "cache" / "llm_evidence_final"))
     client = LLMClient(cache_dir=cache_dir, max_tokens=1100, timeout=40)
+    if not client.enabled:
+        raise SystemExit("LLM client is not configured: set ANTHROPIC_BASE_URL, ANTHROPIC_AUTH_TOKEN, and ANTHROPIC_DEFAULT_HAIKU_MODEL")
     summary = []
     for scholar in [s.strip() for s in args.scholars.split(",") if s.strip()]:
         print("start", scholar, flush=True)
