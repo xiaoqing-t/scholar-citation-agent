@@ -10,6 +10,7 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 from .role import role
+from .joint import judge, windows_for
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_HOME = HERE
@@ -63,6 +64,8 @@ def summary(items):
     counts = Counter(x["state"] for x in items)
     return dict(
         total=len(items),
+        joint_added=sum(bool(x.get('joint')) and x['joint']['added']!='-' for x in items),
+        joint_tables=sum(bool(x.get('joint',{}).get('tables')) for x in items),
         comparable=counts["agree"] + counts["disagree"],
         agree=counts["agree"],
         disagree=counts["disagree"],
@@ -142,7 +145,13 @@ def compare(scholar, rows, cache=None, worker=None):
         pending = (
             original or state != "agree" or r.get("text_status") != "fulltext_located"
         )
+        joint = judge(r["work_key"], compact(b if p is not None else a),
+                      r.get("quotes") or [], windows_for(r),
+                      located=r.get("text_status")=="fulltext_located" and bool(text.strip()))
+        joint["base_source"] = "SciBERT" if p is not None else "role"
+        pending = pending or joint["status"] in ("added", "conflict")
         d = dict(
+            joint=joint,
             state=state,
             role=compact(a) if text.strip() else None,
             cls=compact(b) if p is not None else None,
@@ -200,6 +209,7 @@ def priority_records(rows):
 def save(out, report):
     out.mkdir(exist_ok=True, parents=True)
     for name, data in [
+        ("joint_review", [r for r in report["rows"] if r.get("joint",{}).get("status") in ("added","conflict")]),
         ("dual_review", report),
         ("priority_queue", list(priority_records(report["rows"]))),
         ("review_queue", [r for r in report["rows"] if r["needs_review"]]),
