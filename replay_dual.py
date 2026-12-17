@@ -17,6 +17,7 @@ def main():
     out = root / "out" / "dual_smoke"
     args = [
         str(root / "run_llm_system.py"),
+        "--cache-only",
         "--out-dir",
         str(out),
         "--progress",
