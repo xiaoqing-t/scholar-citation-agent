@@ -664,6 +664,21 @@ def build_report(out_dir: Path) -> _Doc:
         f"本次调研覆盖 {len(works)} 篇代表作、{len(rows)} 条证据；"
         f"{counting['located']} 条完成正文定位，{counting['positive']} 条候选正向。"
     )
+    dual = manifest.get("dual_review")
+    if dual:
+        doc.p(
+            f"双模型审核覆盖 {dual['comparable']} 条，其中 {dual['agree']} 条标签一致，"
+            f"{dual['disagree']} 条分歧。另有 {dual['missing_text']} 条缺少原句，"
+            f"{dual['fallback']} 条使用规则回退，{dual['missing_model']} 条缺少 SciBERT 结果。"
+        )
+        doc.p(
+            f"原系统高置信正向中有 {dual['high_conflict']} 条存在标签分歧。"
+            f"共 {dual['pending']} 条需复核，明细见 review_queue.json。"
+            "原始正向和高置信计数保留，模型一致不代表人工确认。"
+        )
+        if "joint_added" in dual:
+            doc.p(f"多段原文与实验表格联合核查找到 {dual['joint_tables']} 条有对照数据的记录，"
+                  f"建议补充标签 {dual['joint_added']} 条。补判与冲突见 joint_review.json，均待复核。")
     summaries_top = _read_json(out_dir / "work_summaries.json", []) or []
     if summaries_top:
         for item in summaries_top:

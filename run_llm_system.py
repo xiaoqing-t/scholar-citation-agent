@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from dual_review import compare, save as save_review
 from llm.classify import rule_fallback  # noqa: E402
 from llm.client import LLMClient  # noqa: E402
 from llm.evidence_classify import classify_evidence  # noqa: E402
@@ -30,7 +31,7 @@ from report.render_standard import write_reports  # noqa: E402
 
 SRC = ROOT / "out" / "phaseF_final"
 OUT = ROOT / "out" / "phaseG_llm"
-SCHOLARS = ("chenlu", "kaiyu", "wangrui")
+SCHOLARS = ("kaiyu",)
 PROGRESS_PATH: Path | None = None
 _PROGRESS_LOCK = threading.Lock()
 
@@ -245,6 +246,11 @@ def build_scholar(
 
     finding = [results[str(r.get("evidence_id"))] for r in rows_by_set["evidence_finding.json"]]
     estimation = [results[str(r.get("evidence_id"))] for r in rows_by_set["evidence_estimation.json"]]
+    emit("stage", stage="dual", status="start", scholar=scholar)
+    review = compare(scholar, finding + estimation)
+    save_review(out, review)
+    dual = review["summary"]
+    emit("stage", stage="dual", status="done", scholar=scholar, **dual)
     finding_counts = counts(finding)
     estimation_counts = counts(estimation)
     finding_doc = {**docs["evidence_finding.json"], "evidence_rows": finding, "counts": finding_counts}
@@ -281,7 +287,8 @@ def build_scholar(
         "context_only": finding_counts["context_only_count"] + estimation_counts["context_only_count"],
         "positive": finding_counts["positive_count"] + estimation_counts["positive_count"],
         "confirmed": sum(v.get("confirmed", 0) for v in by_work.values()),
-        "needs_review": sum(bool(r.get("needs_review")) for r in finding + estimation),
+        "needs_review": dual["pending"],
+        "dual_disagree": dual["disagree"],
         "llm_vs_rule": dict(Counter(r.get("llm_vs_rule") for r in finding + estimation)),
         "identity_status": dict(Counter((r.get("primary_identity") or {}).get("status") for r in finding + estimation)),
     }
@@ -302,6 +309,7 @@ def build_scholar(
             "needs_review": totals["needs_review"],
         },
         "summary": {"by_work": by_work, "totals": totals},
+        "dual_review": dual,
         "llm": {
             "model": client.model,
             "mode": "llm_evidence_level",
@@ -348,6 +356,8 @@ def build_scholar(
             "located": totals.get("located", 0),
             "positive": totals.get("positive", 0),
             "confirmed": totals.get("confirmed", 0),
+            "dual_disagree": dual["disagree"],
+            "needs_review": dual["pending"],
         },
     )
     return {"scholar": scholar, "counts": totals, "finding": finding_counts, "estimation": estimation_counts}
@@ -358,7 +368,11 @@ def main() -> int:
     parser.add_argument("--scholars", default=",".join(SCHOLARS))
     parser.add_argument("--out-dir", default=str(OUT))
     parser.add_argument("--progress", default="")
+    parser.add_argument("--cache-only", action="store_true", help="Replay local LLM results without network access")
     args = parser.parse_args()
+    if args.cache_only:
+        for name in ("ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY"):
+            os.environ.pop(name, None)
     global PROGRESS_PATH
     if args.progress:
         PROGRESS_PATH = Path(args.progress)
@@ -367,7 +381,7 @@ def main() -> int:
     out_root = Path(args.out_dir)
     cache_dir = Path(os.environ.get("LLM_CACHE_DIR") or (ROOT / "cache" / "llm_evidence_final"))
     client = LLMClient(cache_dir=cache_dir, max_tokens=1100, timeout=40)
-    if not client.enabled:
+    if not client.enabled and not args.cache_only:
         raise SystemExit("LLM client is not configured: set ANTHROPIC_BASE_URL, ANTHROPIC_AUTH_TOKEN, and ANTHROPIC_DEFAULT_HAIKU_MODEL")
     summary = []
     for scholar in [s.strip() for s in args.scholars.split(",") if s.strip()]:

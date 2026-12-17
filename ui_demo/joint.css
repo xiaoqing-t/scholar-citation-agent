@@ -1,0 +1,58 @@
+nav{gap:clamp(12px,1.9vw,27px);margin-left:14px}
+nav button,.brand{white-space:nowrap}
+.jhero,.jtrend,.jline,.jtabs,.jsearch,.jmetrics,.jresult{display:flex;align-items:center;gap:16px}
+.jhero{width:100%;background:#143f4c;padding:19px 26px;margin:0 0 14px;border-radius:16px;justify-content:space-between;text-align:left;color:white}
+.jhero strong{font-size:19px}
+.jhero small{display:block;font-size:13px;color:#bdd8df}
+.jtrend{font-size:22px;font-weight:650;gap:22px}
+.jtrend span:last-child,.jtrend span:last-child small,.jaction{color:#92efd3}
+.jtrend i,.jmetrics i{font-style:normal;font-weight:400;color:#83aab2}
+.jaction{font-size:14px;font-weight:600}
+.jhero:hover{background:#1b4d58}
+.jmetrics{padding:18px 26px;gap:10px}
+.jmetrics>div,.jresult>div{flex:1;border-right:1px solid var(--line);padding-left:14px}
+.jmetrics>div:last-child,.jresult>div:last-child{border:0}
+.jmetrics b{display:block;font-size:clamp(15px,1.5vw,21px);font-weight:500;color:#526974}
+.jmetrics strong,.jresult>div:nth-child(2) strong,.jline b,.jsummary strong{color:var(--teal)}
+.jmethod,.jraw{margin:12px 0 18px;line-height:1.8;font-size:14px;color:var(--dim)}
+.jmethod summary,.jraw summary,.jtable summary,.jsummary summary{font-size:14px;font-weight:600;cursor:pointer;color:var(--teal)}
+.jtabs{gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.jtabs button{border:1px solid var(--line);border-radius:9px;padding:7px 13px;background:white;font-size:14px}
+.jtabs b{margin-left:4px}
+.jtabs button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+.jgrid{display:grid;grid-template-columns:minmax(310px,34%) 1fr;gap:16px}
+.jside,#jpane{height:max(570px,calc(100vh - 378px));overflow:auto;overflow-wrap:anywhere}
+.jside{padding:0;display:flex;flex-direction:column}
+.jsearch{gap:7px;padding:16px 16px 10px;flex-wrap:wrap}
+.jsearch input,.jsearch select{padding:9px;font-size:14px;min-width:0}
+.jsearch input{flex:1 1 145px}
+#jcount{padding:0 18px 10px;color:var(--dim);font-size:13px}
+#jlist{overflow:auto}
+#jlist button{width:100%;padding:16px 18px;border-top:1px solid var(--line);display:block;text-align:left}
+#jlist button:hover,#jlist button[aria-pressed=true]{background:#e7f6f2}
+#jlist button[aria-pressed=true]{box-shadow:inset 4px 0 var(--teal)}
+#jlist span{display:-webkit-box;font-size:14px;font-weight:600;margin-top:5px;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#jlist small{display:flex;justify-content:space-between;flex-wrap:wrap}
+#jlist b{color:var(--teal)}
+.jline{justify-content:space-between;gap:5px;flex-wrap:wrap;font-size:14px}
+#jpane h2{font-size:20px;margin:10px 0 18px;line-height:1.38}
+.jresult{padding:12px;background:#eff6f6;border-radius:10px;gap:5px}
+.jresult strong{display:block;font-size:19px}
+.jkey{font-size:13px;color:var(--dim);margin-top:8px}
+#jpane h3{font-size:16px;margin:20px 0 10px}
+#jpane article{padding:13px 16px;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+#jpane article p,.jsummary p{line-height:1.65;margin:6px 0 0;font-size:14px}
+.jsummary{padding:14px 16px;background:#ecf7f4;border-radius:10px;font-size:14px;margin:10px 0}
+.jtable>p{font-family:Consolas,monospace;background:#eef3f6;padding:10px;border-radius:6px}
+.jtable details,.jsummary details{margin-top:7px}
+@media(max-width:1100px){nav{gap:14px;margin-left:0}.jtrend{gap:10px}.jmetrics>div{padding-left:4px}.jmetrics{padding:16px}.jhero{padding:16px}.jaction{display:none}}
+@media(max-width:950px){.snapshot{display:none}.bar{gap:12px;justify-content:space-between}nav{gap:10px;font-size:14px}}
+@media(max-width:800px){.bar{height:auto;flex-wrap:wrap;padding-top:12px}.snapshot{display:inline-block}nav{order:3;width:100%;overflow-x:auto;justify-content:start;height:44px;gap:17px}nav button{flex-shrink:0}.jhero{flex-wrap:wrap;gap:10px}.jtrend{font-size:18px;gap:12px}.jmetrics{display:grid;grid-template-columns:1fr 1fr}.jmetrics>div:nth-child(even){border:0}.jgrid{grid-template-columns:1fr}.jside{height:310px}#jpane{height:auto}.jtabs button{padding:6px 8px}.jresult>div{padding-left:4px}.jresult small{font-size:12px}.jresult strong{font-size:16px}.jmetrics b{font-size:14px}}
+@media(max-width:420px){.jmetrics{padding:12px 8px}.jtrend{font-size:16px;gap:8px}.jmetrics b{font-size:13px}}
+.jcols{overflow:auto;margin:8px 0}
+.jcols table{width:100%;min-width:460px}
+.jcols th,.jcols td{font:600 13px/1.5 "Segoe UI",sans-serif;text-align:center;white-space:nowrap;padding:8px 5px}
+.jcols th{background:#ecf7f4;color:#19645c}
+.jcols td{font-size:15px}
+.jsearch select{min-width:120px}
+@media(max-width:620px){.bar nav{display:flex;flex-wrap:nowrap;overflow-x:auto;height:43px;justify-content:flex-start;gap:18px;padding:0}.bar nav::-webkit-scrollbar{display:none}.bar nav button{flex:none}.jresult small{white-space:nowrap}}
