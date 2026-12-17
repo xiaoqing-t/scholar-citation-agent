@@ -1,13 +1,10 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""把 out/phaseF/<scholar> 的产物汇总成可视化用的 data.json / data.js。
-
-只读：不改 evidence、frames、report。所有数字从 manifest / evidence /
-roster 现算，UI 不写死任何学者。
-"""
+"""构建俞凯的调研快照及独立五折实验视图。"""
 from __future__ import annotations
 
 import json
+import csv
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -19,14 +16,7 @@ UI = ROOT / "ui_demo"
 sys.path.insert(0, str(ROOT))
 from dual_review import compare, save, summary as dual_summary
 
-SCHOLARS = [
-    ("chenlu", "陈露", "NLP / Text-to-SQL"),
-    ("kaiyu", "俞凯", "Speech / TTS / ASR"),
-    ("wangrui", "王瑞", "LLM Reasoning"),
-    ("zhengweilong", "郑伟龙", "BCI / EEG"),
-]
-
-
+SCHOLARS = [("kaiyu", "俞凯", "上海交通大学")]
 def read_json(path: Path, default=None):
     if not path.exists():
         return default
@@ -224,9 +214,9 @@ def build_run(key: str, label: str, domain: str) -> dict | None:
         "id": key,
         "_dual": dual["rows"],
         "label": label,
-        "in_report": key != "zhengweilong",
+        "in_report": True,
         "domain": domain,
-        "scholar": config.get("scholar") or {},
+        "scholar": {k:v for k,v in (config.get("scholar") or {}).items() if k in ("name","name_en","institution","homepage","orcid","author_ids")},
         "stats": {
             "selected": totals.get("selected") or 0,
             "evidence": totals.get("evidence_rows") or 0,
@@ -280,18 +270,19 @@ def main() -> int:
     items = [r for run in runs for r in run.pop("_dual")]
     dual = {"version": "role-cls-1", "summary": dual_summary(items), "rows": items}
     save(ROOT / "out" / "dual_review", dual)
+    joint = read_json(ROOT / "joint_data" / "review.json")
+    repeated = ROOT / "joint_data" / "repeated.csv"
+    if joint and repeated.exists():
+        with repeated.open(encoding="utf-8-sig") as f:
+            joint["repeated"] = list(csv.DictReader(f))
     payload = {
         "dual": dual,
+        "joint": joint,
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source": "out/phaseG_llm",
         "runs": runs,
     }
     UI.mkdir(parents=True, exist_ok=True)
-    # Local cache paths do not belong in the portable dashboard.
-    for run in runs:
-        identity = run["scholar"].get("disambiguation") or {}
-        for candidate in identity.get("candidates_considered") or []:
-            candidate.pop("cache_ref", None)
     text = json.dumps(payload, ensure_ascii=False, indent=1)
     (UI / "data.json").write_text(text, encoding="utf-8")
     (UI / "data.js").write_text("window.DATA = " + text + ";\n", encoding="utf-8")
@@ -314,9 +305,13 @@ def main() -> int:
         '<script src="dashboard.js"></script>',
         "<script>" + (UI / "dashboard.js").read_text(encoding="utf-8") + "</script>",
     )
+    standalone = standalone.replace('<script src="joint.js"></script>',
+        '<script>' + (UI / "joint.js").read_text(encoding="utf8") + '</script>').replace(
+        '<link rel="stylesheet" href="joint.css">',
+        '<style>' + (UI / "joint.css").read_text(encoding="utf8") + '</style>')
     (UI / "standalone.html").write_text(standalone, encoding="utf-8")
     (OUT.parent / "dual_review" / "双模型审核.html").write_text(
-        standalone.replace('show(location.hash==="#dual"?"dual":"home");', 'show("dual");'),
+        standalone.replace('show(location.hash==="#joint"?"joint":location.hash==="#dual"?"dual":"home");', 'show("dual");'),
         encoding="utf-8",
     )
     print(json.dumps({"runs": len(runs), "out": str(UI / "standalone.html")}, ensure_ascii=False))

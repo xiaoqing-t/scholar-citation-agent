@@ -25,10 +25,12 @@ const badge=(t,cls="")=>`<span class="tag ${cls}">${esc(t)}</span>`;
 const stateTag=r=>r.audit?.status?badge(audit[r.audit.status],r.audit.status==="confirmed"?"ok":"warn"):badge(pol[r.polarity]);
 const main=$("#main");
 let page="home", group="", work="", filter="all", query="", selected=null, example=cases[0], stage=0;
-let activeRun=DATA.runs[1]||DATA.runs[0], runStage=0, runDone=false, runTimer=null, runFocus="";
+let activeRun=DATA.runs[0], runStage=0, runDone=false, runTimer=null, runFocus="";
 let live=null, liveTimer=null;
 function show(p){
  page=p;
+ const tab=document.querySelector('nav [data-page="'+p+'"]');
+ if(tab && tab.parentElement.scrollWidth>tab.parentElement.clientWidth)tab.scrollIntoView({inline:"center",block:"nearest"});
  document.querySelectorAll("[data-page]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.page===p)));
  if(p==="start") start();
  if(p==="run") runView();
@@ -36,20 +38,17 @@ function show(p){
  if(p==="library") library();
  if(p==="story") story();
  if(p==="dual") dualView();
+ if(p==="joint") jointView();
  window.scrollTo(0,0);
 }
 function clearRunTimer(){if(runTimer){clearInterval(runTimer);runTimer=null}}
-function findRun(v){
- const q=String(v||"").trim().toLowerCase();
- return DATA.runs.find(g=>[g.label,g.scholar?.name,g.scholar?.name_en,g.scholar?.institution].some(x=>String(x||"").toLowerCase()===q));
-}
 function start(){
  clearRunTimer(); runDone=false; runStage=0;
  const example=activeRun||DATA.runs[0], liveMode=location.protocol==="http:"||location.protocol==="https:";
- main.innerHTML=`<div class="heading"><div><h1>新建调研</h1><p>只填学者与范围，代表作、引用、全文、分类和报告由系统完成。</p></div>${badge(liveMode?"实时服务已连接":"本地快照演示",liveMode?"ok":"")}</div>
+ main.innerHTML=`<div class="heading"><div><h1>新建调研</h1><p>俞凯 · 上海交通大学　/　使用已保存的施引证据。</p></div>${badge(liveMode?"实时服务已连接":"本地快照演示",liveMode?"ok":"")}</div>
  <div class="startgrid">
   <form id="startForm" class="startcard">
-   <div class="sectionTitle"><h2>调研对象</h2><small>必填：姓名、机构</small></div>
+   <div class="sectionTitle"><h2>调研对象</h2><small>固定调研对象</small></div>
    <div class="formgrid">
     <label>姓名<input name="name" required placeholder="例如：俞凯" value=""></label>
     <label>英文名<input name="name_en" placeholder="例如：Kai Yu" value=""></label>
@@ -57,15 +56,10 @@ function start(){
     <label class="wide">主页<input name="homepage" placeholder="https://..." value=""></label>
     <label class="wide">ORCID<input name="orcid" placeholder="0000-0000-0000-0000" value=""></label>
    </div>
-   <div class="sectionTitle separate"><h2>调查范围</h2><small>只影响取样，不预设结论</small></div>
-   <div class="formgrid four">
-    <label>起始年份<input name="year_from" type="number" value="2015"></label>
-    <label>结束年份<input name="year_to" type="number" value="2026"></label>
-    <label>代表作数<input name="max_works" type="number" value="3" min="1" max="5"></label>
-    <label>每篇施引<input name="max_citing" type="number" value="12" min="1" max="50"></label>
-   </div>
+   <div class="sectionTitle separate"><h2>调查范围</h2><small>项目存档范围</small></div>
+   <p>2015–2026　·　3 篇代表作　·　130 条选样</p>
    <div class="sourcebox"><b>数据源</b><span>OpenAlex</span><span>Semantic Scholar</span><span>arXiv / PDF / HTML</span><span>Crossref / Unpaywall</span></div>
-   <p class="formnote">实时演示使用三位学者已定位的证据，重新判定引用意图并对照本地 SciBERT。</p>
+   <p class="formnote">实时模式重新判断存档中的引用意图。离线模式回放原调研过程。</p>
    <details class="llmcfg">
     <summary>LLM 接口（可选，实时模式；留空使用服务端环境）</summary>
     <div class="formgrid">
@@ -75,7 +69,7 @@ function start(){
     </div>
     <p class="formnote">Token 只随本次请求发给本机 live_server，不写 data.js、不写日志、不落盘；静态快照模式不会使用这些字段。</p>
    </details>
-   <div class="formfoot"><button type="button" class="text" data-fill-example>填入示例：${esc(example.label)}</button><button class="primary" type="submit">${liveMode?"开始实时调研　→":"开始调研　→"}</button></div>
+   <div class="formfoot"><button class="primary" type="submit">${liveMode?"开始实时调研　→":"回放调研　→"}</button></div>
   </form>
   <aside class="startside">
    <section><div class="sectionTitle"><h2>系统会做什么</h2></div>
@@ -111,17 +105,14 @@ function start(){
    });
    return;
   }
-  const hit=findRun(name)||findRun(fd.get("name_en"))||findRun(inst)||DATA.runs.find(g=>name&&g.label.includes(name));
-  if(!hit){alert("静态快照只覆盖 "+DATA.runs.map(g=>g.label).join("、")+"。实时运行请启动 ui_demo/live_server.py。");return}
-  activeRun=hit; runFocus=hit.id; runStage=0; runDone=false; show("run");
+  activeRun=example; runFocus=example.id; runStage=0; runDone=false; show("run");
  };
- document.querySelector("[data-fill-example]").onclick=()=>{
-  const f=$("#startForm"), g=example, e=f.elements;
-  e.name.value=g.label; e.name_en.value=g.scholar?.name_en||""; e.institution.value=g.scholar?.institution||"";
-  e.homepage.value=g.scholar?.homepage||""; e.orcid.value=g.scholar?.orcid||"";
-  e.year_from.value=g.scope?.year_from||2015; e.year_to.value=g.scope?.year_to||2026;
-  e.max_works.value=g.scope?.max_works||3; e.max_citing.value=g.scope?.max_citing_per_work||12;
- };
+ const fields=$("#startForm").elements;
+ for(const [field,value] of Object.entries({name:example.label,...example.scholar})){
+  const el=fields.namedItem(field);
+  if(el){el.value=field==="name"?example.label:value||"";el.readOnly=true}
+ }
+ if(!liveMode)$(".llmcfg").hidden=true;
 }
 function runStages(r){
  const s=r.stats, ids=(r.scholar?.author_ids||[]).length||1;
@@ -132,7 +123,7 @@ function runStages(r){
   ["全文获取","arXiv / PDF / HTML / 来源降级",`${s.located} 条正文 · ${s.context_only} 条仅上下文`],
   ["引用定位","参考文献条目 → 正文 marker",`${s.located} 条定位 · alias 仅回退`],
   ["LLM 分类","原句 + 所在段落，判影响类型",`${s.evidence} 条证据 → ${s.positive} 条正向`],
-  ["双模型审核","主方案与 SciBERT 对照",`${DATA.dual.rows.filter(x=>x.scholar===r.id&&x.state==="disagree").length} 条分歧`],
+  ["双模型审核","对照 SciBERT，联合核查正文和表格",`${DATA.dual.summary.disagree} 条分歧 · ${DATA.dual.summary.joint_added} 条补判`],
   ["身份核验","署名 → 机构 → 荣誉名单",`${s.team||0} 篇团队核实`],
   ["生成报告","中文报告 + 证据表 + 过程记录",`${s.confirmed} 条确认`],
  ];
@@ -144,7 +135,7 @@ function runView(){
  const seen=i=>runDone||i<=runStage;
  const logs=st.slice(0,runDone?n:runStage+1).map((x,i)=>`<div class="logline"><span>${String(i+1).padStart(2,"0")}</span>${esc(x[0])}　${esc(x[2])}</div>`).join("");
  const metric=(label,value,at)=>`<div><span>${label}</span><b>${seen(at)?value:"—"}</b></div>`;
- main.innerHTML=`<div class="heading"><div><h1>运行过程</h1><p>${esc(r.label)} · ${esc(r.scholar?.institution||"")} · ${esc(r.scholar?.orcid||"未填 ORCID")} · 本地运行记录回放</p></div><button class="text" data-page="start">修改输入 ↻</button></div>
+ main.innerHTML=`<div class="heading"><div><h1>运行过程</h1><p>${esc(r.label)} · ${esc(r.scholar?.institution||"")} · ${esc(r.scholar?.orcid||"未填 ORCID")} · 本地运行记录回放</p></div><button class="text" data-page="start">调研设置 ↻</button></div>
  <div class="runhead"><div><b>${runDone?"调研完成":"正在调研"}</b><span>${runDone?"报告与证据表已生成":"系统按阶段读取；未到的阶段不展示结果"}</span></div><strong>${pct}%</strong></div>
  <div class="progress"><i style="width:${pct}%"></i></div>
  <div class="rungrid">
@@ -182,7 +173,7 @@ function liveView(){
   ["全文获取","arXiv / PDF / HTML / 来源降级"],
   ["引用定位","参考文献条目 → 正文 marker"],
   ["LLM 分类","原句 + 所在段落，判影响类型"],
-  ["双模型审核","对照 SciBERT 与引用意图标签"],
+  ["双模型审核","多段正文与实验表格补判"],
   ["身份核验","署名 → 机构 → 荣誉名单"],
   ["生成报告","中文报告 + 证据表 + 过程记录"],
  ];
@@ -215,12 +206,12 @@ function liveView(){
   if(key==="fulltext") v=val("fulltext",`${located} 条正文`);
   if(key==="locate") v=val("locate",`${located} 条定位`);
   if(key==="classify") v=done("classify")?`${lastRow.total||0} 条证据 → ${positive} 条正向`:val("classify",`${lastRow.done||0}/${lastRow.total||0} 条`);
-  if(key==="dual") v=val("dual",(ev.find(e=>e.stage==="dual"&&e.status==="done")?.disagree??0)+" 条分歧");
+  if(key==="dual") v=val("dual",(ev.find(e=>e.stage==="dual"&&e.status==="done")?.disagree??0)+" 条分歧 · "+(ev.find(e=>e.stage==="dual"&&e.status==="done")?.joint_added??0)+" 条补判");
   if(key==="identity_check") v=done("identity_check")?"团队核验完成":"运行中";
   if(key==="report") v=val("report",`${confirmed} 条确认`);
   return `<div class="pstage ${status}"><b>${status==="done"?"✓":i+1}</b><div><strong>${x[0]}</strong><span>${x[1]}</span></div><em>${esc(v)}</em></div>`;
  }).join("");
- main.innerHTML=`<div class="heading"><div><h1>运行过程</h1><p>${esc(l.label||"")} · 实时运行（本地服务）</p></div><button class="text" data-page="start">修改输入 ↻</button></div>
+ main.innerHTML=`<div class="heading"><div><h1>运行过程</h1><p>${esc(l.label||"")} · 实时运行（本地服务）</p></div><button class="text" data-page="start">调研设置 ↻</button></div>
  <div class="runhead"><div><b>${l.done?"调研完成":l.error?"运行失败":"正在调研"}</b><span>${l.done?"报告与证据表已生成":l.error?esc(l.error.slice(0,160)):"LLM 正在逐条读取证据；未到的阶段不展示结果"}</span></div><strong>${pct}%</strong></div>
  <div class="progress"><i style="width:${pct}%"></i></div>
  <div class="rungrid">
@@ -263,26 +254,27 @@ function home(focus=""){
  });
  const confirmed=nums[4], positive=nums[3], down=count("needs_human");
  const angle=n=>360*n/(positive||1);
- main.innerHTML=`<div class="heading"><div><h1>学术影响力总览</h1><p>${groups.length} 位学者　/　${groups.reduce((n,g)=>n+g.works.length,0)} 项代表作记录　/　${rows.length} 条引用证据</p></div>
+ main.innerHTML=`<div class="heading"><div><h1>俞凯 · 学术影响力总览</h1><p>上海交通大学　/　${groups.reduce((n,g)=>n+g.works.length,0)} 项代表作记录　/　${rows.length} 条引用证据</p></div>
  <button class="primary" data-go="all">浏览全部证据　→</button></div>
- ${focusRun?`<div class="focusbar"><span>本次调研完成</span><b>${esc(focusRun.label)}</b><em>${focusRun.stats.selected} 条选样 · ${focusRun.stats.located} 条正文 · ${focusRun.stats.positive} 条正向 · ${focusRun.stats.confirmed} 条确认</em><button data-go="all" data-group="${esc(focusRun.id)}">只看这位学者　→</button></div>`:""}
+ ${focusRun?`<div class="focusbar"><span>本次调研完成</span><b>${esc(focusRun.label)}</b><em>${focusRun.stats.selected} 条选样 · ${focusRun.stats.located} 条正文 · ${focusRun.stats.positive} 条正向 · ${focusRun.stats.confirmed} 条确认</em><button data-go="all" data-group="${esc(focusRun.id)}">查看证据　→</button></div>`:""}
+ ${jointBanner()}
  ${dualBanner()}
  <div class="overview">
  <section><div class="sectionTitle"><h2>引用核查流程</h2><small>正文定位率　<b>${percent(nums[2],selectedN)}</b></small></div>
- <div class="flow">${nums.map((n,i)=>`<button data-go="${keys[i]}" title="${i?"查看对应证据":"查看各学者选样数"}"><span>${names[i]}</span><strong>${n}</strong><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">${stream[i]}</svg></button>`).join("")}</div>
- <div class="hint">按学者和代表作分别计数，含重复施引论文。定位率以全部选样为分母。</div></section>
+ <div class="flow">${nums.map((n,i)=>`<button data-go="${keys[i]}" title="${i?"查看对应证据":"查看代表作选样数"}"><span>${names[i]}</span><strong>${n}</strong><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">${stream[i]}</svg></button>`).join("")}</div>
+ <div class="hint">按代表作分别计数，含重复施引论文。定位率以全部选样为分母。</div></section>
  <section><div class="sectionTitle"><h2>正向证据判定</h2><small>${positive} 条正向</small></div>
- <div class="audit"><button class="donut" data-go="confirmed" style="background:conic-gradient(#108e81 0deg ${angle(confirmed)}deg,#ed9c57 0deg ${angle(confirmed+down)}deg,#8b99b9 0deg)"><span><strong>${percent(confirmed,positive)}</strong>确认占比</span></button>
+ <div class="audit"><button class="donut" data-go="confirmed" style="background:conic-gradient(#108e81 0deg ${angle(confirmed)}deg,#ed9c57 0deg ${angle(confirmed+down)}deg,#8b99b9 0deg)"><span><strong>${percent(confirmed,positive)}</strong>高置信占比</span></button>
  <div class="legend">${["confirmed","needs_human","uncertain"].map((k,i)=>`<button data-go="${k}"><i style="background:${["#108e81","#ed9c57","#8b99b9"][i]}"></i>${filters[k][0]}<b>${count(k)}</b> ›</button>`).join("")}</div></div>
  <div class="hint">按复核状态统计，标签仍需人工核对。</div></section></div>
- <div class="sectionTitle separate"><h2>共同作者核验案例</h2><button data-go="unresolved" class="text">查看身份待查记录　→</button></div>
+ <div class="sectionTitle separate"><h2>决策案例</h2><button data-go="unresolved" class="text">查看身份待查记录　→</button></div>
  <div class="cards">${cases.map((r,i)=>`<button class="case c${i%2}" data-play="${r.index}">
  <div class="meta">${esc(r.g.label)}　/　${esc(r.work)}　${badge(r.id)}<span class="arrow">↗</span></div>
  <h3>${esc(r.check.matches.map(m=>m.author).join("、"))}</h3>
  <div class="aff">${esc(r.check.matches[0].institution)} · ${esc(r.check.matches[0].honors.join(" / "))}</div>
  <div class="casefoot">${badge(impact[r.impact],"ok")}<span>${r.check.steps.some(s=>s.includes("回读 PDF"))?"转查 PDF 首页":"核对署名机构"}</span><b>回放决策　→</b></div>
- </button>`).join("")||"当前没有核实的案例。"}</div>
- <section id="compare"><div class="sectionTitle"><h2>学者与代表作</h2><small>点击学者展开代表作，点击绿色数字查看证据</small></div>
+ </button>`).join("")||"当前没有核实的案例。"}${jointExample()}</div>
+ <section id="compare"><div class="sectionTitle"><h2>代表作明细</h2><small>点击绿色数字查看证据</small></div>
  <div class="tablewrap"><table><thead><tr><th>调研对象</th><th>选样</th><th>证据</th><th>正文定位率</th><th>LLM 正向</th><th>原判高置信</th></tr></thead>
  ${groups.map(g=>compareRow(g,g.stats)+g.works.map(w=>compareRow(g,w,w)).join("")).join("")}</table></div>
  <details class="part"><summary>原名单核验与重复记录</summary>${groups.map(g=>{
@@ -294,20 +286,17 @@ function home(focus=""){
 function compareRow(g,s,w){
  const cell=(k,v)=>`<button data-go="${k}" data-group="${g.id}" data-work="${esc(w?.key||"")}">${v}</button>`;
  const rate=percent(s.located,s.selected);
- return `<tr ${w?`hidden class="child ${g.id}"`:""}><td>${w?cell("all",esc(w.key)):`<button data-expand="${g.id}" aria-expanded="false"><b>${esc(g.label)}</b>　${esc(g.domain)}</button>`}</td>
+ return `<tr ${w?`class="child ${g.id}"`:""}><td>${w?cell("all",esc(w.key)):`<button data-expand="${g.id}" aria-expanded="true"><b>${esc(g.label)}</b>　${esc(g.domain)}</button>`}</td>
  <td>${s.selected}</td><td>${cell("all",s.evidence)}</td><td>${cell("located",`<span class="track"><i style="width:${rate}"></i></span>${rate}`)}</td><td>${cell("positive",s.positive)}</td><td>${cell("confirmed",w?w.rows.filter(filters.confirmed[1]).length:s.confirmed)}</td></tr>`;
 }
 
 function library(){
  main.innerHTML=`<div class="heading"><h1>引用证据库</h1><button class="text" data-go="all">重置筛选 ↻</button></div>
  <div class="tools"><input type="search" id="q" value="${esc(query)}" aria-label="搜索" placeholder="搜索编号、论文、作者或原句">
- <select id="group" aria-label="学者"><option value="">全部学者</option>${groups.map(g=>`<option value="${g.id}">${esc(g.label)}</option>`).join("")}</select>
  <select id="work" aria-label="代表作"><option value="">全部代表作</option></select>
  <select id="filter" aria-label="核查状态"></select></div>
  <div class="panes"><section class="results"><div class="sectionTitle"><h2 id="total" aria-live="polite"></h2><small>按原始记录排列</small></div><div id="list"></div></section>
  <section id="detail"></section></div>`;
- $("#group").value=group;
- $("#group").onchange=e=>{group=e.target.value;work="";updateWorks();list()};
  $("#work").onchange=e=>{work=e.target.value;list()};
  $("#filter").onchange=e=>{filter=e.target.value;list()};
  $("#q").oninput=e=>{query=e.target.value;list()};
@@ -443,5 +432,5 @@ document.addEventListener("keydown",e=>{
 });
 $("#fs").hidden=!document.fullscreenEnabled;
 $("#fs").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-$("footer").textContent="LLM 逐条判定；共同署名不代表个人评价。　·　"+DATA.source+"　·　生成于 "+DATA.generated_at.slice(0,10);
-show(location.hash==="#dual"?"dual":"home");
+$("footer").textContent="俞凯调研　·　共同署名不代表个人评价。　·　"+DATA.source+"　·　生成于 "+DATA.generated_at.slice(0,10);
+show(location.hash==="#joint"?"joint":location.hash==="#dual"?"dual":"home");

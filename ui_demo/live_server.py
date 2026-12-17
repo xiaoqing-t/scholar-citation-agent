@@ -30,17 +30,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 UI = Path(__file__).resolve().parent
 RUN_ROOT = ROOT / "out" / "live"
-SCHOLARS = {
-    "陈露": "chenlu",
-    "lu chen": "chenlu",
-    "chenlu": "chenlu",
-    "俞凯": "kaiyu",
-    "kai yu": "kaiyu",
-    "kaiyu": "kaiyu",
-    "王瑞": "wangrui",
-    "rui wang": "wangrui",
-    "wangrui": "wangrui",
-}
+SCHOLARS = {"俞凯": "kaiyu", "kai yu": "kaiyu", "kaiyu": "kaiyu"}
 RUNS: Dict[str, Dict[str, Any]] = {}
 LOCK = threading.Lock()
 LLM_ENV = bool(
@@ -151,7 +141,7 @@ class Handler(SimpleHTTPRequestHandler):
             return
         scholar_id = _scholar_id(str(payload.get("scholar") or payload.get("name") or ""))
         if not scholar_id:
-            _json(self, 400, {"error": "unsupported_scholar", "supported": ["陈露", "俞凯", "王瑞"]})
+            _json(self, 400, {"error": "unsupported_scholar", "supported": ["俞凯"]})
             return
         env = os.environ.copy()
         base_url = str(payload.get("llm_base_url") or "").strip()
@@ -198,7 +188,7 @@ class Handler(SimpleHTTPRequestHandler):
             errors="replace",
             env=env,
         )
-        labels = {"chenlu": "陈露", "kaiyu": "俞凯", "wangrui": "王瑞"}
+        labels = {"kaiyu": "俞凯"}
         with LOCK:
             RUNS[run_id] = {
                 "run_id": run_id,
