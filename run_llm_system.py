@@ -31,7 +31,7 @@ from report.render_standard import write_reports  # noqa: E402
 
 SRC = ROOT / "out" / "phaseF_final"
 OUT = ROOT / "out" / "phaseG_llm"
-SCHOLARS = ("chenlu", "kaiyu", "wangrui")
+SCHOLARS = ("kaiyu",)
 PROGRESS_PATH: Path | None = None
 _PROGRESS_LOCK = threading.Lock()
 
