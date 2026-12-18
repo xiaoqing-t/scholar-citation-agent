@@ -174,7 +174,7 @@ Phase D 的 BCI 是 0 正向；Phase E 的 marker-aware 分类把：
 ## 8. 测试与复现
 
 ```bash
-cd C:/Users/25716/Default-Workspace/scholar_cite_agent_v3
+cd scholar_cite_agent_v3
 PYTHONUTF8=1 python -m unittest discover -s tests -q
 # Ran 511 tests ... OK
 
