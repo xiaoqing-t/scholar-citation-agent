@@ -1,8 +1,8 @@
 # 俞凯 · 引文观察
 
-下载本分支后，双击 [离线可视化](ui_demo/standalone.html) 即可演示。使用 Git 可运行以下命令获取本分支。
+下载本仓库后，双击 [离线可视化](ui_demo/standalone.html) 即可演示。使用 Git 可运行以下命令获取。
 
-    git clone --branch experiment/kaiyu-joint-review --single-branch https://github.com/xiaoqing-t/scholar-citation-agent.git
+    git clone https://github.com/xiaoqing-t/scholar-citation-agent.git
 
 主界面与实时入口只保留上海交通大学俞凯老师。点击“联合判断”进入 206 篇施引论文的证据回放，点击“实验口径与重复验证”查看十次五折结果。原文链接需要联网。
 

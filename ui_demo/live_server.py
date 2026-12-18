@@ -225,7 +225,7 @@ def main() -> int:
     RUN_ROOT.mkdir(parents=True, exist_ok=True)
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     print(f"citation live server: http://127.0.0.1:{args.port}/")
-    print("supported: 陈露 / 俞凯 / 王瑞")
+    print("supported: 俞凯")
     print("LLM env:", "configured" if LLM_ENV else "MISSING (live run will refuse)")
     try:
         server.serve_forever()
