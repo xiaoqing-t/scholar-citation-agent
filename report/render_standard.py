@@ -86,6 +86,9 @@ class _Doc:
     def h3(self, text: str) -> None:
         self.blocks.append(("h3", text))
 
+    def h4(self, text: str) -> None:
+        self.blocks.append(("h4", text))
+
     def p(self, text: str) -> None:
         self.blocks.append(("p", text))
 
@@ -112,8 +115,8 @@ class _Doc:
     def to_markdown(self) -> str:
         out: List[str] = []
         for kind, payload in self.blocks:
-            if kind in ("h1", "h2", "h3"):
-                level = {"h1": "#", "h2": "##", "h3": "###"}[kind]
+            if kind in ("h1", "h2", "h3", "h4"):
+                level = {"h1": "#", "h2": "##", "h3": "###", "h4": "####"}[kind]
                 out.append(f"{level} {payload}")
             elif kind == "p":
                 out.append(str(payload))
@@ -148,6 +151,8 @@ class _Doc:
                 body.append(f"<h2>{_inline_html(payload)}</h2>")
             elif kind == "h3":
                 body.append(f"<h3>{_inline_html(payload)}</h3>")
+            elif kind == "h4":
+                body.append(f"<h4>{_inline_html(payload)}</h4>")
             elif kind == "p":
                 body.append(f"<p>{_inline_html(payload)}</p>")
             elif kind == "bullets":
@@ -176,6 +181,7 @@ body { margin: 0 auto; max-width: 1100px; padding: 2rem 1.2rem 4rem;
 h1 { font-size: 1.75rem; line-height: 1.3; border-bottom: 1px solid #d0d7de; padding-bottom: .55rem; }
 h2 { font-size: 1.3rem; margin-top: 2.2rem; border-bottom: 1px solid #eaeef2; padding-bottom: .35rem; }
 h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+h4 { font-size: .98rem; margin: 1.15rem 0 .3rem; }
 p { margin: .55rem 0; }
 ul { margin: .45rem 0 .8rem 1.3rem; padding: 0; }
 li { margin: .2rem 0; }
@@ -184,6 +190,7 @@ blockquote { margin: .6rem 0; padding: .55rem .9rem; border-left: 3px solid #8c9
 table { border-collapse: collapse; width: 100%; margin: .7rem 0 1.1rem; font-size: .93rem; }
 th, td { border: 1px solid #d0d7de; padding: .38rem .5rem; vertical-align: top; text-align: left; }
 th { background: #f6f8fa; font-weight: 600; }
+tbody tr:nth-child(even) { background: #f6f8fa; }
 code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em;
        background: #f6f8fa; padding: .1em .3em; border-radius: 3px; }
 pre { background: #f6f8fa; padding: .8rem; overflow-x: auto; border-radius: 6px; }
@@ -193,7 +200,7 @@ a { color: #0969da; }
   body { color: #e6edf3; background: #0d1117; }
   h1, h2 { border-color: #30363d; }
   th, td { border-color: #30363d; }
-  th, pre, code, blockquote { background: #161b22; }
+  th, pre, code, blockquote, tbody tr:nth-child(even) { background: #161b22; }
   blockquote { color: #c9d1d9; border-left-color: #6e7681; }
   a { color: #58a6ff; }
 }
@@ -572,6 +579,110 @@ def _collect_data_sources(
 # ---------------------------------------------------------------------------
 # 报告主体
 # ---------------------------------------------------------------------------
+
+IMPACT_ZH = {
+    "method_adoption": "方法采用",
+    "method_extension": "方法扩展",
+    "dataset_or_resource_reuse": "数据/资源复用",
+    "positive_evaluation": "正面评价",
+    "baseline_comparison": "基线对比",
+    "background_mention": "背景提及",
+    "negative_critique": "负向批评",
+    "off_topic": "领域不符",
+    "unclear": "未判定",
+}
+POLARITY_ZH = {
+    "positive": "正向",
+    "neutral": "中性",
+    "negative": "负向",
+    "mixed": "混合",
+    "unclear": "未判定",
+}
+STATUS_ZH = {
+    "fulltext_located": "正文已定位",
+    "context_only": "仅 S2 上下文",
+    "not_cited": "正文未引用",
+    "reference_only": "仅参考文献",
+    "paywalled": "付费墙",
+    "crossref_only": "Crossref-only",
+    "other": "其他/未知",
+}
+CONF_ZH = {"high": "高置信", "medium": "中置信", "low": "低置信"}
+
+
+def _zh(mapping: Dict[str, str], value: Any) -> str:
+    key = str(value or "")
+    return mapping.get(key, key or "—")
+
+
+def _confidence(row: Dict[str, Any]) -> str:
+    value = row.get("evidence_confidence")
+    if not value:
+        judgments = row.get("nature_judgments") or []
+        if judgments and isinstance(judgments[0], dict):
+            value = judgments[0].get("confidence")
+    if not value:
+        value = (row.get("llm_judgment") or {}).get("confidence")
+    return str(value or "").lower()
+
+
+def _is_high_confidence_positive(row: Dict[str, Any]) -> bool:
+    return (
+        _is_positive(row)
+        and _confidence(row) == "high"
+        and str(row.get("llm_mode") or "") != "fallback"
+    )
+
+
+def _is_llm_report(manifest: Dict[str, Any]) -> bool:
+    phase = str(manifest.get("phase") or "")
+    return bool(manifest.get("llm")) or phase.startswith("phaseG") or "llm" in phase.lower()
+
+
+def _short(text: Any, limit: int = 88) -> str:
+    value = " ".join(str(text or "").split())
+    return value if len(value) <= limit else value[:limit].rstrip() + "…"
+
+
+def _work_summary_text(
+    work: Dict[str, Any],
+    rows: Sequence[Dict[str, Any]],
+    work_stats: Dict[str, Any],
+) -> str:
+    work_key = str(work.get("work_key") or "")
+    work_rows = [r for r in rows if str(r.get("work_key") or "") == work_key]
+    selected_n = _as_int((work_stats or {}).get("selected"))
+    located_n = sum(1 for r in work_rows if _is_located(r))
+    pos = [r for r in work_rows if _is_positive(r)]
+    high = [r for r in pos if _is_high_confidence_positive(r)]
+    text = (
+        f"**{work_key}**：核查 {selected_n or len(work_rows)} 篇，形成 {len(work_rows)} 条证据，"
+        f"{located_n} 条完成正文定位，{len(pos)} 条判为正向（其中 {len(high)} 条高置信）。"
+    )
+    if pos:
+        counts: Dict[str, int] = {}
+        for r in pos:
+            key = str(r.get("primary_impact_type") or "unclear")
+            counts[key] = counts.get(key, 0) + 1
+        type_text = "、".join(
+            f"{_zh(IMPACT_ZH, key)} {value} 条"
+            for key, value in sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+        )
+        reps = sorted(
+            high or pos, key=lambda r: _natural_key(str(r.get("evidence_id") or ""))
+        )[:3]
+        rep_parts = []
+        for r in reps:
+            title = _short((r.get("citing_ref") or {}).get("title"), 64)
+            rep_parts.append(
+                f"{title} [{r.get('evidence_id')}]（{_zh(IMPACT_ZH, r.get('primary_impact_type'))}）"
+            )
+        text += f"主要类型：{type_text}。代表证据：" + "；".join(rep_parts) + "。"
+    else:
+        text += "本次未判出正向证据；未发现不等于没有影响。"
+    return text
+
+
 def build_report(out_dir: Path) -> _Doc:
     """从 out_dir 的 JSON 产物构建标准报告（不读旧 report.md）。"""
     out_dir = Path(out_dir)
@@ -653,16 +764,18 @@ def build_report(out_dir: Path) -> _Doc:
         if manifest.get("no_llm")
         else "pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。"
     )
-    doc.p(
-        f"> 阶段：{_phase_label(config, manifest)}。只给 scholar + scope；"
+    doc.quote(
+        f"阶段：{_phase_label(config, manifest)}。只给 scholar + scope；"
         "代表作、别名、field keywords、身份门全部自动生成；"
         + pipeline_note
     )
 
     doc.h2("摘要")
+    high_confirmed = sum(1 for row in rows if _is_high_confidence_positive(row))
     doc.p(
         f"本次调研覆盖 {len(works)} 篇代表作、{len(rows)} 条证据；"
-        f"{counting['located']} 条完成正文定位，{counting['positive']} 条候选正向。"
+        f"{counting['located']} 条完成正文定位，{counting['positive']} 条判为正向"
+        f"（其中 {high_confirmed} 条高置信）。"
     )
     dual = manifest.get("dual_review")
     if dual:
@@ -684,7 +797,9 @@ def build_report(out_dir: Path) -> _Doc:
         for item in summaries_top:
             doc.p(f"**{item.get('work_key') or '—'}**：{item.get('summary') or '—'}")
     else:
-        doc.p("逐篇摘要见 §4；本次未生成代表作摘要。")
+        for work in works:
+            work_key = str(work.get("work_key") or "")
+            doc.p(_work_summary_text(work, rows, by_work.get(work_key) or {}))
     doc.p(
         "所有结论限定于实际核查材料；not_cited、paywalled、context_only、needs_review "
         "单独记录，不当作「没有引用」。"
@@ -733,9 +848,12 @@ def build_report(out_dir: Path) -> _Doc:
     # 1 ------------------------------------------------------------------
     doc.h2(SECTION_TITLES[1])
     identity_doc = _read_json(out_dir / "identity_gate.json", {}) or {}
+    identity_fallback = _read_json(out_dir / "identity.json", {}) or {}
+    if not identity_doc.get("accepted_ids") and identity_fallback:
+        identity_doc = {**identity_fallback, **{k: v for k, v in identity_doc.items() if v}}
     audit = list(identity_doc.get("author_id_audit") or [])
     if not audit:
-        audit = list((_read_json(out_dir / "identity.json", {}) or {}).get("author_id_audit") or [])
+        audit = list(identity_fallback.get("author_id_audit") or [])
     if audit:
         audit_rows = []
         for item in audit:
@@ -869,38 +987,72 @@ def build_report(out_dir: Path) -> _Doc:
     # 4 ------------------------------------------------------------------
     doc.h2(SECTION_TITLES[4])
     doc.p(
-        "逐篇给出 finding 证据数、located、positive 与 E 编号；"
-        "每条 E 再列 quote / section / version / identity。"
+        "每条证据对应一组“目标代表作 × 施引论文”。下面按代表作先列正向证据，"
+        "保留原句、章节与来源；其余证据列成简表，完整字段（题录、身份、定位方式、LLM 理由等）"
+        "见 evidence_finding.json / evidence_estimation.json。"
     )
     for work in works:
         work_key = str(work.get("work_key") or "")
         work_rows_finding = [row for row in finding if str(row.get("work_key")) == work_key]
+        work_rows_all = [row for row in rows if str(row.get("work_key")) == work_key]
         located = sum(1 for row in work_rows_finding if _is_located(row))
-        positive = sum(1 for row in work_rows_finding if _is_positive(row))
-        ids = [str(row.get("evidence_id")) for row in work_rows_finding]
+        positive_rows = [row for row in work_rows_finding if _is_positive(row)]
+        other_rows = [row for row in work_rows_finding if not _is_positive(row)]
+        stats = by_work.get(work_key) or {}
         doc.h3(f"{work_key} · {work.get('title') or ''}")
-        doc.bullets(
-            [
-                f"证据数：{len(work_rows_finding)}；located：{located}；positive：{positive}",
-                f"E 编号：{', '.join(ids) or '—'}",
-            ]
-        )
-        for row in work_rows_finding:
-            evidence_id = str(row.get("evidence_id") or "—")
-            citing = row.get("citing_ref") or {}
-            doc.h3(f"{evidence_id} · {work_key}")
-            doc.bullets(
-                [
-                    f"work：{work_key}",
-                    f"citing_title：{citing.get('title') or '—'}",
-                    f"polarity：{row.get('polarity') or '—'}；"
-                    f"impact_type：{row.get('primary_impact_type') or '—'}；"
-                    f"text_status：{row.get('text_status') or '—'}",
-                    f"section：{_quote_section(row)}；version：{_version(row)}",
-                    "identity：" + _identity_cell(row),
-                ]
+        doc.p(
+            f"核查 {_as_int(stats.get('selected')) or len(work_rows_all)} 篇，finding 证据 "
+            f"{len(work_rows_finding)} 条：正向 {len(positive_rows)} 条、其余 {len(other_rows)} 条；"
+            f"正文定位 {located} 条。"
+            + (
+                f"本代表作另有 {len(work_rows_all) - len(work_rows_finding)} 条覆盖层证据，见 §5。"
+                if len(work_rows_all) > len(work_rows_finding)
+                else ""
             )
-            doc.quote(_quote_text(row))
+        )
+        if positive_rows:
+            doc.h4(f"正向证据（{len(positive_rows)} 条）")
+            for row in positive_rows:
+                evidence_id = str(row.get("evidence_id") or "—")
+                citing = row.get("citing_ref") or {}
+                year = str(citing.get("year") or "")
+                venue = str(citing.get("venue") or "")
+                meta = "，".join(x for x in (year, venue) if x)
+                title = str(citing.get("title") or "—")
+                if meta:
+                    title += f"（{meta}）"
+                impact = row.get("primary_impact_type")
+                conf = _confidence(row) or "—"
+                doc.h4(
+                    f"{evidence_id} · {_zh(IMPACT_ZH, impact)} · {_zh(CONF_ZH, conf)}"
+                )
+                doc.bullets(
+                    [
+                        f"施引论文：{title}",
+                        f"判定：{_zh(IMPACT_ZH, impact)}（{impact or '—'}）｜"
+                        f"极性：{_zh(POLARITY_ZH, row.get('polarity'))}｜"
+                        f"正文状态：{_zh(STATUS_ZH, _status(row))}",
+                        f"引用位置：{_quote_section(row) or '—'}；来源：{_version(row)}",
+                        f"引用者：{_identity_cell(row)}",
+                    ]
+                )
+                doc.quote(_quote_text(row))
+        if other_rows:
+            doc.h4(f"其余证据（{len(other_rows)} 条）")
+            doc.table(
+                ["ID", "施引论文", "判定", "正文状态", "原句节选"],
+                [
+                    [
+                        str(row.get("evidence_id") or "—"),
+                        str((row.get("citing_ref") or {}).get("title") or "—"),
+                        f"{_zh(IMPACT_ZH, row.get('primary_impact_type'))} / "
+                        f"{_zh(POLARITY_ZH, row.get('polarity'))}",
+                        _zh(STATUS_ZH, _status(row)),
+                        _short(_quote_text(row), 88),
+                    ]
+                    for row in other_rows
+                ],
+            )
 
     # 5 ------------------------------------------------------------------
     doc.h2(SECTION_TITLES[5])
@@ -959,28 +1111,30 @@ def build_report(out_dir: Path) -> _Doc:
         f"estimation 证据行 {len(estimation)} 条；located {estimation_counts['located']} 条，"
         f"positive {estimation_counts['positive']} 条。unknown 含未定位全文与 unclear/off_topic。"
     )
-    doc.h3("estimation 证据明细（仅作覆盖）")
-    for row in sorted(estimation, key=lambda item: _natural_key(str(item.get("evidence_id") or ""))):
-        evidence_id = str(row.get("evidence_id") or "—")
-        stratum = str(
-            (row.get("selection_context") or {}).get("stratum_v32")
-            or (row.get("selection_context") or {}).get("selection_stratum")
-            or "coverage"
-        )
-        citing = row.get("citing_ref") or {}
-        doc.h3(f"{evidence_id} · {row.get('work_key') or '—'} · {stratum}")
-        doc.bullets(
+    doc.h4("estimation 证据明细（仅作覆盖）")
+    doc.table(
+        ["ID", "代表作", "层", "施引论文", "判定", "正文状态", "原句节选"],
+        [
             [
-                f"work：{row.get('work_key') or '—'}；层：{stratum}",
-                f"citing_title：{citing.get('title') or '—'}",
-                f"polarity：{row.get('polarity') or '—'}；"
-                f"impact_type：{row.get('primary_impact_type') or '—'}；"
-                f"text_status：{row.get('text_status') or '—'}",
-                f"section：{_quote_section(row)}；version：{_version(row)}",
-                "identity：" + _identity_cell(row),
+                str(row.get("evidence_id") or "—"),
+                str(row.get("work_key") or "—"),
+                str(
+                    (row.get("selection_context") or {}).get("stratum_v32")
+                    or (row.get("selection_context") or {}).get("selection_stratum")
+                    or "coverage"
+                ),
+                str((row.get("citing_ref") or {}).get("title") or "—"),
+                f"{_zh(IMPACT_ZH, row.get('primary_impact_type'))} / "
+                f"{_zh(POLARITY_ZH, row.get('polarity'))}",
+                _zh(STATUS_ZH, _status(row)),
+                _short(_quote_text(row), 88),
             ]
-        )
-        doc.quote(_quote_text(row))
+            for row in sorted(
+                estimation, key=lambda item: _natural_key(str(item.get("evidence_id") or ""))
+            )
+        ]
+        or [["—", "—", "—", "—", "—", "—", "—"]],
+    )
 
     # 6 ------------------------------------------------------------------
     doc.h2(SECTION_TITLES[6])
@@ -1147,8 +1301,13 @@ def build_report(out_dir: Path) -> _Doc:
     doc.bullets(
         coverage_bullets
         + [
-            "G1 不是 human gold：positive 标签来自规则 + 审计员候选标签，"
-            "不能当独立人工 gold；报告同时保留 finding 与 estimation 的原始计数。",
+            (
+                "LLM 标签不是 human gold：正向来自 LLM 逐条判定加确定性守卫，"
+                "不是独立人工标注；高置信指 confidence=high 且不是规则回退。"
+                if _is_llm_report(manifest)
+                else "G1 不是 human gold：positive 标签来自规则 + 审计员候选标签，"
+                "不能当独立人工 gold；报告同时保留 finding 与 estimation 的原始计数。"
+            ),
             f"样本量：selected {selected} 条，证据行 {len(rows)} 条"
             f"（finding {len(finding)} + estimation {len(estimation)}）。"
             "finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。",
@@ -1160,30 +1319,43 @@ def build_report(out_dir: Path) -> _Doc:
     doc.h2(SECTION_TITLES[9])
     rel_input = input_path
     rel_out = _display_path(out_dir)
-    doc.code(
-        "PYTHONUTF8=1 python run_input_only.py "
-        f"--input {rel_input} --out-dir {rel_out} --offline\n"
-        f"PYTHONUTF8=1 python run_input_only.py --out-dir {rel_out} --render-only"
+    if _is_llm_report(manifest):
+        doc.code(
+            "PYTHONUTF8=1 python run_llm_system.py --scholars "
+            f"{out_dir.name} --out-dir {rel_out} --cache-only\n"
+            "PYTHONUTF8=1 python -m dual_review.evaluate\n"
+            "PYTHONUTF8=1 python ui_demo/build_data.py"
+        )
+    else:
+        doc.code(
+            "PYTHONUTF8=1 python run_input_only.py "
+            f"--input {rel_input} --out-dir {rel_out} --offline\n"
+            f"PYTHONUTF8=1 python run_input_only.py --out-dir {rel_out} --render-only"
+        )
+    artifacts = (
+        "report.md / report.html / evidence_finding.json / evidence_estimation.json / "
+        "run_manifest.json / llm_metrics.json / fulltext_sources.json"
+        if _is_llm_report(manifest)
+        else "report.md / report.html / evidence_finding.json / evidence_estimation.json / "
+        "run_manifest.json / run_log.jsonl / fulltext_sources.json"
     )
-    doc.table(
-        ["项", "值"],
-        [
-            ["输入", rel_input],
-            ["输出目录", rel_out],
-            ["run_id", run_id],
-            ["spec", spec_version],
-            [
-                "产物",
-                "report.md / report.html / evidence_finding.json / "
-                "evidence_estimation.json / run_manifest.json / run_log.jsonl / "
-                "fulltext_sources.json",
-            ],
-            ["pipeline 原始报告", f"{rel_out}/report_pipeline.md（保留，不拼进本报告）"],
-        ],
-    )
+    rows9 = [
+        ["输入", rel_input],
+        ["输出目录", rel_out],
+        ["run_id", run_id],
+        ["spec", spec_version],
+        ["产物", artifacts],
+    ]
+    if not _is_llm_report(manifest):
+        rows9.append(
+            ["pipeline 原始报告", f"{rel_out}/report_pipeline.md（保留，不拼进本报告）"]
+        )
+    doc.table(["项", "值"], rows9)
     doc.p(
-        "复现命令只读缓存（`--offline`）；`--render-only` 只重渲染报告，"
+        "复现命令只读缓存（`--cache-only`）；`--render-only` 只重渲染报告，"
         "不改 evidence / frames / screen_rows。"
+        if not _is_llm_report(manifest)
+        else "`--cache-only` 只回放本地 LLM 缓存，不发起网络请求，也不读取审计标签。"
     )
     return doc
 

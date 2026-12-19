@@ -12,6 +12,7 @@ body { margin: 0 auto; max-width: 1100px; padding: 2rem 1.2rem 4rem;
 h1 { font-size: 1.75rem; line-height: 1.3; border-bottom: 1px solid #d0d7de; padding-bottom: .55rem; }
 h2 { font-size: 1.3rem; margin-top: 2.2rem; border-bottom: 1px solid #eaeef2; padding-bottom: .35rem; }
 h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+h4 { font-size: .98rem; margin: 1.15rem 0 .3rem; }
 p { margin: .55rem 0; }
 ul { margin: .45rem 0 .8rem 1.3rem; padding: 0; }
 li { margin: .2rem 0; }
@@ -20,6 +21,7 @@ blockquote { margin: .6rem 0; padding: .55rem .9rem; border-left: 3px solid #8c9
 table { border-collapse: collapse; width: 100%; margin: .7rem 0 1.1rem; font-size: .93rem; }
 th, td { border: 1px solid #d0d7de; padding: .38rem .5rem; vertical-align: top; text-align: left; }
 th { background: #f6f8fa; font-weight: 600; }
+tbody tr:nth-child(even) { background: #f6f8fa; }
 code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em;
        background: #f6f8fa; padding: .1em .3em; border-radius: 3px; }
 pre { background: #f6f8fa; padding: .8rem; overflow-x: auto; border-radius: 6px; }
@@ -29,7 +31,7 @@ a { color: #0969da; }
   body { color: #e6edf3; background: #0d1117; }
   h1, h2 { border-color: #30363d; }
   th, td { border-color: #30363d; }
-  th, pre, code, blockquote { background: #161b22; }
+  th, pre, code, blockquote, tbody tr:nth-child(even) { background: #161b22; }
   blockquote { color: #c9d1d9; border-left-color: #6e7681; }
   a { color: #58a6ff; }
 }
@@ -45,10 +47,12 @@ a { color: #0969da; }
 <li>数据源：S2 / OpenAlex / Crossref / ORCID / Unpaywall / Europe PMC / arXiv / IOP / OA / 出版社付费墙 / Crossref-only / 其他/未知</li>
 <li>人工配置项：0</li>
 </ul>
-<p>&gt; 阶段：input-only。只给 scholar + scope；代表作、别名、field keywords、身份门全部自动生成；pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。</p>
+<blockquote>阶段：input-only。只给 scholar + scope；代表作、别名、field keywords、身份门全部自动生成；pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。</blockquote>
 <h2>摘要</h2>
-<p>本次调研覆盖 3 篇代表作、125 条证据；113 条完成正文定位，74 条候选正向。</p>
-<p>逐篇摘要见 §4；本次未生成代表作摘要。</p>
+<p>本次调研覆盖 3 篇代表作、125 条证据；113 条完成正文定位，74 条判为正向（其中 71 条高置信）。</p>
+<p><strong>F5-TTS</strong>：核查 108 篇，形成 108 条证据，100 条完成正文定位，72 条判为正向（其中 69 条高置信）。主要类型：数据/资源复用 40 条、方法采用 22 条、方法扩展 10 条。代表证据：FlowTTS-GRPO: Online Reinforcement Learning with Multi-Objective… [F001]（方法采用）；PoDAR: Power-Decoupled Audio Representation for Generative Model… [F002]（方法采用）；AuK Technical Report: An Open-Source Foundational Model for Spee… [F003]（数据/资源复用）。</p>
+<p><strong>very-deep-CNN</strong>：核查 8 篇，形成 3 条证据，2 条完成正文定位，0 条判为正向（其中 0 条高置信）。本次未判出正向证据；未发现不等于没有影响。</p>
+<p><strong>LGESQL</strong>：核查 14 篇，形成 14 条证据，11 条完成正文定位，2 条判为正向（其中 2 条高置信）。主要类型：方法采用 1 条、方法扩展 1 条。代表证据：STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL… [F107]（方法扩展）；TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with… [F110]（方法采用）。</p>
 <p>所有结论限定于实际核查材料；not_cited、paywalled、context_only、needs_review 单独记录，不当作「没有引用」。</p>
 <h2>0. 输入与范围</h2>
 <table><thead><tr>
@@ -120,7 +124,7 @@ a { color: #0969da; }
 </tr>
 </tbody></table>
 <ul>
-<li>accepted：—</li>
+<li>accepted：A5043098653</li>
 <li>rejected：—</li>
 <li>suspect：—</li>
 <li>身份路线：author_id_identity_gate；状态：resolved</li>
@@ -229,1084 +233,933 @@ a { color: #0969da; }
 <p>selected 共 130 条，其中 125 条落到证据行；全文源覆盖 130 条。finding 与 estimation 分开计数，不把 estimation 的 positive 并入 finding 的正向率。</p>
 <p>正向行去重：74 条正向行对应 74 篇唯一施引论文；没有跨代表作重复。</p>
 <h2>4. finding（逐篇证据）</h2>
-<p>逐篇给出 finding 证据数、located、positive 与 E 编号；每条 E 再列 quote / section / version / identity。</p>
+<p>每条证据对应一组“目标代表作 × 施引论文”。下面按代表作先列正向证据，保留原句、章节与来源；其余证据列成简表，完整字段（题录、身份、定位方式、LLM 理由等）见 evidence_finding.json / evidence_estimation.json。</p>
 <h3>F5-TTS · F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching</h3>
+<p>核查 108 篇，finding 证据 106 条：正向 72 条、其余 34 条；正文定位 98 条。本代表作另有 2 条覆盖层证据，见 §5。</p>
+<h4>正向证据（72 条）</h4>
+<h4>F001 · 方法采用 · 高置信</h4>
 <ul>
-<li>证据数：106；located：98；positive：72</li>
-<li>E 编号：F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014, F015, F016, F017, F018, F019, F020, F021, F022, F023, F024, F025, F026, F027, F028, F029, F030, F031, F032, F033, F034, F035, F036, F037, F038, F039, F040, F041, F042, F043, F044, F045, F046, F047, F048, F049, F050, F051, F052, F053, F054, F055, F056, F057, F058, F059, F060, F061, F062, F063, F064, F065, F066, F067, F068, F069, F070, F071, F072, F073, F074, F075, F076, F077, F078, F079, F080, F081, F082, F083, F084, F085, F086, F087, F088, F089, F090, F091, F092, F093, F094, F095, F096, F097, F098, F099, F100, F101, F102, F103, F104, F105, F106</li>
-</ul>
-<h3>F001 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：FlowTTS-GRPO: Online Reinforcement Learning with Multi-Objective Reward Optimization for Flow-Matching Based Text-to-Speech</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：3.3 Training and Model Configuration；version：https://arxiv.org/html/2606.23190</li>
-<li>identity：verified / Xiangang Li / 0009-0003-7164-935X / Alibaba Group (China)</li>
+<li>施引论文：FlowTTS-GRPO: Online Reinforcement Learning with Multi-Objective Reward Optimization for Flow-Matching Based Text-to-Speech（2026，Interspeech）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.3 Training and Model Configuration；来源：https://arxiv.org/html/2606.23190</li>
+<li>引用者：verified / Xiangang Li / 0009-0003-7164-935X / Alibaba Group (China)</li>
 </ul>
 <blockquote>We fine-tune CosyVoice 3.0 [ 6 ] (CV3-2512 version) and F5-TTS [ 13 ] (Base_v1) with 8 GPUs.</blockquote>
-<h3>F002 · F5-TTS</h3>
+<h4>F002 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：PoDAR: Power-Decoupled Audio Representation for Generative Modeling</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：Generator baseline.；version：https://arxiv.org/html/2605.10084</li>
-<li>identity：partial / Xingzhe He / 0000-0002-3460-4879 / —</li>
+<li>施引论文：PoDAR: Power-Decoupled Audio Representation for Generative Modeling（2026）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Generator baseline.；来源：https://arxiv.org/html/2605.10084</li>
+<li>引用者：partial / Xingzhe He / 0000-0002-3460-4879 / —</li>
 </ul>
 <blockquote>We use F5-TTS ( Chen et al., 2025 ) as the text-to-speech generator, adapted to operate on the continuous autoencoder latents introduced in Section 4.1 . We follow the published F5-TTS v1 Base recipe and modify the input/output projections to match the autoencoder latent dimension.</blockquote>
-<h3>F003 · F5-TTS</h3>
+<h4>F003 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2.3 Paralinguistic Editing；version：https://arxiv.org/html/2609.08936</li>
-<li>identity：partial / Xie Chen / 0000-0001-7423-617X / —</li>
+<li>施引论文：AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.3 Paralinguistic Editing；来源：https://arxiv.org/html/2609.08936</li>
+<li>引用者：partial / Xie Chen / 0000-0001-7423-617X / —</li>
 </ul>
 <blockquote>We mask the event and its immediate context, then use F5-TTS [ 6 ] to reconstruct an event-free waveform while preserving the surrounding speech, speaker identity, and prosody.</blockquote>
-<h3>F004 · F5-TTS</h3>
+<h4>F004 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：More Data, Fewer Diacritics: Scaling Arabic TTS</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：4 TTS Models；version：https://arxiv.org/html/2603.01622</li>
-<li>identity：partial / Kareem M. Darwish / — / —</li>
+<li>施引论文：More Data, Fewer Diacritics: Scaling Arabic TTS（2026，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4 TTS Models；来源：https://arxiv.org/html/2603.01622</li>
+<li>引用者：partial / Kareem M. Darwish / — / —</li>
 </ul>
 <blockquote>To train our TTS models, We selected F5-TTS Chen et al. (2024) , a diffusion transformer model integrated with ConvNeXt V2, a fully convolutional masked autoencoder network with global response normalization. F5-TTS delivers superior performance and enhanced efficiency with a real time factor of 0.15.</blockquote>
-<h3>F005 · F5-TTS</h3>
+<h4>F006 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Computational Narrative Understanding for Expressive Text-to-Speech</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：5 Benchmarking with LibriQuote- test；version：https://arxiv.org/html/2509.04072</li>
-<li>identity：partial / Christophe Cerisara / — / Laboratoire Lorrain de Recherche en Informatique et ses Applications; Idiap Research Institute</li>
-</ul>
-<blockquote>We compare four recent open-source TTS systems: SparkTTS Wang et al. (2025) , F5-TTS Chen et al. (2024) , MaskGCT Wang et al. (2024) and IndexTTS2 Zhou et al. (2025) .</blockquote>
-<h3>F006 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Speech-based Person Retrieval</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3.1 Data Construction；version：https://arxiv.org/html/2611.35952</li>
-<li>identity：partial / Cao Min / — / Soochow University</li>
+<li>施引论文：Speech-based Person Retrieval（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.1 Data Construction；来源：https://arxiv.org/html/2611.35952</li>
+<li>引用者：partial / Cao Min / — / Soochow University</li>
 </ul>
 <blockquote>Specifically, we sample 289 high-quality reference speakers across 12 regions from GLOBE [ 57 ] to serve as timbre sources and employ F5-TTS model [ 9 ] to generate speech from reference captions.</blockquote>
-<h3>F007 · F5-TTS</h3>
+<h4>F007 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Chaboom at ImageCLEF 2026 Deepfake Task: Multimodal Deepfake Detection and Generation</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.2. Audio Generation；version：https://ceur-ws.org/Vol-4283/paper267.pdf</li>
-<li>identity：partial / Jinseo Kim / — / Soonchunhyang University</li>
+<li>施引论文：Chaboom at ImageCLEF 2026 Deepfake Task: Multimodal Deepfake Detection and Generation（2026，Conference and Labs of the Evaluation Forum）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.2. Audio Generation；来源：https://ceur-ws.org/Vol-4283/paper267.pdf</li>
+<li>引用者：partial / Jinseo Kim / — / Soonchunhyang University</li>
 </ul>
 <blockquote>We employ F5-TTS [11], a flow-matching-based text-to-speech model with zero-shot voice cloning capabilities, for audio generation. Our complete pipeline consists of four components: (1) reference audio selection from provided recordings, (2) F5-TTS inference for speech synthesis, (3) a four-stage post- processing pipeline including high-frequency noise removal, silence trimming, LUFS-based loudness normalization, and fade in/out application, and (4) adversarial evasion experiments to improve detector evasion scores.</blockquote>
-<h3>F008 · F5-TTS</h3>
+<h4>F008 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：2 Method；version：https://arxiv.org/html/2606.20266</li>
-<li>identity：partial / Chang D. Yoo / — / Korea Advanced Institute of Science and Technology</li>
+<li>施引论文：Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning（2026，Interspeech）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2 Method；来源：https://arxiv.org/html/2606.20266</li>
+<li>引用者：partial / Chang D. Yoo / — / Korea Advanced Institute of Science and Technology</li>
 </ul>
 <blockquote>We propose RTFree-F5 ( R eference T ranscript- Free F5 -TTS), which extends F5-TTS [ 6 ] by replacing its text-based reference conditioning with self-supervised speech representations, eliminating the need for a reference transcript at inference time.</blockquote>
-<h3>F009 · F5-TTS</h3>
+<h4>F009 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：PFluxTTS: Hybrid Flow-Matching TTS with Robust Cross-Lingual Voice Cloning and Inference-Time Model Fusion</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：2.1 Overall architecture；version：https://arxiv.org/html/2602.04160</li>
-<li>identity：partial / Dmitrii Vypirailenko / — / —</li>
+<li>施引论文：PFluxTTS: Hybrid Flow-Matching TTS with Robust Cross-Lingual Voice Cloning and Inference-Time Model Fusion（2026，IEEE International Conference on Acoustics, Speech, and Signal Processing）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.1 Overall architecture；来源：https://arxiv.org/html/2602.04160</li>
+<li>引用者：partial / Dmitrii Vypirailenko / — / —</li>
 </ul>
 <blockquote>Following F5-TTS [ 4 ] , we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T T and predict the mel with CFM without a duration module.</blockquote>
-<h3>F010 · F5-TTS</h3>
+<h4>F010 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：LEMAS: Large A 150K-Hour Large-scale Extensible Multilingual Audio Suite with Generative Speech Models</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2601.04233</li>
-<li>identity：partial / Yu Li / — / —</li>
+<li>施引论文：LEMAS: Large A 150K-Hour Large-scale Extensible Multilingual Audio Suite with Generative Speech Models（2026，arXiv.org）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：1 Introduction；来源：https://arxiv.org/html/2601.04233</li>
+<li>引用者：partial / Yu Li / — / —</li>
 </ul>
 <blockquote>Without language-specific alignment regularization, flow-matching models suffer from alignment drift that degrades intelligibility in low-resource languages, as well as accent leakage that replaces target prosody with that of higher-resource languages [ 9 ] , ultimately undermining zero-shot cross-lingual fidelity. To address these challenges, we extend the F5-TTS [ 9 ] architecture with language-aware stabilization mechanisms.</blockquote>
-<h3>F011 · F5-TTS</h3>
+<h4>F011 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：EZ-VC: Easy Zero-shot Any-to-Any Voice Conversion</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：3.2 Units-to-Speech；version：https://arxiv.org/html/2505.16691</li>
-<li>identity：partial / S. Umesh / — / —</li>
+<li>施引论文：EZ-VC: Easy Zero-shot Any-to-Any Voice Conversion（2025，Conference on Empirical Methods in Natural Language Processing）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.2 Units-to-Speech；来源：https://arxiv.org/html/2505.16691</li>
+<li>引用者：partial / S. Umesh / — / —</li>
 </ul>
 <blockquote>We choose the F5-TTS Chen et al. (2024b) architecture for our speech generation system. Building upon the work of E2-TTS Eskimez et al. (2024) and Voicebox, F5-TTS manages to alleviate several of their shortcomings such as duration modelling, phoneme alignment and slow convergence.</blockquote>
-<h3>F012 · F5-TTS</h3>
+<h4>F012 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：VoiceDesigner: Text-to-Voice Generation and Editing via Unified Diffusion Modeling and Data Augmentation</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：V-D 1 Architecture Comparison；version：https://arxiv.org/html/2608.13613</li>
-<li>identity：partial / Ze-Yu Jin / — / —</li>
+<li>施引论文：VoiceDesigner: Text-to-Voice Generation and Editing via Unified Diffusion Modeling and Data Augmentation（2026，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：V-D 1 Architecture Comparison；来源：https://arxiv.org/html/2608.13613</li>
+<li>引用者：partial / Ze-Yu Jin / — / —</li>
 </ul>
 <blockquote>Under the voice cloning setting, for CapSpeech-NAR and VD-DiT-v1, we follow the speaker conditioning strategy adopted in F5-TTS [ 1 ] and E2-TTS [ 3 ] , where speaker embeddings are concatenated with the noisy latent along the channel dimension and masked regions are filled with empty tokens. For VD-DiT-v1 and VD-DiT-v2, speaker condition tokens are assigned a flow-matching time step of 1, such that Gaussian noise is not injected into these tokens, while diffusion noise is applied to all remaining generation tokens.</blockquote>
-<h3>F013 · F5-TTS</h3>
+<h4>F013 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Towards Real-world Environment-aware Zero-shot Text-to-speech Synthesis via Disentangled Audio Infilling</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：III-A System Overview；version：https://arxiv.org/html/2608.03011</li>
-<li>identity：partial / J. Yamagishi / — / —</li>
+<li>施引论文：Towards Real-world Environment-aware Zero-shot Text-to-speech Synthesis via Disentangled Audio Infilling（2026）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：III-A System Overview；来源：https://arxiv.org/html/2608.03011</li>
+<li>引用者：partial / J. Yamagishi / — / —</li>
 </ul>
 <blockquote>Built upon F5-TTS [ 8 ] , a flow-matching-based zero-shot TTS framework that operates in the mel-spectrogram domain via masked audio infilling [ 7 ] , the system introduces two core components to enable environment-aware generation: an SES module (Fig. 3 ) for disentangling speaker and environment information and environment conditioning mechanism in the TTS module (Fig. 2 ) for controllable recombination.</blockquote>
-<h3>F014 · F5-TTS</h3>
+<h4>F015 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：Evaluation Baselines.；version：https://arxiv.org/html/2502.18924</li>
-<li>identity：partial / Zhou Zhao / — / —</li>
-</ul>
-<blockquote>We compare the zero-shot speech synthesis performance of MegaTTS 3 with 11 strong baselines, including: 1) VALL-E 2 ( Chen et al., 2024a ) ; 2) VoiceBox ( Matthew et al., 2023 ) ; 3) DiTTo-TTS ( Lee et al., 2024a ) ; 4) NaturalSpeech 3 ( Ju et al., 2024 ) ; 5) CosyVoice ( Du et al., 2024 ) ; 6) MaskGCT ( Wang et al., 2024 ) ; 7) F5-TTS ( Chen et al., 2024b ) ; 8) E2 TTS ( Eskimez et al., 2024 ) .</blockquote>
-<h3>F015 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3. Then, we provide detailed explanations of the；version：https://arxiv.org/pdf/2502.18924v4</li>
-<li>identity：partial / Zhou Zhao / — / —</li>
+<li>施引论文：Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis（2025，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3. Then, we provide detailed explanations of the；来源：https://arxiv.org/pdf/2502.18924v4</li>
+<li>引用者：partial / Zhou Zhao / — / —</li>
 </ul>
 <blockquote>We also conduct the experiments on the LibriSpeech-PC test-clean set provided by F5-TTS and the results are shown in Table 2, which also demonstrates that our method achieves state-of-the- art performance in terms of speaker similarity and speech intelligibility.</blockquote>
-<h3>F016 · F5-TTS</h3>
+<h4>F016 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：AffectDF: The Most Comprehensive Benchmark for Speech Deepfake Detection against Emotionally Expressive Attacks</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3.3 Acted vs. Spontaneous Emotional Speech；version：https://arxiv.org/html/2608.05507</li>
-<li>identity：partial / Berrak Şişman / — / —</li>
+<li>施引论文：AffectDF: The Most Comprehensive Benchmark for Speech Deepfake Detection against Emotionally Expressive Attacks（2026，Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.3 Acted vs. Spontaneous Emotional Speech；来源：https://arxiv.org/html/2608.05507</li>
+<li>引用者：partial / Berrak Şişman / — / —</li>
 </ul>
 <blockquote>We use generation models, GenVC Cai et al. (2025) , StyleTTS2 Li et al. (2023) , and F5-TTS Chen et al. (2025) , to generate both acted and spontaneous speech conditions.</blockquote>
-<h3>F017 · F5-TTS</h3>
+<h4>F018 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Cross-Lingual F5-TTS: Towards Language-Agnostic Voice Cloning and Speech Synthesis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：3.3 Model Setup；version：https://arxiv.org/html/2509.14579</li>
-<li>identity：partial / Xie Chen / — / —</li>
-</ul>
-<blockquote>Our baseline is open-sourced F5-TTS-Base [ 9 ] , which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings.</blockquote>
-<h3>F018 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Seeing What You Say: Expressive Image Generation from Speech</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Appendix A VoxEmoset；version：https://arxiv.org/html/2511.03423</li>
-<li>identity：partial / Soo-Whan Chung / — / —</li>
+<li>施引论文：Seeing What You Say: Expressive Image Generation from Speech（2025，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Appendix A VoxEmoset；来源：https://arxiv.org/html/2511.03423</li>
+<li>引用者：partial / Soo-Whan Chung / — / —</li>
 </ul>
 <blockquote>For speech generation, we use state-of-the-art F5-TTS [ 6 ] , where the vocoder is trained on 24kHz.</blockquote>
-<h3>F019 · F5-TTS</h3>
+<h4>F021 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：What Makes a Good Audio Prompt for Zero-Shot TTS? Learning Prompt Selection from Synthesis Outcomes</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：TTS models and outcomes.；version：https://arxiv.org/html/2610.40372</li>
-<li>identity：partial / Yossi Adi / — / —</li>
-</ul>
-<blockquote>We use four open zero-shot TTS models from three families with their default inference settings: Qwen3-TTS ( Hu et al., 2026 ) (0.6B and 1.7B parameters), an autoregressive codec language model that continues the prompt and reads its transcript; F5-TTS ( Chen et al., 2025 ) (0.3B), a non-autoregressive flow-matching model that also reads the prompt transcript; and Chatterbox ( Resemble AI, 2025 ) (0.5B), which conditions on the prompt audio only.</blockquote>
-<h3>F020 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Best-of-N TTS Evaluation is Confounded by ASR Family Alignment</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：3 Setup；version：https://arxiv.org/html/2607.08256</li>
-<li>identity：partial / Seongjae Kang / — / —</li>
-</ul>
-<blockquote>We use the publicly released F5-TTS base model ( Chen et al., 2025 ) with its default inference recipe: 32 32 ODE solver steps, CFG ( Ho and Salimans, 2021 ) scale 2.0 2.0 , and sway sampling.</blockquote>
-<h3>F021 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：II-B Semantic-Guided Speech Enhancement with Flow Matching；version：https://arxiv.org/html/2509.24708</li>
-<li>identity：partial / Lei Xie / — / —</li>
+<li>施引论文：SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement（2025，IEEE International Conference on Multimedia and Expo）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：II-B Semantic-Guided Speech Enhancement with Flow Matching；来源：https://arxiv.org/html/2509.24708</li>
+<li>引用者：partial / Lei Xie / — / —</li>
 </ul>
 <blockquote>Dual-path masked conditional training As illustrated in Fig. 2 , the second-stage flow matching model is trained on a conditioned speech infilling task using a DiT [ 17 ] backbone. We adopt DiT blocks following the F5-TTS design [ 2 ] , with a zero-initialized adaptive Layer Normalization (adaLN-zero) module as the final modulation mechanism.</blockquote>
-<h3>F022 · F5-TTS</h3>
+<h4>F022 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Quantifying the Generation Modality Gap in Speech-Text Language Models</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：IV-A Datasets；version：https://arxiv.org/html/2609.14743</li>
-<li>identity：partial / K. Livescu / — / —</li>
+<li>施引论文：Quantifying the Generation Modality Gap in Speech-Text Language Models（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：IV-A Datasets；来源：https://arxiv.org/html/2609.14743</li>
+<li>引用者：partial / K. Livescu / — / —</li>
 </ul>
 <blockquote>For C4, we use F5-TTS [ 25 ] to synthesize sampled sentences ( ∼ \sim 2M).</blockquote>
-<h3>F023 · F5-TTS</h3>
+<h4>F024 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：CineBrain: A Large-Scale Multi-Modal Brain Dataset During Naturalistic Audiovisual Narrative Processing</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：2.3 Diffusion Models；version：https://arxiv.org/html/2503.06940</li>
-<li>identity：partial / Yan-Wei Fu / — / —</li>
-</ul>
-<blockquote>Consequently, DiT has been effectively applied across multiple modalities, including text-to-image generation [ 32 , 10 , 21 ] , text-to-video generation [ 48 , 18 , 4 ] , and text-to-audio generation [ 6 , 9 ] .</blockquote>
-<h3>F024 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：VoiceTTA: Enhancing Zero-Shot Text-to-Speech via Reinforcement Learning-Based Test-Time Adaptation</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：3.1 Experimental Settings；version：https://arxiv.org/html/2606.26534</li>
-<li>identity：partial / Li Liu / — / —</li>
+<li>施引论文：VoiceTTA: Enhancing Zero-Shot Text-to-Speech via Reinforcement Learning-Based Test-Time Adaptation（2026，Interspeech）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.1 Experimental Settings；来源：https://arxiv.org/html/2606.26534</li>
+<li>引用者：partial / Li Liu / — / —</li>
 </ul>
 <blockquote>We use F5-TTS [ 21 ] as our backbone and the baseline.</blockquote>
-<h3>F025 · F5-TTS</h3>
+<h4>F025 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：EZ-Ar-VC: Robust Arabic Voice Anonymization with Generalization across Dialects and Code-Switching</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：3.2 Voice Conversion Models；version：https://arxiv.org/html/2611.01268</li>
-<li>identity：partial / S. Umesh / — / —</li>
+<li>施引论文：EZ-Ar-VC: Robust Arabic Voice Anonymization with Generalization across Dialects and Code-Switching（2026）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.2 Voice Conversion Models；来源：https://arxiv.org/html/2611.01268</li>
+<li>引用者：partial / S. Umesh / — / —</li>
 </ul>
 <blockquote>In both settings, we use F5-TTS [ 10 ] as the backbone and extend its vocabulary with the corresponding discrete units, initializing their embeddings by randomly sampling from the existing F5-TTS vocabulary to facilitate faster convergence. Starting from the F5-TTS model pretrained on 100K hours of speech, we fine-tune the two unit-to-speech models for 150K steps.</blockquote>
-<h3>F026 · F5-TTS</h3>
+<h4>F026 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.3 TTS evaluation using cleansed in-the-wild ASR dataset；version：https://arxiv.org/html/2509.17052</li>
-<li>identity：partial / H. Saruwatari / — / —</li>
+<li>施引论文：Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing（2025，IEEE International Conference on Acoustics, Speech, and Signal Processing）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.3 TTS evaluation using cleansed in-the-wild ASR dataset；来源：https://arxiv.org/html/2509.17052</li>
+<li>引用者：partial / H. Saruwatari / — / —</li>
 </ul>
 <blockquote>For TTS model, we used F5-TTS [ 45 ] , which is a zero-shot TTS model based on flow matching [ 46 ] .</blockquote>
-<h3>F027 · F5-TTS</h3>
+<h4>F027 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Lost in Phonation: Voice Quality Variation as an Evaluation Dimension for Speech Foundation Models</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2.1.2 Target voice synthesis；version：https://arxiv.org/html/2510.25577</li>
-<li>identity：partial / E. Szekely / — / —</li>
+<li>施引论文：Lost in Phonation: Voice Quality Variation as an Evaluation Dimension for Speech Foundation Models（2025，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.1.2 Target voice synthesis；来源：https://arxiv.org/html/2510.25577</li>
+<li>引用者：partial / E. Szekely / — / —</li>
 </ul>
 <blockquote>We used F5-TTS [ 22 ] , a state-of-the-art zero-shot TTS system to synthesize the prompts.</blockquote>
-<h3>F028 · F5-TTS</h3>
+<h4>F028 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：P-MUSE: Prompt-MIDI-Optional Model for Unified Instrumental Music Synthesis and Editing</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Ablation on Tail-Drop Strategy；version：https://arxiv.org/html/2608.01920</li>
-<li>identity：partial / Zhi-Zheng Wu / — / —</li>
+<li>施引论文：P-MUSE: Prompt-MIDI-Optional Model for Unified Instrumental Music Synthesis and Editing（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Ablation on Tail-Drop Strategy；来源：https://arxiv.org/html/2608.01920</li>
+<li>引用者：partial / Zhi-Zheng Wu / — / —</li>
 </ul>
 <blockquote>To evaluate the generalizability of the Tail-Drop strategy across Transcription-to-Audio systems, we assess its performance on both MTM using P-MUSE and TTS using F5-TTS ( Chen et al. 2025 ) .</blockquote>
-<h3>F029 · F5-TTS</h3>
+<h4>F029 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.2 Comparison with previous methods；version：https://arxiv.org/html/2511.03334</li>
-<li>identity：partial / Limin Wang / — / —</li>
+<li>施引论文：UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions（2025，Computer Vision and Pattern Recognition）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.2 Comparison with previous methods；来源：https://arxiv.org/html/2511.03334</li>
+<li>引用者：partial / Limin Wang / — / —</li>
 </ul>
 <blockquote>We select representative methods from two categories of paradigms for comparison: (1) Two-stage Generation : Since we focus on human=centric joint audio-video generation, we first generate audio using F5-TTS [ 4 ] , then generate video from audio with state-of-the-art OmniAvatar [ 17 ] and Wan-S2V [ 18 ] .</blockquote>
-<h3>F030 · F5-TTS</h3>
+<h4>F032 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Zero-Shot Lombard Speech Synthesis with Controllable Style Embeddings</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：III Methodology；version：https://arxiv.org/html/2601.12966</li>
-<li>identity：partial / Alexander H. Waibel / — / —</li>
-</ul>
-<blockquote>We adopt F5-TTS [ 7 ] as the baseline for controllable Lombard speech synthesis due to its high synthesis quality and built-in duration control. F5-TTS is a flow-matching-based TTS model that, during training, receives masked mel-spectrograms together with noisy mel-spectrograms and text embeddings.</blockquote>
-<h3>F031 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Hi-Reco: High-Fidelity Real-Time Conversational Digital Humans</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.2 Text-to-Speech；version：https://arxiv.org/html/2511.12662</li>
-<li>identity：partial / Zeyu Wang / — / —</li>
-</ul>
-<blockquote>We compared our model against CosyVoice [ 4 ] and F5-TTS [ 3 ] , using both objective and subjective evaluations.</blockquote>
-<h3>F032 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2504.02407</li>
-<li>identity：partial / Bao-Xun Wang / — / —</li>
+<li>施引论文：F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization（2025，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：1 Introduction；来源：https://arxiv.org/html/2504.02407</li>
+<li>引用者：partial / Bao-Xun Wang / — / —</li>
 </ul>
 <blockquote>In this paper, we introduce F5R-TTS which is a novel TTS system adapting GRPO to flow-matching models through two key innovations. First, we reformulate the deterministic outputs of a flow-matching based model into probabilistic sequences, where F5-TTS [ 7 ] is adopted as the backbone for our modifications.</blockquote>
-<h3>F033 · F5-TTS</h3>
+<h4>F033 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Semantic-VAE: Semantic-Alignment Latent Representation for Better Speech Synthesis</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：3.2 Zero-shot TTS Model Setup；version：https://arxiv.org/html/2509.22167</li>
-<li>identity：partial / Xie Chen / — / —</li>
+<li>施引论文：Semantic-VAE: Semantic-Alignment Latent Representation for Better Speech Synthesis（2025，Interspeech）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.2 Zero-shot TTS Model Setup；来源：https://arxiv.org/html/2509.22167</li>
+<li>引用者：partial / Xie Chen / — / —</li>
 </ul>
 <blockquote>We use the F5-TTS [ 9 ] as the baseline and adopt its training setup.</blockquote>
-<h3>F034 · F5-TTS</h3>
+<h4>F034 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：UltraEdit: Text-Guided Editing with Adaptive Coupling</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Generalization to other models, modalities, and tasks.；version：https://arxiv.org/html/2611.35262</li>
-<li>identity：partial / Lin Zhao / — / —</li>
+<li>施引论文：UltraEdit: Text-Guided Editing with Adaptive Coupling（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Generalization to other models, modalities, and tasks.；来源：https://arxiv.org/html/2611.35262</li>
+<li>引用者：partial / Lin Zhao / — / —</li>
 </ul>
 <blockquote>On the audio and speech generators TangoFlux [ 17 ] and F5-TTS [ 9 ] , we test whether the attention region matters by comparing with the same code run with an empty region ( μ ≡ 0 \mu\equiv 0 ): tempo and rhythm edits pass on 10/14 runs against 2/14, and word edits on 43/44 against 19/44.</blockquote>
-<h3>F035 · F5-TTS</h3>
+<h4>F035 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Synthetic Audio Generation Framework for Air Traffic Control Speech Recognition</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2.2 Synthetic data generation；version：https://arxiv.org/html/2606.21340</li>
-<li>identity：partial / Emmanuel Vincent / — / —</li>
+<li>施引论文：Synthetic Audio Generation Framework for Air Traffic Control Speech Recognition（2026，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.2 Synthetic data generation；来源：https://arxiv.org/html/2606.21340</li>
+<li>引用者：partial / Emmanuel Vincent / — / —</li>
 </ul>
 <blockquote>For this, we chose the F5-TTS model [ 27 ] which is a flow-matching diffusion Transformer.</blockquote>
-<h3>F036 · F5-TTS</h3>
+<h4>F036 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Improving Contextual Biasing in Chinese ASR via Multimodal Large Language Models</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
-<li>section：—；version：paywalled</li>
-<li>identity：partial / J. Jang / — / —</li>
+<li>施引论文：Improving Contextual Biasing in Chinese ASR via Multimodal Large Language Models（2026，IEEE Access）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：仅 S2 上下文</li>
+<li>引用位置：—；来源：paywalled</li>
+<li>引用者：partial / J. Jang / — / —</li>
 </ul>
 <blockquote>For TTS model selection, we adopt the F5-TTS model [53].</blockquote>
-<h3>F037 · F5-TTS</h3>
+<h4>F037 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Improved Intelligibility of Dysarthric Speech using Conditional Flow Matching</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3.1 Data Generation；version：https://arxiv.org/html/2506.16127</li>
-<li>identity：partial / S. Umesh / — / —</li>
+<li>施引论文：Improved Intelligibility of Dysarthric Speech using Conditional Flow Matching（2025，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.1 Data Generation；来源：https://arxiv.org/html/2506.16127</li>
+<li>引用者：partial / S. Umesh / — / —</li>
 </ul>
 <blockquote>For data generation, we employ the F5-TTS [ 1 ] architecture, a Diffusion Transformer-based model trained using the flow-matching technique. Unlike traditional TTS models, F5-TTS eliminates the need for a complex alignment mechanism, such as a duration predictor.</blockquote>
-<h3>F038 · F5-TTS</h3>
+<h4>F038 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：DeepDubber-V1: Towards High Quality and Dialogue, Narration, Monologue Adaptive Movie Dubbing Via Multi-Modal Chain-of-Thoughts Reasoning Guidance</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：3.3.1 Speech Generation Foundation Pre-Training；version：https://arxiv.org/html/2503.23660</li>
-<li>identity：partial / Xinhan Di / — / —</li>
+<li>施引论文：DeepDubber-V1: Towards High Quality and Dialogue, Narration, Monologue Adaptive Movie Dubbing Via Multi-Modal Chain-of-Thoughts Reasoning Guidance（2025，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.3.1 Speech Generation Foundation Pre-Training；来源：https://arxiv.org/html/2503.23660</li>
+<li>引用者：partial / Xinhan Di / — / —</li>
 </ul>
 <blockquote>We adopt the same architecture as F5-TTS [ 9 ] , which employs a diffusion transformer (DiT) as the backbone.</blockquote>
-<h3>F039 · F5-TTS</h3>
+<h4>F039 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：NormToken: Speaker- and Duration-Normalized Semantic Speech Tokens via Iterative S2U-T2U Refinement</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：3.3 Token-Conditioned Speech Synthesis；version：https://arxiv.org/html/2608.16235</li>
-<li>identity：partial / Lin-Qi Song / — / —</li>
+<li>施引论文：NormToken: Speaker- and Duration-Normalized Semantic Speech Tokens via Iterative S2U-T2U Refinement（2026）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.3 Token-Conditioned Speech Synthesis；来源：https://arxiv.org/html/2608.16235</li>
+<li>引用者：partial / Lin-Qi Song / — / —</li>
 </ul>
 <blockquote>We adopt the CA-F5-TTS de-tokenizer used in Speech-Omni-Lite [ 26 , 6 ] .</blockquote>
-<h3>F040 · F5-TTS</h3>
+<h4>F040 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：MM-MovieDubber: Towards Multi-Modal Learning for Multi-Modal Movie Dubbing</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：2.3.1 Stage 2.1: Speech Generation Foundation Pre-Training；version：https://arxiv.org/html/2505.16279</li>
-<li>identity：partial / Xinhan Di / — / —</li>
+<li>施引论文：MM-MovieDubber: Towards Multi-Modal Learning for Multi-Modal Movie Dubbing（2025，Interspeech）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.3.1 Stage 2.1: Speech Generation Foundation Pre-Training；来源：https://arxiv.org/html/2505.16279</li>
+<li>引用者：partial / Xinhan Di / — / —</li>
 </ul>
 <blockquote>We use the same architecture as F5-TTS [ 16 ] , which employs a diffusion transformer (DiT) as the backbone and is trained to output a vector field v τ v_{\tau} with the conditional flow-matching objective ℒ C ​ F ​ M \mathcal{L}_{CFM} [ 17 ] .</blockquote>
-<h3>F041 · F5-TTS</h3>
+<h4>F041 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Fish Audio Drama 3 Technical Report</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：5.3.1 Cloning from Multiple References；version：https://arxiv.org/html/2610.18010</li>
-<li>identity：partial / Xiang-Yu Zhang / — / —</li>
+<li>施引论文：Fish Audio Drama 3 Technical Report（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：5.3.1 Cloning from Multiple References；来源：https://arxiv.org/html/2610.18010</li>
+<li>引用者：partial / Xiang-Yu Zhang / — / —</li>
 </ul>
 <blockquote>No public benchmark reports multi-reference cloning, so we extend the LibriSpeech-PC ( Meister et al., 2023 ) test-clean list of F5-TTS ( Chen et al., 2025 ) , 1,127 sentences from 39 speakers, with two more clips of each target speaker that never include the target sentence.</blockquote>
-<h3>F042 · F5-TTS</h3>
+<h4>F042 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：DiTReducio: A Training-Free Acceleration for DiT-Based TTS via Progressive Calibration</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Model；version：https://arxiv.org/html/2509.09748</li>
-<li>identity：partial / Zhou Zhao / — / —</li>
+<li>施引论文：DiTReducio: A Training-Free Acceleration for DiT-Based TTS via Progressive Calibration（2025，Annual Meeting of the Association for Computational Linguistics）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Model；来源：https://arxiv.org/html/2509.09748</li>
+<li>引用者：partial / Zhou Zhao / — / —</li>
 </ul>
 <blockquote>We evaluate DiTReducio on F5-TTS Chen et al. (2024b) and MegaTTS 3 Jiang et al. (2025) , both of which employ DiT for conditional flow matching.</blockquote>
-<h3>F043 · F5-TTS</h3>
+<h4>F043 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：2.4. Linguistically-Informed Curriculum Learning；version：https://arxiv.org/html/2601.13802</li>
-<li>identity：partial / Xie Chen / — / —</li>
+<li>施引论文：Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis（2026，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.4. Linguistically-Informed Curriculum Learning；来源：https://arxiv.org/html/2601.13802</li>
+<li>引用者：partial / Xie Chen / — / —</li>
 </ul>
 <blockquote>In the first stage, we initialize from F5-TTS ( Chen et al., 2025b ) , pre-trained on approximately 95K hours of Chinese and English data (§ 3.1 ).</blockquote>
-<h3>F044 · F5-TTS</h3>
+<h4>F047 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Beyond Sentence-level Labels: Integrating Conversational Context and Personal Experience for Natural Emotional Expression</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：context_only</li>
-<li>section：—；version：Crossref-only</li>
-<li>identity：partial / Yan-Min Qian / — / —</li>
-</ul>
-<blockquote>Following the evaluation protocol of F5-TTS (Chen et al., 2025), we employ traditional objective metrics, including Character Error Rate (CER) and Speaker Similarity (SIM), on the Seed-TTS test-zh dataset (Anastassiou et al., 2024).</blockquote>
-<h3>F045 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1.3 Baselines；version：https://arxiv.org/html/2607.04140</li>
-<li>identity：partial / Kyuhong Shim / — / —</li>
-</ul>
-<blockquote>For LibriSpeech-PC Subset B, baseline numbers are taken from F5-TTS [ 7 ] and DiTAR [ 23 ] where available, or measured by us using the released official checkpoints.</blockquote>
-<h3>F046 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1.4 Baselines；version：https://arxiv.org/html/2605.24618</li>
-<li>identity：partial / Jinkyu Lee / — / —</li>
-</ul>
-<blockquote>Specifically, we include NaturalSpeech 3 ( 13 ) , which represents one of the strongest FACodec-based models, F5-TTS ( 3 ) , which we retrain on LibriHeavy with a configuration comparable in size to ours, and reported results for CLaM-TTS ( 19 ) and DiTTo-TTS ( 22 ) , representing recent advances in zero-shot speech synthesis.</blockquote>
-<h3>F047 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Data Augmentation for Spoken Grammatical Error Correction</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2.3 TTS module；version：https://arxiv.org/html/2507.19374</li>
-<li>identity：partial / K. Knill / — / —</li>
+<li>施引论文：Data Augmentation for Spoken Grammatical Error Correction（2025，Slate）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.3 TTS module；来源：https://arxiv.org/html/2507.19374</li>
+<li>引用者：partial / K. Knill / — / —</li>
 </ul>
 <blockquote>Our chosen TTS is a pretrained F5-TTS model [ 20 ] , a flow-matching non-autoregressive TTS system based on Diffusion Transformer [ 21 ] . Trained on a 100 ​ K 100K hours multilingual dataset, F5-TTS demonstrates natural and expressive zero-shot capabilities and offers faster inference compared to other diffusion-based models.</blockquote>
-<h3>F048 · F5-TTS</h3>
+<h4>F048 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Learning task-specific subspaces via interventional post-training of speech foundation models</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3 Synthetic Interventional Dataset；version：https://arxiv.org/html/2606.17967</li>
-<li>identity：partial / J. Barker / — / —</li>
+<li>施引论文：Learning task-specific subspaces via interventional post-training of speech foundation models（2026，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3 Synthetic Interventional Dataset；来源：https://arxiv.org/html/2606.17967</li>
+<li>引用者：partial / J. Barker / — / —</li>
 </ul>
 <blockquote>To obtain interventional data over these variables, we synthesise speech using a zero-shot tts model, F5-TTS [ 24 ] .</blockquote>
-<h3>F049 · F5-TTS</h3>
+<h4>F049 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：3.3.1 Conditional Flow Matching；version：https://arxiv.org/html/2510.08373</li>
-<li>identity：partial / Lei Xie / — / —</li>
+<li>施引论文：Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching（2025，Asia-Pacific Signal and Information Processing Association Annual Summit and Conference）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.3.1 Conditional Flow Matching；来源：https://arxiv.org/html/2510.08373</li>
+<li>引用者：partial / Lei Xie / — / —</li>
 </ul>
 <blockquote>Our reconstruction module uses a CFM framework built upon an F5-TTS [ 20 ] architecture.</blockquote>
-<h3>F050 · F5-TTS</h3>
+<h4>F052 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：III Speaker Characteristics DeepFake Dataset (SCDF): A Novel Deepfake Speech Dataset for Bias Analysis；version：https://arxiv.org/html/2508.07944</li>
-<li>identity：partial / K. Malinka / — / —</li>
-</ul>
-<blockquote>We employed two TTS models (XTTSv2 [ 6 ] , F5-TTS [ 7 ] ) and two VC models (Open Voice v2 [ 8 ] , DDDM-VC [ 9 ] ).</blockquote>
-<h3>F051 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Certas Palavras: A 1980s-90s Brazilian Radio Corpus to Test TTS Models in Noisy Multi-Speaker Dialogues</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：context_only</li>
-<li>section：—；version：—</li>
-<li>identity：partial / S. Aluísio / — / —</li>
-</ul>
-<blockquote>F5-TTS implements a non-autoregressive TTS system via Conditional Flow Matching with Optimal Transport, regressing vector fields to transform Gaussian noise into log-mel spectrograms through ODE integration, enabling parallel generation across all frames without sequential au-toregression.</blockquote>
-<h3>F052 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Time-Layer Adaptive Alignment for Speaker Similarity in Flow-Matching Based Zero-Shot TTS</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.3 Performance on different model structures；version：https://arxiv.org/html/2511.09995</li>
-<li>identity：partial / Kai Yu / — / —</li>
+<li>施引论文：Time-Layer Adaptive Alignment for Speaker Similarity in Flow-Matching Based Zero-Shot TTS（2025）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.3 Performance on different model structures；来源：https://arxiv.org/html/2511.09995</li>
+<li>引用者：partial / Kai Yu / — / —</li>
 </ul>
 <blockquote>To evaluate the structural generalization of TLA-SA, we conduct experiments on both LM-based (e.g., CosyVoice [ 3 ] ) and LM-free (e.g., F5-TTS [ 7 ] ) FM-based TTS decoders.</blockquote>
-<h3>F053 · F5-TTS</h3>
+<h4>F054 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：MM-Sonate: Multimodal Controllable Audio-Video Generation with Zero-Shot Voice Cloning</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：6.2 Compared Method；version：https://arxiv.org/html/2601.01568</li>
-<li>identity：partial / Yuxin Guo / — / —</li>
-</ul>
-<blockquote>For TTS task, we compare against MaskGCT Wang et al. (2024b) , E2-TTS Eskimez et al. (2024) , F5-TTS Chen et al. (2024) , ZipVoice Zhu et al. (2025) , M3-TTS Wang et al. (2025e) , and CosyVoice2 Du et al. (2024b) .</blockquote>
-<h3>F054 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Toward Human-Aligned Judgement of Speech Emotion Similarity</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3.2 Data Construction；version：https://arxiv.org/html/2609.32504</li>
-<li>identity：partial / Hung-Yi Lee / — / —</li>
+<li>施引论文：Toward Human-Aligned Judgement of Speech Emotion Similarity（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.2 Data Construction；来源：https://arxiv.org/html/2609.32504</li>
+<li>引用者：partial / Hung-Yi Lee / — / —</li>
 </ul>
 <blockquote>We generate TTS candidates using CosyVoice 3 [ 8 ] , Step-Audio-EditX [ 26 ] , F5-TTS [ 6 ] , and IndexTTS2 [ 29 ] , and VC candidates using AdaptVC [ 14 ] , EZ-VC [ 13 ] , Vevo2 [ 28 ] , and FreeVC [ 15 ] . The TTS systems include autoregressive and non-autoregressive models, while the VC systems include VITS-based and flow-matching architectures.</blockquote>
-<h3>F055 · F5-TTS</h3>
+<h4>F058 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Multi-Backbone Self-Supervised Ensembles for Audio Deepfake Detection and a Cross-Track Analysis of Generation-Detection Asymmetry</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：3.2 Four-Model TTS Hybrid Strategy；version：https://arxiv.org/html/2608.01796</li>
-<li>identity：partial / Ji-myung Woo / — / —</li>
-</ul>
-<blockquote>We selected four text-to-speech systems — GLM-TTS, F5-TTS v1 Chen et al. (2024) , XTTS v2 Casanova and others (2024) , and CosyVoice 3 Du et al. (2024) — with distinct vocoder families and distributed the 16 16 target speakers across them, with the intent of forcing any opposing detector to recognize four vocoder fingerprints simultaneously rather than one (Insight C, § 5.2 ).</blockquote>
-<h3>F056 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SafeSpeech: Robust and Universal Voice Protection Against Malicious Speech Synthesis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：6.3 Defense against Zero-Shot Voice Cloning；version：https://arxiv.org/html/2504.09839</li>
-<li>identity：partial / Yixian Yang / — / —</li>
-</ul>
-<blockquote>In this section, we utilize five advanced SOTA TTS models, i.e., TorToise-TTS [ 7 ] , XTTS [ 8 ] , OpenVoice [ 45 ] , FishSpeech [ 37 ] , and F5-TTS [ 12 ] , with outstanding zero-shot capability to evaluate the synthesis on both clean and protected samples.</blockquote>
-<h3>F057 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：5.2 Compared Methods；version：https://arxiv.org/html/2510.01284</li>
-<li>identity：partial / Calder Katyal / — / —</li>
-</ul>
-<blockquote>For text-to-speech (TTS), we evaluate against Fish Speech ( Liao et al., 2024 ) and F5-TTS ( Chen et al., 2024b ) , CosyVoice ( Du et al., 2024 ) , FireRedTTS ( Guo et al., 2024 ) .</blockquote>
-<h3>F058 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Local Diagnostics of Continuous Normalizing Flow for Out-of-Distribution Detection</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.2.1 Experimental Settings；version：https://arxiv.org/html/2606.00684</li>
-<li>identity：partial / Giampiero Salvi / — / —</li>
+<li>施引论文：Local Diagnostics of Continuous Normalizing Flow for Out-of-Distribution Detection（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.2.1 Experimental Settings；来源：https://arxiv.org/html/2606.00684</li>
+<li>引用者：partial / Giampiero Salvi / — / —</li>
 </ul>
 <blockquote>We use a publicly available pretrained model for TTS called F5-TTS [ 6 ] . This is a CNF-based model trained with flow-matching with optimal-transport path on roughly 100,000 hours of diverse speech data (details in Appendix A ).</blockquote>
-<h3>F059 · F5-TTS</h3>
+<h4>F059 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：JoyVoice: Long-Context Conditioning for Anthropomorphic Multi-Speaker Conversational Synthesis</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：4.2 Model Configuration；version：https://arxiv.org/html/2512.19090</li>
-<li>identity：partial / Xin Wang / — / —</li>
+<li>施引论文：JoyVoice: Long-Context Conditioning for Anthropomorphic Multi-Speaker Conversational Synthesis（2025，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.2 Model Configuration；来源：https://arxiv.org/html/2512.19090</li>
+<li>引用者：partial / Xin Wang / — / —</li>
 </ul>
 <blockquote>For the Flow Matching component, we employ the Diffusion Transformer (DiT) architecture from F5-TTS [ 3 ] , comprising approximately 300 million parameters.</blockquote>
-<h3>F060 · F5-TTS</h3>
+<h4>F060 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：5.1 Experimental Setup；version：https://arxiv.org/html/2512.23278</li>
-<li>identity：partial / D. Povey / — / —</li>
+<li>施引论文：Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation（2025，International Conference on Learning Representations）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：5.1 Experimental Setup；来源：https://arxiv.org/html/2512.23278</li>
+<li>引用者：partial / D. Povey / — / —</li>
 </ul>
 <blockquote>To evaluate Flow2GAN as a vocoder in Mel-based TTS systems, we combine it with F5-TTS Base ( Chen et al., 2025 ) , a recent zero-shot TTS model, and compare against various state-of-the-art vocoders. Note that F5-TTS provides two official checkpoints corresponding to librosa and torchaudio mel-spectrogram implementations 2 2 2 https://github.com/SWivid/F5-TTS .</blockquote>
-<h3>F061 · F5-TTS</h3>
+<h4>F061 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Beyond Utterance-Level Speaker Similarity: Perception-Aligned Segmental Evaluation of Accent in Speech Generation</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.1 Subjective Listening Tests；version：https://arxiv.org/html/2610.37912</li>
-<li>identity：partial / Korin Richmond / — / —</li>
+<li>施引论文：Beyond Utterance-Level Speaker Similarity: Perception-Aligned Segmental Evaluation of Accent in Speech Generation（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.1 Subjective Listening Tests；来源：https://arxiv.org/html/2610.37912</li>
+<li>引用者：partial / Korin Richmond / — / —</li>
 </ul>
 <blockquote>For synthesis, we select two representative SOTAZS-TTSsystems: MaskGCT [ 20 ] and F5-TTS [ 3 ] , representing two-stage and one-stage acoustic modelling, respectively.</blockquote>
-<h3>F062 · F5-TTS</h3>
+<h4>F062 · 方法采用 · 中置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：context_only</li>
-<li>section：—；version：paywalled</li>
-<li>identity：partial / Chen Xu / — / —</li>
+<li>施引论文：Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models（2025，Proceedings of the 2025 International Conference on Health Informatization and Data Analytics）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：仅 S2 上下文</li>
+<li>引用位置：—；来源：paywalled</li>
+<li>引用者：partial / Chen Xu / — / —</li>
 </ul>
 <blockquote>After a comprehensive assessment, we select two open-source voice cloning tools: Fish-Speech [8] and F5-TTS [9], and conduct a systematic analysis of them in Table 1.</blockquote>
-<h3>F063 · F5-TTS</h3>
+<h4>F064 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SyncSpeech: Low-Latency and Efficient Dual-Stream Text-to-Speech based on Temporal Masked Transformer</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：context_only</li>
-<li>section：—；version：Crossref-only</li>
-<li>identity：partial / Zhen-Hua Ling / — / —</li>
-</ul>
-<blockquote>Additionally, we compared the open-sourced TTS model MaskGCT (Wang et al., 2024), F5-TTS (Chen et al., 2024b), and VALL-E (Wang et al., 2023), which were trained on large-scale data.</blockquote>
-<h3>F064 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：TTS-Q: Speaker-Aware Post-Training Quantization of Text-to-Speech Diffusion Transformers</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Models and data.；version：https://arxiv.org/html/2610.12474</li>
-<li>identity：partial / Lin Chen / — / —</li>
+<li>施引论文：TTS-Q: Speaker-Aware Post-Training Quantization of Text-to-Speech Diffusion Transformers（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Models and data.；来源：https://arxiv.org/html/2610.12474</li>
+<li>引用者：partial / Lin Chen / — / —</li>
 </ul>
 <blockquote>We evaluate LongCat-AudioDiT-1B and -3.5B ( Xin et al., 2026 ) , which generate waveform latents, and F5-TTS ( Chen et al., 2025b ) , which generates mel-spectrograms.</blockquote>
-<h3>F065 · F5-TTS</h3>
+<h4>F065 · 方法采用 · 中置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Zero-Shot TTS with Enhanced Audio Prompts: BSC Submission for the 2026 WildSpoof Challenge TTS Track</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2602.05770</li>
-<li>identity：partial / C. España-Bonet / — / —</li>
+<li>施引论文：Zero-Shot TTS with Enhanced Audio Prompts: BSC Submission for the 2026 WildSpoof Challenge TTS Track（2026，IEEE International Conference on Acoustics, Speech, and Signal Processing）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：1 Introduction；来源：https://arxiv.org/html/2602.05770</li>
+<li>引用者：partial / C. España-Bonet / — / —</li>
 </ul>
 <blockquote>To address these challenges, our approach combines: (1) speech enhancement to improve training data quality, (2) non-autoregressive architectures (F5-TTS [ 1 ] and StyleTTS2 [ 9 ] ) with flexible duration modeling, and (3) systematic analysis of inference parameters (prompt quality and length) to maximize audio quality and intelligibility.</blockquote>
-<h3>F066 · F5-TTS</h3>
+<h4>F066 · 数据/资源复用 · 中置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：ZipL-Dialog: Memory-Efficient Long-Form Spoken Dialog Synthesis via Latent Flow Matching</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.7 Ablation Study: Latent Types, Auxiliary Loss, and Downsampling；version：https://arxiv.org/html/2607.12496</li>
-<li>identity：partial / N. Kim / — / —</li>
+<li>施引论文：ZipL-Dialog: Memory-Efficient Long-Form Spoken Dialog Synthesis via Latent Flow Matching（2026，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.7 Ablation Study: Latent Types, Auxiliary Loss, and Downsampling；来源：https://arxiv.org/html/2607.12496</li>
+<li>引用者：partial / N. Kim / — / —</li>
 </ul>
 <blockquote>For a single-speaker zero-shot TTS evaluation, we follow the F5-TTS protocol [ 22 ] and report WER, SIM-o, and UTMOS on the LibriSpeech-PC test-clean set [ 23 ] .</blockquote>
-<h3>F067 · F5-TTS</h3>
+<h4>F068 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Spoken question answering for visual queries</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.2 Speech and images datasets；version：https://arxiv.org/html/2505.23308</li>
-<li>identity：partial / Assaf Arbelle / — / —</li>
-</ul>
-<blockquote>First, we use two different high-quality zero-shot TTS systems: StyleTTS2 [ 5 ] and F5-TTS [ 35 ] .</blockquote>
-<h3>F068 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Few-Shot Speech Deepfake Detection Adaptation with Gaussian Processes</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3.1 Datasets Generation；version：https://arxiv.org/html/2505.23619</li>
-<li>identity：partial / Ethan Fetaya / — / —</li>
+<li>施引论文：Few-Shot Speech Deepfake Detection Adaptation with Gaussian Processes（2025，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.1 Datasets Generation；来源：https://arxiv.org/html/2505.23619</li>
+<li>引用者：partial / Ethan Fetaya / — / —</li>
 </ul>
 <blockquote>We used: (i) yourTTS [ 3 ] , (ii) Whisper-Speech [ 29 ] , (iii) Vall-e-x [ 30 ] , (iv) F5-TTS [ 4 ] , and (v) 11Labs.</blockquote>
-<h3>F069 · F5-TTS</h3>
+<h4>F071 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Streaming Sequence-to-Sequence Learning with Delayed Streams Modeling</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.4.1 TTS Results；version：https://arxiv.org/html/2509.08753</li>
-<li>identity：partial / Alexandre Défossez / — / —</li>
-</ul>
-<blockquote>We provide the results in Tables 7 and 8 , with comparisons to F5-TTS ( Chen et al., 2024b ) and CosyVoice3-1.5B (RL) ( Du et al., 2025 ) .</blockquote>
-<h3>F070 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Tacit-TTS: From Autoregressive Decoding to Masked Prediction for Efficient Transcript-Free Voice Cloning</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1 Experiment Setup；version：https://arxiv.org/html/2609.38658</li>
-<li>identity：partial / M. Vinton / — / —</li>
-</ul>
-<blockquote>We compare against the open zero-shot systems evaluated by IndexTTS2—CosyVoice2 ( Du et al., 2024b ) , SparkTTS ( Wang et al., 2025a ) , MaskGCT ( Wang et al., 2025b ) , and F5-TTS ( Chen et al., 2025 ) —and against IndexTTS2 itself, our distillation teacher, shown together with its w/o-latent ablation as a reference upper bound rather than as a competitor.</blockquote>
-<h3>F071 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：The State Of TTS: A Case Study with Human Fooling Rates</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：3 Evaluation of State-of-the-Art TTS；version：https://arxiv.org/html/2508.04179</li>
-<li>identity：partial / Mitesh M. Khapra / — / —</li>
+<li>施引论文：The State Of TTS: A Case Study with Human Fooling Rates（2025，Interspeech）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3 Evaluation of State-of-the-Art TTS；来源：https://arxiv.org/html/2508.04179</li>
+<li>引用者：partial / Mitesh M. Khapra / — / —</li>
 </ul>
 <blockquote>Based on these criteria, we select the following open-source models: StyleTTS2 [ 8 ] , XTTS [ 9 ] , GPT-SoVITS [ 10 ] , F5-TTS [ 11 ] , and VoiceCraft [ 12 ] .</blockquote>
-<h3>F072 · F5-TTS</h3>
+<h4>F072 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Probabilistic Verification of Voice Anti-Spoofing Models</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.2 Parametric transformations and speech generation models；version：https://arxiv.org/html/2603.10713</li>
-<li>identity：partial / O. Rogov / — / —</li>
+<li>施引论文：Probabilistic Verification of Voice Anti-Spoofing Models（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.2 Parametric transformations and speech generation models；来源：https://arxiv.org/html/2603.10713</li>
+<li>引用者：partial / O. Rogov / — / —</li>
 </ul>
 <blockquote>To evaluate the efficiency of the method against TTS and VC methods, we generated data using the following open-source generative models: Vosk 1 1 1 https://pypi.org/project/vosk-tts , Silero 2 2 2 https://pypi.org/project/silero-tts , Coqui XTTS-v2 3 3 3 https://huggingface.co/coqui/XTTS-v2 [ 1 ] , f5-TTS [ 52 ] , CosyVoice 4 4 4 https://github.com/FunAudioLLM/CosyVoice , and proprietary models of ElevenLabs 5 5 5 https://elevenlabs.io and Finevoice 6 6 6 https://finevoice.ai .</blockquote>
-<h3>F073 · F5-TTS</h3>
+<h4>F073 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：TwinShift: Benchmarking Audio Deepfake Detection across Synthesizer and Speaker Shifts</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2.1 Experimental Setup；version：https://arxiv.org/html/2510.23096</li>
-<li>identity：partial / H. Cho / — / —</li>
+<li>施引论文：TwinShift: Benchmarking Audio Deepfake Detection across Synthesizer and Speaker Shifts（2025，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.1 Experimental Setup；来源：https://arxiv.org/html/2510.23096</li>
+<li>引用者：partial / H. Cho / — / —</li>
 </ul>
 <blockquote>Axis 1 (Synthesis model): We select 2 different synthesis models when generating the spoof dataset: HierSpeech++ [ 20 ] and F5-TTS [ 21 ] . These models reflect fundamentally different paradigms, with HierSpeech++ based on hierarchical latent factorization [ 22 ] and F5-TTS on flow-matching transport [ 23 ] .</blockquote>
-<h3>F074 · F5-TTS</h3>
+<h4>F078 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：PilotTTS: A Disciplined Modular Recipe for Competitive Speech Synthesis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2605.27258</li>
-<li>identity：partial / Yue Liu / — / —</li>
-</ul>
-<blockquote>In total, we compare against eight systems spanning diverse architectures and training scales: Seed-TTS [ seed-tts ] , F5-TTS [ f5tts ] , FireRedTTS-2 [ fireredtts2 ] , CosyVoice-3-0.5B [ cosyvoice3 ] , VoxCPM-0.5B [ voxcpm ] , Qwen3-TTS-25Hz-0.6B [ qwen3tts ] , MiniMax-Speech [ minimax-speech ] , and VibeVoice-1.5B [ vibevoice ] .</blockquote>
-<h3>F075 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Speech Quality-Based Localization of Low-Quality Speech and Text-to-Speech Synthesis Artefacts</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1 Analyzed data；version：https://arxiv.org/html/2601.21886</li>
-<li>identity：partial / R. Haeb-Umbach / — / —</li>
-</ul>
-<blockquote>We choose two state-of-the-art systems that showed to produce very human-like sounding speech [ 19 ] : F5-TTS [ 3 ] and StyleTTS2 [ 13 ] .</blockquote>
-<h3>F076 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：MRSAudio: A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.2 Spatial Text to Speech；version：https://arxiv.org/html/2510.10396</li>
-<li>identity：partial / Zhou Zhao / — / —</li>
-</ul>
-<blockquote>Additionally, we compare with cascaded pipelines that combine monaural TTS models (CosyVoice ( Du et al., 2024 ) and F5-TTS ( Chen et al., 2024 ) ) with the audio spatialization module.</blockquote>
-<h3>F077 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：FlexSpeech: Towards Stable, Controllable and Expressive Text-to-Speech</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：3.1. Acoustic Model；version：https://arxiv.org/html/2505.05159</li>
-<li>identity：partial / Lei Xie / — / —</li>
-</ul>
-<blockquote>To achieve better decoupling and controllability, we employ reference speaker embedding for timbre modeling rather than an in-context learning approach like F5-TTS ( Chen et al., 2024c ) .</blockquote>
-<h3>F078 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：A Scalable Pipeline for Enabling Non-Verbal Speech Generation and Understanding</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：Implementation Details；version：https://arxiv.org/html/2508.05385</li>
-<li>identity：partial / Zhi-Yong Wu / — / —</li>
+<li>施引论文：A Scalable Pipeline for Enabling Non-Verbal Speech Generation and Understanding（2025，IEEE International Conference on Multimedia and Expo）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Implementation Details；来源：https://arxiv.org/html/2508.05385</li>
+<li>引用者：partial / Zhi-Yong Wu / — / —</li>
 </ul>
 <blockquote>In the non-verbal speech generation task, we use F5-TTS ( Chen et al. 2024 ) as the base model. It is a fully non-autoregressive speech synthesis model that adopts a flow-matching method combined with a transformer architecture.</blockquote>
-<h3>F079 · F5-TTS</h3>
+<h4>F081 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：TTS-CtrlNet: Time varying emotion aligned text-to-speech generation with ControlNet</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.4 Comparisons；version：https://arxiv.org/html/2507.04349</li>
-<li>identity：partial / Youngjung Uh / — / —</li>
-</ul>
-<blockquote>We compare TTS-CtrlNet with flow-matching based zero-shot TTS models: VoiceBox [ 3 ] , ELaTE [ 4 ] , EmoCtrl-TTS [ 21 ] , F5-TTS [ 6 ] .</blockquote>
-<h3>F080 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：When Text-to-Speech Speaks in Your Voice: A Study on Public Perception</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：context_only</li>
-<li>section：—；version：paywalled</li>
-<li>identity：partial / S. King / — / —</li>
-</ul>
-<blockquote>Based on the benchmarks, we chose three models trained on the same multilingual, diverse, and open-source Emilia [28] dataset: MaskGCT [63], F5-TTS [17], and Vevo [68].</blockquote>
-<h3>F081 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：7.2 Baseline and Analysis；version：https://arxiv.org/html/2411.15262</li>
-<li>identity：partial / M. Shou / — / —</li>
+<li>施引论文：MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation（2024，Computer Vision and Pattern Recognition）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：7.2 Baseline and Analysis；来源：https://arxiv.org/html/2411.15262</li>
+<li>引用者：partial / M. Shou / — / —</li>
 </ul>
 <blockquote>The four audio customization methods—YourTTS [ 9 ] , xTTS [ 10 ] , VALL-E-X [ 70 ] , and F5-TTS [ 13 ] were used in MovieBench for evaluation. We performed direct zero-shot testing without any additional training, with F5-TTS achieving the best performance, as shown in Table 7 .</blockquote>
-<h3>F082 · F5-TTS</h3>
+<h4>F082 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：LIUM Submission for IWSLT 2026 Low-resource Speech Translation Track</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：0.9. Hallucinations in ˆTs or ˆTt are detected us-；version：https://aclanthology.org/2026.iwslt-1.15.pdf</li>
-<li>identity：partial / Marie Tahon / — / —</li>
+<li>施引论文：LIUM Submission for IWSLT 2026 Low-resource Speech Translation Track（2026，International Workshop on Spoken Language Translation）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：0.9. Hallucinations in ˆTs or ˆTt are detected us-；来源：https://aclanthology.org/2026.iwslt-1.15.pdf</li>
+<li>引用者：partial / Marie Tahon / — / —</li>
 </ul>
 <blockquote>5 TTS+MT pipeline We fine-tuned three mono-speaker Central Kurdish TTS systems based on F5-TTS (Chen et al., 2025), one for each dataset: audiobook-M (10h51min, 6044 utterances), audiobook-F (10h54min, 5572 utterances), and studio-M (13h35min, 6055 utter- ances).</blockquote>
-<h3>F083 · F5-TTS</h3>
+<h4>F083 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3 Experimental Setup；version：https://arxiv.org/html/2611.29985</li>
-<li>identity：partial / Ze-Han Liu / — / —</li>
+<li>施引论文：Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3 Experimental Setup；来源：https://arxiv.org/html/2611.29985</li>
+<li>引用者：partial / Ze-Han Liu / — / —</li>
 </ul>
 <blockquote>Four frozen models are tested with M = 8 M{=}8 and fixed seeds: F5-TTS v1 and v0 (336M, DiT, 100k h Emilia [ 15 , 21 ] ) and E2-TTS (336M [ 14 ] ) on t ∈ [ 0.05 , 0.14 ] t\in[0.05,0.14] , and ZipVoice trained on 585 h LibriTTS only (123M [ 16 , 22 ] ) on the mapped window.</blockquote>
-<h3>F084 · F5-TTS</h3>
+<h4>F084 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：MADBench: A Benchmark for Modality-Aware Audio Deepfake Detection</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Speech synthesis.；version：https://arxiv.org/html/2608.09593</li>
-<li>identity：partial / Ting Dang / — / —</li>
+<li>施引论文：MADBench: A Benchmark for Modality-Aware Audio Deepfake Detection（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Speech synthesis.；来源：https://arxiv.org/html/2608.09593</li>
+<li>引用者：partial / Ting Dang / — / —</li>
 </ul>
 <blockquote>F5-TTS ( Chen et al. 2025 ) and IndexTTS2 ( Zhou et al. 2026 ) are used for this branch.</blockquote>
-<h3>F085 · F5-TTS</h3>
+<h4>F086 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SARA: A Dual-Stream VAE for High-Fidelity Speech Generation via Integrating Semantic and Acoustic Representations</li>
-<li>polarity：unclear；impact_type：unclear；text_status：fulltext_located</li>
-<li>section：3.1 Datasets and Metrics；version：https://arxiv.org/html/2606.11611</li>
-<li>identity：partial / Lin Li / — / —</li>
-</ul>
-<blockquote>• Downstream Zero-Shot TTS : We assess the zero-shot synthesis performance on the LibriSpeech-PC test-clean set [ 24 , 12 , 27 ] .</blockquote>
-<h3>F086 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：DEFINE: Exemplar-Guided Accent Control for Zero-Shot TTS</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：3.1 Backbone and accent injection；version：https://arxiv.org/html/2609.32777</li>
-<li>identity：partial / Dorien Herremans / — / —</li>
+<li>施引论文：DEFINE: Exemplar-Guided Accent Control for Zero-Shot TTS（2026，arXiv.org）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.1 Backbone and accent injection；来源：https://arxiv.org/html/2609.32777</li>
+<li>引用者：partial / Dorien Herremans / — / —</li>
 </ul>
 <blockquote>We build on F5-TTS [ 4 ] (Figure 1 ), a non-autoregressive text-to-speech model trained with conditional flow matching [ 16 ] on mel spectrograms.</blockquote>
-<h3>F087 · F5-TTS</h3>
+<h4>F087 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SNAP: Speaker Nulling for Artifact Projection in Speech Deepfake Detection</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.4 Robustness in Unseen TTS Scenarios；version：https://ar5iv.labs.arxiv.org/html/2603.20686</li>
-<li>identity：partial / Cheonbok Park / — / —</li>
+<li>施引论文：SNAP: Speaker Nulling for Artifact Projection in Speech Deepfake Detection（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.4 Robustness in Unseen TTS Scenarios；来源：https://ar5iv.labs.arxiv.org/html/2603.20686</li>
+<li>引用者：partial / Cheonbok Park / — / —</li>
 </ul>
 <blockquote>By using original audio as prompts and identical transcripts for CosyVoice2 (Du et al., 2024 ) and F5-TTS (Chen et al., 2024 ) , we generate synthetic data preserving speaker and linguistic content.</blockquote>
-<h3>F088 · F5-TTS</h3>
+<h4>F088 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：VoXtream2: Full-stream TTS with dynamic speaking rate control</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.4 Evaluation；version：https://arxiv.org/html/2603.13518</li>
-<li>identity：partial / G. Skantze / — / —</li>
+<li>施引论文：VoXtream2: Full-stream TTS with dynamic speaking rate control（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.4 Evaluation；来源：https://arxiv.org/html/2603.13518</li>
+<li>引用者：partial / G. Skantze / — / —</li>
 </ul>
 <blockquote>The first is the LibriSpeech-PC [ 58 ] test-clean subset, where we follow the cross-sentence protocol introduced in F5-TTS [ 27 ] .</blockquote>
-<h3>F089 · F5-TTS</h3>
+<h4>F091 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Nord-Parl-TTS: Finnish and Swedish TTS Dataset from Parliament Speech</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4 Experiments；version：https://arxiv.org/html/2509.17988</li>
-<li>identity：partial / M. Kurimo / — / —</li>
-</ul>
-<blockquote>To validate the effectiveness of our Nord-Parl-TTS , we train two non-autoregressive (NAR) TTS models, Matcha-TTS [ 18 ] and F5-TTS [ 5 ] , in the monolingual setting.</blockquote>
-<h3>F090 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：CAST-TTS: A Simple Cross-Attention Framework for Unified Timbre Control in TTS</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1 Generation Performance；version：https://arxiv.org/html/2603.16280</li>
-<li>identity：partial / Xue-Nan Xu / — / —</li>
-</ul>
-<blockquote>For the speech-prompted synthesis task, we benchmark our CAST-TTS against several leading models: F5-TTS-v1 [ 1 ] , MaskGCT [ 3 ] , and the LibriTTS-trained version of ZipVoice (denoted as ZipVoice-L) [ 4 ] .</blockquote>
-<h3>F091 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Erasing Your Voice Before It&#x27;s Heard: Training-free Speaker Unlearning for Zero-shot Text-to-Speech</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：2.1 Motivation and problem formulation；version：https://arxiv.org/html/2601.20481</li>
-<li>identity：partial / Jiyoung Lee / — / —</li>
+<li>施引论文：Erasing Your Voice Before It&#x27;s Heard: Training-free Speaker Unlearning for Zero-shot Text-to-Speech（2026，IEEE International Conference on Acoustics, Speech, and Signal Processing）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2.1 Motivation and problem formulation；来源：https://arxiv.org/html/2601.20481</li>
+<li>引用者：partial / Jiyoung Lee / — / —</li>
 </ul>
 <blockquote>Given a TTS model G ⁡ ( x , u ) G(x,u) that generates speech from text x x conditioned on a reference utterance u u , our objective is to control the generated speech based on whether u u belongs to 𝒪 \mathcal{O} . Our TruS is built upon the recent fabulous TTS model, F5-TTS [ 6 ] .</blockquote>
-<h3>F092 · F5-TTS</h3>
+<h4>F092 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：DMOSpeech 2: Reinforcement Learning for Duration Prediction in Metric-Optimized Speech Synthesis</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2507.14988</li>
-<li>identity：partial / N. Mesgarani / — / —</li>
+<li>施引论文：DMOSpeech 2: Reinforcement Learning for Duration Prediction in Metric-Optimized Speech Synthesis（2025，AAAI Conference on Artificial Intelligence）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.1 Experimental Setup；来源：https://arxiv.org/html/2507.14988</li>
+<li>引用者：partial / N. Mesgarani / — / —</li>
 </ul>
 <blockquote>Training For our teacher model, we adopt F5-TTS [ 27 ] with approximately 300M parameters, trained for 2M steps on the Emilia dataset. We maintain the same hyperparameter configuration as in the original F5-TTS, with a batch size of 307,200 audio frames (0.91 hours), using the AdamW optimizer [ 47 ] with a peak learning rate of 7.5e-5, linear warmup for 20K updates, and linear decay afterwards.</blockquote>
-<h3>F093 · F5-TTS</h3>
+<h4>F093 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Region-Aware Masking for Accent-Robust Cross-Lingual Text-to-Speech</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2610.07524</li>
-<li>identity：partial / Ying-Hong Lan / — / —</li>
+<li>施引论文：Region-Aware Masking for Accent-Robust Cross-Lingual Text-to-Speech（2026）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：1 Introduction；来源：https://arxiv.org/html/2610.07524</li>
+<li>引用者：partial / Ying-Hong Lan / — / —</li>
 </ul>
 <blockquote>Building on F5-TTS [ 10 ] , we construct pseudo-bilingual examples by concatenating utterances from two distinct languages, optionally guided by speaker-embedding similarity.</blockquote>
-<h3>F094 · F5-TTS</h3>
+<h4>F095 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.1 Evaluation on English and Chinese；version：https://arxiv.org/html/2604.00688</li>
-<li>identity：partial / D. Povey / — / —</li>
-</ul>
-<blockquote>OmniVoice-Emilia surpasses all NAR baselines (F5-TTS [ 14 ] , ZipVoice [ 16 ] , MaskGCT [ 19 ] ) trained on the same Emilia corpus, verifying the effectiveness of our proposed architecture.</blockquote>
-<h3>F095 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：ReaFlow-TTS: Realization-Conditioned Flow Matching for High-Quality and Controllable Speech Synthesis</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：4.1.1 Datasets.；version：https://arxiv.org/html/2609.28906</li>
-<li>identity：partial / Chang-Sheng Ma / — / —</li>
+<li>施引论文：ReaFlow-TTS: Realization-Conditioned Flow Matching for High-Quality and Controllable Speech Synthesis（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.1.1 Datasets.；来源：https://arxiv.org/html/2609.28906</li>
+<li>引用者：partial / Chang-Sheng Ma / — / —</li>
 </ul>
 <blockquote>Synthesis quality was evaluated on 1,127 same-speaker, cross-sentence pairs from F5-TTS [ 1 ] (LibriSpeech-PC test-clean [ 14 ] ).</blockquote>
-<h3>F096 · F5-TTS</h3>
+<h4>F096 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Scaling phoneme-based TTS augmentation for ASR: A unified pipeline and controlled study</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：context_only</li>
-<li>section：—；version：Crossref-only</li>
-<li>identity：partial / Wei Liang / — / —</li>
+<li>施引论文：Scaling phoneme-based TTS augmentation for ASR: A unified pipeline and controlled study（2026，arXiv.org）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：仅 S2 上下文</li>
+<li>引用位置：—；来源：Crossref-only</li>
+<li>引用者：partial / Wei Liang / — / —</li>
 </ul>
 <blockquote>We train a shared phoneme-based TTS model from scratch with the F5-TTS architecture [2] on naturally recorded Arabic, French, Italian, and Portuguese speech.</blockquote>
-<h3>F097 · F5-TTS</h3>
+<h4>F097 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：4.1 Experimental Setup；version：https://arxiv.org/html/2601.03632</li>
-<li>identity：partial / Xie Chen / — / —</li>
+<li>施引论文：ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis（2026，Annual Meeting of the Association for Computational Linguistics）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：4.1 Experimental Setup；来源：https://arxiv.org/html/2601.03632</li>
+<li>引用者：partial / Xie Chen / — / —</li>
 </ul>
 <blockquote>Instead of training the TTS model from scratch, we fine-tune the well-known F5-TTS ( Chen et al., 2024a ) .</blockquote>
-<h3>F098 · F5-TTS</h3>
+<h4>F100 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：InstructAudio: Unified speech and music generation with natural language instruction</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：3.2 Compared Method and Evaluation Metrics；version：https://arxiv.org/html/2511.18487</li>
-<li>identity：partial / J. Dang / — / —</li>
-</ul>
-<blockquote>For TTS, we benchmark fundamental capabilities against MaskGCT [ 31 ] , E2-TTS [ 10 ] , F5-TTS [ 5 ] , ZipVoice [ 37 ] , CosyVoice1 [ 8 ] , and CosyVoice2 [ 9 ] (Table 1 ), and instruction-based TTS performance against the current SOTA model CosyVoice2 (Table 2 ).</blockquote>
-<h3>F099 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：VISAGENT: An Agent-Based End-to-End Voice Interaction System</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：5.3 Speech Synthesis Quality；version：https://arxiv.org/html/2610.26168</li>
-<li>identity：partial / Shi-Guo Lian / — / —</li>
-</ul>
-<blockquote>Speech synthesis quality is evaluated on SEEDTTS test-zh by comparing the VISAGENT synthesis component with GPT-SoVITS, F5-TTS, fish-speech, and CosyVoice 2 ( RVC-Boss, 2023 ; Chen et al., 2024 ; Liao et al., 2024 ; Du et al., 2024 ) .</blockquote>
-<h3>F100 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：SV++’s Vietnamese Spoofing-Aware Speaker Verification Systems for VLSP 2025</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：context_only</li>
-<li>section：—；version：—</li>
-<li>identity：partial / Khanh / — / —</li>
+<li>施引论文：SV++’s Vietnamese Spoofing-Aware Speaker Verification Systems for VLSP 2025</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：仅 S2 上下文</li>
+<li>引用位置：—；来源：—</li>
+<li>引用者：partial / Khanh / — / —</li>
 </ul>
 <blockquote>For TTS augmentation, we utilized the pre-trained F5-TTS-Vietnamese-100h model [15], released on Hugging Face.</blockquote>
-<h3>F101 · F5-TTS</h3>
+<h4>F101 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：On the Distillation Loss Functions of Speech VAE for Unified Reconstruction, Understanding, and Generation</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3 Experimental Setup；version：https://arxiv.org/html/2604.12383</li>
-<li>identity：partial / Yan-Min Qian / — / —</li>
+<li>施引论文：On the Distillation Loss Functions of Speech VAE for Unified Reconstruction, Understanding, and Generation（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3 Experimental Setup；来源：https://arxiv.org/html/2604.12383</li>
+<li>引用者：partial / Yan-Min Qian / — / —</li>
 </ul>
 <blockquote>A small F5-TTS [ 15 ] model is trained on LibriTTS [ 28 ] with a per-GPU batch size of 6400 over 8 GPUs and a learning rate of 10 − 4 10^{-4} (For Encodec, gradient explosion would occur under the same learning rate, so we train F5-TTS under this representation with a learning rate of 10 − 5 10^{-5} .).</blockquote>
-<h3>F102 · F5-TTS</h3>
+<h4>F103 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Phir Hera Fairy: An English Fairytaler is a Strong Faker of Fluent Speech in Low-Resource Indian Languages</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2505.20693</li>
-<li>identity：partial / Mitesh M. Khapra / — / —</li>
-</ul>
-<blockquote>For instance, the F5-TTS [ 10 ] model has been trained on 100K hours of speech data, requiring massive computational resources.</blockquote>
-<h3>F103 · F5-TTS</h3>
-<ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Towards Emotionally Consistent Text-Based Speech Editing: Introducing EmoCorrector and The ECD-TSE Dataset</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2 Dataset: ECD-TSE；version：https://arxiv.org/html/2505.20341</li>
-<li>identity：partial / Hai-Zhou Li / — / —</li>
+<li>施引论文：Towards Emotionally Consistent Text-Based Speech Editing: Introducing EmoCorrector and The ECD-TSE Dataset（2025，Interspeech）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2 Dataset: ECD-TSE；来源：https://arxiv.org/html/2505.20341</li>
+<li>引用者：partial / Hai-Zhou Li / — / —</li>
 </ul>
 <blockquote>Emotional Speech Generation: For emotional speech generation, we utilize three advanced expressive TTS systems, that are Microsoft Azure [ 16 ] , CosyVoice2 [ 17 ] , and F5-TTS [ 18 ] , as the synthesizer.</blockquote>
-<h3>F104 · F5-TTS</h3>
+<h4>F104 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Timeline Speech Summarization.；version：https://arxiv.org/html/2511.11039</li>
-<li>identity：partial / Xiang-Dong Wang / — / —</li>
+<li>施引论文：Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models（2025，AAAI Conference on Artificial Intelligence）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Timeline Speech Summarization.；来源：https://arxiv.org/html/2511.11039</li>
+<li>引用者：partial / Xiang-Dong Wang / — / —</li>
 </ul>
 <blockquote>We utilize F5-TTS ( Chen et al. 2024 ) to synthesize speech from CNN/DailyMail summarization ( Nallapati et al. 2016 ) , with 43018 samples.</blockquote>
-<h3>F105 · F5-TTS</h3>
+<h4>F105 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：ILT-Iterative LoRA Training through Focus-Feedback-Fix for Multilingual Speech Recognition</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：3.2.2 Audio Augmentation Strategy；version：https://arxiv.org/html/2507.08477</li>
-<li>identity：partial / Qing Zhao / — / —</li>
+<li>施引论文：ILT-Iterative LoRA Training through Focus-Feedback-Fix for Multilingual Speech Recognition（2025，Workshop on Multilingual Conversational Speech Language Model (MLC-SLM)）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.2.2 Audio Augmentation Strategy；来源：https://arxiv.org/html/2507.08477</li>
+<li>引用者：partial / Qing Zhao / — / —</li>
 </ul>
 <blockquote>For English dialects, F5-TTS [ 26 ] and Spark-TTS [ 27 ] are employed to synthesize additional training samples.</blockquote>
-<h3>F106 · F5-TTS</h3>
+<h4>F106 · 方法扩展 · 高置信</h4>
 <ul>
-<li>work：F5-TTS</li>
-<li>citing_title：X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：3.1 Preliminaries: Flow-matching based DiT；version：https://arxiv.org/html/2605.05611</li>
-<li>identity：partial / Xie Chen / — / —</li>
+<li>施引论文：X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning（2026，arXiv.org）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：3.1 Preliminaries: Flow-matching based DiT；来源：https://arxiv.org/html/2605.05611</li>
+<li>引用者：partial / Xie Chen / — / —</li>
 </ul>
 <blockquote>X-Voice is built upon F5-TTS ( Chen et al., 2025b ) , a Flow Matching model using Diffusion Transformer (DiT) ( Peebles and Xie, 2023 ) architecture, trained on the text-guided speech-infilling task.</blockquote>
+<h4>其余证据（34 条）</h4>
+<table><thead><tr>
+<th>ID</th>
+<th>施引论文</th>
+<th>判定</th>
+<th>正文状态</th>
+<th>原句节选</th>
+</tr></thead><tbody>
+<tr>
+<td>F005</td>
+<td>Computational Narrative Understanding for Expressive Text-to-Speech</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compare four recent open-source TTS systems: SparkTTS Wang et al. (2025) , F5-TTS Che…</td>
+</tr>
+<tr>
+<td>F014</td>
+<td>MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compare the zero-shot speech synthesis performance of MegaTTS 3 with 11 strong baseli…</td>
+</tr>
+<tr>
+<td>F017</td>
+<td>Cross-Lingual F5-TTS: Towards Language-Agnostic Voice Cloning and Speech Synthesis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Our baseline is open-sourced F5-TTS-Base [ 9 ] , which employs a diffusion transformer (…</td>
+</tr>
+<tr>
+<td>F019</td>
+<td>What Makes a Good Audio Prompt for Zero-Shot TTS? Learning Prompt Selection from Synthesis Outcomes</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We use four open zero-shot TTS models from three families with their default inference s…</td>
+</tr>
+<tr>
+<td>F020</td>
+<td>Best-of-N TTS Evaluation is Confounded by ASR Family Alignment</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We use the publicly released F5-TTS base model ( Chen et al., 2025 ) with its default in…</td>
+</tr>
+<tr>
+<td>F023</td>
+<td>CineBrain: A Large-Scale Multi-Modal Brain Dataset During Naturalistic Audiovisual Narrative Processing</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Consequently, DiT has been effectively applied across multiple modalities, including tex…</td>
+</tr>
+<tr>
+<td>F030</td>
+<td>Zero-Shot Lombard Speech Synthesis with Controllable Style Embeddings</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We adopt F5-TTS [ 7 ] as the baseline for controllable Lombard speech synthesis due to i…</td>
+</tr>
+<tr>
+<td>F031</td>
+<td>Hi-Reco: High-Fidelity Real-Time Conversational Digital Humans</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compared our model against CosyVoice [ 4 ] and F5-TTS [ 3 ] , using both objective an…</td>
+</tr>
+<tr>
+<td>F044</td>
+<td>Beyond Sentence-level Labels: Integrating Conversational Context and Personal Experience for Natural Emotional Expression</td>
+<td>背景提及 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>Following the evaluation protocol of F5-TTS (Chen et al., 2025), we employ traditional o…</td>
+</tr>
+<tr>
+<td>F045</td>
+<td>DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>For LibriSpeech-PC Subset B, baseline numbers are taken from F5-TTS [ 7 ] and DiTAR [ 23…</td>
+</tr>
+<tr>
+<td>F046</td>
+<td>FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Specifically, we include NaturalSpeech 3 ( 13 ) , which represents one of the strongest…</td>
+</tr>
+<tr>
+<td>F050</td>
+<td>SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We employed two TTS models (XTTSv2 [ 6 ] , F5-TTS [ 7 ] ) and two VC models (Open Voice…</td>
+</tr>
+<tr>
+<td>F051</td>
+<td>Certas Palavras: A 1980s-90s Brazilian Radio Corpus to Test TTS Models in Noisy Multi-Speaker Dialogues</td>
+<td>背景提及 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>F5-TTS implements a non-autoregressive TTS system via Conditional Flow Matching with Opt…</td>
+</tr>
+<tr>
+<td>F053</td>
+<td>MM-Sonate: Multimodal Controllable Audio-Video Generation with Zero-Shot Voice Cloning</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>For TTS task, we compare against MaskGCT Wang et al. (2024b) , E2-TTS Eskimez et al. (20…</td>
+</tr>
+<tr>
+<td>F055</td>
+<td>Multi-Backbone Self-Supervised Ensembles for Audio Deepfake Detection and a Cross-Track Analysis of Generation-Detection Asymmetry</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We selected four text-to-speech systems — GLM-TTS, F5-TTS v1 Chen et al. (2024) , XTTS v…</td>
+</tr>
+<tr>
+<td>F056</td>
+<td>SafeSpeech: Robust and Universal Voice Protection Against Malicious Speech Synthesis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>In this section, we utilize five advanced SOTA TTS models, i.e., TorToise-TTS [ 7 ] , XT…</td>
+</tr>
+<tr>
+<td>F057</td>
+<td>Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>For text-to-speech (TTS), we evaluate against Fish Speech ( Liao et al., 2024 ) and F5-T…</td>
+</tr>
+<tr>
+<td>F063</td>
+<td>SyncSpeech: Low-Latency and Efficient Dual-Stream Text-to-Speech based on Temporal Masked Transformer</td>
+<td>基线对比 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>Additionally, we compared the open-sourced TTS model MaskGCT (Wang et al., 2024), F5-TTS…</td>
+</tr>
+<tr>
+<td>F067</td>
+<td>Spoken question answering for visual queries</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>First, we use two different high-quality zero-shot TTS systems: StyleTTS2 [ 5 ] and F5-T…</td>
+</tr>
+<tr>
+<td>F069</td>
+<td>Streaming Sequence-to-Sequence Learning with Delayed Streams Modeling</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We provide the results in Tables 7 and 8 , with comparisons to F5-TTS ( Chen et al., 202…</td>
+</tr>
+<tr>
+<td>F070</td>
+<td>Tacit-TTS: From Autoregressive Decoding to Masked Prediction for Efficient Transcript-Free Voice Cloning</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compare against the open zero-shot systems evaluated by IndexTTS2—CosyVoice2 ( Du et…</td>
+</tr>
+<tr>
+<td>F074</td>
+<td>PilotTTS: A Disciplined Modular Recipe for Competitive Speech Synthesis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>In total, we compare against eight systems spanning diverse architectures and training s…</td>
+</tr>
+<tr>
+<td>F075</td>
+<td>Speech Quality-Based Localization of Low-Quality Speech and Text-to-Speech Synthesis Artefacts</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We choose two state-of-the-art systems that showed to produce very human-like sounding s…</td>
+</tr>
+<tr>
+<td>F076</td>
+<td>MRSAudio: A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Additionally, we compare with cascaded pipelines that combine monaural TTS models (CosyV…</td>
+</tr>
+<tr>
+<td>F077</td>
+<td>FlexSpeech: Towards Stable, Controllable and Expressive Text-to-Speech</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>To achieve better decoupling and controllability, we employ reference speaker embedding…</td>
+</tr>
+<tr>
+<td>F079</td>
+<td>TTS-CtrlNet: Time varying emotion aligned text-to-speech generation with ControlNet</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compare TTS-CtrlNet with flow-matching based zero-shot TTS models: VoiceBox [ 3 ] , E…</td>
+</tr>
+<tr>
+<td>F080</td>
+<td>When Text-to-Speech Speaks in Your Voice: A Study on Public Perception</td>
+<td>基线对比 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>Based on the benchmarks, we chose three models trained on the same multilingual, diverse…</td>
+</tr>
+<tr>
+<td>F085</td>
+<td>SARA: A Dual-Stream VAE for High-Fidelity Speech Generation via Integrating Semantic and Acoustic Representations</td>
+<td>未判定 / 未判定</td>
+<td>正文已定位</td>
+<td>• Downstream Zero-Shot TTS : We assess the zero-shot synthesis performance on the LibriS…</td>
+</tr>
+<tr>
+<td>F089</td>
+<td>Nord-Parl-TTS: Finnish and Swedish TTS Dataset from Parliament Speech</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>To validate the effectiveness of our Nord-Parl-TTS , we train two non-autoregressive (NA…</td>
+</tr>
+<tr>
+<td>F090</td>
+<td>CAST-TTS: A Simple Cross-Attention Framework for Unified Timbre Control in TTS</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>For the speech-prompted synthesis task, we benchmark our CAST-TTS against several leadin…</td>
+</tr>
+<tr>
+<td>F094</td>
+<td>OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>OmniVoice-Emilia surpasses all NAR baselines (F5-TTS [ 14 ] , ZipVoice [ 16 ] , MaskGCT…</td>
+</tr>
+<tr>
+<td>F098</td>
+<td>InstructAudio: Unified speech and music generation with natural language instruction</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>For TTS, we benchmark fundamental capabilities against MaskGCT [ 31 ] , E2-TTS [ 10 ] ,…</td>
+</tr>
+<tr>
+<td>F099</td>
+<td>VISAGENT: An Agent-Based End-to-End Voice Interaction System</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Speech synthesis quality is evaluated on SEEDTTS test-zh by comparing the VISAGENT synth…</td>
+</tr>
+<tr>
+<td>F102</td>
+<td>Phir Hera Fairy: An English Fairytaler is a Strong Faker of Fluent Speech in Low-Resource Indian Languages</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>For instance, the F5-TTS [ 10 ] model has been trained on 100K hours of speech data, req…</td>
+</tr>
+</tbody></table>
 <h3>very-deep-CNN · Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition</h3>
-<ul>
-<li>证据数：0；located：0；positive：0</li>
-<li>E 编号：—</li>
-</ul>
+<p>核查 8 篇，finding 证据 0 条：正向 0 条、其余 0 条；正文定位 0 条。本代表作另有 3 条覆盖层证据，见 §5。</p>
 <h3>LGESQL · LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations</h3>
+<p>核查 14 篇，finding 证据 12 条：正向 2 条、其余 10 条；正文定位 9 条。本代表作另有 2 条覆盖层证据，见 §5。</p>
+<h4>正向证据（2 条）</h4>
+<h4>F107 · 方法扩展 · 高置信</h4>
 <ul>
-<li>证据数：12；located：9；positive：2</li>
-<li>E 编号：F107, F108, F109, F110, F111, F112, F113, F114, F115, F116, F117, F118</li>
-</ul>
-<h3>F107 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：5.2 Model Comparison on Downstream Tasks；version：https://arxiv.org/html/2210.11888</li>
-<li>identity：partial / Yong-Bin Li / — / —</li>
+<li>施引论文：STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing（2022，Conference on Empirical Methods in Natural Language Processing）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：5.2 Model Comparison on Downstream Tasks；来源：https://arxiv.org/html/2210.11888</li>
+<li>引用者：partial / Yong-Bin Li / — / —</li>
 </ul>
 <blockquote>In the experiments, we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.</blockquote>
-<h3>F108 · LGESQL</h3>
+<h4>F110 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：LGESQL</li>
-<li>citing_title：Assessing the utility of text-to-SQL approaches for satisfying software developer information needs</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：15 Page 4 of 48；version：https://link.springer.com/content/pdf/10.1007/s10664-023-10374-z.pdf</li>
-<li>identity：partial / Patrick Mäder / — / —</li>
-</ul>
-<blockquote>Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021). Fig. 1 An example from the SEOSS-Queries dataset (Tomova et al. 2022) to illustrate the text-to-SQL task, in which the inputs to a text-to-SQL model are a DB schema and an utterance and the output is supposed to be a correctly predicted SQL query.</blockquote>
-<h3>F109 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：context_only</li>
-<li>section：—；version：—</li>
-<li>identity：partial / De-Yu Zhou / — / —</li>
-</ul>
-<blockquote>Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.</blockquote>
-<h3>F110 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：Implementation Details；version：http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf</li>
-<li>identity：partial / Min Yang / — / —</li>
+<li>施引论文：TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information（2024，International Conference on Language Resources and Evaluation）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Implementation Details；来源：http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf</li>
+<li>引用者：partial / Min Yang / — / —</li>
 </ul>
 <blockquote>In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream 16691 Model SParC CoSQL QM(%) IM(%) QM(%) IM(%) Previous Parsing Systems.</blockquote>
-<h3>F111 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2504.04301</li>
-<li>identity：partial / Liqiang Wang / — / —</li>
-</ul>
-<blockquote>To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.</blockquote>
-<h3>F112 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：5.2. Schema Linking Performance Analysis；version：https://arxiv.org/html/2206.14017</li>
-<li>identity：partial / Yong-Bin Li / — / —</li>
-</ul>
-<blockquote>However, previous methods with PLMs still fail to capture these reference linking ( Lei et al., 2020 ; Wang et al., 2020b ; Cao et al., 2021 ) .</blockquote>
-<h3>F113 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph</li>
-<li>polarity：unclear；impact_type：unclear；text_status：not_cited</li>
-<li>section：—；version：https://arxiv.org/html/2210.03768</li>
-<li>identity：partial / Ö. Ulusoy / — / —</li>
-</ul>
-<blockquote>（not_cited：目标文献未被正文引用）</blockquote>
-<h3>F114 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：Appendix A Benchmark Approaches；version：https://arxiv.org/html/2208.12711</li>
-<li>identity：partial / Min Zhang / — / —</li>
-</ul>
-<blockquote>In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.</blockquote>
-<h3>F115 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：context_only</li>
-<li>section：—；version：paywalled</li>
-<li>identity：partial / Xiaoyong Du / — / —</li>
-</ul>
-<blockquote>5 - - - LGESQL + ELECTRA-Large [3] 38.</blockquote>
-<h3>F116 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：5.1. Results on CSpider；version：https://mdpi-res.com/d_attachment/electronics/electronics-14-01214/article_deploy/electronics-14-01214.pdf?version=1742395978</li>
-<li>identity：partial / Wei Li / — / —</li>
-</ul>
-<blockquote>We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].</blockquote>
-<h3>F117 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：5.2 Syntactic Role Prediction；version：https://arxiv.org/html/2305.15891</li>
-<li>identity：partial / Kai Yu / — / —</li>
-</ul>
-<blockquote>Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).</blockquote>
-<h3>F118 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：3.3 Baseline Models.；version：https://arxiv.org/html/2203.06958</li>
-<li>identity：partial / Yong-Bin Li / — / —</li>
-</ul>
-<blockquote>• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.</blockquote>
+<h4>其余证据（10 条）</h4>
+<table><thead><tr>
+<th>ID</th>
+<th>施引论文</th>
+<th>判定</th>
+<th>正文状态</th>
+<th>原句节选</th>
+</tr></thead><tbody>
+<tr>
+<td>F108</td>
+<td>Assessing the utility of text-to-SQL approaches for satisfying software developer information needs</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Eventually, we selected the following five approaches for comparative evaluation: SQLNet…</td>
+</tr>
+<tr>
+<td>F109</td>
+<td>G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation</td>
+<td>基线对比 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>Regarding baseline models, LGESQL achieves the best performance and our proposed G3R cle…</td>
+</tr>
+<tr>
+<td>F111</td>
+<td>SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>To evaluate the quality and diversity of this dataset, we conducted experiments using th…</td>
+</tr>
+<tr>
+<td>F112</td>
+<td>Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>However, previous methods with PLMs still fail to capture these reference linking ( Lei…</td>
+</tr>
+<tr>
+<td>F113</td>
+<td>xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph</td>
+<td>未判定 / 未判定</td>
+<td>正文未引用</td>
+<td>（not_cited：目标文献未被正文引用）</td>
+</tr>
+<tr>
+<td>F114</td>
+<td>SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (20…</td>
+</tr>
+<tr>
+<td>F115</td>
+<td>Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning</td>
+<td>基线对比 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>5 - - - LGESQL + ELECTRA-Large [3] 38.</td>
+</tr>
+<tr>
+<td>F116</td>
+<td>FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], Fa…</td>
+</tr>
+<tr>
+<td>F117</td>
+<td>CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role pre…</td>
+</tr>
+<tr>
+<td>F118</td>
+<td>S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlyin…</td>
+</tr>
+</tbody></table>
 <h2>5. estimation（覆盖层）</h2>
 <p>estimation 只用于覆盖/比例描述，不并入 finding 的正向结论。<code>n_h</code> 取 manifest 的层内选中数；located / unknown / positive 从 estimation 证据行现算。</p>
 <table><thead><tr>
@@ -1365,70 +1218,80 @@ a { color: #0969da; }
 </tr>
 </tbody></table>
 <p>estimation 证据行 7 条；located 6 条，positive 0 条。unknown 含未定位全文与 unclear/off_topic。</p>
-<h3>estimation 证据明细（仅作覆盖）</h3>
-<h3>C001 · F5-TTS · coverage</h3>
-<ul>
-<li>work：F5-TTS；层：coverage</li>
-<li>citing_title：VoiceCraft-X: Unifying Multilingual, Voice-Cloning Speech Synthesis and Speech Editing</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：Baselines.；version：https://arxiv.org/html/2511.12347</li>
-<li>identity：partial / David F. Harwath / — / —</li>
-</ul>
-<blockquote>For the English and Chinese Zero-shot TTS tasks, we compared our model with FireRedTTS ( Guo et al., 2024 ) , MaskGCT ( Wang et al., 2024 ) , F5-TTS ( Chen et al., 2024b ) , CosyVoice ( Du et al., 2024b ) , and CosyVoice 2 ( Du et al., 2024c ) .</blockquote>
-<h3>C002 · F5-TTS · random</h3>
-<ul>
-<li>work：F5-TTS；层：random</li>
-<li>citing_title：Traceable TTS: Toward Watermark-Free TTS with Strong Traceability</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：1. Introduction；version：https://arxiv.org/html/2507.03887</li>
-<li>identity：partial / Xie Chen / — / —</li>
-</ul>
-<blockquote>In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al., 2021 ) , exemplified by models such as VALL-E ( Wang et al., 2023 ) , CosyVoice ( Du et al., 2024a ) , CosyVoice 2 ( Du et al., 2024b ) , F5-TTS ( Chen et al., 2024 ) , and Spark-TTS ( Wang et al., 2025 ) , has significantly improved the quality of synthesized speech, making it more fluent and natural.</blockquote>
-<h3>C004 · very-deep-CNN · coverage</h3>
-<ul>
-<li>work：very-deep-CNN；层：coverage</li>
-<li>citing_title：Linguistic Search Optimization for Deep Learning Based LVCSR</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：1 Motivation and General Ideas；version：https://arxiv.org/html/1808.00687</li>
-<li>identity：partial / Zhe-Huai Chen / — / —</li>
-</ul>
-<blockquote>Recent advances in more potent neural networks enable stronger modeling effects in the context and the history of the sequential modeling [ 11 , 12 , 13 , 14 , 15 ] .</blockquote>
-<h3>C006 · very-deep-CNN · coverage</h3>
-<ul>
-<li>work：very-deep-CNN；层：coverage</li>
-<li>citing_title：Exploring sequence transformation in magnetic resonance imaging via deep learning using data from a single asymptomatic patient</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：（未识别章节）；version：https://iopscience.iop.org/article/10.1088/2399-6528/ac24d8/pdf</li>
-<li>identity：partial / B. Mills / — / —</li>
-</ul>
-<blockquote>These algorithms are of interest owing to their ability to carry out identification [16, 17], whether it be in sound waves, such as for voice recognition [18] or bird audio classification [19, 20], or image processing for facial recognition [21, 22], large-scale video classification [23], OPEN ACCESS RECEIVED</blockquote>
-<h3>C008 · very-deep-CNN · coverage</h3>
-<ul>
-<li>work：very-deep-CNN；层：coverage</li>
-<li>citing_title：A Review on Deep Learning Architectures for Speech Recognition</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：context_only</li>
-<li>section：—；version：Crossref-only</li>
-<li>identity：partial / Z. Tufekci / — / —</li>
-</ul>
-<blockquote>Qian et al. (2016) proposed a very deep CNN model for noise robust speech recognition and investigated best configurations for proposed deep CNN model for noise robust speech recognition.</blockquote>
-<h3>C011 · LGESQL · coverage</h3>
-<ul>
-<li>work：LGESQL；层：coverage</li>
-<li>citing_title：A comprehensive evaluation of ChatGPT&#x27;s zero-shot Text-to-SQL capability</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：4 Related Work；version：https://arxiv.org/html/2303.13547</li>
-<li>identity：partial / Philip S. Yu / — / —</li>
-</ul>
-<blockquote>On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results. Since Text-to-SQL is a very complex task involving both user input questions and database structure, the robustness of the model is crucial.</blockquote>
-<h3>C012 · LGESQL · random</h3>
-<ul>
-<li>work：LGESQL；层：random</li>
-<li>citing_title：Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：2 Software Engineering, UC Irvine, CA, USA；version：https://scipublication.com/index.php/JACS/article/download/396/364</li>
-<li>identity：partial / Jacob Ma / — / —</li>
-</ul>
-<blockquote>RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].</blockquote>
+<h4>estimation 证据明细（仅作覆盖）</h4>
+<table><thead><tr>
+<th>ID</th>
+<th>代表作</th>
+<th>层</th>
+<th>施引论文</th>
+<th>判定</th>
+<th>正文状态</th>
+<th>原句节选</th>
+</tr></thead><tbody>
+<tr>
+<td>C001</td>
+<td>F5-TTS</td>
+<td>coverage</td>
+<td>VoiceCraft-X: Unifying Multilingual, Voice-Cloning Speech Synthesis and Speech Editing</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>For the English and Chinese Zero-shot TTS tasks, we compared our model with FireRedTTS (…</td>
+</tr>
+<tr>
+<td>C002</td>
+<td>F5-TTS</td>
+<td>random</td>
+<td>Traceable TTS: Toward Watermark-Free TTS with Strong Traceability</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>In recent years, the rapid development of Text-To-Speech (TTS) technology ( Tan et al.,…</td>
+</tr>
+<tr>
+<td>C004</td>
+<td>very-deep-CNN</td>
+<td>coverage</td>
+<td>Linguistic Search Optimization for Deep Learning Based LVCSR</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Recent advances in more potent neural networks enable stronger modeling effects in the c…</td>
+</tr>
+<tr>
+<td>C006</td>
+<td>very-deep-CNN</td>
+<td>coverage</td>
+<td>Exploring sequence transformation in magnetic resonance imaging via deep learning using data from a single asymptomatic patient</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>These algorithms are of interest owing to their ability to carry out identification [16,…</td>
+</tr>
+<tr>
+<td>C008</td>
+<td>very-deep-CNN</td>
+<td>coverage</td>
+<td>A Review on Deep Learning Architectures for Speech Recognition</td>
+<td>背景提及 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>Qian et al. (2016) proposed a very deep CNN model for noise robust speech recognition an…</td>
+</tr>
+<tr>
+<td>C011</td>
+<td>LGESQL</td>
+<td>coverage</td>
+<td>A comprehensive evaluation of ChatGPT&#x27;s zero-shot Text-to-SQL capability</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang…</td>
+</tr>
+<tr>
+<td>C012</td>
+<td>LGESQL</td>
+<td>random</td>
+<td>Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database…</td>
+</tr>
+</tbody></table>
 <h2>6. 全文源</h2>
 <p>以下计数全部从 <code>fulltext_sources.json</code> 的 <code>citing_papers</code> 现算；每篇选中施引论文一行，状态与全文源互不混淆。</p>
 <table><thead><tr>
@@ -1540,13 +1403,14 @@ a { color: #0969da; }
 <ul>
 <li>全文源限制：IEEE Xplore / ACM DL / T&amp;F 等出版社付费墙的登录全文不抓、不绕过；本次 paywalled 7 条（按全文源计）。</li>
 <li>全文覆盖状态：located 113/130，context_only 11 条，not_cited 1 条，reference_only 0 条，Crossref-only 2 条，其他/未知 0 条。全文不可得首先是覆盖问题，不等于「没有引用」。</li>
-<li>G1 不是 human gold：positive 标签来自规则 + 审计员候选标签，不能当独立人工 gold；报告同时保留 finding 与 estimation 的原始计数。</li>
+<li>LLM 标签不是 human gold：正向来自 LLM 逐条判定加确定性守卫，不是独立人工标注；高置信指 confidence=high 且不是规则回退。</li>
 <li>样本量：selected 130 条，证据行 125 条（finding 118 + estimation 7）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。</li>
 <li>别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 done，命中 0。候选 784 人，T1 0 / T2 0 / T3 0。T1/T2 本次 0 命中。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。</li>
 </ul>
 <h2>9. 复现</h2>
-<pre><code>PYTHONUTF8=1 python run_input_only.py --input configs/input_kaiyu.json --out-dir out/phaseG_llm/kaiyu --offline
-PYTHONUTF8=1 python run_input_only.py --out-dir out/phaseG_llm/kaiyu --render-only</code></pre>
+<pre><code>PYTHONUTF8=1 python run_llm_system.py --scholars kaiyu --out-dir out/phaseG_llm/kaiyu --cache-only
+PYTHONUTF8=1 python -m dual_review.evaluate
+PYTHONUTF8=1 python ui_demo/build_data.py</code></pre>
 <table><thead><tr>
 <th>项</th>
 <th>值</th>
@@ -1569,13 +1433,9 @@ PYTHONUTF8=1 python run_input_only.py --out-dir out/phaseG_llm/kaiyu --render-on
 </tr>
 <tr>
 <td>产物</td>
-<td>report.md / report.html / evidence_finding.json / evidence_estimation.json / run_manifest.json / run_log.jsonl / fulltext_sources.json</td>
-</tr>
-<tr>
-<td>pipeline 原始报告</td>
-<td>out/phaseG_llm/kaiyu/report_pipeline.md（保留，不拼进本报告）</td>
+<td>report.md / report.html / evidence_finding.json / evidence_estimation.json / run_manifest.json / llm_metrics.json / fulltext_sources.json</td>
 </tr>
 </tbody></table>
-<p>复现命令只读缓存（<code>--offline</code>）；<code>--render-only</code> 只重渲染报告，不改 evidence / frames / screen_rows。</p>
+<p><code>--cache-only</code> 只回放本地 LLM 缓存，不发起网络请求，也不读取审计标签。</p>
 </body>
 </html>

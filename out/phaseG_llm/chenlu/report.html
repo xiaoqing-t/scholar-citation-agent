@@ -12,6 +12,7 @@ body { margin: 0 auto; max-width: 1100px; padding: 2rem 1.2rem 4rem;
 h1 { font-size: 1.75rem; line-height: 1.3; border-bottom: 1px solid #d0d7de; padding-bottom: .55rem; }
 h2 { font-size: 1.3rem; margin-top: 2.2rem; border-bottom: 1px solid #eaeef2; padding-bottom: .35rem; }
 h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+h4 { font-size: .98rem; margin: 1.15rem 0 .3rem; }
 p { margin: .55rem 0; }
 ul { margin: .45rem 0 .8rem 1.3rem; padding: 0; }
 li { margin: .2rem 0; }
@@ -20,6 +21,7 @@ blockquote { margin: .6rem 0; padding: .55rem .9rem; border-left: 3px solid #8c9
 table { border-collapse: collapse; width: 100%; margin: .7rem 0 1.1rem; font-size: .93rem; }
 th, td { border: 1px solid #d0d7de; padding: .38rem .5rem; vertical-align: top; text-align: left; }
 th { background: #f6f8fa; font-weight: 600; }
+tbody tr:nth-child(even) { background: #f6f8fa; }
 code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em;
        background: #f6f8fa; padding: .1em .3em; border-radius: 3px; }
 pre { background: #f6f8fa; padding: .8rem; overflow-x: auto; border-radius: 6px; }
@@ -29,7 +31,7 @@ a { color: #0969da; }
   body { color: #e6edf3; background: #0d1117; }
   h1, h2 { border-color: #30363d; }
   th, td { border-color: #30363d; }
-  th, pre, code, blockquote { background: #161b22; }
+  th, pre, code, blockquote, tbody tr:nth-child(even) { background: #161b22; }
   blockquote { color: #c9d1d9; border-left-color: #6e7681; }
   a { color: #58a6ff; }
 }
@@ -45,10 +47,12 @@ a { color: #0969da; }
 <li>数据源：S2 / OpenAlex / Crossref / ORCID / Unpaywall / arXiv / OA / 出版社付费墙 / Crossref-only / 其他/未知</li>
 <li>人工配置项：0</li>
 </ul>
-<p>&gt; 阶段：input-only。只给 scholar + scope；代表作、别名、field keywords、身份门全部自动生成；pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。</p>
+<blockquote>阶段：input-only。只给 scholar + scope；代表作、别名、field keywords、身份门全部自动生成；pipeline 为 marker-first + LLM 逐条判定（同时保留规则 baseline 对照）。</blockquote>
 <h2>摘要</h2>
-<p>本次调研覆盖 3 篇代表作、27 条证据；22 条完成正文定位，5 条候选正向。</p>
-<p>逐篇摘要见 §4；本次未生成代表作摘要。</p>
+<p>本次调研覆盖 3 篇代表作、27 条证据；22 条完成正文定位，5 条判为正向（其中 5 条高置信）。</p>
+<p><strong>LGESQL</strong>：核查 14 篇，形成 14 条证据，11 条完成正文定位，2 条判为正向（其中 2 条高置信）。主要类型：方法采用 1 条、方法扩展 1 条。代表证据：STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL… [F001]（方法扩展）；TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with… [F004]（方法采用）。</p>
+<p><strong>SciEval</strong>：核查 8 篇，形成 8 条证据，6 条完成正文定位，3 条判为正向（其中 3 条高置信）。主要类型：数据/资源复用 3 条。代表证据：The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle… [F013]（数据/资源复用）；Evolving from Tool User to Creator via Training-Free Experience… [F015]（数据/资源复用）；Demystifying Scientific Problem-Solving in LLMs by Probing Knowl… [F016]（数据/资源复用）。</p>
+<p><strong>SMDST</strong>：核查 8 篇，形成 5 条证据，5 条完成正文定位，0 条判为正向（其中 0 条高置信）。本次未判出正向证据；未发现不等于没有影响。</p>
 <p>所有结论限定于实际核查材料；not_cited、paywalled、context_only、needs_review 单独记录，不当作「没有引用」。</p>
 <h2>0. 输入与范围</h2>
 <table><thead><tr>
@@ -152,11 +156,12 @@ a { color: #0969da; }
 </tr>
 </tbody></table>
 <ul>
-<li>accepted：—</li>
-<li>rejected：—</li>
-<li>suspect：—</li>
+<li>accepted：A5100605093</li>
+<li>rejected：A5101471992</li>
+<li>suspect：A5101046520, A5100432093, A5100432108</li>
 <li>身份路线：author_id_identity_gate；状态：resolved</li>
 </ul>
+<p>被拒绝的 id 只停在身份门，不参与代表作、引用框或证据生成；报告不静默丢弃，也不把它们写成「没有引用」。</p>
 <h2>2. 代表作</h2>
 <table><thead><tr>
 <th>work_key</th>
@@ -261,166 +266,150 @@ a { color: #0969da; }
 <p>selected 共 30 条，其中 27 条落到证据行；全文源覆盖 30 条。finding 与 estimation 分开计数，不把 estimation 的 positive 并入 finding 的正向率。</p>
 <p>正向行去重：5 条正向行对应 5 篇唯一施引论文；没有跨代表作重复。</p>
 <h2>4. finding（逐篇证据）</h2>
-<p>逐篇给出 finding 证据数、located、positive 与 E 编号；每条 E 再列 quote / section / version / identity。</p>
+<p>每条证据对应一组“目标代表作 × 施引论文”。下面按代表作先列正向证据，保留原句、章节与来源；其余证据列成简表，完整字段（题录、身份、定位方式、LLM 理由等）见 evidence_finding.json / evidence_estimation.json。</p>
 <h3>LGESQL · LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations</h3>
+<p>核查 14 篇，finding 证据 12 条：正向 2 条、其余 10 条；正文定位 9 条。本代表作另有 2 条覆盖层证据，见 §5。</p>
+<h4>正向证据（2 条）</h4>
+<h4>F001 · 方法扩展 · 高置信</h4>
 <ul>
-<li>证据数：12；located：9；positive：2</li>
-<li>E 编号：F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012</li>
-</ul>
-<h3>F001 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing</li>
-<li>polarity：positive；impact_type：method_extension；text_status：fulltext_located</li>
-<li>section：5.2 Model Comparison on Downstream Tasks；version：https://arxiv.org/html/2210.11888</li>
-<li>identity：partial / Yongbin Li / 0009-0008-4504-2163 / Alibaba DAMO Academy (China); Alibaba Group (China)</li>
+<li>施引论文：STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing（2022，Conference on Empirical Methods in Natural Language Processing）</li>
+<li>判定：方法扩展（method_extension）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：5.2 Model Comparison on Downstream Tasks；来源：https://arxiv.org/html/2210.11888</li>
+<li>引用者：partial / Yongbin Li / 0009-0008-4504-2163 / Alibaba DAMO Academy (China); Alibaba Group (China)</li>
 </ul>
 <blockquote>In the experiments, we choose LGESQL Cao et al. (2021) as our base model given its superior performance. Since LGESQL is originally developed for single-turn setting, we extend LGESQL to context-dependent setting by taking as input the concatenation of historical and current utterances.</blockquote>
-<h3>F002 · LGESQL</h3>
+<h4>F004 · 方法采用 · 高置信</h4>
 <ul>
-<li>work：LGESQL</li>
-<li>citing_title：Assessing the utility of text-to-SQL approaches for satisfying software developer information needs</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：15 Page 4 of 48；version：https://link.springer.com/content/pdf/10.1007/s10664-023-10374-z.pdf</li>
-<li>identity：partial / Patrick Mäder / 0000-0001-6871-2707 / Technische Universität Ilmenau; Friedrich Schiller University Jena</li>
-</ul>
-<blockquote>Eventually, we selected the following five approaches for comparative evaluation: SQLNet (Xu et al. 2017), RatSQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SmBoP+GraPPa (Rubin and Berant 2021), and T5 + PICARD (Scholak et al. 2021). Fig. 1 An example from the SEOSS-Queries dataset (Tomova et al. 2022) to illustrate the text-to-SQL task, in which the inputs to a text-to-SQL model are a DB schema and an utterance and the output is supposed to be a correctly predicted SQL query.</blockquote>
-<h3>F003 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：context_only</li>
-<li>section：—；version：—</li>
-<li>identity：partial / De-Yu Zhou / — / —</li>
-</ul>
-<blockquote>Regarding baseline models, LGESQL achieves the best performance and our proposed G3R clearly outperforms it by a substantial margin which shows the superiority of our approach.</blockquote>
-<h3>F004 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information</li>
-<li>polarity：positive；impact_type：method_adoption；text_status：fulltext_located</li>
-<li>section：Implementation Details；version：http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf</li>
-<li>identity：partial / Min Yang / — / Chinese Academy of Sciences; Shenzhen Institutes of Advanced Technology</li>
+<li>施引论文：TP-Link: Fine-grained Pre-Training for Text-to-SQL Parsing with Linking Information（2024，International Conference on Language Resources and Evaluation）</li>
+<li>判定：方法采用（method_adoption）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Implementation Details；来源：http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1451.pdf</li>
+<li>引用者：partial / Min Yang / — / Chinese Academy of Sciences; Shenzhen Institutes of Advanced Technology</li>
 </ul>
 <blockquote>In the downstream phase, we choose the LGESQL (Cao et al., 2021) as the downstream 16691 Model SParC CoSQL QM(%) IM(%) QM(%) IM(%) Previous Parsing Systems.</blockquote>
-<h3>F005 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2504.04301</li>
-<li>identity：verified / Liqiang Wang / 0000-0002-1265-4656 / University of Central Florida</li>
-</ul>
-<blockquote>To evaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [ 3 ] , SLSQL [ 9 ] , and SmBoP [ 17 ] . Our experimental findings indicate that the LGESQL model delivers the highest performance in structural accuracy, while the SmBoP model attains good results in execution accuracy.</blockquote>
-<h3>F006 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：2.2. Encoder；version：https://arxiv.org/html/2206.14017</li>
-<li>identity：partial / Yongbin Li / 0009-0008-4504-2163 / Alibaba Group (China)</li>
-</ul>
-<blockquote>The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.</blockquote>
-<h3>F007 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph</li>
-<li>polarity：unclear；impact_type：unclear；text_status：not_cited</li>
-<li>section：—；version：https://arxiv.org/html/2210.03768</li>
-<li>identity：verified / Özgür Ulusoy / 0000-0002-6887-3778 / Bilkent University</li>
-</ul>
-<blockquote>（not_cited：目标文献未被正文引用）</blockquote>
-<h3>F008 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：Appendix A Benchmark Approaches；version：https://arxiv.org/html/2208.12711</li>
-<li>identity：partial / Min Zhang / 0000-0002-3895-5510 / Soochow University</li>
-</ul>
-<blockquote>In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (2020a) and a SOTA approach LGESQL Cao et al. (2021) as the benchmark approaches to understand the characteristics of our dataset. We evaluate RATSQL and LGESQL on all context-independent pairs.</blockquote>
-<h3>F009 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：context_only</li>
-<li>section：—；version：paywalled</li>
-<li>identity：verified / Xiaoyong Du / 0000-0002-5757-9135 / Renmin University of China</li>
-</ul>
-<blockquote>5 - - - LGESQL + ELECTRA-Large [3] 38.</blockquote>
-<h3>F010 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：5.1. Results on CSpider；version：https://mdpi-res.com/d_attachment/electronics/electronics-14-01214/article_deploy/electronics-14-01214.pdf?version=1742395978</li>
-<li>identity：partial / Wei Li / — / Xidian University</li>
-</ul>
-<blockquote>We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], FastRAT [40], ChatGPT [9], Heterogeneous Graph + Relative Position Attention [21], RESDSQL [3], and Auto-SQL-Correction [33].</blockquote>
-<h3>F011 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：5.2 Syntactic Role Prediction；version：https://arxiv.org/html/2305.15891</li>
-<li>identity：verified / Kai Yu / 0000-0002-7102-9826 / Shanghai Jiao Tong University</li>
-</ul>
-<blockquote>Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role prediction (SRP).</blockquote>
-<h3>F012 · LGESQL</h3>
-<ul>
-<li>work：LGESQL</li>
-<li>citing_title：S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：3.3 Baseline Models.；version：https://arxiv.org/html/2203.06958</li>
-<li>identity：partial / Yongbin Li / — / Alibaba Group (China)</li>
-</ul>
-<blockquote>• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlying relational features without constructing metapaths.</blockquote>
+<h4>其余证据（10 条）</h4>
+<table><thead><tr>
+<th>ID</th>
+<th>施引论文</th>
+<th>判定</th>
+<th>正文状态</th>
+<th>原句节选</th>
+</tr></thead><tbody>
+<tr>
+<td>F002</td>
+<td>Assessing the utility of text-to-SQL approaches for satisfying software developer information needs</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Eventually, we selected the following five approaches for comparative evaluation: SQLNet…</td>
+</tr>
+<tr>
+<td>F003</td>
+<td>G³R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation</td>
+<td>基线对比 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>Regarding baseline models, LGESQL achieves the best performance and our proposed G3R cle…</td>
+</tr>
+<tr>
+<td>F005</td>
+<td>SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>To evaluate the quality and diversity of this dataset, we conducted experiments using th…</td>
+</tr>
+<tr>
+<td>F006</td>
+<td>Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>The reader can refer to ( Cao et al., 2021 ) for the implementation details of LGESQL.</td>
+</tr>
+<tr>
+<td>F007</td>
+<td>xDBTagger: explainable natural language interface to databases using keyword mappings and schema graph</td>
+<td>未判定 / 未判定</td>
+<td>正文未引用</td>
+<td>（not_cited：目标文献未被正文引用）</td>
+</tr>
+<tr>
+<td>F008</td>
+<td>SeSQL: Yet Another Large-scale Session-level Chinese Text-to-SQL Dataset</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>In the context-independent setting, we use a widely-used approach RATSQL Wang et al. (20…</td>
+</tr>
+<tr>
+<td>F009</td>
+<td>Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning</td>
+<td>基线对比 / 中性</td>
+<td>仅 S2 上下文</td>
+<td>5 - - - LGESQL + ELECTRA-Large [3] 38.</td>
+</tr>
+<tr>
+<td>F010</td>
+<td>FGCSQL: A Three-Stage Pipeline for Large Language Model-Driven Chinese Text-to-SQL</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>We compared our proposed method with the following methods: RAT-SQL [4], LGESQL [39], Fa…</td>
+</tr>
+<tr>
+<td>F011</td>
+<td>CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Following Cao et al. (2021) , we raise a similar auxiliary task named syntactic role pre…</td>
+</tr>
+<tr>
+<td>F012</td>
+<td>S^2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>• LGESQL Cao et al. (2021) a line graph enhanced Text-to-SQL model to mine the underlyin…</td>
+</tr>
+</tbody></table>
 <h3>SciEval · SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research</h3>
+<p>核查 8 篇，finding 证据 4 条：正向 3 条、其余 1 条；正文定位 4 条。本代表作另有 4 条覆盖层证据，见 §5。</p>
+<h4>正向证据（3 条）</h4>
+<h4>F013 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>证据数：4；located：4；positive：3</li>
-<li>E 编号：F013, F014, F015, F016</li>
-</ul>
-<h3>F013 · SciEval</h3>
-<ul>
-<li>work：SciEval</li>
-<li>citing_title：The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：Appendix A Experimental Settings；version：https://arxiv.org/html/2611.13487</li>
-<li>identity：partial / Yuanjian Xu / — / Hong Kong University of Science and Technology</li>
+<li>施引论文：The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training（2026）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：Appendix A Experimental Settings；来源：https://arxiv.org/html/2611.13487</li>
+<li>引用者：partial / Yuanjian Xu / — / Hong Kong University of Science and Technology</li>
 </ul>
 <blockquote>SciEval ( Sun et al., 2024 ) uses the 10,704 multiple-choice items of its locally released test set.</blockquote>
-<h3>F014 · SciEval</h3>
+<h4>F015 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：SciEval</li>
-<li>citing_title：Environmental sustainability assessment based on accounting information audit</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：4.3. Model comparison；version：https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0345544&amp;type=printable</li>
-<li>identity：partial / Qihang Wang / — / Zhengzhou Technology and Business University</li>
-</ul>
-<blockquote>In the comparative experiments, we selected four widely recognized benchmark methods—LLM [32], OR [33], Scieval [34], and AECC [35]—to ensure a fair and rigorous comparison.</blockquote>
-<h3>F015 · SciEval</h3>
-<ul>
-<li>work：SciEval</li>
-<li>citing_title：Evolving from Tool User to Creator via Training-Free Experience Reuse in Multimodal Reasoning</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：5.1 Experimental Settings；version：https://arxiv.org/html/2602.01983</li>
-<li>identity：partial / Kun Zhan / — / —</li>
+<li>施引论文：Evolving from Tool User to Creator via Training-Free Experience Reuse in Multimodal Reasoning（2026，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：5.1 Experimental Settings；来源：https://arxiv.org/html/2602.01983</li>
+<li>引用者：partial / Kun Zhan / — / —</li>
 </ul>
 <blockquote>For scientific benchmarks, we employ reasoning related qa-pairs in Scibench [ 32 ] and Scieval [ 27 ] .</blockquote>
-<h3>F016 · SciEval</h3>
+<h4>F016 · 数据/资源复用 · 高置信</h4>
 <ul>
-<li>work：SciEval</li>
-<li>citing_title：Demystifying Scientific Problem-Solving in LLMs by Probing Knowledge and Reasoning</li>
-<li>polarity：positive；impact_type：dataset_or_resource_reuse；text_status：fulltext_located</li>
-<li>section：2 Related Work；version：https://arxiv.org/html/2508.19202</li>
-<li>identity：partial / Arman Cohan / — / —</li>
+<li>施引论文：Demystifying Scientific Problem-Solving in LLMs by Probing Knowledge and Reasoning（2025，arXiv.org）</li>
+<li>判定：数据/资源复用（dataset_or_resource_reuse）｜极性：正向｜正文状态：正文已定位</li>
+<li>引用位置：2 Related Work；来源：https://arxiv.org/html/2508.19202</li>
+<li>引用者：partial / Arman Cohan / — / —</li>
 </ul>
 <blockquote>To address this fragmentation, our study systematically incorporates 10 prominent scientific benchmarks, GPQA, MMLU-Pro ( Wang et al., 2024b ) , SuperGPQA ( Team et al., 2025b ) , LabBench, OlympiadBench ( He et al., 2024 ) , SciBench ( Wang et al., 2024a ) , SciRIFF, UGPhysics ( Xu et al., 2025 ) , SciEval ( Sun et al., 2024 ) , and SciKnowEval ( Feng et al., 2025 ) , enabling a unified, comprehensive, and reproducible evaluation suite of scientific reasoning capabilities.</blockquote>
+<h4>其余证据（1 条）</h4>
+<table><thead><tr>
+<th>ID</th>
+<th>施引论文</th>
+<th>判定</th>
+<th>正文状态</th>
+<th>原句节选</th>
+</tr></thead><tbody>
+<tr>
+<td>F014</td>
+<td>Environmental sustainability assessment based on accounting information audit</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>In the comparative experiments, we selected four widely recognized benchmark methods—LLM…</td>
+</tr>
+</tbody></table>
 <h3>SMDST · Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks</h3>
-<ul>
-<li>证据数：0；located：0；positive：0</li>
-<li>E 编号：—</li>
-</ul>
+<p>核查 8 篇，finding 证据 0 条：正向 0 条、其余 0 条；正文定位 0 条。本代表作另有 5 条覆盖层证据，见 §5。</p>
 <h2>5. estimation（覆盖层）</h2>
 <p>estimation 只用于覆盖/比例描述，不并入 finding 的正向结论。<code>n_h</code> 取 manifest 的层内选中数；located / unknown / positive 从 estimation 证据行现算。</p>
 <table><thead><tr>
@@ -470,106 +459,116 @@ a { color: #0969da; }
 </tr>
 </tbody></table>
 <p>estimation 证据行 11 条；located 9 条，positive 0 条。unknown 含未定位全文与 unclear/off_topic。</p>
-<h3>estimation 证据明细（仅作覆盖）</h3>
-<h3>C001 · LGESQL · coverage</h3>
-<ul>
-<li>work：LGESQL；层：coverage</li>
-<li>citing_title：A comprehensive evaluation of ChatGPT&#x27;s zero-shot Text-to-SQL capability</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：4 Related Work；version：https://arxiv.org/html/2303.13547</li>
-<li>identity：verified / Philip S. Yu / 0000-0002-3491-5968 / University of Illinois Chicago; Tsinghua University</li>
-</ul>
-<blockquote>On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang et al. (2019) and LGESQL Cao et al. (2021) have achieved excellent results. Since Text-to-SQL is a very complex task involving both user input questions and database structure, the robustness of the model is crucial.</blockquote>
-<h3>C002 · LGESQL · random</h3>
-<ul>
-<li>work：LGESQL；层：random</li>
-<li>citing_title：Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：2 Software Engineering, UC Irvine, CA, USA；version：https://scipublication.com/index.php/JACS/article/download/396/364</li>
-<li>identity：partial / Jacob Ma / — / University of California, Irvine</li>
-</ul>
-<blockquote>RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database structure directly [15], [22].</blockquote>
-<h3>C003 · SciEval · coverage</h3>
-<ul>
-<li>work：SciEval；层：coverage</li>
-<li>citing_title：The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies</li>
-<li>polarity：unclear；impact_type：unclear；text_status：reference_only</li>
-<li>section：—；version：https://www.biorxiv.org/content/biorxiv/early/2024/11/12/2024.11.11.623004.full.pdf</li>
-<li>identity：verified / James Zou / 0000-0001-8880-4764 / Chan Zuckerberg Biohub San Francisco; Stanford University</li>
-</ul>
-<blockquote>（reference_only：只命中参考文献列表，未进入正文）</blockquote>
-<h3>C004 · SciEval · coverage</h3>
-<ul>
-<li>work：SciEval；层：coverage</li>
-<li>citing_title：SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature</li>
-<li>polarity：unclear；impact_type：unclear；text_status：not_cited</li>
-<li>section：—；version：https://arxiv.org/html/2406.07835</li>
-<li>identity：verified / Arman Cohan / 0000-0002-8954-2724 / Yale University; Allen Institute for Artificial Intelligence</li>
-</ul>
-<blockquote>（not_cited：目标文献未被正文引用）</blockquote>
-<h3>C005 · SciEval · coverage</h3>
-<ul>
-<li>work：SciEval；层：coverage</li>
-<li>citing_title：Polymath: A Challenging Multi-modal Mathematical Reasoning Benchmark</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：Appendix A Extended Related Work；version：https://arxiv.org/html/2410.14702</li>
-<li>identity：verified / Chitta R. Baral / 0000-0002-7549-723X / Arizona State University</li>
-</ul>
-<blockquote>Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and science [ 47 , 48 , 112 , 113 , 114 , 16 , 115 , 116 , 117 , 110 ] .</blockquote>
-<h3>C006 · SciEval · coverage</h3>
-<ul>
-<li>work：SciEval；层：coverage</li>
-<li>citing_title：RxnOptBench: Benchmarking LLMs for Reaction-Condition Optimization in Organic Methodology</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：Chemistry LLMs and benchmarks.；version：https://arxiv.org/html/2610.02242</li>
-<li>identity：partial / Conghui He / — / Shanghai Artificial Intelligence Laboratory</li>
-</ul>
-<blockquote>Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] and MMSci-Eval [ 24 ] target scientific tables.</blockquote>
-<h3>C007 · SMDST · coverage</h3>
-<ul>
-<li>work：SMDST；层：coverage</li>
-<li>citing_title：DialMed: A Dataset for Dialogue-based Medication Recommendation</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：Graph Neural Networks.；version：https://arxiv.org/html/2203.07094</li>
-<li>identity：partial / Jian Wu / — / Zhejiang University</li>
-</ul>
-<blockquote>Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utterances, schema graphs, and previous dialogue states for dialogue state tracking.</blockquote>
-<h3>C011 · SMDST · coverage</h3>
-<ul>
-<li>work：SMDST；层：coverage</li>
-<li>citing_title：Contextual Data Augmentation for Task-Oriented Dialog Systems</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：1 Introduction；version：https://arxiv.org/html/2310.10380</li>
-<li>identity：partial / Jing Huang / 0000-0002-3294-5725 / Amazon (United States)</li>
-</ul>
-<blockquote>Task-oriented dialog models form the core technology behind these applications, which understands users’ natural language utterances [ 1 , 2 ] , keeps track of the conversation [ 3 , 4 ] , performs requested tasks (e.g. API calls) [ 5 , 6 ] , and generates appropriate meaningful response to the user [ 7 , 8 ] .</blockquote>
-<h3>C012 · SMDST · coverage</h3>
-<ul>
-<li>work：SMDST；层：coverage</li>
-<li>citing_title：Schema-Guided User Satisfaction Modeling for Task-Oriented Dialogues</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：2 Related Work；version：https://arxiv.org/html/2305.16798</li>
-<li>identity：partial / Gabriella Kazai / 0009-0002-5158-6630 / Amazon (United Kingdom)</li>
-</ul>
-<blockquote>Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2022b ; Ye et al., 2022 ; Su et al., 2022 ; Heck et al., 2020 ; Chen et al., 2020a ; Wu et al., 2019a ; Lei et al., 2018 ; Liu and Lane, 2016 ) and end-to-end methods ( Feng et al., 2022a ; Qin et al., 2020 ; Yang et al., 2020 ; Madotto et al., 2018 ; Yao et al., 2014 ) .</blockquote>
-<h3>C013 · SMDST · coverage</h3>
-<ul>
-<li>work：SMDST；层：coverage</li>
-<li>citing_title：Knowing What You Know: Calibrating Dialogue Belief State Distributions via Ensembles</li>
-<li>polarity：neutral；impact_type：baseline_comparison；text_status：fulltext_located</li>
-<li>section：6 Results；version：https://arxiv.org/html/2010.02586</li>
-<li>identity：partial / Milica Gašić / 0000-0003-0318-9147 / Heinrich Heine University Düsseldorf</li>
-</ul>
-<blockquote>Here we see that we outperform the best performing belief tracker but the state-of-the-art (SOTA) state trackers Heck et al. (2020) ; Chen et al. (2020) ; Hosseini-Asl et al. (2020) have a significantly higher JGA.</blockquote>
-<h3>C014 · SMDST · coverage</h3>
-<ul>
-<li>work：SMDST；层：coverage</li>
-<li>citing_title：GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking</li>
-<li>polarity：neutral；impact_type：background_mention；text_status：fulltext_located</li>
-<li>section：Related work；version：https://arxiv.org/html/2605.04449</li>
-<li>identity：partial / Iman Abbasnejad / 0009-0005-6987-5803 / Amazon (United States)</li>
-</ul>
-<blockquote>Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined ontologies that cannot dynamic dialogue evolution.</blockquote>
+<h4>estimation 证据明细（仅作覆盖）</h4>
+<table><thead><tr>
+<th>ID</th>
+<th>代表作</th>
+<th>层</th>
+<th>施引论文</th>
+<th>判定</th>
+<th>正文状态</th>
+<th>原句节选</th>
+</tr></thead><tbody>
+<tr>
+<td>C001</td>
+<td>LGESQL</td>
+<td>coverage</td>
+<td>A comprehensive evaluation of ChatGPT&#x27;s zero-shot Text-to-SQL capability</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>On the classic Spider dataset Yu et al. (2018) , many classic works such as RatSQL Wang…</td>
+</tr>
+<tr>
+<td>C002</td>
+<td>LGESQL</td>
+<td>random</td>
+<td>Self-Correcting Text-to-SQL Agent with Error Feedback: A Reproducible Closed-Loop Evaluation on Compact Executable SQLite Benchmarks</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>RAT-SQL, LGESQL, and related graph encoders improve schema linking by encoding database…</td>
+</tr>
+<tr>
+<td>C003</td>
+<td>SciEval</td>
+<td>coverage</td>
+<td>The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies</td>
+<td>未判定 / 未判定</td>
+<td>仅参考文献</td>
+<td>（reference_only：只命中参考文献列表，未进入正文）</td>
+</tr>
+<tr>
+<td>C004</td>
+<td>SciEval</td>
+<td>coverage</td>
+<td>SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature</td>
+<td>未判定 / 未判定</td>
+<td>正文未引用</td>
+<td>（not_cited：目标文献未被正文引用）</td>
+</tr>
+<tr>
+<td>C005</td>
+<td>SciEval</td>
+<td>coverage</td>
+<td>Polymath: A Challenging Multi-modal Mathematical Reasoning Benchmark</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Prior work has evaluated their text-based abilities in QA, math, medicine, coding, and s…</td>
+</tr>
+<tr>
+<td>C006</td>
+<td>SciEval</td>
+<td>coverage</td>
+<td>RxnOptBench: Benchmarking LLMs for Reaction-Condition Optimization in Organic Methodology</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Broader suites [ 13 , 21 , 22 ] probe curriculum-level reasoning, and ChemTable [ 23 ] a…</td>
+</tr>
+<tr>
+<td>C007</td>
+<td>SMDST</td>
+<td>coverage</td>
+<td>DialMed: A Dataset for Dialogue-based Medication Recommendation</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Chen et al. (2020) used Graph attention and recurrent GAT to fully encode dialogue utter…</td>
+</tr>
+<tr>
+<td>C011</td>
+<td>SMDST</td>
+<td>coverage</td>
+<td>Contextual Data Augmentation for Task-Oriented Dialog Systems</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Task-oriented dialog models form the core technology behind these applications, which un…</td>
+</tr>
+<tr>
+<td>C012</td>
+<td>SMDST</td>
+<td>coverage</td>
+<td>Schema-Guided User Satisfaction Modeling for Task-Oriented Dialogues</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Task-oriented dialogue systems can be divided into module-based methods ( Feng et al., 2…</td>
+</tr>
+<tr>
+<td>C013</td>
+<td>SMDST</td>
+<td>coverage</td>
+<td>Knowing What You Know: Calibrating Dialogue Belief State Distributions via Ensembles</td>
+<td>基线对比 / 中性</td>
+<td>正文已定位</td>
+<td>Here we see that we outperform the best performing belief tracker but the state-of-the-a…</td>
+</tr>
+<tr>
+<td>C014</td>
+<td>SMDST</td>
+<td>coverage</td>
+<td>GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking</td>
+<td>背景提及 / 中性</td>
+<td>正文已定位</td>
+<td>Existing graph-based DST methods ( Chen et al. 2020 ) often rely on static, predefined o…</td>
+</tr>
+</tbody></table>
 <h2>6. 全文源</h2>
 <p>以下计数全部从 <code>fulltext_sources.json</code> 的 <code>citing_papers</code> 现算；每篇选中施引论文一行，状态与全文源互不混淆。</p>
 <table><thead><tr>
@@ -677,13 +676,14 @@ a { color: #0969da; }
 <ul>
 <li>全文源限制：IEEE Xplore / ACM DL / T&amp;F 等出版社付费墙的登录全文不抓、不绕过；本次 paywalled 3 条（按全文源计）。</li>
 <li>全文覆盖状态：located 22/30，context_only 2 条，not_cited 2 条，reference_only 1 条，Crossref-only 1 条，其他/未知 0 条。全文不可得首先是覆盖问题，不等于「没有引用」。</li>
-<li>G1 不是 human gold：positive 标签来自规则 + 审计员候选标签，不能当独立人工 gold；报告同时保留 finding 与 estimation 的原始计数。</li>
+<li>LLM 标签不是 human gold：正向来自 LLM 逐条判定加确定性守卫，不是独立人工标注；高置信指 confidence=high 且不是规则回退。</li>
 <li>样本量：selected 30 条，证据行 27 条（finding 16 + estimation 11）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。</li>
 <li>别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 not_run，命中 0。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。</li>
 </ul>
 <h2>9. 复现</h2>
-<pre><code>PYTHONUTF8=1 python run_input_only.py --input configs/input_chenlu.json --out-dir out/phaseG_llm/chenlu --offline
-PYTHONUTF8=1 python run_input_only.py --out-dir out/phaseG_llm/chenlu --render-only</code></pre>
+<pre><code>PYTHONUTF8=1 python run_llm_system.py --scholars chenlu --out-dir out/phaseG_llm/chenlu --cache-only
+PYTHONUTF8=1 python -m dual_review.evaluate
+PYTHONUTF8=1 python ui_demo/build_data.py</code></pre>
 <table><thead><tr>
 <th>项</th>
 <th>值</th>
@@ -706,13 +706,9 @@ PYTHONUTF8=1 python run_input_only.py --out-dir out/phaseG_llm/chenlu --render-o
 </tr>
 <tr>
 <td>产物</td>
-<td>report.md / report.html / evidence_finding.json / evidence_estimation.json / run_manifest.json / run_log.jsonl / fulltext_sources.json</td>
-</tr>
-<tr>
-<td>pipeline 原始报告</td>
-<td>out/phaseG_llm/chenlu/report_pipeline.md（保留，不拼进本报告）</td>
+<td>report.md / report.html / evidence_finding.json / evidence_estimation.json / run_manifest.json / llm_metrics.json / fulltext_sources.json</td>
 </tr>
 </tbody></table>
-<p>复现命令只读缓存（<code>--offline</code>）；<code>--render-only</code> 只重渲染报告，不改 evidence / frames / screen_rows。</p>
+<p><code>--cache-only</code> 只回放本地 LLM 缓存，不发起网络请求，也不读取审计标签。</p>
 </body>
 </html>
