@@ -48,6 +48,25 @@ Token 只传给本次运行的子进程，不写入页面数据或日志。缺�
 | 双模型审核 | 主方案与 SciBERT 预测对照，默认显示分歧，可排除训练论文并导出 |
 | 联合判断 | 206 篇施引论文的正文/表格证据、模型预测与 AI 参考 |
 | 决策回放 | 共同作者补查和停止案例 |
+| ReAct 回放 | `agent_demo.html`：Thought → Action → Observation 工具调用轨迹 |
+
+## ReAct 工具调用演示
+
+除了确定性流水线，仓库还带一个 ReAct 控制器 `agent_loop.py`：把已有阶段封装为工具，模型每步按 `Thought → Action → Observation` 决定下一步查什么，直到 `Finish`。
+
+- `ui_demo/agent_demo.html`：离线自包含回放页，含 4 条 trace（F047 共同作者核验、MAGIC-TTS 表格补判的 LLM 版本和离线脚本基线）；双击打开即可。
+- `docs/agent_runs/`：每条 trace 的 JSON 和 Markdown 记录，含每步 `thought / action / action_input / observation`。
+- `agent_loop.py`：工具清单包括 `get_overview`、`find_evidence`、`get_evidence`、`get_identity`、`get_coauthor_review`、`get_joint_review`、`get_dual_review`、`request_human_review`、`finish`。
+- 控制器支持 `--controller llm`（读取 `ANTHROPIC_*` 环境变量，缓存优先，不写密钥）和 `--controller scripted`（离线确定性基线）。
+
+```bash
+PYTHONUTF8=1 python agent_loop.py --task f047 --controller scripted
+PYTHONUTF8=1 python agent_loop.py --task magic --controller llm --out docs/agent_runs/magic_llm.json
+PYTHONUTF8=1 python build_agent_demo.py
+PYTHONUTF8=1 python -m pytest tests/test_agent_loop.py -q
+```
+
+工具底层复用现有证据表、共同作者补查与联合规则；控制器只决定调用顺序、停止条件和是否转人工复核，不直接改写证据。
 
 ## 方法
 
@@ -127,13 +146,17 @@ python -m dual_review.train_head --features joint_data/features.npz --inputs joi
 
 ## 限制
 
+完整清单见 [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md)，要点：
+
 - 参考标签为 AI 代理，不是人工 gold；样本少且规则开发时看过本批错例，评估分数只能作开发对照。
-- 表格解析依赖文本顺序和小数格式，可能遗漏跨页表、图像表、缩写行，或把相邻行判为同一表。
-- 全文覆盖受付费墙影响；VDCNN 的定位率明显低于 F5-TTS。
-- 当前 UI、实时入口与联合补判按俞凯快照配置；核心调研管线可处理其他学者，但界面不是多学者成品。
-- 本地文献缓存是带 `fetched_at` 的静态快照（cache-first，无 TTL）；要更新需清缓存或换输出目录重跑。
-- SciBERT 原 `classifier.npz` 的训练集 68 条只保留了 id/标题，逐条标签未入库，不能从仓库一键复现原头权重；`dual_review/train_head.py` 给出同样的拟合流程。
-- 方法采用与模型/资源复用的边界仍有分歧；所有分歧和补判进入复核，不自动改写原判。
+- LLM 判定只看最多 3 个候选窗口 + 最多 1600 字符段落，看不到目标摘要/全文；方法采用 vs 资源复用的边界仍有分歧。
+- SciBERT 是冻结编码器 + 三个线性头；原 `classifier.npz` 的训练集 68 条只保留了 id/标题，逐条标签未入库，`train_head.py` 给出同样拟合流程但不能一键复现原权重。
+- 表格解析依赖文本顺序与小数格式，可能漏跨页表、图像表、缩写行或误并相邻行；联合规则只覆盖三篇代表作。
+- 全文覆盖受付费墙影响：整体定位率 83.7%，VDCNN 约 25%；`0 正向` 不等于没有影响。
+- 当前 UI、实时入口与联合补判按俞凯快照配置；核心管线可处理其他学者，但界面不是多学者成品。
+- 本地文献缓存是带 `fetched_at` 的静态快照（cache-first、无 TTL、无定时刷新）；要更新需清缓存或换输出目录重跑。
+- 没有跨学者「影响力库」数据库；只有引用证据库（JSON 证据 + 工作台证据库页）。
+- `agent_loop.py` 是已有确定性阶段的 ReAct 外壳，工具只读现有快照与补查/联合记录，不改变主结果数字。
 
 ## 许可
 
