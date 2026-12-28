@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""构建俞凯的调研快照及独立五折实验视图。"""
+"""构建三位老师的调研快照、双模型审核、联合判断与 ReAct 回放视图。"""
 from __future__ import annotations
 
 import json
@@ -16,7 +16,38 @@ UI = ROOT / "ui_demo"
 sys.path.insert(0, str(ROOT))
 from dual_review import compare, save, summary as dual_summary
 
-SCHOLARS = [("kaiyu", "俞凯", "上海交通大学")]
+SCHOLARS = [
+    ("chenlu", "陈露", "上海交通大学"),
+    ("kaiyu", "俞凯", "上海交通大学"),
+    ("wangrui", "王瑞", "上海交通大学"),
+]
+
+
+def agent_runs() -> list[dict]:
+    """Load saved ReAct traces (docs/agent_runs/*.json) for the workbench ReAct page."""
+    folder = ROOT / "docs" / "agent_runs"
+    labels = {
+        "f047_llm": ("F047 · Gales 共同作者核验", "llm"),
+        "magic_llm": ("MAGIC-TTS · 表格补判与复核", "llm"),
+        "f047_scripted": ("F047 · 离线脚本基线", "scripted"),
+        "magic_scripted": ("MAGIC-TTS · 离线脚本基线", "scripted"),
+    }
+    order = ["f047_llm", "magic_llm", "f047_scripted", "magic_scripted"]
+    files = {p.stem: p for p in sorted(folder.glob("*.json"))} if folder.exists() else {}
+    ordered = [files[k] for k in order if k in files] + [files[k] for k in sorted(files) if k not in order]
+    runs: list[dict] = []
+    for path in ordered:
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        doc["id"] = path.stem
+        title, controller = labels.get(path.stem, (path.stem, doc.get("controller")))
+        doc["short_title"] = title
+        if controller:
+            doc["controller"] = controller
+        runs.append(doc)
+    return runs
 def read_json(path: Path, default=None):
     if not path.exists():
         return default
@@ -278,6 +309,7 @@ def main() -> int:
     payload = {
         "dual": dual,
         "joint": joint,
+        "agent": {"runs": agent_runs()},
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source": "out/phaseG_llm",
         "runs": runs,
@@ -309,6 +341,16 @@ def main() -> int:
         '<script>' + (UI / "joint.js").read_text(encoding="utf8") + '</script>').replace(
         '<link rel="stylesheet" href="joint.css">',
         '<style>' + (UI / "joint.css").read_text(encoding="utf8") + '</style>')
+    if (UI / "react.css").exists():
+        standalone = standalone.replace(
+            '<link rel="stylesheet" href="react.css">',
+            "<style>" + (UI / "react.css").read_text(encoding="utf-8") + "</style>",
+        )
+    if (UI / "react.js").exists():
+        standalone = standalone.replace(
+            '<script src="react.js"></script>',
+            "<script>" + (UI / "react.js").read_text(encoding="utf-8") + "</script>",
+        )
     (UI / "standalone.html").write_text(standalone, encoding="utf-8")
     (OUT.parent / "dual_review" / "双模型审核.html").write_text(
         standalone.replace('show(location.hash==="#joint"?"joint":location.hash==="#dual"?"dual":"home");', 'show("dual");'),

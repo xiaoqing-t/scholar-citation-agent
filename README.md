@@ -48,13 +48,13 @@ Token 只传给本次运行的子进程，不写入页面数据或日志。缺�
 | 双模型审核 | 主方案与 SciBERT 预测对照，默认显示分歧，可排除训练论文并导出 |
 | 联合判断 | 206 篇施引论文的正文/表格证据、模型预测与 AI 参考 |
 | 决策回放 | 共同作者补查和停止案例 |
-| ReAct 回放 | `agent_demo.html`：Thought → Action → Observation 工具调用轨迹 |
+| ReAct 回放 | 工作台内置页：Thought → Action → Observation 工具调用轨迹（4 条 trace，可选 LLM/脚本基线） |
 
 ## ReAct 工具调用演示
 
 除了确定性流水线，仓库还带一个 ReAct 控制器 `agent_loop.py`：把已有阶段封装为工具，模型每步按 `Thought → Action → Observation` 决定下一步查什么，直到 `Finish`。
 
-- `ui_demo/agent_demo.html`：离线自包含回放页，含 4 条 trace（F047 共同作者核验、MAGIC-TTS 表格补判的 LLM 版本和离线脚本基线）；双击打开即可。
+- 工作台 `ui_demo/standalone.html` 的「ReAct 回放」页：内置 4 条 trace（F047 共同作者核验、MAGIC-TTS 表格补判的 LLM 版本和离线脚本基线）；同时保留独立页面 `ui_demo/agent_demo.html`。
 - `docs/agent_runs/`：每条 trace 的 JSON 和 Markdown 记录，含每步 `thought / action / action_input / observation`。
 - `agent_loop.py`：工具清单包括 `get_overview`、`find_evidence`、`get_evidence`、`get_identity`、`get_coauthor_review`、`get_joint_review`、`get_dual_review`、`request_human_review`、`finish`。
 - 控制器支持 `--controller llm`（读取 `ANTHROPIC_*` 环境变量，缓存优先，不写密钥）和 `--controller scripted`（离线确定性基线）。
@@ -157,7 +157,7 @@ python -m dual_review.train_head --features joint_data/features.npz --inputs joi
 - SciBERT 是冻结编码器 + 三个线性头；原 `classifier.npz` 的训练集 68 条只保留了 id/标题，逐条标签未入库，`train_head.py` 给出同样拟合流程但不能一键复现原权重。
 - 表格解析依赖文本顺序与小数格式，可能漏跨页表、图像表、缩写行或误并相邻行；联合规则只覆盖三篇代表作。
 - 全文覆盖受付费墙影响：整体定位率 83.7%，VDCNN 约 25%；`0 正向` 不等于没有影响。
-- 当前 UI、实时入口与联合补判按俞凯快照配置；核心管线可处理其他学者，但界面不是多学者成品。
+- 工作台快照已支持陈露 / 俞凯 / 王瑞三位老师切换（总览 221 条证据、证据库按学者筛选、双模型审核按学者筛选）；实时新建入口与联合补判仍只支持俞凯快照。
 - 本地文献缓存默认是带 `fetched_at` 的静态快照（cache-first、无 TTL）；已支持可选 `--cache-ttl-days` 与环境变量 `CITATION_CACHE_TTL_DAYS`，以及 `--refresh-cache` / `CITATION_REFRESH_CACHE=1` 强制刷新；没有定时任务。
 - 没有跨学者「影响力库」数据库；只有引用证据库（JSON 证据 + 工作台证据库页）。
 - `agent_loop.py` 是已有确定性阶段的 ReAct 外壳，工具只读现有快照与补查/联合记录，不改变主结果数字。

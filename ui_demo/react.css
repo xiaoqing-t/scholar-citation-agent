@@ -1,0 +1,32 @@
+/* ReAct trace page inside the workbench */
+.rx-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:16px;align-items:start}
+.rx-side{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:10px;position:sticky;top:16px}
+.rx-side h2{font-size:12px;color:#64748b;margin:4px 6px 8px;font-weight:600}
+.rx-run{display:block;width:100%;text-align:left;border:1px solid transparent;background:#f8fafc;border-radius:9px;padding:9px 10px;margin-bottom:7px;cursor:pointer;font:inherit;color:#1e293b}
+.rx-run:hover{background:#eef2ff}
+.rx-run[aria-pressed="true"]{border-color:#93c5fd;background:#eff6ff}
+.rx-run b{display:block;font-size:12.5px;margin-bottom:2px}
+.rx-run span{font-size:11px;color:#64748b}
+.rx-head{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px 18px;margin-bottom:12px}
+.rx-head h2{margin:0 0 6px;font-size:16px}
+.rx-chips{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}
+.rx-chip{font-size:11.5px;border-radius:999px;padding:2px 9px;background:#eef2ff;color:#3730a3}
+.rx-chip.teal{background:#ccfbf1;color:#115e59}
+.rx-chip.amber{background:#fef3c7;color:#92400e}
+.rx-task{color:#334155;line-height:1.65;margin:6px 0 0;font-size:13px}
+.rx-step{background:#fff;border:1px solid #e2e8f0;border-radius:12px;margin-bottom:10px;overflow:hidden;box-shadow:0 2px 6px rgba(15,23,42,.04)}
+.rx-step .rx-bar{display:flex;align-items:center;gap:9px;padding:8px 13px;background:#f8fafc;border-bottom:1px solid #e2e8f0;font-size:12px;color:#64748b}
+.rx-num{background:#1d4ed8;color:#fff;border-radius:999px;width:21px;height:21px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:12px}
+.rx-step.finish .rx-num{background:#0f766e}
+.rx-step .rx-body{padding:12px 15px}
+.rx-row{margin-bottom:9px}
+.rx-row:last-child{margin-bottom:0}
+.rx-label{font-size:10.5px;font-weight:700;letter-spacing:.05em;color:#64748b;margin-bottom:3px}
+.rx-thought{line-height:1.65;font-size:13px}
+.rx-action{display:inline-block;background:#1e293b;color:#fff;border-radius:6px;padding:2px 8px;font-family:Consolas,monospace;font-size:12px}
+.rx-args{color:#475569;font-family:Consolas,monospace;font-size:11.5px;word-break:break-all;margin-left:5px}
+pre.rx-obs{margin:0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:9px 11px;white-space:pre-wrap;word-break:break-word;font-size:11.5px;line-height:1.5;max-height:230px;overflow:auto}
+.rx-answer{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:14px 16px;line-height:1.75;white-space:pre-wrap;font-size:13px}
+.rx-review{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:9px 13px;margin-top:9px;color:#78350f;font-size:12.5px;line-height:1.6}
+.rx-empty{background:#fff;border:1px dashed #cbd5e1;border-radius:12px;padding:20px;color:#64748b}
+@media(max-width:900px){.rx-layout{grid-template-columns:1fr}.rx-side{position:static}}

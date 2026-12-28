@@ -37,6 +37,7 @@ function show(p){
  if(p==="home") home(runFocus);
  if(p==="library") library();
  if(p==="story") story();
+ if(p==="react") reactView();
  if(p==="dual") dualView();
  if(p==="joint") jointView();
  window.scrollTo(0,0);
@@ -45,7 +46,7 @@ function clearRunTimer(){if(runTimer){clearInterval(runTimer);runTimer=null}}
 function start(){
  clearRunTimer(); runDone=false; runStage=0;
  const example=activeRun||DATA.runs[0], liveMode=location.protocol==="http:"||location.protocol==="https:";
- main.innerHTML=`<div class="heading"><div><h1>新建调研</h1><p>俞凯 · 上海交通大学　/　使用已保存的施引证据。</p></div>${badge(liveMode?"实时服务已连接":"本地快照演示",liveMode?"ok":"")}</div>
+ main.innerHTML=`<div class="heading"><div><h1>新建调研</h1><p>${groups.map(g=>esc(g.label)).join(" / ")} · 上海交通大学　/　使用已保存的施引证据；实时入口目前仅支持俞凯。</p></div>${badge(liveMode?"实时服务已连接":"本地快照演示",liveMode?"ok":"")}</div>
  <div class="startgrid">
   <form id="startForm" class="startcard">
    <div class="sectionTitle"><h2>调研对象</h2><small>固定调研对象</small></div>
@@ -254,7 +255,7 @@ function home(focus=""){
  });
  const confirmed=nums[4], positive=nums[3], down=count("needs_human");
  const angle=n=>360*n/(positive||1);
- main.innerHTML=`<div class="heading"><div><h1>俞凯 · 学术影响力总览</h1><p>上海交通大学　/　${groups.reduce((n,g)=>n+g.works.length,0)} 项代表作记录　/　${rows.length} 条引用证据</p></div>
+ main.innerHTML=`<div class="heading"><div><h1>${groups.map(g=>esc(g.label)).join(" / ")} · 学术影响力总览</h1><p>${esc(groups[0]?.scholar?.institution||"上海交通大学")}　/　${groups.reduce((n,g)=>n+g.works.length,0)} 项代表作记录　/　${rows.length} 条引用证据</p></div>
  <button class="primary" data-go="all">浏览全部证据　→</button></div>
  ${focusRun?`<div class="focusbar"><span>本次调研完成</span><b>${esc(focusRun.label)}</b><em>${focusRun.stats.selected} 条选样 · ${focusRun.stats.located} 条正文 · ${focusRun.stats.positive} 条正向 · ${focusRun.stats.confirmed} 条确认</em><button data-go="all" data-group="${esc(focusRun.id)}">查看证据　→</button></div>`:""}
  ${jointBanner()}
@@ -293,10 +294,14 @@ function compareRow(g,s,w){
 function library(){
  main.innerHTML=`<div class="heading"><h1>引用证据库</h1><button class="text" data-go="all">重置筛选 ↻</button></div>
  <div class="tools"><input type="search" id="q" value="${esc(query)}" aria-label="搜索" placeholder="搜索编号、论文、作者或原句">
+ <select id="scholar" aria-label="学者"></select>
  <select id="work" aria-label="代表作"><option value="">全部代表作</option></select>
  <select id="filter" aria-label="核查状态"></select></div>
  <div class="panes"><section class="results"><div class="sectionTitle"><h2 id="total" aria-live="polite"></h2><small>按原始记录排列</small></div><div id="list"></div></section>
  <section id="detail"></section></div>`;
+ $("#scholar").innerHTML='<option value="">全部学者</option>'+groups.map(g=>`<option value="${esc(g.id)}">${esc(g.label)}</option>`).join("");
+ $("#scholar").value=group;
+ $("#scholar").onchange=e=>{group=e.target.value;work="";updateWorks();list()};
  $("#work").onchange=e=>{work=e.target.value;list()};
  $("#filter").onchange=e=>{filter=e.target.value;list()};
  $("#q").oninput=e=>{query=e.target.value;list()};
@@ -432,5 +437,5 @@ document.addEventListener("keydown",e=>{
 });
 $("#fs").hidden=!document.fullscreenEnabled;
 $("#fs").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-$("footer").textContent="俞凯调研　·　共同署名不代表个人评价。　·　"+DATA.source+"　·　生成于 "+DATA.generated_at.slice(0,10);
+$("footer").textContent=groups.map(g=>g.label).join(" / ")+" 调研　·　共同署名不代表个人评价。　·　"+DATA.source+"　·　生成于 "+DATA.generated_at.slice(0,10);
 show(location.hash==="#joint"?"joint":location.hash==="#dual"?"dual":"home");
