@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from collections import Counter
@@ -3161,7 +3162,22 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
     parser.add_argument("--cache-dir", default="cache")
     parser.add_argument("--demo-cache", default="../scholar_cite_agent_v2/cache")
+    parser.add_argument(
+        "--cache-ttl-days",
+        type=float,
+        default=None,
+        help="缓存最长有效期（天）；0=永不过期；也可用环境变量 CITATION_CACHE_TTL_DAYS",
+    )
+    parser.add_argument(
+        "--refresh-cache",
+        action="store_true",
+        help="跳过已有缓存强制重新抓取；也可用环境变量 CITATION_REFRESH_CACHE=1",
+    )
     args = parser.parse_args(argv)
+    if args.cache_ttl_days is not None:
+        os.environ["CITATION_CACHE_TTL_DAYS"] = str(args.cache_ttl_days)
+    if args.refresh_cache:
+        os.environ["CITATION_REFRESH_CACHE"] = "1"
 
     out_dir = Path(args.out_dir)
     if not out_dir.is_absolute():

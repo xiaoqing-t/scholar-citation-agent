@@ -13,8 +13,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Tuple
 
@@ -84,6 +85,8 @@ class CacheStore:
         openalex_min_interval_sec: float = 0.2,
         fulltext_min_interval_sec: float = 0.3,
         max_fulltext_downloads: int = 30,
+        cache_ttl_days: Optional[float] = None,
+        refresh_cache: Optional[bool] = None,
     ) -> None:
         self.v3_dir = Path(v3_dir)
         self.demo_dir = Path(demo_dir) if demo_dir else None
@@ -97,6 +100,20 @@ class CacheStore:
         self.mailto = mailto
         self.unpaywall_email = unpaywall_email
         self.max_fulltext_downloads = max_fulltext_downloads
+        if cache_ttl_days is None:
+            try:
+                cache_ttl_days = float(os.environ.get("CITATION_CACHE_TTL_DAYS") or 0)
+            except (TypeError, ValueError):
+                cache_ttl_days = 0.0
+        self.cache_ttl_days = max(0.0, float(cache_ttl_days or 0.0))
+        if refresh_cache is None:
+            refresh_cache = str(os.environ.get("CITATION_REFRESH_CACHE") or "").strip().lower() in (
+                "1",
+                "true",
+                "yes",
+                "on",
+            )
+        self.refresh_cache = bool(refresh_cache)
         self.gap = {
             "s2": s2_min_interval_sec,
             "openalex": openalex_min_interval_sec,
@@ -131,6 +148,22 @@ class CacheStore:
             {"cache_hits": 0, "network_requests": 0, "retries": 0, "429": 0},
         )
         bucket[key] = bucket.get(key, 0) + delta
+
+    def _meta_fresh(self, meta: Optional[Dict[str, Any]]) -> bool:
+        """TTL 检查：cache_ttl_days<=0 表示永不过期；缺少 fetched_at 视为新鲜。"""
+        if self.cache_ttl_days <= 0:
+            return True
+        raw = str((meta or {}).get("fetched_at") or "").strip()
+        if not raw:
+            return True
+        try:
+            fetched = datetime.fromisoformat(raw)
+        except ValueError:
+            return True
+        if fetched.tzinfo is None:
+            fetched = fetched.replace(tzinfo=timezone.utc)
+        age = datetime.now(timezone.utc) - fetched
+        return age <= timedelta(days=self.cache_ttl_days)
 
     def _throttle(self, source: str) -> None:
         gap = self.gap.get(source, 0.2)
@@ -169,7 +202,9 @@ class CacheStore:
         filename = f"{source}_{key}.json"
         url = BASES[source] + path
 
-        candidates = [] if force_refresh else list(self._json_candidates(filename))
+        candidates = (
+            [] if (force_refresh or self.refresh_cache) else list(self._json_candidates(filename))
+        )
         for candidate in candidates:
             if candidate.exists():
                 try:
@@ -178,6 +213,16 @@ class CacheStore:
                     continue
                 meta = dict(rec.get("meta") or {})
                 meta.setdefault("url", url)
+                if not self._meta_fresh(meta):
+                    self._log(
+                        "cache_stale",
+                        source=source,
+                        url=url,
+                        cache=str(candidate),
+                        fetched_at=meta.get("fetched_at"),
+                        ttl_days=self.cache_ttl_days,
+                    )
+                    continue
                 self.stats["cache_hits"] += 1
                 self._stat(source, "cache_hits")
                 self._log(
@@ -314,6 +359,8 @@ class CacheStore:
             raw_candidates.append(self.demo_dir / "fulltext" / raw_name)
             meta_candidates.append(self.demo_dir / "fulltext_meta" / meta_name)
 
+        if self.refresh_cache:
+            raw_candidates = []
         for raw_path in raw_candidates:
             if not raw_path.exists():
                 continue
@@ -328,6 +375,16 @@ class CacheStore:
                 meta = {}
             meta.setdefault("url", url)
             meta.setdefault("kind", kind)
+            if not self._meta_fresh(meta):
+                self._log(
+                    "cache_stale",
+                    source="fulltext",
+                    url=url,
+                    cache=str(raw_path),
+                    fetched_at=meta.get("fetched_at"),
+                    ttl_days=self.cache_ttl_days,
+                )
+                continue
             self.stats["cache_hits"] += 1
             self._stat("fulltext", "cache_hits")
             self._log(

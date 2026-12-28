@@ -119,18 +119,22 @@ python ui_demo/build_data.py
 # 缓存回放智能体、生成报告并运行测试
 python -m pip install -r requirements.txt pytest
 python replay_dual.py
-python -m pytest dual_review/test_joint.py dual_review/test_dual_review.py dual_review/test_table_context_v33.py tests/test_recheck.py -q
+python -m pytest dual_review/test_joint.py dual_review/test_dual_review.py dual_review/test_table_context_v33.py tests/test_recheck.py tests/test_agent_loop.py tests/test_cache_ttl.py -q
 
 # 共同作者补查：离线重放 identity_cache（0 次网络请求）
 python -m prestige.recheck --root out/phaseF --offline --budget 0
 # 需要访问公开来源时去掉 --offline；--audit 可指定复核标签文件
+
+# 缓存更新（可选）：超过 7 天视为过期，或强制刷新全部缓存
+python run_input_only.py --input configs/input_kaiyu.json --out-dir out/run_kaiyu --cache-ttl-days 7
+python run_input_only.py --input configs/input_kaiyu.json --out-dir out/run_kaiyu --refresh-cache
 
 # SciBERT 三头线性分类器训练（给定带 A/B/R 标签的特征文件）
 python -m pip install -r joint_data/requirements.txt
 python -m dual_review.train_head --features joint_data/features.npz --inputs joint_data/inputs.json --out dual_review/head_demo.npz
 ```
 
-`python ui_demo/live_server.py` 启动后访问 `http://127.0.0.1:8765/` 可重新运行现有调研证据。新引文需要配置 `SCIBERT_HOME` 和 `SCIBERT_PYTHON`；模型目录需包含 `model/`，分类头为仓库中的 `dual_review/classifier.npz`。缺少模型时保留原判并显示不可用。
+`python run_llm_system.py --src-dir <run_input_only 输出目录> --out-dir <LLM 输出目录> --scholars kaiyu` 可把从零跑出的定位证据送入 LLM 直出阶段；`python ui_demo/live_server.py` 启动后访问 `http://127.0.0.1:8765/` 可重新运行现有调研证据。新引文需要配置 `SCIBERT_HOME` 和 `SCIBERT_PYTHON`；模型目录需包含 `model/`，分类头为仓库中的 `dual_review/classifier.npz`。缺少模型时保留原判并显示不可用。
 
 ## 数据与输出
 
@@ -154,7 +158,7 @@ python -m dual_review.train_head --features joint_data/features.npz --inputs joi
 - 表格解析依赖文本顺序与小数格式，可能漏跨页表、图像表、缩写行或误并相邻行；联合规则只覆盖三篇代表作。
 - 全文覆盖受付费墙影响：整体定位率 83.7%，VDCNN 约 25%；`0 正向` 不等于没有影响。
 - 当前 UI、实时入口与联合补判按俞凯快照配置；核心管线可处理其他学者，但界面不是多学者成品。
-- 本地文献缓存是带 `fetched_at` 的静态快照（cache-first、无 TTL、无定时刷新）；要更新需清缓存或换输出目录重跑。
+- 本地文献缓存默认是带 `fetched_at` 的静态快照（cache-first、无 TTL）；已支持可选 `--cache-ttl-days` 与环境变量 `CITATION_CACHE_TTL_DAYS`，以及 `--refresh-cache` / `CITATION_REFRESH_CACHE=1` 强制刷新；没有定时任务。
 - 没有跨学者「影响力库」数据库；只有引用证据库（JSON 证据 + 工作台证据库页）。
 - `agent_loop.py` 是已有确定性阶段的 ReAct 外壳，工具只读现有快照与补查/联合记录，不改变主结果数字。
 

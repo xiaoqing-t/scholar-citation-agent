@@ -48,10 +48,13 @@
 ## 5. 本地缓存是静态快照
 
 - cache-first：v3 cache → demo cache（只读）→ 网络 → 写回 v3 cache；
-- 没有 TTL、没有定时刷新、没有 ETag 条件请求、没有 CLI 一键刷新；
-- 每个缓存记录带 `fetched_at`；LLM 结果按 `model + prompt_sha256` 缓存回放；
-- 有异常触发的兜底：S2 429/空缓存强制刷新一次、OpenAlex cites 降级、OpenAlex 429 熔断、全文多源降级、LLM JSON 重试/修复；
-- 更新策略：手动删除 `cache/` 对应条目或换输出目录重跑；这属于一次性调研快照，不是持续监测系统。
+- 默认无 TTL、无定时刷新、没有 ETag 条件请求；每个缓存记录带 `fetched_at`；LLM 结果按 `model + prompt_sha256` 缓存回放；
+- **2026-12-28 新增可选更新机制**：
+  - `--cache-ttl-days N`（或环境变量 `CITATION_CACHE_TTL_DAYS=N`）：超过 N 天的 JSON/全文缓存视为过期，重新抓取并写回；
+  - `--refresh-cache`（或 `CITATION_REFRESH_CACHE=1`）：本次运行跳过已有缓存，强制重新抓取；
+  - 默认值 0 保持原有快照回放行为；没有定时任务或增量同步；
+- 仍有异常触发的兜底：S2 429/空缓存强制刷新一次、OpenAlex cites 降级、OpenAlex 429 熔断、全文多源降级、LLM JSON 重试/修复；
+- 这仍属于一次性调研快照，不是持续监测系统；要定时更新需外部调度器反复调用带 TTL/刷新参数的运行。
 
 ## 6. 全文覆盖与付费墙
 
