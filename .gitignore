@@ -1,7 +1,13 @@
 # runtime data — never commit
 cache/
-out/
+out/*
+# minimal Phase F evidence for offline coauthor replay (config + evidence + audit labels)
+!out/phaseF/
+!out/phaseF/**
 identity_cache/
+# curated coauthor verification excerpts (19 files, ~548K) are tracked for offline replay
+!identity_cache/
+!identity_cache/*.json
 probes/
 dist/
 *.zip

@@ -1,0 +1,872 @@
+{
+ "url": "https://hai.stanford.edu/sitemap.xml",
+ "sha256": "85b0e51a9593fd904f2695e0204f0c2f4b7c52d605de3839c94b0e77cc38be1d",
+ "retrieved": "2026-12-13T07:27:49.191302+00:00",
+ "facts": [
+  {
+   "name": "Ahmad Rushdi",
+   "url": "https://hai.stanford.edu/people/ahmad-rushdi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Amar Venugopal",
+   "url": "https://hai.stanford.edu/people/amar-venugopal",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Amy Zegart",
+   "url": "https://hai.stanford.edu/people/amy-zegart",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Andy Haupt",
+   "url": "https://hai.stanford.edu/people/andy-haupt",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Angel Wazin",
+   "url": "https://hai.stanford.edu/people/angel-wazin",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Angele Christin",
+   "url": "https://hai.stanford.edu/people/angele-christin",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Angie Chan Geiger",
+   "url": "https://hai.stanford.edu/people/angie-chan-geiger",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Anh Le",
+   "url": "https://hai.stanford.edu/people/anh-le",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Anna Thomas",
+   "url": "https://hai.stanford.edu/people/anna-thomas",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Annie Benisch",
+   "url": "https://hai.stanford.edu/people/annie-benisch",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Anshul Shah",
+   "url": "https://hai.stanford.edu/people/anshul-shah",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Anushka Murthy",
+   "url": "https://hai.stanford.edu/people/anushka-murthy",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Arthur Deng",
+   "url": "https://hai.stanford.edu/people/arthur-deng",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ava Prakash",
+   "url": "https://hai.stanford.edu/people/ava-prakash",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Balasubramanian Narasimhan",
+   "url": "https://hai.stanford.edu/people/balasubramanian-narasimhan",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Basil Halperin",
+   "url": "https://hai.stanford.edu/people/basil-halperin",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Brian Trippe",
+   "url": "https://hai.stanford.edu/people/brian-trippe",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Brooklynn Pham",
+   "url": "https://hai.stanford.edu/people/brooklynn-pham",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Bruno Fava",
+   "url": "https://hai.stanford.edu/people/bruno-fava",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Bruria Friedman Feldman",
+   "url": "https://hai.stanford.edu/people/bruria-friedman-feldman",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Carlos Ernesto Guestrin",
+   "url": "https://hai.stanford.edu/people/carlos-ernesto-guestrin",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Caroline Meinhardt",
+   "url": "https://hai.stanford.edu/people/caroline-meinhardt",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Caroline Yee",
+   "url": "https://hai.stanford.edu/people/caroline-yee",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Casey Fleeter Masuda",
+   "url": "https://hai.stanford.edu/people/casey-fleeter-masuda",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Chaitanya Krishna Joshi",
+   "url": "https://hai.stanford.edu/people/chaitanya-krishna-joshi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Chelsea Li",
+   "url": "https://hai.stanford.edu/people/chelsea-li",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Chen Ruishi",
+   "url": "https://hai.stanford.edu/people/chen-ruishi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Chenglei Si",
+   "url": "https://hai.stanford.edu/people/chenglei-si",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Chiara Sabatti",
+   "url": "https://hai.stanford.edu/people/chiara-sabatti",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Chris Ellis",
+   "url": "https://hai.stanford.edu/people/chris-ellis",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Christie Ko",
+   "url": "https://hai.stanford.edu/people/christie-ko",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Christina Langer",
+   "url": "https://hai.stanford.edu/people/christina-langer",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Christine Raval",
+   "url": "https://hai.stanford.edu/people/christine-raval",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Christopher Manning",
+   "url": "https://hai.stanford.edu/people/christopher-manning",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Connor Lawless",
+   "url": "https://hai.stanford.edu/people/connor-lawless",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Craig Kapfer",
+   "url": "https://hai.stanford.edu/people/craig-kapfer",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Curtis Langlotz",
+   "url": "https://hai.stanford.edu/people/curtis-langlotz",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Daizy Chandar",
+   "url": "https://hai.stanford.edu/people/daizy-chandar",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Dana Heinemann",
+   "url": "https://hai.stanford.edu/people/dana-heinemann",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Daniel E Ho",
+   "url": "https://hai.stanford.edu/people/daniel-e-ho",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Daniel Zhang",
+   "url": "https://hai.stanford.edu/people/daniel-zhang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "David Levi",
+   "url": "https://hai.stanford.edu/people/david-levi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "David Nguyen",
+   "url": "https://hai.stanford.edu/people/david-nguyen",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Deshan Perera",
+   "url": "https://hai.stanford.edu/people/deshan-perera",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Dian Wang",
+   "url": "https://hai.stanford.edu/people/dian-wang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Dominic Zappia",
+   "url": "https://hai.stanford.edu/people/dominic-zappia",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Dorsa Sadigh",
+   "url": "https://hai.stanford.edu/people/dorsa-sadigh",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Drew Spence",
+   "url": "https://hai.stanford.edu/people/drew-spence",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Duncan Eddy",
+   "url": "https://hai.stanford.edu/people/duncan-eddy",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Elena Cryst",
+   "url": "https://hai.stanford.edu/people/elena-cryst",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Elizabeth Wilsey",
+   "url": "https://hai.stanford.edu/people/elizabeth-wilsey",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ella Genasci Smith",
+   "url": "https://hai.stanford.edu/people/ella-genasci-smith",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Elsa Conde",
+   "url": "https://hai.stanford.edu/people/elsa-conde",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Emma Brunskill",
+   "url": "https://hai.stanford.edu/people/emma-brunskill",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Emmanuel Candes",
+   "url": "https://hai.stanford.edu/people/emmanuel-candes",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Erik Brynjolfsson",
+   "url": "https://hai.stanford.edu/people/erik-brynjolfsson",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Fei Fei Li",
+   "url": "https://hai.stanford.edu/people/fei-fei-li",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Gabriel Martinez",
+   "url": "https://hai.stanford.edu/people/gabriel-martinez",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Gabriel Unger",
+   "url": "https://hai.stanford.edu/people/gabriel-unger",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ge Wang",
+   "url": "https://hai.stanford.edu/people/ge-wang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ginnie Ma",
+   "url": "https://hai.stanford.edu/people/ginnie-ma",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Gowri Nayar",
+   "url": "https://hai.stanford.edu/people/gowri-nayar",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Haifa Badi Uz Zaman",
+   "url": "https://hai.stanford.edu/people/haifa-badi-uz-zaman",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Haojie Wang",
+   "url": "https://hai.stanford.edu/people/haojie-wang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Hariharan Subramonyam",
+   "url": "https://hai.stanford.edu/people/hariharan-subramonyam",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Harini Sreepathi",
+   "url": "https://hai.stanford.edu/people/harini-sreepathi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ibrahim Joba Oluwajoba Adisa",
+   "url": "https://hai.stanford.edu/people/ibrahim-joba-oluwajoba-adisa",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Inioluwa Deborah Raji",
+   "url": "https://hai.stanford.edu/people/inioluwa-deborah-raji",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Irmak Ergin",
+   "url": "https://hai.stanford.edu/people/irmak-ergin",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ivan Higuera Mendieta",
+   "url": "https://hai.stanford.edu/people/ivan-higuera-mendieta",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "James Landay",
+   "url": "https://hai.stanford.edu/people/james-landay",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jason Elliot",
+   "url": "https://hai.stanford.edu/people/jason-elliot",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jeanina Matias",
+   "url": "https://hai.stanford.edu/people/jeanina-matias",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jennifer Chien",
+   "url": "https://hai.stanford.edu/people/jennifer-chien",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jennifer King",
+   "url": "https://hai.stanford.edu/people/jennifer-king",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jiacheng Miao",
+   "url": "https://hai.stanford.edu/people/jiacheng-miao",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jiaxin Pei",
+   "url": "https://hai.stanford.edu/people/jiaxin-pei",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jing Shang",
+   "url": "https://hai.stanford.edu/people/jing-shang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jinhee Paeng",
+   "url": "https://hai.stanford.edu/people/jinhee-paeng",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Johannes Eichstaedt",
+   "url": "https://hai.stanford.edu/people/johannes-eichstaedt",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "John Etchemendy",
+   "url": "https://hai.stanford.edu/people/john-etchemendy",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Jona Salamanca",
+   "url": "https://hai.stanford.edu/people/jona-salamanca",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Juan Pava",
+   "url": "https://hai.stanford.edu/people/juan-pava",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Julian Nyarko",
+   "url": "https://hai.stanford.edu/people/julian-nyarko",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Junyi Liu",
+   "url": "https://hai.stanford.edu/people/junyi-liu",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Katie Spoon",
+   "url": "https://hai.stanford.edu/people/katie-spoon",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ken Ziyu Liu",
+   "url": "https://hai.stanford.edu/people/ken-ziyu-liu",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Koji Abe",
+   "url": "https://hai.stanford.edu/people/koji-abe",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Kristine Lim",
+   "url": "https://hai.stanford.edu/people/kristine-lim",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lama El Halabi",
+   "url": "https://hai.stanford.edu/people/lama-el-halabi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lapo Santarlasci",
+   "url": "https://hai.stanford.edu/people/lapo-santarlasci",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lara Rich",
+   "url": "https://hai.stanford.edu/people/lara-rich",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Laura Ventura",
+   "url": "https://hai.stanford.edu/people/laura-ventura",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Leon Marbach",
+   "url": "https://hai.stanford.edu/people/leon-marbach",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Liam Ocarroll",
+   "url": "https://hai.stanford.edu/people/liam-ocarroll",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lie Hong Tan",
+   "url": "https://hai.stanford.edu/people/lie-hong-tan",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lijin Zhang",
+   "url": "https://hai.stanford.edu/people/lijin-zhang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lio Wong",
+   "url": "https://hai.stanford.edu/people/lio-wong",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Loredana Fattorini",
+   "url": "https://hai.stanford.edu/people/loredana-fattorini",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Luca Mondonico",
+   "url": "https://hai.stanford.edu/people/luca-mondonico",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Luca Vendraminelli",
+   "url": "https://hai.stanford.edu/people/luca-vendraminelli",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ludwig Schmidt",
+   "url": "https://hai.stanford.edu/people/ludwig-schmidt",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Lynn Kiel",
+   "url": "https://hai.stanford.edu/people/lynn-kiel",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Madalyn Javier",
+   "url": "https://hai.stanford.edu/people/madalyn-javier",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Maddie Ziff",
+   "url": "https://hai.stanford.edu/people/maddie-ziff",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Madeleine Wright",
+   "url": "https://hai.stanford.edu/people/madeleine-wright",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Marc Gough",
+   "url": "https://hai.stanford.edu/people/marc-gough",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Marcelo Alvarez",
+   "url": "https://hai.stanford.edu/people/marcelo-alvarez",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Marietje Schaake",
+   "url": "https://hai.stanford.edu/people/marietje-schaake",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Martha Langill",
+   "url": "https://hai.stanford.edu/people/martha-langill",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Matt Debutts",
+   "url": "https://hai.stanford.edu/people/matt-debutts",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Matthew Liu",
+   "url": "https://hai.stanford.edu/people/matthew-liu",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Matthew Smith",
+   "url": "https://hai.stanford.edu/people/matthew-smith",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Max Schuessler",
+   "url": "https://hai.stanford.edu/people/max-schuessler",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Megan Deason",
+   "url": "https://hai.stanford.edu/people/megan-deason",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Melissa Valentine",
+   "url": "https://hai.stanford.edu/people/melissa-valentine",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Michael Bernstein",
+   "url": "https://hai.stanford.edu/people/michael-bernstein",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Michele Elam",
+   "url": "https://hai.stanford.edu/people/michele-elam",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Michelle Ho",
+   "url": "https://hai.stanford.edu/people/michelle-ho",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Milan Mosse",
+   "url": "https://hai.stanford.edu/people/milan-mosse",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Min Woo Sun",
+   "url": "https://hai.stanford.edu/people/min-woo-sun",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Mohammad Asadi",
+   "url": "https://hai.stanford.edu/people/mohammad-asadi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Mykel Kochenderfer",
+   "url": "https://hai.stanford.edu/people/mykel-kochenderfer",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Nestor Maslej",
+   "url": "https://hai.stanford.edu/people/nestor-maslej",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Nick Haber",
+   "url": "https://hai.stanford.edu/people/nick-haber",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Noah Cowan",
+   "url": "https://hai.stanford.edu/people/noah-cowan",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Patrick Hynes",
+   "url": "https://hai.stanford.edu/people/patrick-hynes",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Percy Liang",
+   "url": "https://hai.stanford.edu/people/percy-liang",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Philip Trammell",
+   "url": "https://hai.stanford.edu/people/philip-trammell",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ramesh Johari",
+   "url": "https://hai.stanford.edu/people/ramesh-johari",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ray Perrault",
+   "url": "https://hai.stanford.edu/people/ray-perrault",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Riana Pfefferkorn",
+   "url": "https://hai.stanford.edu/people/riana-pfefferkorn",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Risa Wechsler",
+   "url": "https://hai.stanford.edu/people/risa-wechsler",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Rishabh Ranjan",
+   "url": "https://hai.stanford.edu/people/rishabh-ranjan",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Rishi Bommasani",
+   "url": "https://hai.stanford.edu/people/rishi-bommasani",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Rob Reich",
+   "url": "https://hai.stanford.edu/people/rob-reich",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Roberta Fischli",
+   "url": "https://hai.stanford.edu/people/roberta-fischli",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Rohan Koodli",
+   "url": "https://hai.stanford.edu/people/rohan-koodli",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Rohini Kosoglu",
+   "url": "https://hai.stanford.edu/people/rohini-kosoglu",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Russ Altman",
+   "url": "https://hai.stanford.edu/people/russ-altman",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Russell Wald",
+   "url": "https://hai.stanford.edu/people/russell-wald",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ruyu Chen",
+   "url": "https://hai.stanford.edu/people/ruyu-chen",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sahana Subramanyam",
+   "url": "https://hai.stanford.edu/people/sahana-subramanyam",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sandy Pentland",
+   "url": "https://hai.stanford.edu/people/sandy-pentland",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sang Truong",
+   "url": "https://hai.stanford.edu/people/sang-truong",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sarah Eve Dill",
+   "url": "https://hai.stanford.edu/people/sarah-eve-dill",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sha Sajadieh",
+   "url": "https://hai.stanford.edu/people/sha-sajadieh",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Shana Lynch",
+   "url": "https://hai.stanford.edu/people/shana-lynch",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Shriti Raj",
+   "url": "https://hai.stanford.edu/people/shriti-raj",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Silvio Savarese Chair Elect",
+   "url": "https://hai.stanford.edu/people/silvio-savarese-chair-elect",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sisca Lawi",
+   "url": "https://hai.stanford.edu/people/sisca-lawi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sizhu Lu",
+   "url": "https://hai.stanford.edu/people/sizhu-lu",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sonam Kumari",
+   "url": "https://hai.stanford.edu/people/sonam-kumari",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Sophia An",
+   "url": "https://hai.stanford.edu/people/sophia-an",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Steven Dillmann",
+   "url": "https://hai.stanford.edu/people/steven-dillmann",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Surya Ganguli",
+   "url": "https://hai.stanford.edu/people/surya-ganguli",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Susan Athey",
+   "url": "https://hai.stanford.edu/people/susan-athey",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Susan Young",
+   "url": "https://hai.stanford.edu/people/susan-young",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Tracy Navichoque",
+   "url": "https://hai.stanford.edu/people/tracy-navichoque",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Tristan Thrush",
+   "url": "https://hai.stanford.edu/people/tristan-thrush",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Valeh Valiollah Pour Amiri",
+   "url": "https://hai.stanford.edu/people/valeh-valiollah-pour-amiri",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Vanessa Parli",
+   "url": "https://hai.stanford.edu/people/vanessa-parli",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Victor Wu",
+   "url": "https://hai.stanford.edu/people/victor-wu",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yasmeena Ramani Khan",
+   "url": "https://hai.stanford.edu/people/yasmeena-ramani-khan",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yejin Choi",
+   "url": "https://hai.stanford.edu/people/yejin-choi",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yi Ting Tsai",
+   "url": "https://hai.stanford.edu/people/yi-ting-tsai",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yifan Guo",
+   "url": "https://hai.stanford.edu/people/yifan-guo",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yingxi Li",
+   "url": "https://hai.stanford.edu/people/yingxi-li",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yolanda Gil",
+   "url": "https://hai.stanford.edu/people/yolanda-gil",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Youssef Faragalla",
+   "url": "https://hai.stanford.edu/people/youssef-faragalla",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Yu He",
+   "url": "https://hai.stanford.edu/people/yu-he",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Zach Chandler",
+   "url": "https://hai.stanford.edu/people/zach-chandler",
+   "institution": "Stanford University"
+  },
+  {
+   "name": "Ziv Epstein",
+   "url": "https://hai.stanford.edu/people/ziv-epstein",
+   "institution": "Stanford University"
+  }
+ ]
+}

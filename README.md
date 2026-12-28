@@ -58,6 +58,7 @@ Token 只传给本次运行的子进程，不写入页面数据或日志。缺�
 - **LLM 分类**：一条证据一次调用，输入全部候选原句与所在段落；输出 relation、影响类型、极性、span、理由和置信度；规则版只在 LLM 失败时回退。
 - **双模型审核**：主方案（LLM + 多标签规则）与 SciBERT CLS 分开运行；A 表示方法/组件采用，B 表示基线比较，R 表示资源复用；分歧和新增补判只进入复核。
 - **联合判断**：在原文之外检查实验表格，要求目标模型行、同表对照数值和评测指标同时出现；否定或排除语境保留原判。
+- **共同作者补查**：在发现层正向且已正文定位的证据上，逐一核对施引论文全部署名；缩写先对齐全名，HTML 无法绑定机构时回读 PDF 首页，再查 ISCA / Emmanuel / Stanford HAI 目录与机构主页；证据不足就停在待查。结论只限「团队论文采用」，不写成个人推荐。
 
 ## 当前结果
 
@@ -99,7 +100,15 @@ python ui_demo/build_data.py
 # 缓存回放智能体、生成报告并运行测试
 python -m pip install -r requirements.txt pytest
 python replay_dual.py
-python -m pytest dual_review/test_joint.py dual_review/test_dual_review.py dual_review/test_table_context_v33.py -q
+python -m pytest dual_review/test_joint.py dual_review/test_dual_review.py dual_review/test_table_context_v33.py tests/test_recheck.py -q
+
+# 共同作者补查：离线重放 identity_cache（0 次网络请求）
+python -m prestige.recheck --root out/phaseF --offline --budget 0
+# 需要访问公开来源时去掉 --offline；--audit 可指定复核标签文件
+
+# SciBERT 三头线性分类器训练（给定带 A/B/R 标签的特征文件）
+python -m pip install -r joint_data/requirements.txt
+python -m dual_review.train_head --features joint_data/features.npz --inputs joint_data/inputs.json --out dual_review/head_demo.npz
 ```
 
 `python ui_demo/live_server.py` 启动后访问 `http://127.0.0.1:8765/` 可重新运行现有调研证据。新引文需要配置 `SCIBERT_HOME` 和 `SCIBERT_PYTHON`；模型目录需包含 `model/`，分类头为仓库中的 `dual_review/classifier.npz`。缺少模型时保留原判并显示不可用。
@@ -112,6 +121,8 @@ python -m pytest dual_review/test_joint.py dual_review/test_dual_review.py dual_
 - `dual_review/joint.py`：正文与表格联合规则；`table_index.json` 按代表作和 arXiv 编号保存表格片段，不含标签。
 - `out/phaseG_llm/`：调研报告、证据表与 manifest；`out/phaseF_final/`：已定位证据快照。
 - `ui_demo/standalone.html`：离线工作台；`ui_demo/live_server.py`：本地实时服务。
+- `prestige/recheck.py` + `identity_cache/`：共同作者补查规则与 19 份结构化来源摘录；`out/phaseF/<scholar>/coauthor_review.json` 可离线重放。
+- `dual_review/train_head.py`、`dual_review/TRAINING.md`：SciBERT 线性头训练脚本与说明（原 68 篇训练集的逐条标签未保留）。
 - `prepare_joint.py`：可选预处理脚本；重建输入时需要原实验目录、证据表和分页文本。仓库包含已处理片段，不含全文 PDF 或外部模型密钥。
 
 ## 限制
@@ -120,6 +131,8 @@ python -m pytest dual_review/test_joint.py dual_review/test_dual_review.py dual_
 - 表格解析依赖文本顺序和小数格式，可能遗漏跨页表、图像表、缩写行，或把相邻行判为同一表。
 - 全文覆盖受付费墙影响；VDCNN 的定位率明显低于 F5-TTS。
 - 当前 UI、实时入口与联合补判按俞凯快照配置；核心调研管线可处理其他学者，但界面不是多学者成品。
+- 本地文献缓存是带 `fetched_at` 的静态快照（cache-first，无 TTL）；要更新需清缓存或换输出目录重跑。
+- SciBERT 原 `classifier.npz` 的训练集 68 条只保留了 id/标题，逐条标签未入库，不能从仓库一键复现原头权重；`dual_review/train_head.py` 给出同样的拟合流程。
 - 方法采用与模型/资源复用的边界仍有分歧；所有分歧和补判进入复核，不自动改写原判。
 
 ## 许可

@@ -1,0 +1,279 @@
+{
+ "url": "https://arxiv.org/html/2611.37385",
+ "sha256": "678b3764ab3ba7b1b2393351e7c906693d4cdedbe22c31e789ad9511499108a2",
+ "retrieved": "2026-12-13T07:28:07.506607+00:00",
+ "facts": {
+  "aff": {},
+  "references": {
+   "bib.bib27": {
+    "bib": "Shao et al. (2024) Shao, Z., Wang, P., Zhu, Q., Xu, R., Song, J., Zhang, M., et al. Deepseekmath: Pushing the limits of mathematical reasoning in open language models. arXiv preprint arXiv:2402.03300 , 2024.",
+    "contexts": [
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal.",
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal.",
+     "(1) Verifier-based reinforcement learning. GRPO normalizes verifiable rewards within each rollout group and broadcasts the resulting response-level advantage to every token ( Shao et al., 2024 ) . DAPO extends this objective with decoupled clipping, dynamic sampling, and token-level loss aggregation ( Yu et al., 2025 ) . Entropy- and probability-based reweighting further distinguishes reasoning forks from spurious gradients ( Wang et al., 2025 ; Liu et al., 2026b ) ; all use only verifier feedback and student-policy statistics.",
+     "RLVR samples y ∼ π θ ( ⋅ ∣ x ) y\\sim\\pi_{\\theta}(\\cdot\\mid x) and maximizes the response-level reward supplied by a verifier ( Shao et al., 2024 ; Guo et al., 2025 ) . We use R V ∈ { − 1 , 1 } R_{\\mathrm{V}}\\in\\{-1,1\\} directly for every response token, without a group-relative transformation. The loss and its policy gradient are",
+     "The main experiments follow the OPD setting, with one response sampled per prompt. In this setting, a single binary verifier outcome provides limited evidence for a policy update and cannot support a within-prompt relative advantage estimate. RLVR commonly samples multiple responses per prompt and computes group-relative advantages ( Shao et al., 2024 ) . This provides a prompt-specific reward baseline and broader exploration, but requires more rollout generation per prompt and still assigns credit at the response level. We therefore extend the comparison to JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) , two RLVR methods that use only verifier feedback. The core configuration difference is that these baselines sample eight responses per prompt for group-based advantage estimation, whereas the teacher-guided methods sample one and obtain dense token-level supervision from Qwen3-4B-Math. We use the same Qwen3-4B and Qwen3-1.7B initializations, DeepMath-103K training subset, boxed-answer verifier, and shared optimizer settings described in Appendix E . Evaluation follows the main protocol: 32 responses per problem for AIME24, AIME25, and AMC23, and four for MinervaMath, with temperature and top- p p both 1.0."
+    ]
+   },
+   "bib.bib8": {
+    "bib": "Guo et al. (2025) Guo, D., Yang, D., Zhang, H., Song, J., Zhang, R., Xu, R., et al. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. arXiv preprint arXiv:2501.12948 , 2025.",
+    "contexts": [
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal.",
+     "RLVR samples y ∼ π θ ( ⋅ ∣ x ) y\\sim\\pi_{\\theta}(\\cdot\\mid x) and maximizes the response-level reward supplied by a verifier ( Shao et al., 2024 ; Guo et al., 2025 ) . We use R V ∈ { − 1 , 1 } R_{\\mathrm{V}}\\in\\{-1,1\\} directly for every response token, without a group-relative transformation. The loss and its policy gradient are"
+    ]
+   },
+   "bib.bib33": {
+    "bib": "Yang et al. (2025) Yang, A., Li, A., Yang, B., Zhang, B., Hui, B., et al. Qwen3 technical report. arXiv preprint arXiv:2505.09388 , 2025.",
+    "contexts": [
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal.",
+     "For single-domain mathematical reasoning , we use Qwen3-4B-Math ( Yang et al., 2026c ) as the teacher and Qwen3-4B or Qwen3-1.7B ( Yang et al., 2025 ) as the student, corresponding to same-size and size-mismatched distillation, respectively. For multi-domain mathematical and code reasoning , Qwen3-4B-Math and Qwen3-4B-Code jointly teach a single Qwen3-4B student. Both domain teachers are obtained by applying domain-specific RL to Qwen3-4B in non-thinking mode ( Yang et al., 2026c ) ; their shared teacher base is the Qwen3-4B checkpoint before this RL training."
+    ]
+   },
+   "bib.bib31": {
+    "bib": "Xiaomi LLM-Core Team et al. (2026) Xiaomi LLM-Core Team, Xiao, B., Xia, B., Yang, B., Gao, B., et al. Mimo-v2-flash technical report. arXiv preprint arXiv:2601.02780 , 2026.",
+    "contexts": [
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal."
+    ]
+   },
+   "bib.bib1": {
+    "bib": "Agarwal et al. (2024) Agarwal, R., Vieillard, N., Zhou, Y., Stanczyk, P., Ramos, S., Geist, M., and Bachem, O. On-policy distillation of language models: Learning from self-generated mistakes. In International Conference on Learning Representations , 2024.",
+    "contexts": [
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal.",
+     "(2) Teacher–student on-policy distillation. OPD evaluates student-generated trajectories with a teacher, providing dense token-level supervision on visited states ( Agarwal et al., 2024 ) . Refinements address estimator instability and teacher–student mismatch ( Fu et al., 2026 ; Li et al., 2026 ) , but still use only their current policy discrepancy.",
+     "OPD trains on student-generated responses by minimizing the reverse KL divergence ( Agarwal et al., 2024 ; Yang et al., 2026c ) :"
+    ]
+   },
+   "bib.bib5": {
+    "bib": "Feng et al. (2026) Feng, S., Gao, H.-a., Chi, H., Wu, H., Zhang, Z., et al. Weak-to-strong generalization via direct on-policy distillation. arXiv preprint arXiv:2607.05394 , 2026.",
+    "contexts": [
+     "Post-training has substantially improved large language models’ mathematical reasoning, code generation, and long-horizon problem solving ( Shao et al., 2024 ; Guo et al., 2025 ; Yang et al., 2025 ; Xiaomi LLM-Core Team et al., 2026 ) . Two prominent approaches are reinforcement learning with verifiable rewards (RLVR), which uses task outcomes to reinforce student responses, and on-policy distillation (OPD), which uses a teacher to guide tokens sampled from the student’s policy ( Shao et al., 2024 ; Agarwal et al., 2024 ) . If the teacher’s pre-adaptation checkpoint is available, its change during post-training provides a further token-level signal ( Feng et al., 2026 ) . A student rollout can thus provide three signals for training: the verifier outcome, the teacher–student discrepancy, and the teacher-adaptation signal.",
+     "(3) Teacher-adaptation distillation. Direct-OPD transfers the policy shift between a post-trained teacher and its pre-adaptation reference as a dense implicit reward on student-generated trajectories, enabling weak-to-strong transfer without imitating the teacher’s final policy ( Feng et al., 2026 ) ."
+    ]
+   },
+   "bib.bib36": {
+    "bib": "Yang et al. (2026c) Yang, W., Liu, W., Xie, R., Yang, K., Yang, S., and Lin, Y. Learning beyond teacher: Generalized on-policy distillation with reward extrapolation. arXiv preprint arXiv:2602.12125 , 2026c.",
+    "contexts": [
+     "Given these complementary strengths, jointly using all three signals can provide more complete supervision. Recent studies have begun combining verifier-, teacher-, and policy-derived supervision ( Yang et al., 2026c ; Sun et al., 2026 ; Ding et al., 2026 ; Lin et al., 2026 ) , but primarily consider two-signal combinations. Joint fusion is challenging because the binary verifier reward and token-level log-probability ratios differ substantially in scale and frequently disagree in direction. Indeed, 79.9% of tokens with three nonzero signals exhibit directional conflict (Figure 1 a). Direct addition can let signal scale dominate the update, while using directional agreement alone discards relative signal strength. A unified framework is therefore needed to align heterogeneous scales and resolve directional conflicts in token-level updates.",
+     "(1) Integration of teacher–student discrepancy and teacher-adaptation signals. G-OPD combines the teacher–student discrepancy signal with a scaled teacher-adaptation residual ( Yang et al., 2026c ) . To constrain updates driven by the teacher-adaptation signal, OPD 2 retains this signal only where its centered advantage agrees in sign with the OPD advantage ( Heo et al., 2026 ) . REOPD instead controls extrapolation along this shift using student–teacher compatibility and a batch-level reliability budget ( Sun et al., 2026 ) . All combine two teacher-derived signals without independently verifying task success.",
+     "OPD trains on student-generated responses by minimizing the reverse KL divergence ( Agarwal et al., 2024 ; Yang et al., 2026c ) :",
+     "G-OPD augments the OPD signal with a teacher-adaptation signal. Using π T b \\pi_{T_{b}} as the reference, its loss can be written as ( Yang et al., 2026c )",
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) .",
+     "For single-domain mathematical reasoning , we use Qwen3-4B-Math ( Yang et al., 2026c ) as the teacher and Qwen3-4B or Qwen3-1.7B ( Yang et al., 2025 ) as the student, corresponding to same-size and size-mismatched distillation, respectively. For multi-domain mathematical and code reasoning , Qwen3-4B-Math and Qwen3-4B-Code jointly teach a single Qwen3-4B student. Both domain teachers are obtained by applying domain-specific RL to Qwen3-4B in non-thinking mode ( Yang et al., 2026c ) ; their shared teacher base is the Qwen3-4B checkpoint before this RL training.",
+     "For single-domain mathematical reasoning , we use Qwen3-4B-Math ( Yang et al., 2026c ) as the teacher and Qwen3-4B or Qwen3-1.7B ( Yang et al., 2025 ) as the student, corresponding to same-size and size-mismatched distillation, respectively. For multi-domain mathematical and code reasoning , Qwen3-4B-Math and Qwen3-4B-Code jointly teach a single Qwen3-4B student. Both domain teachers are obtained by applying domain-specific RL to Qwen3-4B in non-thinking mode ( Yang et al., 2026c ) ; their shared teacher base is the Qwen3-4B checkpoint before this RL training."
+    ]
+   },
+   "bib.bib29": {
+    "bib": "Sun et al. (2026) Sun, Y., Ma, L., Qin, H., Liu, Y., Lu, H., Zhu, Y., Cai, P., and Yan, G. Reopd: Reliability-adaptive reward extrapolation for on-policy distillation. arXiv preprint arXiv:2608.11698 , 2026.",
+    "contexts": [
+     "Given these complementary strengths, jointly using all three signals can provide more complete supervision. Recent studies have begun combining verifier-, teacher-, and policy-derived supervision ( Yang et al., 2026c ; Sun et al., 2026 ; Ding et al., 2026 ; Lin et al., 2026 ) , but primarily consider two-signal combinations. Joint fusion is challenging because the binary verifier reward and token-level log-probability ratios differ substantially in scale and frequently disagree in direction. Indeed, 79.9% of tokens with three nonzero signals exhibit directional conflict (Figure 1 a). Direct addition can let signal scale dominate the update, while using directional agreement alone discards relative signal strength. A unified framework is therefore needed to align heterogeneous scales and resolve directional conflicts in token-level updates.",
+     "(1) Integration of teacher–student discrepancy and teacher-adaptation signals. G-OPD combines the teacher–student discrepancy signal with a scaled teacher-adaptation residual ( Yang et al., 2026c ) . To constrain updates driven by the teacher-adaptation signal, OPD 2 retains this signal only where its centered advantage agrees in sign with the OPD advantage ( Heo et al., 2026 ) . REOPD instead controls extrapolation along this shift using student–teacher compatibility and a batch-level reliability budget ( Sun et al., 2026 ) . All combine two teacher-derived signals without independently verifying task success."
+    ]
+   },
+   "bib.bib4": {
+    "bib": "Ding et al. (2026) Ding, Y., Wei, X., Li, Y. Y., Li, Z., Lu, Y., et al. Saf-opd: Stable advantage fusion for on-policy distillation. arXiv preprint arXiv:2607.29209 , 2026.",
+    "contexts": [
+     "Given these complementary strengths, jointly using all three signals can provide more complete supervision. Recent studies have begun combining verifier-, teacher-, and policy-derived supervision ( Yang et al., 2026c ; Sun et al., 2026 ; Ding et al., 2026 ; Lin et al., 2026 ) , but primarily consider two-signal combinations. Joint fusion is challenging because the binary verifier reward and token-level log-probability ratios differ substantially in scale and frequently disagree in direction. Indeed, 79.9% of tokens with three nonzero signals exhibit directional conflict (Figure 1 a). Direct addition can let signal scale dominate the update, while using directional agreement alone discards relative signal strength. A unified framework is therefore needed to align heterogeneous scales and resolve directional conflicts in token-level updates.",
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib20": {
+    "bib": "Lin et al. (2026) Lin, W., Zhao, J., Jiang, X., Rao, S., Li, Y., Wang, S., He, B., and Huang, G. On-policy distillation with verifiable reward. arXiv preprint arXiv:2608.24696 , 2026.",
+    "contexts": [
+     "Given these complementary strengths, jointly using all three signals can provide more complete supervision. Recent studies have begun combining verifier-, teacher-, and policy-derived supervision ( Yang et al., 2026c ; Sun et al., 2026 ; Ding et al., 2026 ; Lin et al., 2026 ) , but primarily consider two-signal combinations. Joint fusion is challenging because the binary verifier reward and token-level log-probability ratios differ substantially in scale and frequently disagree in direction. Indeed, 79.9% of tokens with three nonzero signals exhibit directional conflict (Figure 1 a). Direct addition can let signal scale dominate the update, while using directional agreement alone discards relative signal strength. A unified framework is therefore needed to align heterogeneous scales and resolve directional conflicts in token-level updates.",
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib37": {
+    "bib": "Yu et al. (2025) Yu, Q., Zhang, Z., Zhu, R., Yuan, Y., Zuo, X., et al. Dapo: An open-source llm reinforcement learning system at scale. Advances in Neural Information Processing Systems , 2025.",
+    "contexts": [
+     "(1) Verifier-based reinforcement learning. GRPO normalizes verifiable rewards within each rollout group and broadcasts the resulting response-level advantage to every token ( Shao et al., 2024 ) . DAPO extends this objective with decoupled clipping, dynamic sampling, and token-level loss aggregation ( Yu et al., 2025 ) . Entropy- and probability-based reweighting further distinguishes reasoning forks from spurious gradients ( Wang et al., 2025 ; Liu et al., 2026b ) ; all use only verifier feedback and student-policy statistics.",
+     "For mathematics, we train on DeepMath-103K problems with difficulty scores of at least 6 ( He et al., 2025 ) , using a DAPO-style boxed-answer verifier ( Yu et al., 2025 ) . For code, we train on the 25K-example Eurus-RL-Code dataset ( Cui et al., 2026 ) , using execution-based unit tests for verification. We sample one response per prompt and compute all three training signals. Further training details appear in Appendix E ."
+    ]
+   },
+   "bib.bib30": {
+    "bib": "Wang et al. (2025) Wang, S., Yu, L., Gao, C., Zheng, C., Liu, S., et al. Beyond the 80/20 rule: High-entropy minority tokens drive effective reinforcement learning for llm reasoning. Advances in Neural Information Processing Systems , 2025.",
+    "contexts": [
+     "(1) Verifier-based reinforcement learning. GRPO normalizes verifiable rewards within each rollout group and broadcasts the resulting response-level advantage to every token ( Shao et al., 2024 ) . DAPO extends this objective with decoupled clipping, dynamic sampling, and token-level loss aggregation ( Yu et al., 2025 ) . Entropy- and probability-based reweighting further distinguishes reasoning forks from spurious gradients ( Wang et al., 2025 ; Liu et al., 2026b ) ; all use only verifier feedback and student-policy statistics."
+    ]
+   },
+   "bib.bib23": {
+    "bib": "Liu et al. (2026b) Liu, S., He, Z., Zhan, G., Tao, L., Zheng, Z., et al. Stapo: Stabilizing reinforcement learning for llms by silencing rare spurious tokens. Advances in Neural Information Processing Systems , 2026b.",
+    "contexts": [
+     "(1) Verifier-based reinforcement learning. GRPO normalizes verifiable rewards within each rollout group and broadcasts the resulting response-level advantage to every token ( Shao et al., 2024 ) . DAPO extends this objective with decoupled clipping, dynamic sampling, and token-level loss aggregation ( Yu et al., 2025 ) . Entropy- and probability-based reweighting further distinguishes reasoning forks from spurious gradients ( Wang et al., 2025 ; Liu et al., 2026b ) ; all use only verifier feedback and student-policy statistics.",
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) .",
+     "The main experiments follow the OPD setting, with one response sampled per prompt. In this setting, a single binary verifier outcome provides limited evidence for a policy update and cannot support a within-prompt relative advantage estimate. RLVR commonly samples multiple responses per prompt and computes group-relative advantages ( Shao et al., 2024 ) . This provides a prompt-specific reward baseline and broader exploration, but requires more rollout generation per prompt and still assigns credit at the response level. We therefore extend the comparison to JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) , two RLVR methods that use only verifier feedback. The core configuration difference is that these baselines sample eight responses per prompt for group-based advantage estimation, whereas the teacher-guided methods sample one and obtain dense token-level supervision from Qwen3-4B-Math. We use the same Qwen3-4B and Qwen3-1.7B initializations, DeepMath-103K training subset, boxed-answer verifier, and shared optimizer settings described in Appendix E . Evaluation follows the main protocol: 32 responses per problem for AIME24, AIME25, and AMC23, and four for MinervaMath, with temperature and top- p p both 1.0."
+    ]
+   },
+   "bib.bib6": {
+    "bib": "Fu et al. (2026) Fu, Y., Huang, H., Jiang, K., Liu, J., Jiang, Z., Zhu, Y., and Zhao, D. Revisiting on-policy distillation: Empirical failure modes and simple fixes. Conference on Language Modeling , 2026.",
+    "contexts": [
+     "(2) Teacher–student on-policy distillation. OPD evaluates student-generated trajectories with a teacher, providing dense token-level supervision on visited states ( Agarwal et al., 2024 ) . Refinements address estimator instability and teacher–student mismatch ( Fu et al., 2026 ; Li et al., 2026 ) , but still use only their current policy discrepancy."
+    ]
+   },
+   "bib.bib19": {
+    "bib": "Li et al. (2026) Li, Y., Zuo, Y., He, B., Zhang, J., Xiao, C., et al. Rethinking on-policy distillation of large language models: Phenomenology, mechanism, and recipe. arXiv preprint arXiv:2604.13016 , 2026.",
+    "contexts": [
+     "(2) Teacher–student on-policy distillation. OPD evaluates student-generated trajectories with a teacher, providing dense token-level supervision on visited states ( Agarwal et al., 2024 ) . Refinements address estimator instability and teacher–student mismatch ( Fu et al., 2026 ; Li et al., 2026 ) , but still use only their current policy discrepancy."
+    ]
+   },
+   "bib.bib11": {
+    "bib": "Heo et al. (2026) Heo, B., Hwang, J., Yun, S., and Han, D. On-policy delta distillation. arXiv preprint arXiv:2607.15161 , 2026.",
+    "contexts": [
+     "(1) Integration of teacher–student discrepancy and teacher-adaptation signals. G-OPD combines the teacher–student discrepancy signal with a scaled teacher-adaptation residual ( Yang et al., 2026c ) . To constrain updates driven by the teacher-adaptation signal, OPD 2 retains this signal only where its centered advantage agrees in sign with the OPD advantage ( Heo et al., 2026 ) . REOPD instead controls extrapolation along this shift using student–teacher compatibility and a batch-level reliability budget ( Sun et al., 2026 ) . All combine two teacher-derived signals without independently verifying task success."
+    ]
+   },
+   "bib.bib34": {
+    "bib": "Yang et al. (2026a) Yang, C., Qin, C., Si, Q., Chen, M., Gu, N., et al. Self-distilled rlvr. arXiv preprint arXiv:2604.03128 , 2026a.",
+    "contexts": [
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib35": {
+    "bib": "Yang et al. (2026b) Yang, S., Lu, J., Huang, K., Ma, C., Wei, S., et al. One-way policy optimization for self-evolving llms. In International Conference on Machine Learning , 2026b.",
+    "contexts": [
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction.",
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib2": {
+    "bib": "Akhondzadeh et al. (2026) Akhondzadeh, M. S., Lingam, V., Tejaswi, A., Ekbote, C., Sanghavi, S., and Bojchevski, A. Reward-gated on-policy distillation. arXiv preprint arXiv:2607.04037 , 2026.",
+    "contexts": [
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib32": {
+    "bib": "Xu et al. (2026) Xu, H., Wang, H., Gao, Y., Li, J., Zhang, X., and Yuan, X. Sg-opd: Sign-gated on-policy distillation via sign-consistency gating and phased teacher sampling. arXiv preprint arXiv:2606.09304 , 2026.",
+    "contexts": [
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib12": {
+    "bib": "Hou et al. (2026) Hou, W., Peng, S., Wang, W., Ruan, Z., Zhang, Y., et al. Uni-opd: Unifying on-policy distillation with a dual-perspective recipe. arXiv preprint arXiv:2605.03677 , 2026.",
+    "contexts": [
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib40": {
+    "bib": "Zhang et al. (2026b) Zhang, Z., Wang, J., Xu, X., Wang, X., Zhou, Z., et al. Beyond teacher likelihood: Group-calibrated on-policy distillation for long-context reasoning. arXiv preprint arXiv:2608.19181 , 2026b.",
+    "contexts": [
+     "(2) Integration of verifier and teacher–student discrepancy signals. This family includes additive fusion with magnitude or schedule control ( Ding et al., 2026 ) , verifier-anchored magnitude modulation ( Yang et al., 2026a ; Yang et al., 2026b ) , agreement-based gating or rectification ( Akhondzadeh et al., 2026 ; Xu et al., 2026 ; Lin et al., 2026 ) , and trajectory-level calibration of teacher scores ( Hou et al., 2026 ; Zhang et al., 2026b ) . These methods address scale imbalance or directional conflict through method-specific weighting, gating, or calibration, typically for two sources. Extending them to three signals requires jointly handling heterogeneous scales and conflicting directions without fixing one source’s priority. MOPA provides a unified probabilistic framework that combines evidence from all three sources to infer the update direction."
+    ]
+   },
+   "bib.bib18": {
+    "bib": "Li (2023) Li, S. E. Reinforcement learning for sequential decision and optimal control . Springer, 2023.",
+    "contexts": [
+     "Within the policy-gradient framework, the true token advantage A t A_{t} measures how a sampled token changes expected reward relative to the policy’s average action at the same prefix. It determines the direction and strength of the token’s contribution to the policy gradient ( Li, 2023 ; Guan et al., 2021 ) :"
+    ]
+   },
+   "bib.bib7": {
+    "bib": "Guan et al. (2021) Guan, Y., Li, S. E., Duan, J., Li, J., Ren, Y., Sun, Q., and Cheng, B. Direct and indirect reinforcement learning. International Journal of Intelligent Systems , 2021.",
+    "contexts": [
+     "Within the policy-gradient framework, the true token advantage A t A_{t} measures how a sampled token changes expected reward relative to the policy’s average action at the same prefix. It determines the direction and strength of the token’s contribution to the policy gradient ( Li, 2023 ; Guan et al., 2021 ) :"
+    ]
+   },
+   "bib.bib24": {
+    "bib": "Lu & Thinking Machines Lab (2025) Lu, K. and Thinking Machines Lab. On-policy distillation. Thinking Machines Lab: Connectionism, 2025. URL https://thinkingmachines.ai/blog/on-policy-distillation .",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib15": {
+    "bib": "Ko et al. (2026) Ko, J., Abdali, S., Kim, Y. J., Chen, T., and Cameron, P. Relaxed on-policy distillation: Selective credit allocation for scaling reasoning efficiently. In International Conference on Machine Learning , 2026.",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib14": {
+    "bib": "Jia et al. (2026) Jia, N., Yang, H., Ma, X., Lian, J., Zhang, S., Zhang, W., Zeng, K., Cai, X., and Sun, Z. Asymmetric on-policy distillation: Bridging exploitation and imitation at the token level. arXiv preprint arXiv:2605.06387 , 2026.",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib39": {
+    "bib": "Zhang et al. (2026a) Zhang, Y., Chai, J., Fu, Y., Tu, S., Wang, X., Lin, W., Yin, G., Zhang, Q., Zhu, Y., and Zhao, D. Are full rollouts necessary for on-policy distillation? arXiv preprint arXiv:2605.31490 , 2026a.",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib22": {
+    "bib": "Liu et al. (2026a) Liu, S., He, Z., Tao, L., Zhan, G., Gao, J., Zhang, F., Duan, J., Xiong, W., Sheng, K., Zhang, B., et al. Beyond token-local imitation: Reward-compatible temporal credit assignment for on-policy distillation. arXiv preprint arXiv:2609.16937 , 2026a.",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib9": {
+    "bib": "He et al. (2026) He, B., Qu, Z., Liu, Z., Chen, Y., Zuo, Y., Qian, C., Zhang, K., Chen, W., Xiao, C., Cui, G., Ding, N., and Liu, Z. JustRL: Scaling a 1.5b LLM with a simple RL recipe. In ICLR Blogposts 2026 , 2026.",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) .",
+     "The main experiments follow the OPD setting, with one response sampled per prompt. In this setting, a single binary verifier outcome provides limited evidence for a policy update and cannot support a within-prompt relative advantage estimate. RLVR commonly samples multiple responses per prompt and computes group-relative advantages ( Shao et al., 2024 ) . This provides a prompt-specific reward baseline and broader exploration, but requires more rollout generation per prompt and still assigns credit at the response level. We therefore extend the comparison to JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) , two RLVR methods that use only verifier feedback. The core configuration difference is that these baselines sample eight responses per prompt for group-based advantage estimation, whereas the teacher-guided methods sample one and obtain dense token-level supervision from Qwen3-4B-Math. We use the same Qwen3-4B and Qwen3-1.7B initializations, DeepMath-103K training subset, boxed-answer verifier, and shared optimizer settings described in Appendix E . Evaluation follows the main protocol: 32 responses per problem for AIME24, AIME25, and AMC23, and four for MinervaMath, with temperature and top- p p both 1.0."
+    ]
+   },
+   "bib.bib28": {
+    "bib": "Sheng et al. (2025) Sheng, G., Zhang, C., Ye, Z., Wu, X., Zhang, W., Zhang, R., Peng, Y., Lin, H., and Wu, C. HybridFlow: A flexible and efficient RLHF framework. In Proceedings of the Twentieth European Conference on Computer Systems , 2025.",
+    "contexts": [
+     "We compare our proposed MOPA against vanilla OPD ( Lu & Thinking Machines Lab, 2025 ) , ExOPD ( Yang et al., 2026c ) , REOPOLD ( Ko et al., 2026 ) , AOPD ( Jia et al., 2026 ) , TOPD ( Zhang et al., 2026a ) , OWPO ( Yang et al., 2026b ) , and γ \\gamma OPD ( Liu et al., 2026a ) . Appendix F additionally compares MOPA with the verifier-only RLVR methods JustRL ( He et al., 2026 ) and STAPO ( Liu et al., 2026b ) . For MOPA, we use the default hyperparameters τ = 4 − 1 \\tau=4^{-1} , w V = 1 w_{V}=1 , w O = 8 − 1 w_{O}=8^{-1} , w D = 32 − 1 w_{D}=32^{-1} . All methods are implemented based on the veRL framework ( Sheng et al., 2025 ) ."
+    ]
+   },
+   "bib.bib10": {
+    "bib": "He et al. (2025) He, Z., Liang, T., Xu, J., Liu, Q., Chen, X., Wang, Y., Song, L., Yu, D., Liang, Z., Wang, W., Zhang, Z., Wang, R., Tu, Z., Mi, H., and Yu, D. DeepMath-103K: A large-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing reasoning. arXiv preprint arXiv:2504.11456 , 2025.",
+    "contexts": [
+     "For mathematics, we train on DeepMath-103K problems with difficulty scores of at least 6 ( He et al., 2025 ) , using a DAPO-style boxed-answer verifier ( Yu et al., 2025 ) . For code, we train on the 25K-example Eurus-RL-Code dataset ( Cui et al., 2026 ) , using execution-based unit tests for verification. We sample one response per prompt and compute all three training signals. Further training details appear in Appendix E ."
+    ]
+   },
+   "bib.bib3": {
+    "bib": "Cui et al. (2026) Cui, G., Yuan, L., Wang, Z., Wang, H., Zhang, Y., Chen, J., et al. Process reinforcement through implicit rewards. Transactions on Machine Learning Research , 2026.",
+    "contexts": [
+     "For mathematics, we train on DeepMath-103K problems with difficulty scores of at least 6 ( He et al., 2025 ) , using a DAPO-style boxed-answer verifier ( Yu et al., 2025 ) . For code, we train on the 25K-example Eurus-RL-Code dataset ( Cui et al., 2026 ) , using execution-based unit tests for verification. We sample one response per prompt and compute all three training signals. Further training details appear in Appendix E ."
+    ]
+   },
+   "bib.bib17": {
+    "bib": "Li et al. (2024) Li, J., Beeching, E., Tunstall, L., Lipkin, B., Soletskyi, R., Huang, S., Rasul, K., Yu, L., Jiang, A. Q., Shen, Z., et al. NuminaMath: The largest public dataset in AI4Maths with 860k pairs of competition math problems and solutions. Hugging Face dataset, 2024. URL https://huggingface.co/datasets/AI-MO/NuminaMath-CoT .",
+    "contexts": [
+     "We evaluate mathematics on AIME24 and AMC23 ( Li et al., 2024 ) , AIME25 ( OpenCompass, 2025 ) , and MinervaMath ( Lewkowycz et al., 2022 ) . We sample 32 responses per problem for the competition benchmarks and four for MinervaMath. For code, we use HumanEval+ and MBPP+ ( Liu et al., 2023 ) with one response per problem and LiveCodeBench v6 ( Jain et al., 2025 ) with four, covering problems released from February to May 2025. Sampling temperature and top-p are both 1.0. Further evaluation details appear in Appendix E ."
+    ]
+   },
+   "bib.bib26": {
+    "bib": "OpenCompass (2025) OpenCompass. AIME2025 dataset. Hugging Face dataset, 2025. URL https://huggingface.co/datasets/opencompass/AIME2025 .",
+    "contexts": [
+     "We evaluate mathematics on AIME24 and AMC23 ( Li et al., 2024 ) , AIME25 ( OpenCompass, 2025 ) , and MinervaMath ( Lewkowycz et al., 2022 ) . We sample 32 responses per problem for the competition benchmarks and four for MinervaMath. For code, we use HumanEval+ and MBPP+ ( Liu et al., 2023 ) with one response per problem and LiveCodeBench v6 ( Jain et al., 2025 ) with four, covering problems released from February to May 2025. Sampling temperature and top-p are both 1.0. Further evaluation details appear in Appendix E ."
+    ]
+   },
+   "bib.bib16": {
+    "bib": "Lewkowycz et al. (2022) Lewkowycz, A., Andreassen, A., Dohan, D., Dyer, E., Michalewski, H., Ramasesh, V., Slone, A., Anil, C., Schlag, I., Gutman-Solo, T., et al. Solving quantitative reasoning problems with language models. Advances in neural information processing systems , 2022.",
+    "contexts": [
+     "We evaluate mathematics on AIME24 and AMC23 ( Li et al., 2024 ) , AIME25 ( OpenCompass, 2025 ) , and MinervaMath ( Lewkowycz et al., 2022 ) . We sample 32 responses per problem for the competition benchmarks and four for MinervaMath. For code, we use HumanEval+ and MBPP+ ( Liu et al., 2023 ) with one response per problem and LiveCodeBench v6 ( Jain et al., 2025 ) with four, covering problems released from February to May 2025. Sampling temperature and top-p are both 1.0. Further evaluation details appear in Appendix E ."
+    ]
+   },
+   "bib.bib21": {
+    "bib": "Liu et al. (2023) Liu, J., Xia, C. S., Wang, Y., and Zhang, L. Is your code generated by ChatGPT really correct? rigorous evaluation of large language models for code generation. In Advances in Neural Information Processing Systems , 2023.",
+    "contexts": [
+     "We evaluate mathematics on AIME24 and AMC23 ( Li et al., 2024 ) , AIME25 ( OpenCompass, 2025 ) , and MinervaMath ( Lewkowycz et al., 2022 ) . We sample 32 responses per problem for the competition benchmarks and four for MinervaMath. For code, we use HumanEval+ and MBPP+ ( Liu et al., 2023 ) with one response per problem and LiveCodeBench v6 ( Jain et al., 2025 ) with four, covering problems released from February to May 2025. Sampling temperature and top-p are both 1.0. Further evaluation details appear in Appendix E ."
+    ]
+   },
+   "bib.bib13": {
+    "bib": "Jain et al. (2025) Jain, N., Han, K., Gu, A., Li, W.-D., Yan, F., Zhang, T., Wang, S., Solar-Lezama, A., Sen, K., and Stoica, I. LiveCodeBench: Holistic and contamination free evaluation of large language models for code. In International Conference on Learning Representations , 2025.",
+    "contexts": [
+     "We evaluate mathematics on AIME24 and AMC23 ( Li et al., 2024 ) , AIME25 ( OpenCompass, 2025 ) , and MinervaMath ( Lewkowycz et al., 2022 ) . We sample 32 responses per problem for the competition benchmarks and four for MinervaMath. For code, we use HumanEval+ and MBPP+ ( Liu et al., 2023 ) with one response per problem and LiveCodeBench v6 ( Jain et al., 2025 ) with four, covering problems released from February to May 2025. Sampling temperature and top-p are both 1.0. Further evaluation details appear in Appendix E ."
+    ]
+   },
+   "bib.bib38": {
+    "bib": "Yu et al. (2026) Yu, Z., Zhan, G., Guan, Y., Duan, J., Tao, L., and Li, S. E. Taming aleatoric impulse in off-policy reinforcement learning. In International Conference on Machine Learning , 2026.",
+    "contexts": [
+     "38 25 41"
+    ]
+   },
+   "bib.bib25": {
+    "bib": "Lyu et al. (2025) Lyu, Y., Zhang, X., Li, S. E., Duan, J., Tao, L., Xu, Q., He, L., and Li, K. Conformal symplectic optimization for stable reinforcement learning. IEEE Transactions on Neural Networks and Learning Systems , 2025.",
+    "contexts": [
+     "38 25 41"
+    ]
+   },
+   "bib.bib41": {
+    "bib": "Zheng et al. (2026) Zheng, Z., Tao, L., Guan, Y., Yang, Y., Xiong, W., Sheng, K., Zhang, B., Duan, J., Li, K., and Li, S. E. Past, future, all at once: Mitigating Stability-Plasticity dilemma via post-hoc JANUS rectification. Advances in Neural Information Processing Systems , 2026.",
+    "contexts": [
+     "38 25 41"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "url": "https://arxiv.org/html/2509.25454",
+ "sha256": "ca3cf85db9b123b81b3683e9bd7404c2250976a73c7f5ed6ae31ed426a422f06",
+ "retrieved": "2026-12-13T07:28:00.297087+00:00",
+ "facts": {
+  "aff": {
+   "Fang Wu": [
+    "Affiliation: Stanford University"
+   ],
+   "Weihao Xuan": [
+    "Affiliation: University of Tokyo",
+    "Affiliation: RIKEN AIP"
+   ],
+   "Heli Qi": [
+    "Affiliation: RIKEN AIP"
+   ],
+   "Aaron Tu": [
+    "Affiliation: UC Berkeley"
+   ],
+   "Ximing Lu": [
+    "Affiliation: University of Washington"
+   ],
+   "Li Erran Li": [
+    "Affiliation: Amazon AWS"
+   ],
+   "Yejin Choi": [
+    "Affiliation: Stanford University"
+   ]
+  },
+  "references": {
+   "bib.bib59": {
+    "bib": "DeepSeek-AI (2025) DeepSeek-AI DeepSeek-r1: incentivizing reasoning capability in llms via reinforcement learning . External Links: 2501.12948 , Link Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib61": {
+    "bib": "Yang et al. (2024) A. Yang, B. Zhang, B. Hui, B. Gao, B. Yu, C. Li, D. Liu, J. Tu, J. Zhou, J. Lin, K. Lu, M. Xue, R. Lin, T. Liu, X. Ren, and Z. Zhang Qwen2.5-math technical report: toward mathematical expert model via self-improvement . arXiv preprint arXiv:2409.12122 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib58": {
+    "bib": "Wu et al. (2025a) F. Wu, V. P. Dwivedi, and J. Leskovec Large language models are good relational learners . In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) , pp. 7835–7854 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib56": {
+    "bib": "Wang et al. (2026) Z. Wang, F. Wu, H. Wang, X. Tang, B. Li, Z. Yin, Y. Ma, Y. Li, W. Sun, X. Chen, et al. Why reasoning fails to plan: a planning-centric analysis of long-horizon decision making in llm agents . arXiv preprint arXiv:2601.22311 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib55": {
+    "bib": "Xia et al. (2025) P. Xia, K. Zeng, J. Liu, C. Qin, F. Wu, Y. Zhou, C. Xiong, and H. Yao Agent0: unleashing self-evolving agents from zero data via tool-integrated reasoning . arXiv preprint arXiv:2511.16043 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib45": {
+    "bib": "Li et al. (2023) Y. Li, Z. Lin, S. Zhang, Q. Fu, B. Chen, J. Lou, and W. Chen Making language models better reasoners with step-aware verifier . In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) , pp. 5315–5333 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib44": {
+    "bib": "Yao et al. (2023) S. Yao, D. Yu, J. Zhao, I. Shafran, T. Griffiths, Y. Cao, and K. Narasimhan Tree of thoughts: deliberate problem solving with large language models . Advances in neural information processing systems 36 , pp. 11809–11822 . Cited by: §1 , §2 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself.",
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib27": {
+    "bib": "Bi et al. (2024) Z. Bi, K. Han, C. Liu, Y. Tang, and Y. Wang Forest-of-thought: scaling test-time compute for enhancing llm reasoning . arXiv preprint arXiv:2412.09078 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib47": {
+    "bib": "Zhang et al. (2024a) D. Zhang, S. Zhoubian, Z. Hu, Y. Yue, Y. Dong, and J. Tang Rest-mcts*: llm self-training via process reward guided tree search . Advances in Neural Information Processing Systems 37 , pp. 64735–64772 . Cited by: §1 , §2 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself.",
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib52": {
+    "bib": "Guan et al. (2025) X. Guan, L. L. Zhang, Y. Liu, N. Shang, Y. Sun, Y. Zhu, F. Yang, and M. Yang RStar-math: small llms can master math reasoning with self-evolved deep thinking . arXiv preprint arXiv:2501.04519 . Cited by: §1 .",
+    "contexts": [
+     "Large language models (LLMs) have recently achieved notable progress on complex reasoning tasks ( DeepSeek-AI, 2025 ; Yang et al., 2024 ; Wu et al., 2025a ; Wang et al., 2026 ; Xia et al., 2025 ) , driven in part by test-time computation scaling strategies ( Li et al., 2023 ; Yao et al., 2023 ; Bi et al., 2024 ; Zhang et al., 2024a ; Guan et al., 2025 ) such as tree search with process-level evaluation. While effective, these methods typically treat structured search as an inference-only mechanism, leaving untapped potential to integrate systematic exploration into the training process itself."
+    ]
+   },
+   "bib.bib46": {
+    "bib": "Wu et al. (2025b) F. Wu, W. Xuan, X. Lu, Z. Harchaoui, and Y. Choi The invisible leash: why rlvr may not escape its origin . arXiv preprint arXiv:2507.14843 . Cited by: §1 , §2 .",
+    "contexts": [
+     "This separation between training and inference imposes fundamental limitations on the scalability of reinforcement learning with verifiable rewards (RLVR) for reasoning. Current RLVR approaches remain constrained by sparse exploration patterns during training ( Wu et al., 2025b ; Liu et al., 2025c ; Tu et al., 2025 ) , while models are expected to demonstrate sophisticated search behaviors only at inference time. Even recent advances in prolonged RL training ( Liu et al., 2025a ) have shown that performance plateaus after thousands of steps, with diminishing returns to allocating more compute to deeper training. This suggests that simply scaling the number of training steps, the primary axis explored in prior work, may not be sufficient to fully realize RLVR’s potential.",
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib26": {
+    "bib": "Liu et al. (2025c) Z. Liu, J. Liu, Y. He, W. Wang, J. Liu, L. Pan, X. Hu, S. Xiong, J. Huang, J. Hu, et al. Part i: tricks or traps? a deep dive into rl for llm reasoning . arXiv preprint arXiv:2508.08221 . Cited by: §1 .",
+    "contexts": [
+     "This separation between training and inference imposes fundamental limitations on the scalability of reinforcement learning with verifiable rewards (RLVR) for reasoning. Current RLVR approaches remain constrained by sparse exploration patterns during training ( Wu et al., 2025b ; Liu et al., 2025c ; Tu et al., 2025 ) , while models are expected to demonstrate sophisticated search behaviors only at inference time. Even recent advances in prolonged RL training ( Liu et al., 2025a ) have shown that performance plateaus after thousands of steps, with diminishing returns to allocating more compute to deeper training. This suggests that simply scaling the number of training steps, the primary axis explored in prior work, may not be sufficient to fully realize RLVR’s potential."
+    ]
+   },
+   "bib.bib57": {
+    "bib": "Tu et al. (2025) A. Tu, W. Xuan, H. Qi, X. Huang, Q. Zeng, S. Talaei, Y. Xiao, P. Xia, X. Tang, Y. Zhuang, et al. Position: the hidden costs and measurement gaps of reinforcement learning with verifiable rewards . arXiv preprint arXiv:2509.21882 . Cited by: §1 .",
+    "contexts": [
+     "This separation between training and inference imposes fundamental limitations on the scalability of reinforcement learning with verifiable rewards (RLVR) for reasoning. Current RLVR approaches remain constrained by sparse exploration patterns during training ( Wu et al., 2025b ; Liu et al., 2025c ; Tu et al., 2025 ) , while models are expected to demonstrate sophisticated search behaviors only at inference time. Even recent advances in prolonged RL training ( Liu et al., 2025a ) have shown that performance plateaus after thousands of steps, with diminishing returns to allocating more compute to deeper training. This suggests that simply scaling the number of training steps, the primary axis explored in prior work, may not be sufficient to fully realize RLVR’s potential."
+    ]
+   },
+   "bib.bib21": {
+    "bib": "Liu et al. (2025a) M. Liu, S. Diao, X. Lu, J. Hu, X. Dong, Y. Choi, J. Kautz, and Y. Dong Prorl: prolonged reinforcement learning expands reasoning boundaries in large language models . arXiv preprint arXiv:2505.24864 . Cited by: §A.1 , §A.4 , §1 , §1 , §5.1 .",
+    "contexts": [
+     "This separation between training and inference imposes fundamental limitations on the scalability of reinforcement learning with verifiable rewards (RLVR) for reasoning. Current RLVR approaches remain constrained by sparse exploration patterns during training ( Wu et al., 2025b ; Liu et al., 2025c ; Tu et al., 2025 ) , while models are expected to demonstrate sophisticated search behaviors only at inference time. Even recent advances in prolonged RL training ( Liu et al., 2025a ) have shown that performance plateaus after thousands of steps, with diminishing returns to allocating more compute to deeper training. This suggests that simply scaling the number of training steps, the primary axis explored in prior work, may not be sufficient to fully realize RLVR’s potential.",
+     "We evaluate DeepSearch on math reasoning benchmarks, where it significantly outperforms strong RLVR baselines ( Liu et al., 2025a ; Luo et al., 2025b ) . Our results show that DeepSearch achieves 62.95% average accuracy on challenging mathematical tasks, representing a new state-of-the-art for 1.5B reasoning models . Importantly, these gains are achieved while maintaining computational efficiency through progressive filtering and intelligent reuse of solutions, demonstrating that search-augmented training can be both more effective and more practical than conventional approaches.",
+     "We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks. We evaluate DeepSearch against state-of-the-art 1.5B reasoning models on six mathematical benchmarks: AIME 2024/2025, AMC2023, MATH500 ( Hendrycks et al., 2021 ) , Minerva ( Lewkowycz et al., 2022 ) , and Olympiad ( He et al., 2024 ) . More experimental details are described in Appendix A .",
+     "We implement our DeepSearch system using the veRL framework ( Sheng et al., 2024 ) . Training is conducted on 16×H100 GPUs, each with 96GB of memory; evaluation is run on a larger 128×H100 cluster to reduce wall-clock time. The policy model is initialized with Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) (updated July 23rd). To ensure a fair comparison with a well-aligned policy, we additionally perform DAPO-based extended training using the Nemotron-Research-Reasoning-Qwen-1.5B-v2 initialization, with the same training configuration as DeepSearch.",
+     "Our reward system implements a custom mathematical scoring function based on ( compute_score ) from the math_dapo.py module, designed to evaluate mathematical reasoning accuracy. We extract the final boxed answer by locating the last occurrence of \\boxed{} in the trajectory and apply the same text-normalization logic as veRL’s DAPO recipe to both prediction and ground-truth. The reward mechanism handles responses up to 16,384 tokens, following ProRL ( Liu et al., 2025a ) and ensuring consistent evaluation across varying response lengths."
+    ]
+   },
+   "bib.bib23": {
+    "bib": "Metropolis and Ulam (1949) N. Metropolis and S. Ulam The monte carlo method . Journal of the American statistical association 44 ( 247 ), pp. 335–341 . Cited by: §1 .",
+    "contexts": [
+     "We address this gap by introducing DeepSearch, a framework that embeds Monte Carlo Tree Search (MCTS) ( Metropolis and Ulam, 1949 ) directly into RLVR training, representing a fundamental shift from scaling training depth to scaling training breadth. By coupling structured search with verifiable rewards during training, DeepSearch enables models to learn not only from correct solutions but also from the systematic exploration process itself, providing richer supervision than outcome-based or direct rollout methods ( Lyu et al., 2025 ; He et al., 2025b ) ."
+    ]
+   },
+   "bib.bib24": {
+    "bib": "Lyu et al. (2025) C. Lyu, S. Gao, Y. Gu, W. Zhang, J. Gao, K. Liu, Z. Wang, S. Li, Q. Zhao, H. Huang, et al. Exploring the limit of outcome reward for learning mathematical reasoning . arXiv preprint arXiv:2502.06781 . Cited by: §1 .",
+    "contexts": [
+     "We address this gap by introducing DeepSearch, a framework that embeds Monte Carlo Tree Search (MCTS) ( Metropolis and Ulam, 1949 ) directly into RLVR training, representing a fundamental shift from scaling training depth to scaling training breadth. By coupling structured search with verifiable rewards during training, DeepSearch enables models to learn not only from correct solutions but also from the systematic exploration process itself, providing richer supervision than outcome-based or direct rollout methods ( Lyu et al., 2025 ; He et al., 2025b ) ."
+    ]
+   },
+   "bib.bib25": {
+    "bib": "He et al. (2025b) S. He, T. Xia, X. Zhou, and H. Wei Response-level rewards are all you need for online reinforcement learning in llms: a mathematical perspective . arXiv preprint arXiv:2506.02553 . Cited by: §1 .",
+    "contexts": [
+     "We address this gap by introducing DeepSearch, a framework that embeds Monte Carlo Tree Search (MCTS) ( Metropolis and Ulam, 1949 ) directly into RLVR training, representing a fundamental shift from scaling training depth to scaling training breadth. By coupling structured search with verifiable rewards during training, DeepSearch enables models to learn not only from correct solutions but also from the systematic exploration process itself, providing richer supervision than outcome-based or direct rollout methods ( Lyu et al., 2025 ; He et al., 2025b ) ."
+    ]
+   },
+   "bib.bib62": {
+    "bib": "Luo et al. (2025b) M. Luo, S. Tan, J. Wong, X. Shi, W. Y. Tang, M. Roongta, C. Cai, J. Luo, L. E. Li, R. A. Popa, and I. Stoica DeepScaleR: surpassing o1-preview with a 1.5b model by scaling rl . Note: Notion Blog Cited by: §1 , §5.1 .",
+    "contexts": [
+     "We evaluate DeepSearch on math reasoning benchmarks, where it significantly outperforms strong RLVR baselines ( Liu et al., 2025a ; Luo et al., 2025b ) . Our results show that DeepSearch achieves 62.95% average accuracy on challenging mathematical tasks, representing a new state-of-the-art for 1.5B reasoning models . Importantly, these gains are achieved while maintaining computational efficiency through progressive filtering and intelligent reuse of solutions, demonstrating that search-augmented training can be both more effective and more practical than conventional approaches.",
+     "We compare against recent 1.5B models spanning different mechanisms: base models (Qwen2.5-Math variants), RL-trained models (DeepSeek-R1-Distill, STILL-3 ( Team, 2025 ) , Open-RS series ( Dang and Ngo, 2025 ) , advanced RL methods (DeepScaleR ( Luo et al., 2025b ) , Nemotron variants), and search-based approaches (Qwen2.5-Math-Oat-Zero ( Liu et al., 2025b ) ). Our evaluation methods and results are consistent with Hochlehnert et al. (2025) ."
+    ]
+   },
+   "bib.bib19": {
+    "bib": "Snell et al. (2024) C. Snell, J. Lee, K. Xu, and A. Kumar Scaling llm test-time compute optimally can be more effective than scaling model parameters . arXiv preprint arXiv:2408.03314 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib18": {
+    "bib": "Wu et al. (2024) Y. Wu, Z. Sun, S. Li, S. Welleck, and Y. Yang Inference scaling laws: an empirical analysis of compute-optimal inference for problem-solving with language models . arXiv preprint arXiv:2408.00724 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib4": {
+    "bib": "Zhang et al. (2024c) D. Zhang, J. Wu, J. Lei, T. Che, J. Li, T. Xie, X. Huang, S. Zhang, M. Pavone, Y. Li, et al. Llama-berry: pairwise optimization for o1-like olympiad-level mathematical reasoning . arXiv preprint arXiv:2410.02884 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored.",
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib17": {
+    "bib": "Zhang et al. (2024b) D. Zhang, X. Huang, D. Zhou, Y. Li, and W. Ouyang Accessing gpt-4 level mathematical olympiad solutions via monte carlo tree self-refine with llama-3 8b . arXiv preprint arXiv:2406.07394 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib16": {
+    "bib": "Qi et al. (2024) Z. Qi, M. Ma, J. Xu, L. L. Zhang, F. Yang, and M. Yang Mutual reasoning makes smaller llms stronger problem-solvers . arXiv preprint arXiv:2408.06195 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib15": {
+    "bib": "Wang et al. (2022) X. Wang, J. Wei, D. Schuurmans, Q. Le, E. Chi, S. Narang, A. Chowdhery, and D. Zhou Self-consistency improves chain of thought reasoning in language models . arXiv preprint arXiv:2203.11171 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib43": {
+    "bib": "Silver et al. (2016) D. Silver, A. Huang, C. J. Maddison, A. Guez, L. Sifre, G. Van Den Driessche, J. Schrittwieser, I. Antonoglou, V. Panneershelvam, M. Lanctot, et al. Mastering the game of go with deep neural networks and tree search . nature 529 ( 7587 ), pp. 484–489 . Cited by: §2 , §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored.",
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib2": {
+    "bib": "Chen et al. (2024) G. Chen, M. Liao, C. Li, and K. Fan Alphamath almost zero: process supervision without process . Advances in Neural Information Processing Systems 37 , pp. 27689–27724 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib5": {
+    "bib": "Jaech et al. (2024) A. Jaech, A. Kalai, A. Lerer, A. Richardson, A. El-Kishky, A. Low, A. Helyar, A. Madry, A. Beutel, A. Carney, et al. Openai o1 system card . arXiv preprint arXiv:2412.16720 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib3": {
+    "bib": "Lightman et al. (2023) H. Lightman, V. Kosaraju, Y. Burda, H. Edwards, B. Baker, T. Lee, J. Leike, J. Schulman, I. Sutskever, and K. Cobbe Let’s verify step by step . In The Twelfth International Conference on Learning Representations , Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib1": {
+    "bib": "Wang et al. (2023) P. Wang, L. Li, Z. Shao, R. Xu, D. Dai, Y. Li, D. Chen, Y. Wu, and Z. Sui Math-shepherd: verify and reinforce llms step-by-step without human annotations . arXiv preprint arXiv:2312.08935 . Cited by: §2 .",
+    "contexts": [
+     "Structured search has become a standard strategy for scaling test-time compute in LLMs ( Snell et al., 2024 ; Wu et al., 2024 ; Zhang et al., 2024c ) , with diverse methods including tree-based ( Yao et al., 2023 ; Zhang et al., 2024b ; Qi et al., 2024 ) and random sampling approaches ( Wang et al., 2022 ) . Recently, search-based reasoning has evolved into sophisticated frameworks that integrate three core components: policy models, reward models, and search algorithms. Drawing inspiration from game-playing systems like AlphaGo ( Silver et al., 2016 ) , works have explored Monte Carlo Tree Search (MCTS) and beam search to guide LLMs through structured reasoning processes ( Chen et al., 2024 ; Zhang et al., 2024a ; Zhang et al., 2024c ) , particularly following OpenAI’s o1 release ( Jaech et al., 2024 ) . These frameworks enable exploration of multiple solution paths during inference, trading compute resources for improved accuracy on challenging tasks such as math reasoning. Key design considerations include outcome-supervised versus process-supervised reward models, discriminative versus generative reward architectures, and search strategies ranging from local selection to global exploration ( Lightman et al., 2023 ; Wang et al., 2023 ) . However, most methods restrict search to inference and do not integrate exploration signals into training, leaving the potential for jointly optimizing search and learning largely unexplored."
+    ]
+   },
+   "bib.bib9": {
+    "bib": "Su et al. (2025) Y. Su, D. Yu, L. Song, J. Li, H. Mi, Z. Tu, M. Zhang, and D. Yu Crossing the reward bridge: expanding rl with verifiable rewards across diverse domains . arXiv preprint arXiv:2503.23829 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib8": {
+    "bib": "Gunjal et al. (2025) A. Gunjal, A. Wang, E. Lau, V. Nath, B. Liu, and S. Hendryx Rubrics as rewards: reinforcement learning beyond verifiable domains . arXiv preprint arXiv:2507.17746 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib7": {
+    "bib": "Wang et al. (2025a) P. Wang, R. Ma, B. Zhang, X. Chen, Z. He, K. Luo, Q. Lv, Q. Jiang, Z. Xie, S. Wang, et al. Rlver: reinforcement learning with verifiable emotion rewards for empathetic agents . arXiv preprint arXiv:2507.03112 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib11": {
+    "bib": "Wang et al. (2025b) Y. Wang, Q. Yang, Z. Zeng, L. Ren, L. Liu, B. Peng, H. Cheng, X. He, K. Wang, J. Gao, et al. Reinforcement learning for reasoning in large language models with one training example . arXiv preprint arXiv:2504.20571 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib38": {
+    "bib": "Guo et al. (2025) D. Guo, D. Yang, H. Zhang, J. Song, P. Wang, Q. Zhu, R. Xu, R. Zhang, S. Ma, X. Bi, et al. DeepSeek-r1 incentivizes reasoning in llms through reinforcement learning . Nature 645 ( 8081 ), pp. 633–638 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib50": {
+    "bib": "Yu et al. (2025) Q. Yu, Z. Zhang, R. Zhu, Y. Yuan, X. Zuo, Y. Yue, W. Dai, T. Fan, G. Liu, L. Liu, et al. Dapo: an open-source llm reinforcement learning system at scale . arXiv preprint arXiv:2503.14476 . Cited by: §A.1 , §A.3 , §2 , §4.3 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) .",
+     "where ρ j , k ​ ( θ ) = π θ ​ ( a j , k ∣ o j , a j , < k ) π θ old ​ ( a j , k ∣ o j , a j , < k ) \\rho_{j,k}(\\theta)=\\frac{\\pi_{\\theta}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)}{\\pi_{\\theta_{\\text{old }}}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)} is the importance ratio. The parameters ϵ high \\epsilon_{\\text{high}} and ϵ low \\epsilon_{\\text{low}} follow the Clip-Higher strategy of DAPO ( Yu et al., 2025 ) , while we also remove the KL regularization term 𝔻 KL \\mathbb{D}_{\\mathrm{KL}} to naturally diverge ( Luo et al., 2025a ; He et al., 2025a ) . An overlong buffer penalty is applied to responses that exceed a predefined maximum of 4096. The advantage function for node s j s_{j} in trajectory 𝐭 i \\mathbf{t}_{i} is computed using sequence-level normalization ( Chu et al., 2025 ) :",
+     "Our training methodology uses the DeepMath-103K ( He et al., 2025c ) dataset as D train D_{\\text{train}} and employs a DeepScaleR-style prompt template that instructs the model to “Let’s think step by step and output the final answer within \\boxed{}.” To manage computational constraints, we truncate the left side, keeping the most recent tokens with a maximum prompt length of 2,048 tokens and limiting response generation to 16,384 tokens. The training process utilizes a global batch size of 256 samples, implemented through the DAPO-style Dynamic Batching strategy ( Yu et al., 2025 ) to optimize memory utilization and training efficiency.",
+     "The actor model is optimized using AdamW with a conservative learning rate of 1 × 10 − 6 1\\times 10^{-6} and 10 warmup steps, along with weight decay of 0.1 and gradient clipping at 1.0 to stabilize convergence. We follow the Clip-Higher strategy in DAPO ( Yu et al., 2025 ) and set the lower and upper clipping thresholds to 0.2 and 0.28, respectively, with a clipping ratio of 10.0. Training proceeds with mini-batches of 32 samples per policy update using token-mean loss aggregation, while dynamic batch sizing accommodates up to 18,432 tokens per GPU. The entropy coefficient is set to 0 for pure exploitation, and the KL divergence loss is disabled to maximize performance on the target mathematical reasoning tasks."
+    ]
+   },
+   "bib.bib6": {
+    "bib": "Wan et al. (2025) Z. Wan, Z. Dou, C. Liu, Y. Zhang, D. Cui, Q. Zhao, H. Shen, J. Xiong, Y. Xin, Y. Jiang, et al. Srpo: enhancing multimodal llm reasoning via reflection-aware reinforcement learning . arXiv preprint arXiv:2506.01713 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib10": {
+    "bib": "Yue et al. (2025) Y. Yue, Z. Chen, R. Lu, A. Zhao, Z. Wang, S. Song, and G. Huang Does reinforcement learning really incentivize reasoning capacity in llms beyond the base model? . arXiv preprint arXiv:2504.13837 . Cited by: §2 .",
+    "contexts": [
+     "RLVR has emerged as a transformative approach for aligning and enhancing LLMs by addressing critical challenges across instruction following ( Su et al., 2025 ; Gunjal et al., 2025 ) , ethical alignment ( Wang et al., 2025a ) , and reasoning capabilities ( Wang et al., 2025b ) . Recent extensions ( Guo et al., 2025 ; Yu et al., 2025 ; Wan et al., 2025 ) have improved training stability and efficiency by incorporating critic-free optimization, dynamic sampling, and adaptive weighting mechanisms. While these approaches demonstrate the promise of RLVR, they predominantly rely on direct rollouts, which can constrain systematic exploration of the solution space ( Wu et al., 2025b ; Yue et al., 2025 ) ."
+    ]
+   },
+   "bib.bib36": {
+    "bib": "Ye et al. (2021) W. Ye, S. Liu, T. Kurutach, P. Abbeel, and Y. Gao Mastering atari games with limited data . Advances in neural information processing systems 34 , pp. 25476–25488 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training.",
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib34": {
+    "bib": "Best et al. (2019) G. Best, O. M. Cliff, T. Patten, R. R. Mettu, and R. Fitch Dec-mcts: decentralized planning for multi-robot active perception . The International Journal of Robotics Research 38 ( 2-3 ), pp. 316–337 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib37": {
+    "bib": "Dam et al. (2022) T. Dam, G. Chalvatzaki, J. Peters, and J. Pajarinen Monte-carlo robot path planning . IEEE Robotics and Automation Letters 7 ( 4 ), pp. 11213–11220 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib35": {
+    "bib": "Lample et al. (2022) G. Lample, T. Lacroix, M. Lachaux, A. Rodriguez, A. Hayat, T. Lavril, G. Ebner, and X. Martinet Hypertree proof search for neural theorem proving . Advances in neural information processing systems 35 , pp. 26337–26349 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib33": {
+    "bib": "Fawzi et al. (2022) A. Fawzi, M. Balog, A. Huang, T. Hubert, B. Romera-Paredes, M. Barekatain, A. Novikov, F. J. R. Ruiz, J. Schrittwieser, G. Swirszcz, et al. Discovering faster matrix multiplication algorithms with reinforcement learning . Nature 610 ( 7930 ), pp. 47–53 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib40": {
+    "bib": "Kemmerling et al. (2023) M. Kemmerling, D. Lütticke, and R. H. Schmitt Beyond games: a systematic review of neural monte carlo tree search applications . arXiv preprint arXiv:2303.08060 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib14": {
+    "bib": "Pitanov et al. (2023) Y. Pitanov, A. Skrynnik, A. Andreychuk, K. Yakovlev, and A. Panov Monte-carlo tree search for multi-agent pathfinding: preliminary results . In International Conference on Hybrid Artificial Intelligence Systems , pp. 649–660 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib13": {
+    "bib": "Yang (2023) F. Yang An integrated framework integrating monte carlo tree search and supervised learning for train timetabling problem . arXiv preprint arXiv:2311.00971 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib12": {
+    "bib": "Vagadia et al. (2024) H. Vagadia, M. Chopra, A. Barnawal, T. Banerjee, S. Tuli, S. Chakraborty, and R. Paul Phyplan: compositional and adaptive physical task reasoning with physics-informed skill networks for robot manipulators . arXiv preprint arXiv:2402.15767 . Cited by: §2 .",
+    "contexts": [
+     "MCTS is a powerful search paradigm for complex decision-making problems, extensively explored across diverse fields like games ( Silver et al., 2016 ; Ye et al., 2021 ) , robotics ( Best et al., 2019 ; Dam et al., 2022 ) , theorem proving ( Lample et al., 2022 ) , and matrix multiplication ( Fawzi et al., 2022 ) . Early work, such as AlphaGo, integrated MCTS with deep learning ( Kemmerling et al., 2023 ) , achieving superhuman performance in board and video games ( Ye et al., 2021 ) . Recently, MCTS has been applied to path finding and train timetabling problems ( Pitanov et al., 2023 ; Yang, 2023 ) , while Vagadia et al. (2024) integrated MCTS into physics-informed planning networks for robot control. Despite the demonstrated potential of MCTS for heuristic exploration, it remains unclear how to effectively employ it during RLVR training."
+    ]
+   },
+   "bib.bib42": {
+    "bib": "Kocsis and Szepesvári (2006) L. Kocsis and C. Szepesvári Bandit based monte-carlo planning . In European conference on machine learning , pp. 282–293 . Cited by: §3.3 .",
+    "contexts": [
+     "UCT ( Kocsis and Szepesvári, 2006 ) is the standard selection rule used in classical MCTS to balance exploitation of high-value nodes and exploration of under-visited ones. Our MCTS employs a hybrid selection strategy that combines traditional UCT-based local selection with novel global frontier selection, each serving distinct purposes in the search process."
+    ]
+   },
+   "bib.bib49": {
+    "bib": "Bai et al. (2025) L. Bai, Z. Cai, M. Cao, W. Cao, C. Chen, H. Chen, K. Chen, P. Chen, Y. Chen, Y. Chen, et al. Intern-s1: a scientific multimodal foundation model . arXiv preprint arXiv:2508.15763 . Cited by: §4.2 .",
+    "contexts": [
+     "For problems with cached solutions, we directly incorporate the stored correct trajectory 𝐭 cached \\mathbf{t}_{\\text{cached}} and supplement it with DirectRollouts ​ ( x , β ) \\text{DirectRollouts}(x,\\beta) , which samples β ⋅ B \\beta\\cdot B additional solution attempts from the current policy π θ ( ⋅ | x ) \\pi_{\\theta}(\\cdot|x) , where β ∈ [ 0 , 1 ] \\beta\\in[0,1] is implicitly determined by the number of cached solutions per problem (we allocate fewer DirectRollouts as more correct trajectories are cached) and B B is the standard sampling budget. For problems without cached solutions, we apply the complete MCTS search process MCTS full ​ ( x ) \\text{MCTS}_{\\text{full}}(x) . Moreover, among the incorrect samples, we remove data containing garbled text or infinite repetitions. Based on empirical evidence, optimizing policies on such problematic data frequently leads to training collapse ( Bai et al., 2025 ) . The training dataset for each iteration is then constructed as:"
+    ]
+   },
+   "bib.bib41": {
+    "bib": "Luo et al. (2025a) M. Luo, S. Tan, R. Huang, A. Patel, A. Ariyak, Q. Wu, X. Shi, R. Xin, C. Cai, M. Weber, et al. Deepcoder: a fully open-source 14b coder at o3-mini level . Notion Blog . Cited by: §4.3 .",
+    "contexts": [
+     "where ρ j , k ​ ( θ ) = π θ ​ ( a j , k ∣ o j , a j , < k ) π θ old ​ ( a j , k ∣ o j , a j , < k ) \\rho_{j,k}(\\theta)=\\frac{\\pi_{\\theta}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)}{\\pi_{\\theta_{\\text{old }}}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)} is the importance ratio. The parameters ϵ high \\epsilon_{\\text{high}} and ϵ low \\epsilon_{\\text{low}} follow the Clip-Higher strategy of DAPO ( Yu et al., 2025 ) , while we also remove the KL regularization term 𝔻 KL \\mathbb{D}_{\\mathrm{KL}} to naturally diverge ( Luo et al., 2025a ; He et al., 2025a ) . An overlong buffer penalty is applied to responses that exceed a predefined maximum of 4096. The advantage function for node s j s_{j} in trajectory 𝐭 i \\mathbf{t}_{i} is computed using sequence-level normalization ( Chu et al., 2025 ) :"
+    ]
+   },
+   "bib.bib39": {
+    "bib": "He et al. (2025a) J. He, J. Liu, C. Y. Liu, R. Yan, C. Wang, P. Cheng, X. Zhang, F. Zhang, J. Xu, W. Shen, et al. Skywork open reasoner 1 technical report . arXiv preprint arXiv:2505.22312 . Cited by: §4.3 .",
+    "contexts": [
+     "where ρ j , k ​ ( θ ) = π θ ​ ( a j , k ∣ o j , a j , < k ) π θ old ​ ( a j , k ∣ o j , a j , < k ) \\rho_{j,k}(\\theta)=\\frac{\\pi_{\\theta}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)}{\\pi_{\\theta_{\\text{old }}}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)} is the importance ratio. The parameters ϵ high \\epsilon_{\\text{high}} and ϵ low \\epsilon_{\\text{low}} follow the Clip-Higher strategy of DAPO ( Yu et al., 2025 ) , while we also remove the KL regularization term 𝔻 KL \\mathbb{D}_{\\mathrm{KL}} to naturally diverge ( Luo et al., 2025a ; He et al., 2025a ) . An overlong buffer penalty is applied to responses that exceed a predefined maximum of 4096. The advantage function for node s j s_{j} in trajectory 𝐭 i \\mathbf{t}_{i} is computed using sequence-level normalization ( Chu et al., 2025 ) :"
+    ]
+   },
+   "bib.bib53": {
+    "bib": "Chu et al. (2025) X. Chu, H. Huang, X. Zhang, F. Wei, and Y. Wang GPG: a simple and strong reinforcement learning baseline for model reasoning . arXiv preprint arXiv:2504.02546 . Cited by: §4.3 .",
+    "contexts": [
+     "where ρ j , k ​ ( θ ) = π θ ​ ( a j , k ∣ o j , a j , < k ) π θ old ​ ( a j , k ∣ o j , a j , < k ) \\rho_{j,k}(\\theta)=\\frac{\\pi_{\\theta}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)}{\\pi_{\\theta_{\\text{old }}}\\left(a_{j,k}\\mid o_{j},a_{j,<k}\\right)} is the importance ratio. The parameters ϵ high \\epsilon_{\\text{high}} and ϵ low \\epsilon_{\\text{low}} follow the Clip-Higher strategy of DAPO ( Yu et al., 2025 ) , while we also remove the KL regularization term 𝔻 KL \\mathbb{D}_{\\mathrm{KL}} to naturally diverge ( Luo et al., 2025a ; He et al., 2025a ) . An overlong buffer penalty is applied to responses that exceed a predefined maximum of 4096. The advantage function for node s j s_{j} in trajectory 𝐭 i \\mathbf{t}_{i} is computed using sequence-level normalization ( Chu et al., 2025 ) :"
+    ]
+   },
+   "bib.bib48": {
+    "bib": "He et al. (2025c) Z. He, T. Liang, J. Xu, Q. Liu, X. Chen, Y. Wang, L. Song, D. Yu, Z. Liang, W. Wang, et al. Deepmath-103k: a large-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing reasoning . arXiv preprint arXiv:2504.11456 . Cited by: §A.1 , §5.1 .",
+    "contexts": [
+     "We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks. We evaluate DeepSearch against state-of-the-art 1.5B reasoning models on six mathematical benchmarks: AIME 2024/2025, AMC2023, MATH500 ( Hendrycks et al., 2021 ) , Minerva ( Lewkowycz et al., 2022 ) , and Olympiad ( He et al., 2024 ) . More experimental details are described in Appendix A .",
+     "Our training methodology uses the DeepMath-103K ( He et al., 2025c ) dataset as D train D_{\\text{train}} and employs a DeepScaleR-style prompt template that instructs the model to “Let’s think step by step and output the final answer within \\boxed{}.” To manage computational constraints, we truncate the left side, keeping the most recent tokens with a maximum prompt length of 2,048 tokens and limiting response generation to 16,384 tokens. The training process utilizes a global batch size of 256 samples, implemented through the DAPO-style Dynamic Batching strategy ( Yu et al., 2025 ) to optimize memory utilization and training efficiency."
+    ]
+   },
+   "bib.bib31": {
+    "bib": "Hendrycks et al. (2021) D. Hendrycks, C. Burns, S. Kadavath, A. Arora, S. Basart, E. Tang, D. Song, and J. Steinhardt Measuring mathematical problem solving with the math dataset . arXiv preprint arXiv:2103.03874 . Cited by: §5.1 .",
+    "contexts": [
+     "We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks. We evaluate DeepSearch against state-of-the-art 1.5B reasoning models on six mathematical benchmarks: AIME 2024/2025, AMC2023, MATH500 ( Hendrycks et al., 2021 ) , Minerva ( Lewkowycz et al., 2022 ) , and Olympiad ( He et al., 2024 ) . More experimental details are described in Appendix A ."
+    ]
+   },
+   "bib.bib30": {
+    "bib": "Lewkowycz et al. (2022) A. Lewkowycz, A. Andreassen, D. Dohan, E. Dyer, H. Michalewski, V. Ramasesh, A. Slone, C. Anil, I. Schlag, T. Gutman-Solo, et al. Solving quantitative reasoning problems with language models . Advances in neural information processing systems 35 , pp. 3843–3857 . Cited by: §5.1 .",
+    "contexts": [
+     "We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks. We evaluate DeepSearch against state-of-the-art 1.5B reasoning models on six mathematical benchmarks: AIME 2024/2025, AMC2023, MATH500 ( Hendrycks et al., 2021 ) , Minerva ( Lewkowycz et al., 2022 ) , and Olympiad ( He et al., 2024 ) . More experimental details are described in Appendix A ."
+    ]
+   },
+   "bib.bib29": {
+    "bib": "He et al. (2024) C. He, R. Luo, Y. Bai, S. Hu, Z. L. Thai, J. Shen, J. Hu, X. Han, Y. Huang, Y. Zhang, et al. Olympiadbench: a challenging benchmark for promoting agi with olympiad-level bilingual multimodal scientific problems . arXiv preprint arXiv:2402.14008 . Cited by: §5.1 .",
+    "contexts": [
+     "We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks. We evaluate DeepSearch against state-of-the-art 1.5B reasoning models on six mathematical benchmarks: AIME 2024/2025, AMC2023, MATH500 ( Hendrycks et al., 2021 ) , Minerva ( Lewkowycz et al., 2022 ) , and Olympiad ( He et al., 2024 ) . More experimental details are described in Appendix A ."
+    ]
+   },
+   "bib.bib51": {
+    "bib": "Team (2025) R. S. Team STILL-3-1.5b-preview: enhancing slow thinking abilities of small models through reinforcement learning . External Links: Link Cited by: §5.1 .",
+    "contexts": [
+     "We compare against recent 1.5B models spanning different mechanisms: base models (Qwen2.5-Math variants), RL-trained models (DeepSeek-R1-Distill, STILL-3 ( Team, 2025 ) , Open-RS series ( Dang and Ngo, 2025 ) , advanced RL methods (DeepScaleR ( Luo et al., 2025b ) , Nemotron variants), and search-based approaches (Qwen2.5-Math-Oat-Zero ( Liu et al., 2025b ) ). Our evaluation methods and results are consistent with Hochlehnert et al. (2025) ."
+    ]
+   },
+   "bib.bib54": {
+    "bib": "Dang and Ngo (2025) Q. Dang and C. Ngo Reinforcement learning for reasoning in small llms: what works and what doesn’t . arXiv preprint arXiv:2503.16219 . Cited by: §5.1 .",
+    "contexts": [
+     "We compare against recent 1.5B models spanning different mechanisms: base models (Qwen2.5-Math variants), RL-trained models (DeepSeek-R1-Distill, STILL-3 ( Team, 2025 ) , Open-RS series ( Dang and Ngo, 2025 ) , advanced RL methods (DeepScaleR ( Luo et al., 2025b ) , Nemotron variants), and search-based approaches (Qwen2.5-Math-Oat-Zero ( Liu et al., 2025b ) ). Our evaluation methods and results are consistent with Hochlehnert et al. (2025) ."
+    ]
+   },
+   "bib.bib28": {
+    "bib": "Liu et al. (2025b) Z. Liu, C. Chen, W. Li, P. Qi, T. Pang, C. Du, W. S. Lee, and M. Lin Understanding r1-zero-like training: a critical perspective . arXiv preprint arXiv:2503.20783 . Cited by: §5.1 .",
+    "contexts": [
+     "We compare against recent 1.5B models spanning different mechanisms: base models (Qwen2.5-Math variants), RL-trained models (DeepSeek-R1-Distill, STILL-3 ( Team, 2025 ) , Open-RS series ( Dang and Ngo, 2025 ) , advanced RL methods (DeepScaleR ( Luo et al., 2025b ) , Nemotron variants), and search-based approaches (Qwen2.5-Math-Oat-Zero ( Liu et al., 2025b ) ). Our evaluation methods and results are consistent with Hochlehnert et al. (2025) ."
+    ]
+   },
+   "bib.bib20": {
+    "bib": "Hochlehnert et al. (2025) A. Hochlehnert, H. Bhatnagar, V. Udandarao, S. Albanie, A. Prabhu, and M. Bethge A sober look at progress in language model reasoning: pitfalls and paths to reproducibility . arXiv preprint arXiv:2504.07086 . Cited by: §5.1 .",
+    "contexts": [
+     "We compare against recent 1.5B models spanning different mechanisms: base models (Qwen2.5-Math variants), RL-trained models (DeepSeek-R1-Distill, STILL-3 ( Team, 2025 ) , Open-RS series ( Dang and Ngo, 2025 ) , advanced RL methods (DeepScaleR ( Luo et al., 2025b ) , Nemotron variants), and search-based approaches (Qwen2.5-Math-Oat-Zero ( Liu et al., 2025b ) ). Our evaluation methods and results are consistent with Hochlehnert et al. (2025) ."
+    ]
+   },
+   "bib.bib32": {
+    "bib": "Bereket and Leskovec (2025) M. Bereket and J. Leskovec Uncalibrated reasoning: grpo induces overconfidence for stochastic outcomes . arXiv preprint arXiv:2508.11800 . Cited by: §5.4 .",
+    "contexts": [
+     "This assigns constant values to nodes along correct reasoning paths but yields only limited improvement over the baseline. (ii) Enhanced Q-Value Updates with Outcome Rewards. We replace the simple update with our constrained backup rule (Eq. 5 ) and use outcome-based advantages A ^ j , k = q ⁡ ( s end ) \\hat{A}_{j,k}=q(s_{\\text{end}}) for all nodes. This provides more stable credit assignment and yields meaningful improvements. (iii) Fine-Grained Node-Level Advantages. Moving beyond outcome-only rewards, we assign node-specific advantages A ^ j , k = q ⁡ ( s j ) \\hat{A}_{j,k}=q(s_{j}) based on each node’s individual q-value. This enables more precise credit assignment across different reasoning steps. (iv) Standard Advantage Normalization. We implement standard normalization as A ^ j , k = q ⁡ ( s j ) − μ 𝐭 σ 𝐭 + ε , \\hat{A}_{j,k}=\\frac{q(s_{j})-\\mu_{\\mathbf{t}}}{\\sigma_{\\mathbf{t}}+\\varepsilon}, where σ 𝐭 \\sigma_{\\mathbf{t}} is the standard deviation of the rewards of the terminal nodes 𝒮 end \\mathcal{S}_{\\text{end}} throughout the tree 𝕋 \\mathbb{T} . The constant ε \\varepsilon prevents numerical instability when the variance is small. This stabilizes training but introduces variance-based scaling. (v) Mean-Only Normalization. We adopt mean-only normalization (Eq. 15 ). This addresses miscalibration issues in GRPO while maintaining stable advantage scaling. ( Bereket and Leskovec, 2025 ) . (vi) Global Frontier Selection. Finally, we integrate our novel frontier selection strategy (Eq. 6 ), which prioritizes promising expansion candidates across the entire search tree rather than following traditional root-to-leaf UCT-like traversals."
+    ]
+   },
+   "bib.bib22": {
+    "bib": "Sheng et al. (2024) G. Sheng, C. Zhang, Z. Ye, X. Wu, W. Zhang, R. Zhang, Y. Peng, H. Lin, and C. Wu HybridFlow: a flexible and efficient rlhf framework . arXiv preprint arXiv: 2409.19256 . Cited by: §A.1 .",
+    "contexts": [
+     "We implement our DeepSearch system using the veRL framework ( Sheng et al., 2024 ) . Training is conducted on 16×H100 GPUs, each with 96GB of memory; evaluation is run on a larger 128×H100 cluster to reduce wall-clock time. The policy model is initialized with Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) (updated July 23rd). To ensure a fair comparison with a well-aligned policy, we additionally perform DAPO-based extended training using the Nemotron-Research-Reasoning-Qwen-1.5B-v2 initialization, with the same training configuration as DeepSearch."
+    ]
+   },
+   "bib.bib60": {
+    "bib": "Shao et al. (2024) Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, M. Zhang, Y. K. Li, Y. Wu, and D. Guo DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models . External Links: arXiv:2402.03300 Cited by: §A.3 .",
+    "contexts": [
+     "For advantage estimation, we implement the Grouped Relative Policy Optimization (GRPO) ( Shao et al., 2024 ) estimator with sibling mean normalization to ensure stable learning dynamics. The Q-value soft clipping mechanism operates at a temperature of 1.0 with the maximum q-value magnitude set to 1.0, while incomplete trajectories receive a penalty score of − 1.0 -1.0 to discourage premature termination. Standard deviation normalization is disabled to prevent numerical instability during training."
+    ]
+   }
+  }
+ }
+}

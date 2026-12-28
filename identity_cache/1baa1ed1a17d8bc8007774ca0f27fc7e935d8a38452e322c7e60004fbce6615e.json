@@ -1,0 +1,1117 @@
+{
+ "url": "https://www.emma.cam.ac.uk/people",
+ "sha256": "eb3a38f358856a67871adc19f7b4e66a249bf282dab577f9b83eb8312d546433",
+ "retrieved": "2026-12-13T07:27:48.377313+00:00",
+ "facts": [
+  {
+   "name": "Abbie Greig",
+   "url": "https://www.emma.cam.ac.uk/people/abbie-greig",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Abhishek Patel",
+   "url": "https://www.emma.cam.ac.uk/people/abhishek-patel",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Admissions Office (Undergraduates)",
+   "url": "https://www.emma.cam.ac.uk/people/admissions-office",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alejandro Candia Henriquez",
+   "url": "https://www.emma.cam.ac.uk/people/alejandro-candia-henriquez",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alessandro Favero",
+   "url": "https://www.emma.cam.ac.uk/people/alessandro-favero",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alessio Cela",
+   "url": "https://www.emma.cam.ac.uk/people/alessio-cela",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Amir Porat",
+   "url": "https://www.emma.cam.ac.uk/people/amir-porat",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Amy Mason",
+   "url": "https://www.emma.cam.ac.uk/people/amy-mason",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Anishya Thevalil Harshan",
+   "url": "https://www.emma.cam.ac.uk/people/anishya-thevalil-harshan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Annette Green",
+   "url": "https://www.emma.cam.ac.uk/people/annette-green",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Antti Rantala",
+   "url": "https://www.emma.cam.ac.uk/people/antti-rantala",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Anusree Saha",
+   "url": "https://www.emma.cam.ac.uk/people/anusree-saha",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Apollo Matsoukas",
+   "url": "https://www.emma.cam.ac.uk/people/apollo-matsoukas",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ashley Brown",
+   "url": "https://www.emma.cam.ac.uk/people/ashley-brown-md",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Augusta Waldie",
+   "url": "https://www.emma.cam.ac.uk/people/augusta-waldie",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jean Christophe von Pfetten",
+   "url": "https://www.emma.cam.ac.uk/people/baron-von-pfetten",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Benito Wainwright",
+   "url": "https://www.emma.cam.ac.uk/people/benito-wainwright",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Bethan Cracknell Daniels",
+   "url": "https://www.emma.cam.ac.uk/people/bethan-cracknell-daniels",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Brian Ng",
+   "url": "https://www.emma.cam.ac.uk/people/brian-ng",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Bruna Soares Angotti Batista Andrade",
+   "url": "https://www.emma.cam.ac.uk/people/bruna-soares-angotti-batista-andrade",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Charlotte Evans",
+   "url": "https://www.emma.cam.ac.uk/people/charlotte-evans",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Charlotte Kukowski",
+   "url": "https://www.emma.cam.ac.uk/people/charlotte-kukowski",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Christine Querebillo",
+   "url": "https://www.emma.cam.ac.uk/people/christine-querebillo",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Colum Finnegan",
+   "url": "https://www.emma.cam.ac.uk/people/colum-finnegan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Communications \\u0026 Information Office",
+   "url": "https://www.emma.cam.ac.uk/people/communications-office",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Conference Office",
+   "url": "https://www.emma.cam.ac.uk/people/conference-office",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Fiona Reynolds",
+   "url": "https://www.emma.cam.ac.uk/people/dame-fiona-reynolds",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Daniel McKay",
+   "url": "https://www.emma.cam.ac.uk/people/daniel-mckay",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Development Office",
+   "url": "https://www.emma.cam.ac.uk/people/development-office",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Diarmuid Hester",
+   "url": "https://www.emma.cam.ac.uk/people/diarmuid-hester",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Dom Kirkham",
+   "url": "https://www.emma.cam.ac.uk/people/dom-kirkham",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Doug Chalmers",
+   "url": "https://www.emma.cam.ac.uk/people/doug-chalmers",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alan Baker",
+   "url": "https://www.emma.cam.ac.uk/people/dr-alan-baker",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Andy Conway Morris",
+   "url": "https://www.emma.cam.ac.uk/people/dr-andrew-conway-morris",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Anna Peters",
+   "url": "https://www.emma.cam.ac.uk/people/dr-anna-peters",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Anthony Harris",
+   "url": "https://www.emma.cam.ac.uk/people/dr-anthony-harris",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Bill Broadhurst",
+   "url": "https://www.emma.cam.ac.uk/people/dr-bill-broadhurst",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Bryan Karetnyk",
+   "url": "https://www.emma.cam.ac.uk/people/dr-bryan-karetnyk",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Camille Lardy",
+   "url": "https://www.emma.cam.ac.uk/people/dr-camille-lardy",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Charles Powell",
+   "url": "https://www.emma.cam.ac.uk/people/dr-charles-powell",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Corinna Russell",
+   "url": "https://www.emma.cam.ac.uk/people/dr-corinna-russell",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Douglas",
+   "url": "https://www.emma.cam.ac.uk/people/dr-david-douglas",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Inwald ",
+   "url": "https://www.emma.cam.ac.uk/people/dr-david-inwald",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Lane",
+   "url": "https://www.emma.cam.ac.uk/people/dr-david-lane",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Livesey",
+   "url": "https://www.emma.cam.ac.uk/people/dr-david-livesey",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Pratt",
+   "url": "https://www.emma.cam.ac.uk/people/dr-david-pratt",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Devon Curtis",
+   "url": "https://www.emma.cam.ac.uk/people/dr-devon-curtis",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Emma Mackinnon",
+   "url": "https://www.emma.cam.ac.uk/people/dr-emma-stone-mackinnon",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Emmanuel Kammerer",
+   "url": "https://www.emma.cam.ac.uk/people/dr-emmanuel-kammerer",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Fleur Stolker",
+   "url": "https://www.emma.cam.ac.uk/people/dr-fleur-stolker",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Haira Gandolfi",
+   "url": "https://www.emma.cam.ac.uk/people/dr-haira-gandolfi",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Helen Duncan",
+   "url": "https://www.emma.cam.ac.uk/people/dr-helen-duncan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Isabel Maloney",
+   "url": "https://www.emma.cam.ac.uk/people/dr-isabel-maloney",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "James Baker",
+   "url": "https://www.emma.cam.ac.uk/people/dr-james-baker",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jane Hall",
+   "url": "https://www.emma.cam.ac.uk/people/dr-jane-hall",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jessica Taylor",
+   "url": "https://www.emma.cam.ac.uk/people/dr-jessica-taylor",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "John Grant",
+   "url": "https://www.emma.cam.ac.uk/people/dr-john-grant",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "John Harvey",
+   "url": "https://www.emma.cam.ac.uk/people/dr-john-harvey",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jonathan Aldred",
+   "url": "https://www.emma.cam.ac.uk/people/dr-jonathan-aldred",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Joseph Davighi",
+   "url": "https://www.emma.cam.ac.uk/people/dr-joseph-davighi",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Juliet Usher–Smith",
+   "url": "https://www.emma.cam.ac.uk/people/dr-juliet-usher-smith",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Kate Spence",
+   "url": "https://www.emma.cam.ac.uk/people/dr-kate-spence",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Kim van Daalen",
+   "url": "https://www.emma.cam.ac.uk/people/dr-kim-van-daalen",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Lawrence Klein",
+   "url": "https://www.emma.cam.ac.uk/people/dr-lawrence-klein",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Letizia Mortara",
+   "url": "https://www.emma.cam.ac.uk/people/dr-letizia-mortara",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Lewis Wynn",
+   "url": "https://www.emma.cam.ac.uk/people/dr-lewis-wynn",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Marco Ladd",
+   "url": "https://www.emma.cam.ac.uk/people/dr-marco-ladd",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Marie–Louise James",
+   "url": "https://www.emma.cam.ac.uk/people/dr-marie-louise-james",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Matthew Walker",
+   "url": "https://www.emma.cam.ac.uk/people/dr-matthew-walker",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Melina Mandelbaum",
+   "url": "https://www.emma.cam.ac.uk/people/dr-melina-mandelbaum",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mike Gross",
+   "url": "https://www.emma.cam.ac.uk/people/dr-mike-gross",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Monika Kudlinska",
+   "url": "https://www.emma.cam.ac.uk/people/dr-monika-kudlinska",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Muzaffer Kaser",
+   "url": "https://www.emma.cam.ac.uk/people/dr-muzaffer-kaser",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Olivia Formby",
+   "url": "https://www.emma.cam.ac.uk/people/dr-olivia-formby",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Pablo Sanchez Peralta",
+   "url": "https://www.emma.cam.ac.uk/people/dr-pablo-sanchez-peralta",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Penny Watson",
+   "url": "https://www.emma.cam.ac.uk/people/dr-penny-watson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Petia Tzokova ",
+   "url": "https://www.emma.cam.ac.uk/people/dr-petia-tzokova",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Robert Sansom",
+   "url": "https://www.emma.cam.ac.uk/people/dr-robert-sansom",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ruby Baxter",
+   "url": "https://www.emma.cam.ac.uk/people/dr-ruby-baxter",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Saite Lu",
+   "url": "https://www.emma.cam.ac.uk/people/dr-saite-lu",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sarah Bendall",
+   "url": "https://www.emma.cam.ac.uk/people/dr-sarah-bendall",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sebastian Gorgon",
+   "url": "https://www.emma.cam.ac.uk/people/dr-sebastian-gorgon",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Spencer\\\\tJohnston",
+   "url": "https://www.emma.cam.ac.uk/people/dr-spencer-johnston",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Stephen Cowley",
+   "url": "https://www.emma.cam.ac.uk/people/dr-stephen-cowley",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Thomas Sauerwald",
+   "url": "https://www.emma.cam.ac.uk/people/dr-thomas-sauerwald",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Yusuf Karlı",
+   "url": "https://www.emma.cam.ac.uk/people/dr-yusuf-karli",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Eleanor Toye Scott",
+   "url": "https://www.emma.cam.ac.uk/people/eleanor-frances-toye-scott",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Elisabeth van Houts",
+   "url": "https://www.emma.cam.ac.uk/people/elisabeth-van-houts",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Elizabeth Cooper",
+   "url": "https://www.emma.cam.ac.uk/people/elizabeth-cooper",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Emanuele Osimo",
+   "url": "https://www.emma.cam.ac.uk/people/emanuele-osimo",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Emma Experience",
+   "url": "https://www.emma.cam.ac.uk/people/emma-experience",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Emre Usenmez",
+   "url": "https://www.emma.cam.ac.uk/people/emre-usenmez",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Erik Pulz",
+   "url": "https://www.emma.cam.ac.uk/people/erik-pulz",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Fatemeh Khorramshahi",
+   "url": "https://www.emma.cam.ac.uk/people/fatemeh-khorramshahi",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Federico Bosetto",
+   "url": "https://www.emma.cam.ac.uk/people/federico-bosetto",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Femke Ahlers",
+   "url": "https://www.emma.cam.ac.uk/people/femke-ahlers",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Floor van Donkelaar",
+   "url": "https://www.emma.cam.ac.uk/people/floor-van-donkelaar",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Francisco Berkemeier",
+   "url": "https://www.emma.cam.ac.uk/people/francisco-berkemeier",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Georgios Stefanou",
+   "url": "https://www.emma.cam.ac.uk/people/georgios-stefanou",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Giulio Minniti",
+   "url": "https://www.emma.cam.ac.uk/people/giulio-minniti",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Graham Walker",
+   "url": "https://www.emma.cam.ac.uk/people/graham-walker",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Harry Spillane",
+   "url": "https://www.emma.cam.ac.uk/people/harry-spillane",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ho-Wei Wu",
+   "url": "https://www.emma.cam.ac.uk/people/ho-wei-wu",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ian Edwards",
+   "url": "https://www.emma.cam.ac.uk/people/ian-edwards",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Iman Toghraei",
+   "url": "https://www.emma.cam.ac.uk/people/iman-toghraei",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ioanna Mela",
+   "url": "https://www.emma.cam.ac.uk/people/ioanna-mela",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jake Tobin",
+   "url": "https://www.emma.cam.ac.uk/people/jake-tobin",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jaydeep Pancholi",
+   "url": "https://www.emma.cam.ac.uk/people/jaydeep-pancholi",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Johannes Meusburger",
+   "url": "https://www.emma.cam.ac.uk/people/johannes-meusburger",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Kasia Mojescik",
+   "url": "https://www.emma.cam.ac.uk/people/kasia-mojescik",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Katharine Jenike",
+   "url": "https://www.emma.cam.ac.uk/people/katharine-jenike",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Kayla Friedman",
+   "url": "https://www.emma.cam.ac.uk/people/kayla-friedman",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Kongming Yan",
+   "url": "https://www.emma.cam.ac.uk/people/kongming-yan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Kuhali Das",
+   "url": "https://www.emma.cam.ac.uk/people/kuhali-das",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Laura Stecher",
+   "url": "https://www.emma.cam.ac.uk/people/laura-stecher",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Library",
+   "url": "https://www.emma.cam.ac.uk/people/library",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Lida Derevnina",
+   "url": "https://www.emma.cam.ac.uk/people/lida-derevnina",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Livia Delpiano",
+   "url": "https://www.emma.cam.ac.uk/people/livia-delpiano",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Richard Wilson, Lord Wilson of Dinton",
+   "url": "https://www.emma.cam.ac.uk/people/lord-wilson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Lucia Trevisan",
+   "url": "https://www.emma.cam.ac.uk/people/lucia-trevisan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Lurdes Ondaro",
+   "url": "https://www.emma.cam.ac.uk/people/lurdes-ondaro-mallea",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Makafui Dzudzor",
+   "url": "https://www.emma.cam.ac.uk/people/makafui-dzudzor",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Maria-Jesus Olarte",
+   "url": "https://www.emma.cam.ac.uk/people/maria-jesus-olarte",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Marianna Kaimaki",
+   "url": "https://www.emma.cam.ac.uk/people/marianna-kaimaki",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mark Thomson",
+   "url": "https://www.emma.cam.ac.uk/people/mark-thomson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Martha McGill",
+   "url": "https://www.emma.cam.ac.uk/people/martha-mcgill",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Martin Saurer",
+   "url": "https://www.emma.cam.ac.uk/people/martin-saurer",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mehdy Shaddel",
+   "url": "https://www.emma.cam.ac.uk/people/mehdy-shaddel",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mengjie Qian",
+   "url": "https://www.emma.cam.ac.uk/people/mengjie-qian",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mervyn Tong",
+   "url": "https://www.emma.cam.ac.uk/people/mervyn-tong",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jonathan Abercrombie",
+   "url": "https://www.emma.cam.ac.uk/people/mr-jonathan-abercrombie",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Naroa Lopez-Larrea",
+   "url": "https://www.emma.cam.ac.uk/people/naroa-lopez-larrea",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Nina Sooter",
+   "url": "https://www.emma.cam.ac.uk/people/nina-sooter",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Outreach Office",
+   "url": "https://www.emma.cam.ac.uk/people/outreach-office",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Paula Milan-Rois",
+   "url": "https://www.emma.cam.ac.uk/people/paula-milan-rois",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Pio Sierra",
+   "url": "https://www.emma.cam.ac.uk/people/pio-sierra",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Prince Guma",
+   "url": "https://www.emma.cam.ac.uk/people/prince-guma",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Albert Guillén i Fàbregas ",
+   "url": "https://www.emma.cam.ac.uk/people/prof-albert-guillen-i-fabregas",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alex Archibald",
+   "url": "https://www.emma.cam.ac.uk/people/prof-alex-archibald",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alex Jeffrey",
+   "url": "https://www.emma.cam.ac.uk/people/prof-alex-jeffrey",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alexander Mitov",
+   "url": "https://www.emma.cam.ac.uk/people/prof-alexander-mitov",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alexandra Walsham",
+   "url": "https://www.emma.cam.ac.uk/people/prof-alexandra-walsham",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Alexandre Kabla",
+   "url": "https://www.emma.cam.ac.uk/people/prof-alexandre-kabla",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Anthony Stone",
+   "url": "https://www.emma.cam.ac.uk/people/prof-anthony-stone",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Anurag Agarwal",
+   "url": "https://www.emma.cam.ac.uk/people/prof-anurag-agarwal",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ayşe Zarakol",
+   "url": "https://www.emma.cam.ac.uk/people/prof-ayse-zarakol",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Barry Windeatt",
+   "url": "https://www.emma.cam.ac.uk/people/prof-barry-windeatt",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Bettina Varwig",
+   "url": "https://www.emma.cam.ac.uk/people/prof-bettina-varwig",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Bryan Webber",
+   "url": "https://www.emma.cam.ac.uk/people/prof-bryan-webber",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Cassia Hare",
+   "url": "https://www.emma.cam.ac.uk/people/prof-cassia-hare",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Catherine Pickstock",
+   "url": "https://www.emma.cam.ac.uk/people/prof-catherine-pickstock",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Cathie Rae",
+   "url": "https://www.emma.cam.ac.uk/people/prof-catherine-rae",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Christopher Hunter",
+   "url": "https://www.emma.cam.ac.uk/people/prof-chris-hunter",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Christopher Whitton",
+   "url": "https://www.emma.cam.ac.uk/people/prof-christopher-whitton",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Clare Pettitt",
+   "url": "https://www.emma.cam.ac.uk/people/prof-clare-pettitt",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Collins",
+   "url": "https://www.emma.cam.ac.uk/people/prof-david-collins",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "David Maxwell",
+   "url": "https://www.emma.cam.ac.uk/people/prof-david-maxwell",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Dominique Lauga",
+   "url": "https://www.emma.cam.ac.uk/people/prof-dominique-lauga",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Finian Leeper",
+   "url": "https://www.emma.cam.ac.uk/people/prof-finian-leeper",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Florin Udrea",
+   "url": "https://www.emma.cam.ac.uk/people/prof-florin-udrea",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Frank Jiggins",
+   "url": "https://www.emma.cam.ac.uk/people/prof-frank-jiggins",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jim Pringle",
+   "url": "https://www.emma.cam.ac.uk/people/prof-jim-pringle",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "John Maclennan",
+   "url": "https://www.emma.cam.ac.uk/people/prof-john-maclennan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "John Miles",
+   "url": "https://www.emma.cam.ac.uk/people/prof-john-miles",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jon Simons",
+   "url": "https://www.emma.cam.ac.uk/people/prof-jon-simons",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Julian Hibberd",
+   "url": "https://www.emma.cam.ac.uk/people/prof-julian-hibberd",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Julie Barrau",
+   "url": "https://www.emma.cam.ac.uk/people/prof-julie-barrau",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Keith Richards",
+   "url": "https://www.emma.cam.ac.uk/people/prof-keith-richards",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Laura Moretti",
+   "url": "https://www.emma.cam.ac.uk/people/prof-laura-moretti",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Lionel Bently",
+   "url": "https://www.emma.cam.ac.uk/people/prof-lionel-bently",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mark Gales",
+   "url": "https://www.emma.cam.ac.uk/people/prof-mark-gales",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Michele Vendruscolo",
+   "url": "https://www.emma.cam.ac.uk/people/prof-michele-vendruscolo",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Mihaela van der Schaar",
+   "url": "https://www.emma.cam.ac.uk/people/prof-mihaela-vanderschaar",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Nick White",
+   "url": "https://www.emma.cam.ac.uk/people/prof-nicholas-white",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Nigel Spivey",
+   "url": "https://www.emma.cam.ac.uk/people/prof-nigel-spivey",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Patrick Barrie",
+   "url": "https://www.emma.cam.ac.uk/people/prof-patrick-barrie",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Paul Wilkinson",
+   "url": "https://www.emma.cam.ac.uk/people/prof-paul-wilkinson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Perla Sousi",
+   "url": "https://www.emma.cam.ac.uk/people/prof-perla-sousi",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Peter Burke",
+   "url": "https://www.emma.cam.ac.uk/people/prof-peter-burke",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Philip Howell",
+   "url": "https://www.emma.cam.ac.uk/people/prof-philip-howell",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Robert Macfarlane",
+   "url": "https://www.emma.cam.ac.uk/people/prof-robert-macfarlane",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ross Wilson",
+   "url": "https://www.emma.cam.ac.uk/people/prof-ross-wilson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sarah–Jayne Blakemore",
+   "url": "https://www.emma.cam.ac.uk/people/prof-sarah-jayne-blakemore",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Stephen Barclay",
+   "url": "https://www.emma.cam.ac.uk/people/prof-stephen-barclay",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Stephen Oakley",
+   "url": "https://www.emma.cam.ac.uk/people/prof-stephen-oakley",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Stephen Watson",
+   "url": "https://www.emma.cam.ac.uk/people/prof-stephen-watson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Steve Young",
+   "url": "https://www.emma.cam.ac.uk/people/prof-steve-young",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Steven Boldy",
+   "url": "https://www.emma.cam.ac.uk/people/prof-steven-boldy",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Susan Rankin",
+   "url": "https://www.emma.cam.ac.uk/people/prof-susan-rankin",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Okeoghene Odudu",
+   "url": "https://www.emma.cam.ac.uk/people/professor-okeoghene-odudu",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Robert Jack",
+   "url": "https://www.emma.cam.ac.uk/people/professor-robert-jack",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sylvia Richardson",
+   "url": "https://www.emma.cam.ac.uk/people/professor-sylvia-richardson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Rebecca Loader",
+   "url": "https://www.emma.cam.ac.uk/people/rebecca-loader",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Jeremy Caddick",
+   "url": "https://www.emma.cam.ac.uk/people/rev-jeremy-caddick",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Richard Allen",
+   "url": "https://www.emma.cam.ac.uk/people/richard-allen",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Richard de Lisle",
+   "url": "https://www.emma.cam.ac.uk/people/richard-de-lisle",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Ryo Tachibana",
+   "url": "https://www.emma.cam.ac.uk/people/ryo-tachibana",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sam Cocking",
+   "url": "https://www.emma.cam.ac.uk/people/sam-cocking",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Samet Mor",
+   "url": "https://www.emma.cam.ac.uk/people/samet-mor",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Samuel Stephenson",
+   "url": "https://www.emma.cam.ac.uk/people/samuel-stephenson",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sarah d'Ambrumenil",
+   "url": "https://www.emma.cam.ac.uk/people/sarah-dambrumenil",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Shay Melamed",
+   "url": "https://www.emma.cam.ac.uk/people/shay-melamed",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Shengyu Zhang",
+   "url": "https://www.emma.cam.ac.uk/people/shengyu-zhang",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Silviu Petrovan",
+   "url": "https://www.emma.cam.ac.uk/people/silviu-petrovan",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Simon Etkind",
+   "url": "https://www.emma.cam.ac.uk/people/simon-etkind",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Simon Lebus",
+   "url": "https://www.emma.cam.ac.uk/people/simon-lebus",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Sonal Srivastava",
+   "url": "https://www.emma.cam.ac.uk/people/sonal-srivastava",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Spencer Keene",
+   "url": "https://www.emma.cam.ac.uk/people/spencer-keene",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Stefanie Kühn",
+   "url": "https://www.emma.cam.ac.uk/people/stefanie-kuehn",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Stephen Sharp",
+   "url": "https://www.emma.cam.ac.uk/people/stephen-john-sharp",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Thomas Adams",
+   "url": "https://www.emma.cam.ac.uk/people/thomas-adams",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Tim Santens",
+   "url": "https://www.emma.cam.ac.uk/people/tim-santens",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Tomas Sneideris",
+   "url": "https://www.emma.cam.ac.uk/people/tomas-sneideris",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Tutorial Office",
+   "url": "https://www.emma.cam.ac.uk/people/tutorial-office",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Uwe Manuel Iburg",
+   "url": "https://www.emma.cam.ac.uk/people/uwe-manuel-iburg",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Vanessa Cutts",
+   "url": "https://www.emma.cam.ac.uk/people/vanessa-mary-cutts",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Victoria Norman",
+   "url": "https://www.emma.cam.ac.uk/people/victoria-norman",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Virginia Magnaghi",
+   "url": "https://www.emma.cam.ac.uk/people/virginia-magnaghi",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Yangqi Gu",
+   "url": "https://www.emma.cam.ac.uk/people/yangqi-gu",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Yanru Xu",
+   "url": "https://www.emma.cam.ac.uk/people/yanru-xu",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Zeynep Clulow",
+   "url": "https://www.emma.cam.ac.uk/people/zeynep-clulow",
+   "institution": "University of Cambridge"
+  },
+  {
+   "name": "Zhe Xue",
+   "url": "https://www.emma.cam.ac.uk/people/zhe-xue",
+   "institution": "University of Cambridge"
+  }
+ ]
+}

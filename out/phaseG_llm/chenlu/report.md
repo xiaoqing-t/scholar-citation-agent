@@ -3,7 +3,7 @@
 - 生成时间：2026-12-15T02:39:13+08:00
 - run_id：20261214-192024-phase4
 - spec：2.8.1
-- 输入：configs/input_chenlu.json
+- 输入：C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_chenlu.json
 - 数据源：S2 / OpenAlex / Crossref / ORCID / Unpaywall / arXiv / OA / 出版社付费墙 / Crossref-only / 其他/未知
 - 人工配置项：0
 
@@ -37,7 +37,7 @@
 | 预算 | 请求/源 80；全文下载 100；分钟 60 |
 | 人工配置项 | 0 |
 
-输入文件：`configs/input_chenlu.json`；阶段：input-only。所有输入均来自该文件，未读取 `priority_citers` / `identity_overrides` / 手填代表作。
+输入文件：`C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_chenlu.json`；阶段：input-only。所有输入均来自该文件，未读取 `priority_citers` / `identity_overrides` / 手填代表作。
 
 ## 1. 身份门
 
@@ -247,6 +247,12 @@ citing_papers=30；located=22；positive=5；paywalled=3（publisher_paywall 源
 - 样本量：selected 30 条，证据行 27 条（finding 16 + estimation 11）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。
 - 别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 not_run，命中 0。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。
 
+### 共同作者补查 · 与原始名单分列
+
+补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。
+
+核实 0 篇团队采用或复用案例。逐条决策见 coauthor_decisions.jsonl，来源见 coauthor_review.json。
+
 ## 9. 复现
 
 ```text
@@ -257,7 +263,7 @@ PYTHONUTF8=1 python ui_demo/build_data.py
 
 | 项 | 值 |
 |---|---|
-| 输入 | configs/input_chenlu.json |
+| 输入 | C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_chenlu.json |
 | 输出目录 | out/phaseG_llm/chenlu |
 | run_id | 20261214-192024-phase4 |
 | spec | 2.8.1 |

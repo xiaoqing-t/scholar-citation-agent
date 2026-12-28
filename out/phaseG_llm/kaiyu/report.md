@@ -3,7 +3,7 @@
 - 生成时间：2026-12-15T02:40:35+08:00
 - run_id：20261212-142841-phase4
 - spec：2.8.1
-- 输入：configs/input_kaiyu.json
+- 输入：C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_kaiyu.json
 - 数据源：S2 / OpenAlex / Crossref / ORCID / Unpaywall / Europe PMC / arXiv / IOP / OA / 出版社付费墙 / Crossref-only / 其他/未知
 - 人工配置项：0
 
@@ -37,7 +37,7 @@
 | 预算 | 请求/源 80；全文下载 100；分钟 60 |
 | 人工配置项 | 0 |
 
-输入文件：`configs/input_kaiyu.json`；阶段：input-only。所有输入均来自该文件，未读取 `priority_citers` / `identity_overrides` / 手填代表作。
+输入文件：`C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_kaiyu.json`；阶段：input-only。所有输入均来自该文件，未读取 `priority_citers` / `identity_overrides` / 手填代表作。
 
 ## 1. 身份门
 
@@ -893,6 +893,36 @@ citing_papers=130；located=113；positive=74；paywalled=7（publisher_paywall 
 - 样本量：selected 130 条，证据行 125 条（finding 118 + estimation 7）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。
 - 别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 done，命中 0。候选 784 人，T1 0 / T2 0 / T3 0。T1/T2 本次 0 命中。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。
 
+### 共同作者补查 · 与原始名单分列
+
+补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。
+
+核实 1 篇团队采用或复用案例。逐条决策见 coauthor_decisions.jsonl，来源见 coauthor_review.json。
+
+#### F047 · F5-TTS · Data Augmentation for Spoken Grammatical Error Correction
+
+[施引正文](https://arxiv.org/html/2507.19374) · 2.3 TTS module · bib.bib20
+
+> Our chosen TTS is a pretrained F5-TTS model [ 20 ] , a flow-matching non-autoregressive TTS system based on Diffusion Transformer [ 21 ] . Trained on a 100 ​ K 100K hours multilingual dataset, F5-TTS demonstrates natural and expressive zero-shot capabilities and offers faster inference compared to other diffusion-based models.
+
+[Mark J. F. Gales](https://www.emma.cam.ac.uk/people/prof-mark-gales) · University of Cambridge · IEEE Fellow, ISCA Fellow
+
+- 正文已有采用或复用线索，逐一检查所有署名，名单仅作候选
+- Meng-Jie Qian · 原核查记录：OpenAlex 未找到同名作者记录
+- 核对 arXiv 署名 · Meng-Jie Qian → Mengjie Qian
+- M. Gales · 原核查记录：OpenAlex 未找到同名作者记录
+- 核对 arXiv 署名 · M. Gales → Mark J. F. Gales
+- K. Knill · 原核查记录：OpenAlex 未找到同名作者记录
+- 核对 arXiv 署名 · K. Knill → Kate M. Knill
+- 原文段落与参考条目 bib.bib20 均匹配目标论文
+- HTML 未能绑定个人机构，回读 PDF 首页，仅接受单一机构署名
+- PDF 首页 · Data Augmentation for Spoken Grammatical Error Correction Penny Karanasou, Mengjie Qian, Stefano Bann`o, Mark J.F. Gales, Kate M. Knill 1ALTA Institute, Department of Engineering, University of Cambridge, UK
+- 机构主页未同时确认姓名与荣誉，保留待查
+- 查到学会名单 · Mark Gales / ISCA Fellow 2019，继续核对机构
+- 机构主页确认 · Mark J. F. Gales / IEEE Fellow, ISCA Fellow
+- 查到学会名单 · Kate Knill / ISCA Fellow 2023，继续核对机构
+- 共同署名团队证据成立，仅说明论文层面的使用，不推断个人评价或独立增益
+
 ## 9. 复现
 
 ```text
@@ -903,7 +933,7 @@ PYTHONUTF8=1 python ui_demo/build_data.py
 
 | 项 | 值 |
 |---|---|
-| 输入 | configs/input_kaiyu.json |
+| 输入 | C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_kaiyu.json |
 | 输出目录 | out/phaseG_llm/kaiyu |
 | run_id | 20261212-142841-phase4 |
 | spec | 2.8.1 |

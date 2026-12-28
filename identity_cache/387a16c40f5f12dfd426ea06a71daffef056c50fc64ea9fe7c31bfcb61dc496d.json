@@ -1,0 +1,763 @@
+{
+ "url": "https://www.isca-speech.org/ISCA-Fellow-Program",
+ "sha256": "6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+ "retrieved": "2026-12-13T07:27:45.718474+00:00",
+ "facts": [
+  {
+   "name": "Rolf Carlson",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Paul Dalsgaard",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hiroya Fujisaki",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Sadaoki Furui",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Björn Granström",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Julia Hirschberg",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Frederick Jelinek",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Roger Moore",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Mari Ostendorf",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Louis Pols",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Steve Young",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Victor Zue",
+   "honor": "ISCA Fellow",
+   "year": 2008,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Anne Cutler",
+   "honor": "ISCA Fellow",
+   "year": 2009,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Wolfgang Hess",
+   "honor": "ISCA Fellow",
+   "year": 2009,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Joseph Mariani",
+   "honor": "ISCA Fellow",
+   "year": 2009,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hermann Ney",
+   "honor": "ISCA Fellow",
+   "year": 2009,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Roberto Pieraccini",
+   "honor": "ISCA Fellow",
+   "year": 2009,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Elizabeth Shriberg",
+   "honor": "ISCA Fellow",
+   "year": 2009,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Alex Acero",
+   "honor": "ISCA Fellow",
+   "year": 2010,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Janet Baker",
+   "honor": "ISCA Fellow",
+   "year": 2010,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "John Hansen",
+   "honor": "ISCA Fellow",
+   "year": 2010,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Lin-shan Lee",
+   "honor": "ISCA Fellow",
+   "year": 2010,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Nelson Morgan",
+   "honor": "ISCA Fellow",
+   "year": 2010,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Phil Woodland",
+   "honor": "ISCA Fellow",
+   "year": 2010,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Abeer Alwan",
+   "honor": "ISCA Fellow",
+   "year": 2011,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Li Deng",
+   "honor": "ISCA Fellow",
+   "year": 2011,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Adrian Fourcin",
+   "honor": "ISCA Fellow",
+   "year": 2011,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hynek Hermansky",
+   "honor": "ISCA Fellow",
+   "year": 2011,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Bruce Millar",
+   "honor": "ISCA Fellow",
+   "year": 2011,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Richard Stern",
+   "honor": "ISCA Fellow",
+   "year": 2011,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Chin-Hui Lee",
+   "honor": "ISCA Fellow",
+   "year": 2012,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "John Ohala",
+   "honor": "ISCA Fellow",
+   "year": 2012,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Yoshinori Sagisaka",
+   "honor": "ISCA Fellow",
+   "year": 2012,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Stephanie Seneff",
+   "honor": "ISCA Fellow",
+   "year": 2012,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jerome Bellegarda",
+   "honor": "ISCA Fellow",
+   "year": 2013,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hervé Bourlard",
+   "honor": "ISCA Fellow",
+   "year": 2013,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Daniel Hirst",
+   "honor": "ISCA Fellow",
+   "year": 2013,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "John Makhoul",
+   "honor": "ISCA Fellow",
+   "year": 2013,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Andreas Stolcke",
+   "honor": "ISCA Fellow",
+   "year": 2013,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Keiichi Tokuda",
+   "honor": "ISCA Fellow",
+   "year": 2013,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "James Glass",
+   "honor": "ISCA Fellow",
+   "year": 2014,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Dilek Hakkani-Tür",
+   "honor": "ISCA Fellow",
+   "year": 2014,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Michael Picheny",
+   "honor": "ISCA Fellow",
+   "year": 2014,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Isabel Trancoso",
+   "honor": "ISCA Fellow",
+   "year": 2014,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jacqueline Vaissière",
+   "honor": "ISCA Fellow",
+   "year": 2014,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Bayya Yegnanarayana",
+   "honor": "ISCA Fellow",
+   "year": 2014,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Pascale Fung",
+   "honor": "ISCA Fellow",
+   "year": 2015,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Reinhold Häeb-Umbach",
+   "honor": "ISCA Fellow",
+   "year": 2015,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Lori Lamel",
+   "honor": "ISCA Fellow",
+   "year": 2015,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "David Nahamoo",
+   "honor": "ISCA Fellow",
+   "year": 2015,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Marc Swerts",
+   "honor": "ISCA Fellow",
+   "year": 2015,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Mary Harper",
+   "honor": "ISCA Fellow",
+   "year": 2016,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Helen Meng",
+   "honor": "ISCA Fellow",
+   "year": 2016,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Shrikanth Narayanan",
+   "honor": "ISCA Fellow",
+   "year": 2016,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Steve Renals",
+   "honor": "ISCA Fellow",
+   "year": 2016,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Tanja Schultz",
+   "honor": "ISCA Fellow",
+   "year": 2016,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Chiu-yu Tseng",
+   "honor": "ISCA Fellow",
+   "year": 2016,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Alan Black",
+   "honor": "ISCA Fellow",
+   "year": 2017,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jean-Luc Gauvain",
+   "honor": "ISCA Fellow",
+   "year": 2017,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Bhuvana Ramabhadran",
+   "honor": "ISCA Fellow",
+   "year": 2017,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Giuseppe Riccardi",
+   "honor": "ISCA Fellow",
+   "year": 2017,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Michael Riley",
+   "honor": "ISCA Fellow",
+   "year": 2017,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Denis Burnham",
+   "honor": "ISCA Fellow",
+   "year": 2018,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Carol Espy-Wilson",
+   "honor": "ISCA Fellow",
+   "year": 2018,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Keikichi Hirose",
+   "honor": "ISCA Fellow",
+   "year": 2018,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Simon King",
+   "honor": "ISCA Fellow",
+   "year": 2018,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Haizhou Li",
+   "honor": "ISCA Fellow",
+   "year": 2018,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Richard Schwartz",
+   "honor": "ISCA Fellow",
+   "year": 2018,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Martine Adda Decker",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jennifer Cole",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Mark Gales",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Valerie Hazan",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Douglas O'Shaughnessy",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Yannis Stylianou",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Christian Wellekens",
+   "honor": "ISCA Fellow",
+   "year": 2019,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Paavo Alku",
+   "honor": "ISCA Fellow",
+   "year": 2020,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Catherine Best",
+   "honor": "ISCA Fellow",
+   "year": 2020,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Martin Cooke",
+   "honor": "ISCA Fellow",
+   "year": 2020,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Thomas Hain",
+   "honor": "ISCA Fellow",
+   "year": 2020,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Satoshi Nakamura",
+   "honor": "ISCA Fellow",
+   "year": 2020,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Björn Schuller",
+   "honor": "ISCA Fellow",
+   "year": 2020,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Mary Beckman",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jean-François Bonastre",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Maxine Eskenazi",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Eric Fosler-Lussier",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Karen Livescu",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Yang Liu",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "DeLiang Wang",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Dong Yu",
+   "honor": "ISCA Fellow",
+   "year": 2021,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "David House",
+   "honor": "ISCA Fellow",
+   "year": 2022,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hideki Kawahara",
+   "honor": "ISCA Fellow",
+   "year": 2022,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hema Murthy",
+   "honor": "ISCA Fellow",
+   "year": 2022,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Tara Sainath",
+   "honor": "ISCA Fellow",
+   "year": 2022,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Alex Waibel",
+   "honor": "ISCA Fellow",
+   "year": 2022,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Heiga Zen",
+   "honor": "ISCA Fellow",
+   "year": 2022,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Gerard Bailly",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Mark Hasegawa-Johnson",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Kate Knill",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hanseok Ko",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Kikuo Maekawa",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Elmar Noeth",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Alex Potamianos",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Shinji Watanabe",
+   "honor": "ISCA Fellow",
+   "year": 2023,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Takayuki Arai",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Kay Berkling",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Carlos Busso",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Sebastian Möller",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Bhiksha Raj",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Torbjørn Svendsen",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Petra Wagner",
+   "honor": "ISCA Fellow",
+   "year": 2024,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Nancy Chen",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Alejandrina Cristia",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Emmanuel Dupoux",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Sanjeev Khudanpur",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Hung-yi Lee",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Thomas Quatieri",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jan van Santen",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Kai Yu",
+   "honor": "ISCA Fellow",
+   "year": 2025,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jan Cernocky",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Sharon Gannot",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Tatsuya Kawahara",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Jinyu Li",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Daniel Povey",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Odette Scharenborg",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Mike Seltzer",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  },
+  {
+   "name": "Rita Singh",
+   "honor": "ISCA Fellow",
+   "year": 2026,
+   "url": "https://www.isca-speech.org/ISCA-Fellow-Program"
+  }
+ ]
+}

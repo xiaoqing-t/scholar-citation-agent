@@ -3149,6 +3149,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--offline", action="store_true", help="只用缓存，不联网")
     parser.add_argument("--config-only", action="store_true", help="只生成 config，不跑 pipeline")
     parser.add_argument(
+        "--identity-budget",
+        type=int,
+        default=24,
+        help="共同作者核验额外允许的公开网页请求数，0 仅使用本地资料",
+    )
+    parser.add_argument(
         "--render-only",
         action="store_true",
         help="不跑 pipeline，只用 out-dir 已有 JSON 重渲染 report.md/report.html",
@@ -3208,6 +3214,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             report_path.read_text(encoding="utf-8"), encoding="utf-8"
         )
     _write_fulltext_sources(out_dir, config)
+    if pipeline_exit == 0:
+        from prestige.recheck import Sources, verify, DEFAULT_CACHE
+        verify(
+            out_dir,
+            Sources(DEFAULT_CACHE, args.offline, args.identity_budget),
+            use_roster=False,
+        )
     write_reports(out_dir)
     print(
         json.dumps(

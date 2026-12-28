@@ -1315,6 +1315,27 @@ def build_report(out_dir: Path) -> _Doc:
         ]
     )
 
+    additional = _read_json(out_dir / "coauthor_review.json", {}) or {}
+    if additional and additional.get("scholar") == scholar.get("name"):
+        doc.h3("共同作者补查 · 与原始名单分列")
+        doc.p(additional.get("scope") or "")
+        doc.p(
+            f"核实 {additional.get('verified_papers', 0)} 篇团队采用或复用案例。"
+            "逐条决策见 coauthor_decisions.jsonl，来源见 coauthor_review.json。"
+        )
+        for case in additional.get("results") or []:
+            if case.get("status") != "verified_team":
+                continue
+            doc.h4(f"{case.get('id')} · {case.get('work')} · {case.get('title')}")
+            doc.p(f"[施引正文]({case.get('url')}) · {case.get('section')} · {case.get('marker')}")
+            doc.quote(case.get("quote") or "")
+            for person in case.get("matches") or []:
+                doc.p(
+                    f"[{person.get('author')}]({person.get('profile')}) · "
+                    f"{person.get('institution')} · {', '.join(person.get('honors') or [])}"
+                )
+            doc.bullets(case.get("steps") or [])
+
     # 9 ------------------------------------------------------------------
     doc.h2(SECTION_TITLES[9])
     rel_input = input_path

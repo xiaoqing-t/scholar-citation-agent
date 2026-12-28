@@ -43,7 +43,7 @@ a { color: #0969da; }
 <li>生成时间：2026-12-15T02:39:13+08:00</li>
 <li>run_id：20261214-192024-phase4</li>
 <li>spec：2.8.1</li>
-<li>输入：configs/input_chenlu.json</li>
+<li>输入：C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_chenlu.json</li>
 <li>数据源：S2 / OpenAlex / Crossref / ORCID / Unpaywall / arXiv / OA / 出版社付费墙 / Crossref-only / 其他/未知</li>
 <li>人工配置项：0</li>
 </ul>
@@ -104,7 +104,7 @@ a { color: #0969da; }
 <td>0</td>
 </tr>
 </tbody></table>
-<p>输入文件：<code>configs/input_chenlu.json</code>；阶段：input-only。所有输入均来自该文件，未读取 <code>priority_citers</code> / <code>identity_overrides</code> / 手填代表作。</p>
+<p>输入文件：<code>C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_chenlu.json</code>；阶段：input-only。所有输入均来自该文件，未读取 <code>priority_citers</code> / <code>identity_overrides</code> / 手填代表作。</p>
 <h2>1. 身份门</h2>
 <table><thead><tr>
 <th>author id</th>
@@ -680,6 +680,9 @@ a { color: #0969da; }
 <li>样本量：selected 30 条，证据行 27 条（finding 16 + estimation 11）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。</li>
 <li>别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 not_run，命中 0。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。</li>
 </ul>
+<h3>共同作者补查 · 与原始名单分列</h3>
+<p>补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。</p>
+<p>核实 0 篇团队采用或复用案例。逐条决策见 coauthor_decisions.jsonl，来源见 coauthor_review.json。</p>
 <h2>9. 复现</h2>
 <pre><code>PYTHONUTF8=1 python run_llm_system.py --scholars chenlu --out-dir out/phaseG_llm/chenlu --cache-only
 PYTHONUTF8=1 python -m dual_review.evaluate
@@ -690,7 +693,7 @@ PYTHONUTF8=1 python ui_demo/build_data.py</code></pre>
 </tr></thead><tbody>
 <tr>
 <td>输入</td>
-<td>configs/input_chenlu.json</td>
+<td>C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_chenlu.json</td>
 </tr>
 <tr>
 <td>输出目录</td>

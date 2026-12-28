@@ -3,7 +3,7 @@
 - 生成时间：2026-12-15T02:42:01+08:00
 - run_id：20261212-143037-phase4
 - spec：2.8.1
-- 输入：configs/input_wangrui.json
+- 输入：C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_wangrui.json
 - 数据源：S2 / OpenAlex / Crossref / Unpaywall / Europe PMC / arXiv / OA / 出版社付费墙 / Crossref-only / 其他/未知
 - 人工配置项：0
 
@@ -37,7 +37,7 @@
 | 预算 | 请求/源 80；全文下载 100；分钟 60 |
 | 人工配置项 | 0 |
 
-输入文件：`configs/input_wangrui.json`；阶段：input-only。所有输入均来自该文件，未读取 `priority_citers` / `identity_overrides` / 手填代表作。
+输入文件：`C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_wangrui.json`；阶段：input-only。所有输入均来自该文件，未读取 `priority_citers` / `identity_overrides` / 手填代表作。
 
 ## 1. 身份门
 
@@ -662,6 +662,28 @@ citing_papers=73；located=60；positive=55；paywalled=1（publisher_paywall �
 - 样本量：selected 73 条，证据行 69 条（finding 55 + estimation 14）。finding 只说明「找到这些条」，不把选中论文的正向比例当总体率。
 - 别名/roster 覆盖：别名由标题/摘要自动生成；roster 状态 done，命中 0。候选 435 人，T1 0 / T2 0 / T3 0。T1/T2 本次 0 命中。通用词被黑名单挡住，社区昵称可能漏掉；roster 覆盖不足不等于没有高声誉引用。
 
+### 共同作者补查 · 与原始名单分列
+
+补查来源限 ISCA 名录、剑桥 Emmanuel 与 Stanford HAI 人员目录。荣誉按主页当前信息，不推断论文发表时的身份。
+
+核实 1 篇团队采用或复用案例。逐条决策见 coauthor_decisions.jsonl，来源见 coauthor_review.json。
+
+#### F004 · DeepMath-103K · DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search
+
+[施引正文](https://arxiv.org/html/2509.25454) · Datasets and Base Models. · bib.bib48
+
+> We train DeepSearch based on Nemotron-Research-Reasoning-Qwen-1.5B v2 ( Liu et al., 2025a ) and employ DeepMath-103K ( He et al., 2025c ) as the raw dataset. DeepMath-103K is a large-scale mathematical dataset designed to be highly challenging and rigorously decontaminated across numerous benchmarks.
+
+[Yejin Choi](https://hai.stanford.edu/people/yejin-choi) · Stanford University · MacArthur Fellow
+
+- 正文已有采用或复用线索，逐一检查所有署名，名单仅作候选
+- Ye-Jin Choi · 原核查记录：OpenAlex 未找到同名作者记录
+- 核对 arXiv 署名 · Ye-Jin Choi → Yejin Choi
+- 原文段落与参考条目 bib.bib48 均匹配目标论文
+- 核对署名绑定的机构 · Affiliation: Stanford University
+- 机构主页确认 · Yejin Choi / MacArthur Fellow
+- 共同署名团队证据成立，仅说明论文层面的使用，不推断个人评价或独立增益
+
 ## 9. 复现
 
 ```text
@@ -672,7 +694,7 @@ PYTHONUTF8=1 python ui_demo/build_data.py
 
 | 项 | 值 |
 |---|---|
-| 输入 | configs/input_wangrui.json |
+| 输入 | C:\Users\25716\Default-Workspace\scholar_cite_agent_v3\configs\input_wangrui.json |
 | 输出目录 | out/phaseG_llm/wangrui |
 | run_id | 20261212-143037-phase4 |
 | spec | 2.8.1 |

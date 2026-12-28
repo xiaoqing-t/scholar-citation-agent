@@ -1,0 +1,2699 @@
+{
+  "schema_version": "2.3",
+  "phase": "phaseA_input_only",
+  "description": "由 run_input_only.py 从「学者信息 + 调查范围」自动生成的 config；代表作/别名/field keywords 全部自动；roster 候选由 roster_bootstrap.py 单独生成。",
+  "generated_at": "2026-12-12T14:28:42+08:00",
+  "input": {
+    "path": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\configs\\input_wangrui.json",
+    "manual_config_items": 0,
+    "override_keys": []
+  },
+  "bootstrap": {
+    "tool": "run_input_only.py",
+    "identity": {
+      "input": {
+        "name": "王瑞",
+        "name_en": "Rui Wang",
+        "institution": "上海交通大学",
+        "homepage": "https://wangruinlp.github.io/",
+        "orcid": "",
+        "author_ids": [
+          "A5100431149",
+          "A5092029646",
+          "A5092013127"
+        ],
+        "s2_author_id": "",
+        "rejected_author_ids": []
+      },
+      "route": "author_id_identity_gate",
+      "status": "resolved",
+      "selected": {
+        "ids": [
+          "A5100431149",
+          "A5092029646",
+          "A5092013127"
+        ],
+        "names": [
+          "Rui Wang"
+        ],
+        "orcid": "0000-0001-8007-2503",
+        "institutions": [
+          "Huaqiao University",
+          "Peking University",
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 275,
+        "cited_by_count": 8540
+      },
+      "candidates": [
+        {
+          "id": "A5100431149",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0000-0001-8007-2503",
+          "works_count": 265,
+          "cited_by_count": 7005,
+          "institutions": [
+            "Huaqiao University",
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_707d2bc2cc46bd8796aa8ec0.json"
+        },
+        {
+          "id": "A5092029646",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0000-0002-2006-7742",
+          "works_count": 5,
+          "cited_by_count": 848,
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Peking University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_d7f1134f14ea1d1ab411e2e6.json"
+        },
+        {
+          "id": "A5092013127",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0009-0003-0840-7008",
+          "works_count": 5,
+          "cited_by_count": 687,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_53cb5f692e57d58b4e29638a.json"
+        }
+      ],
+      "notes": [
+        "已用输入 author id 消歧（3 个 id，合并作者作品）",
+        "身份质量门：accepted 3 / suspect 0 / rejected 0；只把 accepted id 写入 config。"
+      ],
+      "needs_manual_choice": false,
+      "author_id_audit": [
+        {
+          "id": "A5100431149",
+          "status": "accepted",
+          "reasons": [
+            "display_name='Rui Wang' 与输入姓名匹配",
+            "输入无 ORCID，跳过 ORCID 校验",
+            "last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University",
+            "作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+            "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+            "判定 accepted：last_known_institutions 与输入机构一致"
+          ],
+          "display_name": "Rui Wang",
+          "orcid": "0000-0001-8007-2503",
+          "orcid_match": null,
+          "institutions": [
+            "Huaqiao University",
+            "Shanghai Jiao Tong University"
+          ],
+          "works_count": 265,
+          "cited_by_count": 7005,
+          "name_match": true,
+          "institution_match": true,
+          "last_known_institution_match": true,
+          "work_affiliation_support": false,
+          "work_affiliation_count": 47,
+          "work_affiliation_ratio": 0.235,
+          "topic_outlier": false,
+          "topic_overlap_ratio": 0.9,
+          "top_topics": [
+            {
+              "topic": "Topic Modeling",
+              "count": 8
+            },
+            {
+              "topic": "Natural Language Processing Techniques",
+              "count": 7
+            },
+            {
+              "topic": "Multimodal Machine Learning Applications",
+              "count": 5
+            },
+            {
+              "topic": "Sentiment Analysis and Opinion Mining",
+              "count": 2
+            },
+            {
+              "topic": "Domain Adaptation and Few-Shot Learning",
+              "count": 2
+            },
+            {
+              "topic": "Hate Speech and Cyberbullying Detection",
+              "count": 1
+            },
+            {
+              "topic": "Translation Studies and Practices",
+              "count": 1
+            },
+            {
+              "topic": "Emotion and Mood Recognition",
+              "count": 1
+            }
+          ],
+          "accepted_works": [
+            {
+              "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+              "year": 2024,
+              "cited_by_count": 297,
+              "openalex_id": "W4392616472"
+            },
+            {
+              "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+              "year": 2025,
+              "cited_by_count": 168,
+              "openalex_id": "W4407922851"
+            },
+            {
+              "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+              "year": 2014,
+              "cited_by_count": 82,
+              "openalex_id": "W1977967056"
+            },
+            {
+              "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+              "year": 2020,
+              "cited_by_count": 71,
+              "openalex_id": "W3115467422"
+            },
+            {
+              "title": "Text Compression-aided Transformer Encoding",
+              "year": 2021,
+              "cited_by_count": 60,
+              "openalex_id": "W3128933491"
+            },
+            {
+              "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+              "year": 2010,
+              "cited_by_count": 56,
+              "openalex_id": "W2157987771"
+            },
+            {
+              "title": "Universal Multimodal Representation for Language Understanding",
+              "year": 2023,
+              "cited_by_count": 53,
+              "openalex_id": "W4313591130"
+            },
+            {
+              "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+              "year": 2014,
+              "cited_by_count": 50,
+              "openalex_id": "W2121870595"
+            },
+            {
+              "title": "Bilingual Continuous-Space Language Model Growing for Statistical Machine Translation",
+              "year": 2015,
+              "cited_by_count": 32,
+              "openalex_id": "W2155173537"
+            },
+            {
+              "title": "Integrating Prior Translation Knowledge Into Neural Machine Translation",
+              "year": 2021,
+              "cited_by_count": 30,
+              "openalex_id": "W4206537707"
+            },
+            {
+              "title": "Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning",
+              "year": 2024,
+              "cited_by_count": 27,
+              "openalex_id": "W4404782168"
+            },
+            {
+              "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+              "year": 2013,
+              "cited_by_count": 26,
+              "openalex_id": "W2252186615"
+            },
+            {
+              "title": "Neural Network Language Model for Chinese Pinyin Input Method Engine.",
+              "year": 2015,
+              "cited_by_count": 22,
+              "openalex_id": "W2398174936"
+            },
+            {
+              "title": "Graph-Based Bilingual Word Embedding for Statistical Machine Translation",
+              "year": 2018,
+              "cited_by_count": 21,
+              "openalex_id": "W3121416198"
+            },
+            {
+              "title": "Leveraging Word Guessing Games to Assess the Intelligence of Large Language Models",
+              "year": 2023,
+              "cited_by_count": 20,
+              "openalex_id": "W4388184869"
+            },
+            {
+              "title": "Penalty Decoding: Well Suppress the Self-Reinforcement Effect in Open-Ended Text Generation",
+              "year": 2023,
+              "cited_by_count": 19,
+              "openalex_id": "W4389519466"
+            },
+            {
+              "title": "Connecting Phrase based Statistical Machine Translation Adaptation",
+              "year": 2016,
+              "cited_by_count": 16,
+              "openalex_id": "W2499786410"
+            },
+            {
+              "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+              "year": 2014,
+              "cited_by_count": 16,
+              "openalex_id": "W2074414901"
+            },
+            {
+              "title": "Unsupervised Sign Language Translation and Generation",
+              "year": 2024,
+              "cited_by_count": 15,
+              "openalex_id": "W4402669800"
+            },
+            {
+              "title": "A Machine Learning Method to Distinguish Machine Translation from Human Translation",
+              "year": 2015,
+              "cited_by_count": 15,
+              "openalex_id": "W2395826315"
+            }
+          ],
+          "accepted_works_total": 47,
+          "accepted_works_truncated": true
+        },
+        {
+          "id": "A5092029646",
+          "status": "accepted",
+          "reasons": [
+            "display_name='Rui Wang' 与输入姓名匹配",
+            "输入无 ORCID，跳过 ORCID 校验",
+            "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University",
+            "作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+            "top 4 作品中 2 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 2 篇（100%；outlier 阈值 < 20%）",
+            "判定 accepted：last_known_institutions 与输入机构一致"
+          ],
+          "display_name": "Rui Wang",
+          "orcid": "0000-0002-2006-7742",
+          "orcid_match": null,
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Peking University"
+          ],
+          "works_count": 5,
+          "cited_by_count": 848,
+          "name_match": true,
+          "institution_match": true,
+          "last_known_institution_match": true,
+          "work_affiliation_support": false,
+          "work_affiliation_count": 1,
+          "work_affiliation_ratio": 0.25,
+          "topic_outlier": false,
+          "topic_overlap_ratio": 1.0,
+          "top_topics": [
+            {
+              "topic": "Topic Modeling",
+              "count": 2
+            },
+            {
+              "topic": "Natural Language Processing Techniques",
+              "count": 2
+            },
+            {
+              "topic": "Artificial Intelligence Applications",
+              "count": 1
+            },
+            {
+              "topic": "Speech and dialogue systems",
+              "count": 1
+            }
+          ],
+          "accepted_works": [
+            {
+              "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+              "year": 2025,
+              "cited_by_count": 785,
+              "openalex_id": "W4405957960"
+            }
+          ],
+          "accepted_works_total": 1,
+          "accepted_works_truncated": false
+        },
+        {
+          "id": "A5092013127",
+          "status": "accepted",
+          "reasons": [
+            "display_name='Rui Wang' 与输入姓名匹配",
+            "输入无 ORCID，跳过 ORCID 校验",
+            "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+            "作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+            "top 5 作品中 3 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 3 篇（100%；outlier 阈值 < 20%）",
+            "判定 accepted：last_known_institutions 与输入机构一致"
+          ],
+          "display_name": "Rui Wang",
+          "orcid": "0009-0003-0840-7008",
+          "orcid_match": null,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "works_count": 5,
+          "cited_by_count": 687,
+          "name_match": true,
+          "institution_match": true,
+          "last_known_institution_match": true,
+          "work_affiliation_support": true,
+          "work_affiliation_count": 3,
+          "work_affiliation_ratio": 0.6,
+          "topic_outlier": false,
+          "topic_overlap_ratio": 1.0,
+          "top_topics": [
+            {
+              "topic": "Topic Modeling",
+              "count": 3
+            },
+            {
+              "topic": "Natural Language Processing Techniques",
+              "count": 2
+            },
+            {
+              "topic": "Mathematics, Computing, and Information Processing",
+              "count": 1
+            },
+            {
+              "topic": "Mathematics Education and Pedagogy",
+              "count": 1
+            },
+            {
+              "topic": "Advanced Text Analysis Techniques",
+              "count": 1
+            },
+            {
+              "topic": "Information Retrieval and Search Behavior",
+              "count": 1
+            }
+          ],
+          "accepted_works": [
+            {
+              "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+              "year": 2026,
+              "cited_by_count": 379,
+              "openalex_id": "W4416052877"
+            },
+            {
+              "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+              "year": 2023,
+              "cited_by_count": 169,
+              "openalex_id": "W4385572068"
+            },
+            {
+              "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+              "year": 2025,
+              "cited_by_count": 20,
+              "openalex_id": "W4414928248"
+            }
+          ],
+          "accepted_works_total": 3,
+          "accepted_works_truncated": false
+        }
+      ],
+      "accepted_ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "topic_profile": {
+        "version": "identity_gate_v1",
+        "method": "cross_id",
+        "topics": [
+          "Topic Modeling",
+          "Natural Language Processing Techniques",
+          "Multimodal Machine Learning Applications"
+        ],
+        "topic_id_counts": {
+          "Topic Modeling": 3,
+          "Natural Language Processing Techniques": 3,
+          "Multimodal Machine Learning Applications": 1,
+          "Speech Recognition and Synthesis": 1,
+          "Translation Studies and Practices": 1,
+          "Advanced MRI Techniques and Applications": 1,
+          "Advanced Text Analysis Techniques": 1,
+          "Artificial Intelligence Applications": 1,
+          "Cognitive Radio Networks and Spectrum Sensing": 1,
+          "Energy Harvesting in Wireless Networks": 1,
+          "Mathematics Education and Pedagogy": 1,
+          "Mathematics, Computing, and Information Processing": 1,
+          "Medical Image Segmentation Techniques": 1,
+          "Radar Systems and Signal Processing": 1,
+          "Retinal Imaging and Analysis": 1
+        },
+        "topic_work_counts": {
+          "Topic Modeling": 13,
+          "Natural Language Processing Techniques": 12,
+          "Multimodal Machine Learning Applications": 4,
+          "Speech Recognition and Synthesis": 4,
+          "Translation Studies and Practices": 2,
+          "Advanced MRI Techniques and Applications": 1,
+          "Advanced Text Analysis Techniques": 1,
+          "Artificial Intelligence Applications": 1,
+          "Cognitive Radio Networks and Spectrum Sensing": 1,
+          "Energy Harvesting in Wireless Networks": 1,
+          "Mathematics Education and Pedagogy": 1,
+          "Mathematics, Computing, and Information Processing": 1,
+          "Medical Image Segmentation Techniques": 1,
+          "Radar Systems and Signal Processing": 1,
+          "Retinal Imaging and Analysis": 1
+        },
+        "identity_strong_works": 51,
+        "topic_works": 15,
+        "source_ids": [
+          "A5092013127",
+          "A5092029646",
+          "A5100431149"
+        ]
+      },
+      "works_by_author_counts": {
+        "A5100431149": 200,
+        "A5092029646": 4,
+        "A5092013127": 5
+      }
+    },
+    "works": {
+      "route": "openalex_author_works",
+      "author_ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "per_author": [
+        {
+          "author_id": "A5100431149",
+          "count": 200,
+          "cache_hit": true,
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_594382d742e8af6b27f62bba.json",
+          "route": "cache",
+          "url": "https://api.openalex.org/works?filter=author.id%3AA5100431149&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+        },
+        {
+          "author_id": "A5092029646",
+          "count": 4,
+          "cache_hit": true,
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_5670b012d154f5e6f43bf958.json",
+          "route": "cache",
+          "url": "https://api.openalex.org/works?filter=author.id%3AA5092029646&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+        },
+        {
+          "author_id": "A5092013127",
+          "count": 5,
+          "cache_hit": true,
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_16cf6f60a526741520247b5f.json",
+          "route": "cache",
+          "url": "https://api.openalex.org/works?filter=author.id%3AA5092013127&per-page=200&sort=cited_by_count%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Clocations%2Cids%2Ctype&mailto=citation-demo%40example.com"
+        }
+      ],
+      "failures": [],
+      "works_collected": 209,
+      "works_before_dedupe": 209,
+      "works_by_author_counts": {
+        "A5100431149": 200,
+        "A5092029646": 4,
+        "A5092013127": 5
+      },
+      "s2_fallback": {},
+      "identity_gate": {
+        "accepted_ids": [
+          "A5100431149",
+          "A5092029646",
+          "A5092013127"
+        ],
+        "suspect_ids": [],
+        "rejected_ids": [],
+        "topic_profile": {
+          "version": "identity_gate_v1",
+          "method": "cross_id",
+          "topics": [
+            "Topic Modeling",
+            "Natural Language Processing Techniques",
+            "Multimodal Machine Learning Applications"
+          ],
+          "topic_id_counts": {
+            "Topic Modeling": 3,
+            "Natural Language Processing Techniques": 3,
+            "Multimodal Machine Learning Applications": 1,
+            "Speech Recognition and Synthesis": 1,
+            "Translation Studies and Practices": 1,
+            "Advanced MRI Techniques and Applications": 1,
+            "Advanced Text Analysis Techniques": 1,
+            "Artificial Intelligence Applications": 1,
+            "Cognitive Radio Networks and Spectrum Sensing": 1,
+            "Energy Harvesting in Wireless Networks": 1,
+            "Mathematics Education and Pedagogy": 1,
+            "Mathematics, Computing, and Information Processing": 1,
+            "Medical Image Segmentation Techniques": 1,
+            "Radar Systems and Signal Processing": 1,
+            "Retinal Imaging and Analysis": 1
+          },
+          "topic_work_counts": {
+            "Topic Modeling": 13,
+            "Natural Language Processing Techniques": 12,
+            "Multimodal Machine Learning Applications": 4,
+            "Speech Recognition and Synthesis": 4,
+            "Translation Studies and Practices": 2,
+            "Advanced MRI Techniques and Applications": 1,
+            "Advanced Text Analysis Techniques": 1,
+            "Artificial Intelligence Applications": 1,
+            "Cognitive Radio Networks and Spectrum Sensing": 1,
+            "Energy Harvesting in Wireless Networks": 1,
+            "Mathematics Education and Pedagogy": 1,
+            "Mathematics, Computing, and Information Processing": 1,
+            "Medical Image Segmentation Techniques": 1,
+            "Radar Systems and Signal Processing": 1,
+            "Retinal Imaging and Analysis": 1
+          },
+          "identity_strong_works": 51,
+          "topic_works": 15,
+          "source_ids": [
+            "A5092013127",
+            "A5092029646",
+            "A5100431149"
+          ]
+        }
+      },
+      "work_gate": {
+        "works_total": 209,
+        "accepted": 58,
+        "rejected": 151,
+        "rejected_author_missing": 0,
+        "rejected_affiliation_mismatch": 148,
+        "rejected_topic_outlier": 3,
+        "rejected_untrusted_source": 0,
+        "accepted_work_affiliation": 49,
+        "accepted_source_topic": 1,
+        "accepted_no_affiliation_field": 8,
+        "gate_version": "identity_gate_v1"
+      },
+      "works_after_gate": 58
+    },
+    "enrich": {
+      "requested": 80,
+      "enriched": 80
+    },
+    "identity_gate": {
+      "version": "identity_gate_v1",
+      "topic_profile": {
+        "version": "identity_gate_v1",
+        "method": "cross_id",
+        "topics": [
+          "Topic Modeling",
+          "Natural Language Processing Techniques",
+          "Multimodal Machine Learning Applications"
+        ],
+        "topic_id_counts": {
+          "Topic Modeling": 3,
+          "Natural Language Processing Techniques": 3,
+          "Multimodal Machine Learning Applications": 1,
+          "Speech Recognition and Synthesis": 1,
+          "Translation Studies and Practices": 1,
+          "Advanced MRI Techniques and Applications": 1,
+          "Advanced Text Analysis Techniques": 1,
+          "Artificial Intelligence Applications": 1,
+          "Cognitive Radio Networks and Spectrum Sensing": 1,
+          "Energy Harvesting in Wireless Networks": 1,
+          "Mathematics Education and Pedagogy": 1,
+          "Mathematics, Computing, and Information Processing": 1,
+          "Medical Image Segmentation Techniques": 1,
+          "Radar Systems and Signal Processing": 1,
+          "Retinal Imaging and Analysis": 1
+        },
+        "topic_work_counts": {
+          "Topic Modeling": 13,
+          "Natural Language Processing Techniques": 12,
+          "Multimodal Machine Learning Applications": 4,
+          "Speech Recognition and Synthesis": 4,
+          "Translation Studies and Practices": 2,
+          "Advanced MRI Techniques and Applications": 1,
+          "Advanced Text Analysis Techniques": 1,
+          "Artificial Intelligence Applications": 1,
+          "Cognitive Radio Networks and Spectrum Sensing": 1,
+          "Energy Harvesting in Wireless Networks": 1,
+          "Mathematics Education and Pedagogy": 1,
+          "Mathematics, Computing, and Information Processing": 1,
+          "Medical Image Segmentation Techniques": 1,
+          "Radar Systems and Signal Processing": 1,
+          "Retinal Imaging and Analysis": 1
+        },
+        "identity_strong_works": 51,
+        "topic_works": 15,
+        "source_ids": [
+          "A5092013127",
+          "A5092029646",
+          "A5100431149"
+        ]
+      },
+      "author_id_audit": [
+        {
+          "id": "A5100431149",
+          "status": "accepted",
+          "reasons": [
+            "display_name='Rui Wang' 与输入姓名匹配",
+            "输入无 ORCID，跳过 ORCID 校验",
+            "last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University",
+            "作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+            "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+            "判定 accepted：last_known_institutions 与输入机构一致"
+          ],
+          "display_name": "Rui Wang",
+          "orcid": "0000-0001-8007-2503",
+          "orcid_match": null,
+          "institutions": [
+            "Huaqiao University",
+            "Shanghai Jiao Tong University"
+          ],
+          "works_count": 265,
+          "cited_by_count": 7005,
+          "name_match": true,
+          "institution_match": true,
+          "last_known_institution_match": true,
+          "work_affiliation_support": false,
+          "work_affiliation_count": 47,
+          "work_affiliation_ratio": 0.235,
+          "topic_outlier": false,
+          "topic_overlap_ratio": 0.9,
+          "top_topics": [
+            {
+              "topic": "Topic Modeling",
+              "count": 8
+            },
+            {
+              "topic": "Natural Language Processing Techniques",
+              "count": 7
+            },
+            {
+              "topic": "Multimodal Machine Learning Applications",
+              "count": 5
+            },
+            {
+              "topic": "Sentiment Analysis and Opinion Mining",
+              "count": 2
+            },
+            {
+              "topic": "Domain Adaptation and Few-Shot Learning",
+              "count": 2
+            },
+            {
+              "topic": "Hate Speech and Cyberbullying Detection",
+              "count": 1
+            },
+            {
+              "topic": "Translation Studies and Practices",
+              "count": 1
+            },
+            {
+              "topic": "Emotion and Mood Recognition",
+              "count": 1
+            }
+          ],
+          "accepted_works": [
+            {
+              "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+              "year": 2024,
+              "cited_by_count": 297,
+              "openalex_id": "W4392616472"
+            },
+            {
+              "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+              "year": 2025,
+              "cited_by_count": 168,
+              "openalex_id": "W4407922851"
+            },
+            {
+              "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+              "year": 2014,
+              "cited_by_count": 82,
+              "openalex_id": "W1977967056"
+            },
+            {
+              "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+              "year": 2020,
+              "cited_by_count": 71,
+              "openalex_id": "W3115467422"
+            },
+            {
+              "title": "Text Compression-aided Transformer Encoding",
+              "year": 2021,
+              "cited_by_count": 60,
+              "openalex_id": "W3128933491"
+            },
+            {
+              "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+              "year": 2010,
+              "cited_by_count": 56,
+              "openalex_id": "W2157987771"
+            },
+            {
+              "title": "Universal Multimodal Representation for Language Understanding",
+              "year": 2023,
+              "cited_by_count": 53,
+              "openalex_id": "W4313591130"
+            },
+            {
+              "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+              "year": 2014,
+              "cited_by_count": 50,
+              "openalex_id": "W2121870595"
+            },
+            {
+              "title": "Bilingual Continuous-Space Language Model Growing for Statistical Machine Translation",
+              "year": 2015,
+              "cited_by_count": 32,
+              "openalex_id": "W2155173537"
+            },
+            {
+              "title": "Integrating Prior Translation Knowledge Into Neural Machine Translation",
+              "year": 2021,
+              "cited_by_count": 30,
+              "openalex_id": "W4206537707"
+            },
+            {
+              "title": "Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning",
+              "year": 2024,
+              "cited_by_count": 27,
+              "openalex_id": "W4404782168"
+            },
+            {
+              "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+              "year": 2013,
+              "cited_by_count": 26,
+              "openalex_id": "W2252186615"
+            },
+            {
+              "title": "Neural Network Language Model for Chinese Pinyin Input Method Engine.",
+              "year": 2015,
+              "cited_by_count": 22,
+              "openalex_id": "W2398174936"
+            },
+            {
+              "title": "Graph-Based Bilingual Word Embedding for Statistical Machine Translation",
+              "year": 2018,
+              "cited_by_count": 21,
+              "openalex_id": "W3121416198"
+            },
+            {
+              "title": "Leveraging Word Guessing Games to Assess the Intelligence of Large Language Models",
+              "year": 2023,
+              "cited_by_count": 20,
+              "openalex_id": "W4388184869"
+            },
+            {
+              "title": "Penalty Decoding: Well Suppress the Self-Reinforcement Effect in Open-Ended Text Generation",
+              "year": 2023,
+              "cited_by_count": 19,
+              "openalex_id": "W4389519466"
+            },
+            {
+              "title": "Connecting Phrase based Statistical Machine Translation Adaptation",
+              "year": 2016,
+              "cited_by_count": 16,
+              "openalex_id": "W2499786410"
+            },
+            {
+              "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+              "year": 2014,
+              "cited_by_count": 16,
+              "openalex_id": "W2074414901"
+            },
+            {
+              "title": "Unsupervised Sign Language Translation and Generation",
+              "year": 2024,
+              "cited_by_count": 15,
+              "openalex_id": "W4402669800"
+            },
+            {
+              "title": "A Machine Learning Method to Distinguish Machine Translation from Human Translation",
+              "year": 2015,
+              "cited_by_count": 15,
+              "openalex_id": "W2395826315"
+            }
+          ],
+          "accepted_works_total": 47,
+          "accepted_works_truncated": true
+        },
+        {
+          "id": "A5092029646",
+          "status": "accepted",
+          "reasons": [
+            "display_name='Rui Wang' 与输入姓名匹配",
+            "输入无 ORCID，跳过 ORCID 校验",
+            "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University",
+            "作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+            "top 4 作品中 2 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 2 篇（100%；outlier 阈值 < 20%）",
+            "判定 accepted：last_known_institutions 与输入机构一致"
+          ],
+          "display_name": "Rui Wang",
+          "orcid": "0000-0002-2006-7742",
+          "orcid_match": null,
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Peking University"
+          ],
+          "works_count": 5,
+          "cited_by_count": 848,
+          "name_match": true,
+          "institution_match": true,
+          "last_known_institution_match": true,
+          "work_affiliation_support": false,
+          "work_affiliation_count": 1,
+          "work_affiliation_ratio": 0.25,
+          "topic_outlier": false,
+          "topic_overlap_ratio": 1.0,
+          "top_topics": [
+            {
+              "topic": "Topic Modeling",
+              "count": 2
+            },
+            {
+              "topic": "Natural Language Processing Techniques",
+              "count": 2
+            },
+            {
+              "topic": "Artificial Intelligence Applications",
+              "count": 1
+            },
+            {
+              "topic": "Speech and dialogue systems",
+              "count": 1
+            }
+          ],
+          "accepted_works": [
+            {
+              "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+              "year": 2025,
+              "cited_by_count": 785,
+              "openalex_id": "W4405957960"
+            }
+          ],
+          "accepted_works_total": 1,
+          "accepted_works_truncated": false
+        },
+        {
+          "id": "A5092013127",
+          "status": "accepted",
+          "reasons": [
+            "display_name='Rui Wang' 与输入姓名匹配",
+            "输入无 ORCID，跳过 ORCID 校验",
+            "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+            "作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+            "top 5 作品中 3 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 3 篇（100%；outlier 阈值 < 20%）",
+            "判定 accepted：last_known_institutions 与输入机构一致"
+          ],
+          "display_name": "Rui Wang",
+          "orcid": "0009-0003-0840-7008",
+          "orcid_match": null,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "works_count": 5,
+          "cited_by_count": 687,
+          "name_match": true,
+          "institution_match": true,
+          "last_known_institution_match": true,
+          "work_affiliation_support": true,
+          "work_affiliation_count": 3,
+          "work_affiliation_ratio": 0.6,
+          "topic_outlier": false,
+          "topic_overlap_ratio": 1.0,
+          "top_topics": [
+            {
+              "topic": "Topic Modeling",
+              "count": 3
+            },
+            {
+              "topic": "Natural Language Processing Techniques",
+              "count": 2
+            },
+            {
+              "topic": "Mathematics, Computing, and Information Processing",
+              "count": 1
+            },
+            {
+              "topic": "Mathematics Education and Pedagogy",
+              "count": 1
+            },
+            {
+              "topic": "Advanced Text Analysis Techniques",
+              "count": 1
+            },
+            {
+              "topic": "Information Retrieval and Search Behavior",
+              "count": 1
+            }
+          ],
+          "accepted_works": [
+            {
+              "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+              "year": 2026,
+              "cited_by_count": 379,
+              "openalex_id": "W4416052877"
+            },
+            {
+              "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+              "year": 2023,
+              "cited_by_count": 169,
+              "openalex_id": "W4385572068"
+            },
+            {
+              "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+              "year": 2025,
+              "cited_by_count": 20,
+              "openalex_id": "W4414928248"
+            }
+          ],
+          "accepted_works_total": 3,
+          "accepted_works_truncated": false
+        }
+      ],
+      "accepted_ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "work_gate": {
+        "works_total": 209,
+        "accepted": 58,
+        "rejected": 151,
+        "rejected_author_missing": 0,
+        "rejected_affiliation_mismatch": 148,
+        "rejected_topic_outlier": 3,
+        "rejected_untrusted_source": 0,
+        "accepted_work_affiliation": 49,
+        "accepted_source_topic": 1,
+        "accepted_no_affiliation_field": 8,
+        "gate_version": "identity_gate_v1"
+      }
+    },
+    "works_insufficient": false,
+    "works_insufficient_reason": "",
+    "selection_rule": "auto_top_cited_soft_diverse",
+    "selection_audit": {
+      "rule": "auto_top_cited_soft_diverse",
+      "pool_factor": 3,
+      "soft_replace_ratio": 0.75,
+      "dataset_like_quota": 1,
+      "method_like_min": 1,
+      "pool_size": 9,
+      "pool": [
+        {
+          "global_rank": 1,
+          "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+          "type": "method",
+          "cited_by_count": 785,
+          "selection_score": 824.25,
+          "selected": true
+        },
+        {
+          "global_rank": 2,
+          "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+          "type": "dataset",
+          "cited_by_count": 379,
+          "selection_score": 386.58,
+          "selected": true
+        },
+        {
+          "global_rank": 3,
+          "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+          "type": "model",
+          "cited_by_count": 297,
+          "selection_score": 311.85,
+          "selected": true
+        },
+        {
+          "global_rank": 4,
+          "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+          "type": "model",
+          "cited_by_count": 169,
+          "selection_score": 177.45,
+          "selected": false
+        },
+        {
+          "global_rank": 5,
+          "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+          "type": "method",
+          "cited_by_count": 168,
+          "selection_score": 176.4,
+          "selected": false
+        },
+        {
+          "global_rank": 6,
+          "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+          "type": "method",
+          "cited_by_count": 71,
+          "selection_score": 74.55,
+          "selected": false
+        },
+        {
+          "global_rank": 7,
+          "title": "Text Compression-aided Transformer Encoding",
+          "type": "method",
+          "cited_by_count": 60,
+          "selection_score": 63.0,
+          "selected": false
+        },
+        {
+          "global_rank": 8,
+          "title": "Universal Multimodal Representation for Language Understanding",
+          "type": "method",
+          "cited_by_count": 53,
+          "selection_score": 55.65,
+          "selected": false
+        },
+        {
+          "global_rank": 9,
+          "title": "Chunk-based Chinese Spelling Check with Global Optimization",
+          "type": "method",
+          "cited_by_count": 33,
+          "selection_score": 34.65,
+          "selected": false
+        }
+      ],
+      "not_selected_in_pool": [
+        {
+          "global_rank": 4,
+          "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+          "type": "model",
+          "cited_by_count": 169,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 5,
+          "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+          "type": "method",
+          "cited_by_count": 168,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 6,
+          "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+          "type": "method",
+          "cited_by_count": 71,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 7,
+          "title": "Text Compression-aided Transformer Encoding",
+          "type": "method",
+          "cited_by_count": 60,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 8,
+          "title": "Universal Multimodal Representation for Language Understanding",
+          "type": "method",
+          "cited_by_count": 53,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        },
+        {
+          "global_rank": 9,
+          "title": "Chunk-based Chinese Spelling Check with Global Optimization",
+          "type": "method",
+          "cited_by_count": 33,
+          "reason": "未进入 top N：被引低于已选论文，且未触发软多样性替换"
+        }
+      ]
+    },
+    "candidates_considered": 163,
+    "excluded": [
+      {
+        "title": "Relational Graph Attention Network for Aspect-based Sentiment Analysis",
+        "year": 2020,
+        "cited_by_count": 875,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "SG-Net: Syntax-Guided Machine Reading Comprehension",
+        "year": 2020,
+        "cited_by_count": 222,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "A Survey of Domain Adaptation for Machine Translation",
+        "year": 2020,
+        "cited_by_count": 185,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "RAFT: Robust Adversarial Fusion Transformer for multimodal sentiment analysis",
+        "year": 2025,
+        "cited_by_count": 170,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Communication and Information Engineering, Shanghai University, Shanghai, China', 'Shanghai University']"
+      },
+      {
+        "title": "Boundary Enhanced Neural Span Classification for Nested Named Entity Recognition",
+        "year": 2020,
+        "cited_by_count": 164,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group', 'Alibaba Group (China)']"
+      },
+      {
+        "title": "Instance Weighting for Neural Machine Translation Domain Adaptation",
+        "year": 2017,
+        "cited_by_count": 160,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT)']"
+      },
+      {
+        "title": "Neural Machine Translation with Universal Visual Representation",
+        "year": 2020,
+        "cited_by_count": 154,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Tokyo, Japan']"
+      },
+      {
+        "title": "How to Shop for Free Online -- Security Analysis of Cashier-as-a-Service Based Web Stores",
+        "year": 2011,
+        "cited_by_count": 143,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Indiana University Bloomington', 'Indiana University Bloomington, Bloomington, IN, USA']"
+      },
+      {
+        "title": "A Study on ReLU and Softmax in Transformer",
+        "year": 2023,
+        "cited_by_count": 120,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Microsoft Research Asia (China)', 'Microsoft Research Asia ,']"
+      },
+      {
+        "title": "The FACTS Grounding Leaderboard: Benchmarking LLMs' Ability to Ground Responses to Long-Form Input",
+        "year": 2025,
+        "cited_by_count": 117,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Google (United States)', 'Google Research , ♥ Google Cloud , ♣']"
+      },
+      {
+        "title": "SentiX: A Sentiment-Aware Pre-Trained Model for Cross-Domain Sentiment Analysis",
+        "year": 2020,
+        "cited_by_count": 116,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "Semi-Supervised Neural Architecture Search",
+        "year": 2020,
+        "cited_by_count": 112,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Microsoft Research Asia (China)', 'Microsoft Research Asia , Beijing , China']"
+      },
+      {
+        "title": "Sentence Embedding for Neural Machine Translation Domain Adaptation",
+        "year": 2017,
+        "cited_by_count": 112,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT) 3-5 Hikari-dai, Seika-cho, Soraku-gun, Kyoto, Japan']"
+      },
+      {
+        "title": "Neural Topic Modeling with Bidirectional Adversarial Training",
+        "year": 2020,
+        "cited_by_count": 101,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Computer Science and Engineering, Key Laboratory of Computer Network and Information Integration, Ministry of Education, Southeast University, China', 'Southeast University']"
+      },
+      {
+        "title": "Syntax-Directed Attention for Neural Machine Translation",
+        "year": 2018,
+        "cited_by_count": 95,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "WikiDiverse: A Multimodal Entity Linking Dataset with Diversified Contextual Topics and Entity Types",
+        "year": 2022,
+        "cited_by_count": 87,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Vipshop (China) Co., Ltd., China']"
+      },
+      {
+        "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+        "year": 2014,
+        "cited_by_count": 82,
+        "reason": "identity gate: topic_outlier — 目标姓名署名目标机构，但作品 topics 与学者领域剖面不重合; topics=['Medical Image Segmentation Techniques', 'Retinal Imaging and Analysis', 'Advanced MRI Techniques and Applications']; profile=['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications']"
+      },
+      {
+        "title": "Machine Reading Comprehension: The Role of Contextualized Language Models and Beyond",
+        "year": 2020,
+        "cited_by_count": 80,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['NATIONAL INSTITUTE OF INFORMATION AND COMMUNICATIONS TECHNOLOGY', 'National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT)']"
+      },
+      {
+        "title": "Prototypical Representation Learning for Relation Extraction",
+        "year": 2021,
+        "cited_by_count": 78,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group ,']"
+      },
+      {
+        "title": "Data-dependent Gaussian Prior Objective for Language Generation",
+        "year": 2020,
+        "cited_by_count": 77,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Tokyo, Japan']"
+      },
+      {
+        "title": "Multi-Domain Dialogue Acts and Response Co-Generation",
+        "year": 2020,
+        "cited_by_count": 72,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "High-accuracy optical convolution unit architecture for convolutional neural networks by cascaded acousto-optical modulator arrays",
+        "year": 2019,
+        "cited_by_count": 71,
+        "reason": "identity gate: topic_outlier — 作品无机构字段，且 topics 与学者领域剖面不重合; topics=['Neural Networks and Reservoir Computing', 'Optical and Acousto-Optic Technologies', 'Advanced Photonic Communication Systems']; profile=['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications']"
+      },
+      {
+        "title": "Neural Machine Translation with Source Dependency Representation",
+        "year": 2017,
+        "cited_by_count": 71,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['ASTREC, National Institute of Information and Communications Technology (NICT', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "A Neural Approach to Source Dependence Based Context Model for Statistical Machine Translation",
+        "year": 2017,
+        "cited_by_count": 69,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research and Development Promotion Center, National Institute of Information and Communications Technology, Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Using Word Embeddings to Enhance Keyword Identification for Scientific Publications",
+        "year": 2015,
+        "cited_by_count": 67,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Computer Science and Software Engineering, The University of Western Australia, 35 Stirling Highway, Crawley, WA, 6009, Australia', 'The University of Western Australia']"
+      },
+      {
+        "title": "BiSET: Bi-directional Selective Encoding with Template for Abstractive Summarization",
+        "year": 2019,
+        "cited_by_count": 66,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Inc', 'Sun Yat-sen University']"
+      },
+      {
+        "title": "Recognizing textual entailment using sentence similarity based on dependency tree skeletons",
+        "year": 2007,
+        "cited_by_count": 63,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence', 'LT-lab , DFKI Stuhlsatzenhausweg 3 , 66123 Saarbrücken , Germany', 'LT-lab, DFKI, Saarbrücken, Germany#TAB#']"
+      },
+      {
+        "title": "A Synthetic Data Generation Framework for Grounded Dialogues",
+        "year": 2023,
+        "cited_by_count": 57,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Guangdong Provincial Key Laboratory of Novel Security Intelligence Technologies', 'Harbin Institute of Technology', 'Harbin Institute of Technology, Shenzhen, China']"
+      },
+      {
+        "title": "Neural Machine Translation With Sentence-Level Topic Context",
+        "year": 2019,
+        "cited_by_count": 57,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research and Development Promotion Center, National Institute of Information and Communications Technology, Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+        "year": 2010,
+        "cited_by_count": 56,
+        "reason": "identity gate: topic_outlier — 目标姓名署名目标机构，但作品 topics 与学者领域剖面不重合; topics=['Cognitive Radio Networks and Spectrum Sensing', 'Radar Systems and Signal Processing', 'Energy Harvesting in Wireless Networks']; profile=['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications']"
+      },
+      {
+        "title": "FastCorrect 2: Fast Error Correction on Multiple Candidates for Automatic Speech Recognition",
+        "year": 2021,
+        "cited_by_count": 52,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Microsoft Research Asia', 'Microsoft Research Asia (China)']"
+      },
+      {
+        "title": "Lattice-Based Transformer Encoder for Neural Machine Translation",
+        "year": 2019,
+        "cited_by_count": 52,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT)']"
+      },
+      {
+        "title": "Sentence Selection and Weighting for Neural Machine Translation Domain Adaptation",
+        "year": 2018,
+        "cited_by_count": 51,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research and Development Promotion Center, National Institute of Information and Communications Technology, Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Collaboration between intelligent agents and large language models: A novel approach for enhancing code generation capability",
+        "year": 2025,
+        "cited_by_count": 49,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Harbin Engineering University', 'School of Computer Science and Technology, Harbin Engineering University, Harbin 150001, China']"
+      },
+      {
+        "title": "Self-attentive Biaffine Dependency Parsing",
+        "year": 2019,
+        "cited_by_count": 49,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China', 'Institute of Artificial Intelligence, School of Computer Science and Technology, Soochow University', 'Soochow University']"
+      },
+      {
+        "title": "Semi-supervised Domain Adaptation for Dependency Parsing",
+        "year": 2019,
+        "cited_by_count": 49,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "Featureless Domain-Specific Term Extraction with Minimal Labelled Data",
+        "year": 2016,
+        "cited_by_count": 48,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Physics, Maths and Computing']"
+      },
+      {
+        "title": "Large Language Models as Source Planner for Personalized Knowledge-grounded Dialogues",
+        "year": 2023,
+        "cited_by_count": 44,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Systems Engineering and Engineering Management ,', \"Huawei Noah's Ark Lab\"]"
+      },
+      {
+        "title": "Entity Relation Extraction as Dependency Parsing in Visually Rich Documents",
+        "year": 2021,
+        "cited_by_count": 43,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "Recognizing textual entailment using a subsequence kernel method",
+        "year": 2007,
+        "cited_by_count": 42,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence', 'LT-Lab, DFKI, Saarbrücken, Germany#TAB#']"
+      },
+      {
+        "title": "Syntax-Aware Opinion Role Labeling with Dependency Graph Convolutional Networks",
+        "year": 2020,
+        "cited_by_count": 41,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['. Alibaba Inc., Hangzhou, China', 'Alibaba Group (China)']"
+      },
+      {
+        "title": "Unsupervised Bilingual Word Embedding Agreement for Unsupervised Neural Machine Translation",
+        "year": 2019,
+        "cited_by_count": 40,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Few-Shot Class-Incremental Learning for Named Entity Recognition",
+        "year": 2022,
+        "cited_by_count": 39,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Duke University']"
+      },
+      {
+        "title": "DialogueCSE: Dialogue-based Contrastive Learning of Sentence Embeddings",
+        "year": 2021,
+        "cited_by_count": 38,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Academy, Alibaba Group', 'Alibaba Group (China)']"
+      },
+      {
+        "title": "Explicit Sentence Compression for Neural Machine Translation",
+        "year": 2020,
+        "cited_by_count": 38,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "The ACL Anthology Searchbench",
+        "year": 2011,
+        "cited_by_count": 38,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence', 'Language Technology Lab, German Research Center for Artificial Intelligence (DFKI), Saarbrücken, Germany#TAB#']"
+      },
+      {
+        "title": "Neural Machine Translation with Reordering Embeddings",
+        "year": 2019,
+        "cited_by_count": 37,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Neural Topic Modeling with Cycle-Consistent Adversarial Training",
+        "year": 2020,
+        "cited_by_count": 36,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Computer Science and Engineering, Key Laboratory of Computer Network and Information Integration, Ministry of Education, Southeast University, China', 'Southeast University']"
+      },
+      {
+        "title": "Exploring Recombination for Efficient Decoding of Neural Machine Translation",
+        "year": 2018,
+        "cited_by_count": 35,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT)']"
+      },
+      {
+        "title": "Content Word Aware Neural Machine Translation",
+        "year": 2020,
+        "cited_by_count": 34,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "A Unified Span-Based Approach for Opinion Mining with Syntactic Constituents",
+        "year": 2021,
+        "cited_by_count": 33,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Vipshop (China) Co., Ltd']"
+      },
+      {
+        "title": "Unsupervised Neural Machine Translation With Cross-Lingual Language Representation Agreement",
+        "year": 2020,
+        "cited_by_count": 32,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research and Development Promotion Center, National Institute of Information and Communications Technology, Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Syntax-aware Transformer Encoder for Neural Machine Translation",
+        "year": 2019,
+        "cited_by_count": 30,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Students Need More Attention: BERT-based AttentionModel for Small Data with Application to AutomaticPatient Message Triage",
+        "year": 2020,
+        "cited_by_count": 29,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Electrical and Computer Engineering Duke University Durham , NC , USA', 'Duke University', 'Duke University#TAB#']"
+      },
+      {
+        "title": "Reference Language based Unsupervised Neural Machine Translation",
+        "year": 2020,
+        "cited_by_count": 28,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Towards More Diverse Input Representation for Neural Machine Translation",
+        "year": 2020,
+        "cited_by_count": 28,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research and Development Promotion Center, National Institute of Information and Communications Technology, Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "WikiDiverse: A Multimodal Entity Linking Dataset with Diversified Contextual Topics and Entity Types",
+        "year": 2022,
+        "cited_by_count": 27,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Vipshop (China) Co. , Ltd. , China']"
+      },
+      {
+        "title": "NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task",
+        "year": 2019,
+        "cited_by_count": 27,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT)']"
+      },
+      {
+        "title": "Dynamic Sentence Sampling for Efficient Training of Neural Machine Translation",
+        "year": 2018,
+        "cited_by_count": 27,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT) 3-5 Hikari-dai, Seika-cho, Soraku-gun, Kyoto, Japan']"
+      },
+      {
+        "title": "Cross-domain dependency parsing using a deep linguistic grammar",
+        "year": 2009,
+        "cited_by_count": 27,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland Univ., Saarbrücken, Germany#TAB#', 'Saarland University', 'Saarland University, Saarbrücken, Germany']"
+      },
+      {
+        "title": "Modeling Future Cost for Neural Machine Translation",
+        "year": 2021,
+        "cited_by_count": 26,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research and Development Promotion Center, National Institute of Information and Communications Technology, Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Recurrent Positional Embedding for Neural Machine Translation",
+        "year": 2019,
+        "cited_by_count": 26,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Syntax-Enhanced Self-Attention-Based Semantic Role Labeling",
+        "year": 2019,
+        "cited_by_count": 26,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "Paraphrase Fragment Extraction from Monolingual Comparable Corpora",
+        "year": 2011,
+        "cited_by_count": 26,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence', 'Language Technology Lab, DFKI GmbH, Saarbruecken, Germany#TAB#']"
+      },
+      {
+        "title": "Inference rules and their application to recognizing textual entailment",
+        "year": 2009,
+        "cited_by_count": 26,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland University', 'Saarland University, Saarbrucken', 'Saarland University, Saarbrücken']"
+      },
+      {
+        "title": "Using Discourse Information for Paraphrase Extraction",
+        "year": 0,
+        "cited_by_count": 26,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['DFKI GmbH, Saarbrücken, Germany#TAB#', 'German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "WanJuan-CC: A Safe and High-Quality Open-sourced English Webtext Dataset",
+        "year": 2024,
+        "cited_by_count": 25,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Shanghai Artifcial Intelligence Laboratory Shanghai , 200232 , China', 'Shanghai Artificial Intelligence Laboratory']"
+      },
+      {
+        "title": "A cross-cultural comparison in pedagogical beliefs about oral corrective feedback: the case of English language teachers in China versus the U.S.",
+        "year": 2021,
+        "cited_by_count": 25,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Foreign Languages, Yunnan Minzu University, Kunming, Yunnan, China']"
+      },
+      {
+        "title": "Overview of the NLPCC 2019 Shared Task: Cross-Domain Dependency Parsing",
+        "year": 2019,
+        "cited_by_count": 24,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, Hangzhou, China']"
+      },
+      {
+        "title": "Unsupervised Paraphrasing Consistency Training for Low Resource Named Entity Recognition",
+        "year": 2021,
+        "cited_by_count": 23,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Duke University']"
+      },
+      {
+        "title": "Attention Optimization for Abstractive Document Summarization",
+        "year": 2019,
+        "cited_by_count": 23,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "NICT’s Neural and Statistical Machine Translation Systems for the WMT18 News Translation Task",
+        "year": 2018,
+        "cited_by_count": 23,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology 3-5 Hikaridai, Seika-cho, Souraku-gun, Kyoto, 619-0289, Japan']"
+      },
+      {
+        "title": "Unsupervised Neural Machine Translation for Similar and Distant Language Pairs: An Empirical Study",
+        "year": 2021,
+        "cited_by_count": 22,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Seika-cho, Souraku-gun, Kyoto, Japan']"
+      },
+      {
+        "title": "Toward Fairness in Text Generation via Mutual Information Minimization based on Importance Sampling",
+        "year": 2023,
+        "cited_by_count": 21,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Duke University', 'Duke University Tencent AI Lab', 'Tencent (China)']"
+      },
+      {
+        "title": "SJTU-NICT at MRP 2019: Multi-Task Learning for End-to-End Uniform Semantic Graph Parsing",
+        "year": 2019,
+        "cited_by_count": 18,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan', 'visited NICT as internship students']"
+      },
+      {
+        "title": "A Joint Syntactic-Semantic Representation for Recognizing Textual Relatedness.",
+        "year": 2009,
+        "cited_by_count": 18,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland Univ,', 'Saarland University']"
+      },
+      {
+        "title": "SUDA-Alibaba at MRP 2019: Graph-Based Models with BERT",
+        "year": 2019,
+        "cited_by_count": 17,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, China']"
+      },
+      {
+        "title": "A genetic algorithm enabled ensemble for unsupervised medical term extraction from clinical letters",
+        "year": 2015,
+        "cited_by_count": 16,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['The University of Western Australia', 'The University of Western Australia, 35 Stirling Highway, Crawley, WA, 6009, Australia']"
+      },
+      {
+        "title": "Large Language Models as Source Planner for Personalized Knowledge-grounded Dialogue",
+        "year": 2023,
+        "cited_by_count": 15,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Chinese University of Hong Kong', \"Department of Systems Engineering and Engineering Management ♣ Department of Computer Science and Engineering The Chinese University of Hong Kong ♠ National University of Singapore ♢ Huawei Noah's Ark Lab\", 'National University of Singapore']"
+      },
+      {
+        "title": "FastCorrect 2: Fast Error Correction on Multiple Candidates for Automatic Speech Recognition",
+        "year": 2021,
+        "cited_by_count": 15,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Microsoft Research Asia', 'Microsoft Research Asia (China)']"
+      },
+      {
+        "title": "Cheap Facts and Counter-Facts",
+        "year": 2010,
+        "cited_by_count": 15,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland University', 'Saarland University, Saarbruecken  Germany']"
+      },
+      {
+        "title": "Hybrid learning of dependency structures from heterogeneous linguistic resources",
+        "year": 2008,
+        "cited_by_count": 15,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland Univ., Germany', 'Saarland University', 'Saarland University, Germany']"
+      },
+      {
+        "title": "TPE: Towards Better Compositional Reasoning over Conceptual Tools with Multi-persona Collaboration",
+        "year": 2023,
+        "cited_by_count": 14,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Chinese University of Hong Kong', 'Department of Computer Science and Engineering The Chinese University of Hong Kong']"
+      },
+      {
+        "title": "Dial2vec: Self-Guided Contrastive Learning of Unsupervised Dialogue Embeddings",
+        "year": 2022,
+        "cited_by_count": 14,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Academy, Alibaba Group', 'Alibaba Group (China)']"
+      },
+      {
+        "title": "A Study of Syntactic Multi-Modality in Non-Autoregressive Machine Translation",
+        "year": 2022,
+        "cited_by_count": 14,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Microsoft Research Asia', 'Microsoft Research Asia (China)']"
+      },
+      {
+        "title": "A Novel Sentence-Level Agreement Architecture for Neural Machine Translation",
+        "year": 2020,
+        "cited_by_count": 14,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Kyoto-shi, Japan']"
+      },
+      {
+        "title": "Cross-Domain Transfer Learning for Dependency Parsing",
+        "year": 2019,
+        "cited_by_count": 14,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Extract and Attend: Improving Entity Translation in Neural Machine Translation",
+        "year": 2023,
+        "cited_by_count": 13,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Microsoft Research Asia', 'Microsoft Research Asia (China)', '{ruiwa,']"
+      },
+      {
+        "title": "Robust Unsupervised Neural Machine Translation with Adversarial Denoising Training",
+        "year": 2020,
+        "cited_by_count": 13,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT), Kyoto, Japan']"
+      },
+      {
+        "title": "Voice Activity Detection Based on the Improved Dual-Threshold Method",
+        "year": 2015,
+        "cited_by_count": 13,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Changchun University of Science and Technology', 'School of Computer Science and Technology, Changchun University of Science and Technology, Changchun']"
+      },
+      {
+        "title": "Recognizing Textual Entailment with Temporal Expressions in Natural Language Texts",
+        "year": 2008,
+        "cited_by_count": 12,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland Univ., Saarbrucken', 'Saarland University', 'Saarland University, Saarbrucken']"
+      },
+      {
+        "title": "Semantic Role Labeling with Heterogeneous Syntactic Knowledge",
+        "year": 2020,
+        "cited_by_count": 11,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group', 'Alibaba Group (China)', 'Alibaba Group 1']"
+      },
+      {
+        "title": "Integrating Task Specific Information into Pretrained Language Models for Low Resource Fine Tuning",
+        "year": 2020,
+        "cited_by_count": 11,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Duke University']"
+      },
+      {
+        "title": "Modeling Latent Comorbidity for Health Risk Prediction Using Graph Convolutional Network.",
+        "year": 2020,
+        "cited_by_count": 11,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['New York State Department of Health', 'New York State Department of Health, Albany, United States']"
+      },
+      {
+        "title": "Hybrid multilingual parsing with HPSG for SRL",
+        "year": 2009,
+        "cited_by_count": 11,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland Univ., Germany', 'Saarland University', 'Saarland University, Germany']"
+      },
+      {
+        "title": "Using Recognizing Textual Entailment as a Core Engine for Answer Validation",
+        "year": 2008,
+        "cited_by_count": 11,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland University', 'Saarland University, Saarbrüncken, Germany']"
+      },
+      {
+        "title": "Relaxed Equivariant Graph Neural Networks",
+        "year": 2024,
+        "cited_by_count": 10,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Electrical Engineering and Computer Sci- ence , MIT , USA', 'Massachusetts Institute of Technology']"
+      },
+      {
+        "title": "Neural Machine Translation with Target-Attention Model",
+        "year": 2020,
+        "cited_by_count": 10,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Adapting the Galaxy Bioinformatics Tool to Support Semantic Web Service Composition",
+        "year": 2009,
+        "cited_by_count": 10,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['University of Georgia', 'University of Georgia, Athens, GA, USA']"
+      },
+      {
+        "title": "Chinese Opinion Role Labeling with Corpus Translation: A Pivot Study",
+        "year": 2021,
+        "cited_by_count": 9,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Vipshop (China) Co., Ltd']"
+      },
+      {
+        "title": "Large Scale Abstractive Multi-Review Summarization (LSARS) via Aspect Alignment",
+        "year": 2020,
+        "cited_by_count": 9,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group, Hangzhou, China']"
+      },
+      {
+        "title": "Short-Text Lexical Normalisation on Industrial Log Data",
+        "year": 2018,
+        "cited_by_count": 9,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Computer Science and Software Engineering, The University of Western Australia', 'The University of Western Australia']"
+      },
+      {
+        "title": "DialogueCSE: Dialogue-based Contrastive Learning of Sentence Embeddings",
+        "year": 2021,
+        "cited_by_count": 8,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Academy , Alibaba Group', 'Alibaba Group (China)']"
+      },
+      {
+        "title": "DFKI-LT at AVE 2007: Using Recognizing Textual Entailment for Answer Validation",
+        "year": 2007,
+        "cited_by_count": 8,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "Multi-modal multi-hop interaction network for dialogue response generation",
+        "year": 2023,
+        "cited_by_count": 7,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Vipshop (China) Co., Ltd., China']"
+      },
+      {
+        "title": "Stacked AMR Parsing with Silver Data",
+        "year": 2021,
+        "cited_by_count": 7,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group (China), Hangzhou, China', 'Vipshop (China) Co. , Ltd']"
+      },
+      {
+        "title": "Chinese Grammatical Error Diagnosis with Graph Convolution Network and Multi-task Learning",
+        "year": 2020,
+        "cited_by_count": 7,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group', 'Alibaba Group (China)']"
+      },
+      {
+        "title": "Memory Network for Linguistic Structure Parsing",
+        "year": 2020,
+        "cited_by_count": 7,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Speech Translation Research, and Development Promotion Center, National Institute of Information, and Communications Technology (NICT), Kyoto, Japan', 'National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Correlating Natural Language Parser Performance with Statistical Measures of the Text",
+        "year": 2009,
+        "cited_by_count": 7,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Computational Linguistics, Saarland University, Germany', 'Saarland University']"
+      },
+      {
+        "title": "Information Synthesis for Answer Validation",
+        "year": 2009,
+        "cited_by_count": 7,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland Univ., Saarbrücken, Germany#TAB#', 'Saarland University', 'Saarland University, 66123, Saarbrücken, Germany']"
+      },
+      {
+        "title": "Context-aware positional representation for self-attention networks",
+        "year": 2021,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Kyoto, Japan']"
+      },
+      {
+        "title": "Revisiting Simple Domain Adaptation Methods in Unsupervised Neural Machine Translation",
+        "year": 2019,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT) , Kyoto , Japan']"
+      },
+      {
+        "title": "Nuclei Segmentation of Cervical Cell Images Based on Intermediate Segment Qualifier",
+        "year": 2018,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Graduate School of Information, Production and Systems Waseda University Fukuoka, Japan', 'Waseda University']"
+      },
+      {
+        "title": "Context-Aware Smoothing for Neural Machine Translation",
+        "year": 2017,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Tokyo, Japan']"
+      },
+      {
+        "title": "SnippetGen:Enhancing the Code Search via Intent Predicting",
+        "year": 2017,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['State Key Laboratory of Software Engineering', 'State Key Laboratory of Software Engineering , Computer School , Wuhan University , Wuhan , China', 'Wuhan University']"
+      },
+      {
+        "title": "Transparent Discovery of Hidden Service",
+        "year": 2016,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Beijing University of Posts and Telecommunications', 'State Key Laboratory of Networking and Switching Technology', 'State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecom-munications, 100876 China', 'State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications']"
+      },
+      {
+        "title": "Aligning Predicate-Argument Structures for Paraphrase Fragment Extraction",
+        "year": 2014,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence', 'Language Technology Lab , DFKI Gmbh , Saarbrücken , Germany']"
+      },
+      {
+        "title": "Intrinsic and Extrinsic Approaches to Recognizing Textual Entailment",
+        "year": 2011,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarbrücken, Univ', 'Saarland University']"
+      },
+      {
+        "title": "Ranking-Based Suggestion Algorithms for Semantic Web Service Composition",
+        "year": 2010,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['University of Georgia', 'University of Georgia, Athens, GA, USA']"
+      },
+      {
+        "title": "DFKI-LT at QAST 2007: Adapting QA components to mine answers in speech transcripts",
+        "year": 2007,
+        "cited_by_count": 6,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "Parental emotion dysregulation and preschoolers’ externalizing problems: Roles of family emotional expressiveness and chinese familism.",
+        "year": 2025,
+        "cited_by_count": 5,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Medical Psychology, School of Health Humanities, Peking University', 'Peking University']"
+      },
+      {
+        "title": "A Comparative Analysis of Eugene Nida's and Peter Newmark's Perspectives on Cultural Context in Translation",
+        "year": 2023,
+        "cited_by_count": 5,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Foreign Languages, Jilin University, Changchun, 130000, China', 'Jilin University']"
+      },
+      {
+        "title": "Detecting Source Contextual Barriers for Understanding Neural Machine Translation",
+        "year": 2021,
+        "cited_by_count": 5,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Advanced Translation Technology Laboratory, National Institute of Information and Communications Technology (NICT), Kyoto, Japan', 'National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology Keihanna Research Laboratories, 133624 Kyoto, Japan, 619-0289 (e-mail: wangrui.nlp@gmail.com)']"
+      },
+      {
+        "title": "Regularized Context Gates on Transformer for Machine Translation",
+        "year": 2020,
+        "cited_by_count": 5,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology']"
+      },
+      {
+        "title": "Sentence Realization with Unlexicalized Tree Linearization Grammars",
+        "year": 2012,
+        "cited_by_count": 5,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "Linguistically-Augmented Bulgarian-to-English Statistical Machine Translation Model",
+        "year": 2012,
+        "cited_by_count": 5,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['DFKI GmbH, Saarbrücken, Germany#TAB#', 'German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "MOBILE ROBOT TRACKING SYSTEM BASED ON MACHINE VISION AND LASER RADAR",
+        "year": 2024,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Changchun  University', 'Changchun University']"
+      },
+      {
+        "title": "Multi-applicable text classification based on deep neural network",
+        "year": 2022,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['State Key Laboratory of Nickel and Cobalt Resources Comprehensive Utilization, Jinchang 737104, China']"
+      },
+      {
+        "title": "On the Effectiveness of Pinyin-Character Dual-Decoding for End-to-End Mandarin Chinese ASR",
+        "year": 2022,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=[\"Faculty of Electronic and Information Engineering , Xi'an Jiaotong University , China\", \"Xi'an Jiaotong University\"]"
+      },
+      {
+        "title": "Explicit Reordering for Neural Machine Translation",
+        "year": 2020,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT) , Kyoto , Japan']"
+      },
+      {
+        "title": "English-Myanmar Supervised and Unsupervised NMT: NICT’s Machine Translation Systems at WAT-2019",
+        "year": 2019,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT) 3-5 Hikaridai, Seika-cho, Souraku-gun, Kyoto, 619-0289, Japan']"
+      },
+      {
+        "title": "NICT’s Corpus Filtering Systems for the WMT18 Parallel Corpus Filtering Task",
+        "year": 2018,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology 3-5 Hikaridai, Seika-cho, Souraku-gun, Kyoto, 619-0289, Japan']"
+      },
+      {
+        "title": "A Matrix-Vector Recurrent Unit Model for Capturing Compositional Semantics in Phrase Embeddings",
+        "year": 2017,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['The University of Western Australia', 'University of Western Australia, Perth, Australia']"
+      },
+      {
+        "title": "Linguistically-Enriched Models for Bulgarian-to-English Machine Translation",
+        "year": 2012,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['DFKI GmbH, Saarbrücken, Germany#TAB#', 'German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "Statistical Machine Transliteration with Multi-to-Multi Joint Source Channel Model",
+        "year": 2011,
+        "cited_by_count": 4,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['German Research Centre for Artificial Intelligence']"
+      },
+      {
+        "title": "BILPAS: Blockchain-Based Indoor Location Paging and Answering Service",
+        "year": 2021,
+        "cited_by_count": 3,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['College of Electronics and Information Engineering, Tongji University, Shanghai, China', 'Tongji University']"
+      },
+      {
+        "title": "Probing Contextualized Sentence Representations with Visual Awareness",
+        "year": 2019,
+        "cited_by_count": 3,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology (NICT)']"
+      },
+      {
+        "title": "Neural Network based Online Flow Classifier Implemented by FPGA in Optical DCN",
+        "year": 2019,
+        "cited_by_count": 3,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Beijing University of Posts and Telecommunications', 'State Key Laboratory of Information Photonics and Optical Communications', 'State Key Laboratory of Information Photonics and Optical Communications, Beijing University of Posts and Telecommunications, Beijing, China']"
+      },
+      {
+        "title": "Constructing a Textual Semantic Relation Corpus Using a Discourse Treebank",
+        "year": 2010,
+        "cited_by_count": 3,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Computational Linguistics Saarland University', 'Saarland University', 'saarland university']"
+      },
+      {
+        "title": "Unsupervised extractive opinion summarization based on text simplification and sentiment guidance",
+        "year": 2025,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu, Sichuan, 611731, China', 'University of Electronic Science and Technology of China']"
+      },
+      {
+        "title": "Research on the Digital Monitoring System of Online Course Teaching Quality Under the Background of Big Data: Taking Advertising Design Major of Anhui Finance and Trade Vocational College as an Example",
+        "year": 2022,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Anhui Finance & Trade Vocational College', 'Culture and Creativity College, Anhui Finance and Trade Vocational College, Hefei, China']"
+      },
+      {
+        "title": "A Hierarchical Sequence Labeling Model for Argument Pair Extraction",
+        "year": 2021,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Harbin Institute of Technology', 'School of Computer Science and Technology, Harbin Institute of Technology, Shenzhen, China']"
+      },
+      {
+        "title": "Affinitention nets: kernel perspective on attention architectures for set classification with applications to medical text and images",
+        "year": 2021,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Duke University']"
+      },
+      {
+        "title": "Syntax-Enhanced Self-Attention-Based Semantic Role Labeling",
+        "year": 2019,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Alibaba Group (China)', 'Alibaba Group (China), Hangzhou, China', 'Alibaba Group , China']"
+      },
+      {
+        "title": "English-Myanmar NMT and SMT with Pre-ordering: NICT's Machine Translation Systems at WAT-2018.",
+        "year": 2018,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['National Institute of Information and Communications Technology', 'National Institute of Information and Communications Technology, Tokyo, Japan']"
+      },
+      {
+        "title": "MARS: A Specialized RTE System for Parser Evaluation",
+        "year": 2010,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland University', 'saarland university']"
+      },
+      {
+        "title": "Inference rules for recognizing textual entailment",
+        "year": 2009,
+        "cited_by_count": 2,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Saarland University']"
+      },
+      {
+        "title": "DLBW: an end-to-end multi-task adaptive gradient balancing method",
+        "year": 2025,
+        "cited_by_count": 1,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Computer and Communication Engineering, University of Science and Technology Beijing, Beijing, 100083, China', 'University of Science and Technology Beijing']"
+      },
+      {
+        "title": "Efficient Style Transfer for Computational Pathology with Cross-modality Local Manipulation",
+        "year": 2024,
+        "cited_by_count": 1,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Dalian Minzu University', 'Dalian Minzu University,School of Computer Science and Engineering,Dalian,China,116600']"
+      },
+      {
+        "title": "Study on William Faulkner's Long Sentence Style Based on “The Sound and the Fury”",
+        "year": 2024,
+        "cited_by_count": 1,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['Department of Foreign Languages, Jilin University, Changchun, Jilin, 130000, China', 'Jilin University']"
+      },
+      {
+        "title": "Preliminary Results of a Grounded Theory Study on Using Mobile Health for Physical Activity",
+        "year": 2024,
+        "cited_by_count": 1,
+        "reason": "identity gate: affiliation_mismatch — 目标姓名在作品中的机构不是目标机构; affiliations=['School of Population Health, University of Auckland, Auckland, New Zealand', 'University of Auckland']"
+      },
+      {
+        "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+        "year": 2014,
+        "cited_by_count": 50,
+        "reason": "年份 2014 < 2015"
+      },
+      {
+        "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+        "year": 2013,
+        "cited_by_count": 26,
+        "reason": "年份 2013 < 2015"
+      },
+      {
+        "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+        "year": 2014,
+        "cited_by_count": 16,
+        "reason": "年份 2014 < 2015"
+      },
+      {
+        "title": "Automatic Segmentation and Quantitative Analysis of White Matter Hyperintensities on FLAIR Images Using Trimmed-Likelihood Estimator",
+        "year": 2014,
+        "cited_by_count": 8,
+        "reason": "年份 2014 < 2015"
+      },
+      {
+        "title": "Lesion segmentation in acute cerebral infarction based on Dempster-Shafer theory",
+        "year": 2013,
+        "cited_by_count": 3,
+        "reason": "年份 2013 < 2015"
+      },
+      {
+        "title": "Autophotosensitive negative polyimide",
+        "year": 2009,
+        "cited_by_count": 3,
+        "reason": "年份 2009 < 2015"
+      },
+      {
+        "title": "Automatic Segmentation and Quantitative Analysis of Gray Matter on MR Images of Patients with Epilepsy Based on Unsupervised Learning Methods",
+        "year": 2014,
+        "cited_by_count": 2,
+        "reason": "年份 2014 < 2015"
+      },
+      {
+        "title": "DFKI System Combination using Syntactic Information at ML4HMT-2011",
+        "year": 2011,
+        "cited_by_count": 2,
+        "reason": "年份 2011 < 2015"
+      },
+      {
+        "title": "Discriminative Parse Reranking for Chinese with Homogeneous and Heterogeneous Annotations",
+        "year": 2010,
+        "cited_by_count": 2,
+        "reason": "年份 2010 < 2015"
+      }
+    ],
+    "warnings": [
+      "自动别名可能漏掉领域社区昵称（例如 VGG）；通用词黑名单会主动排除 VGG/CNN/LLM 等。",
+      "自动关键词只是候选；报告中的方向性判断仍需人工确认。",
+      "自动代表作按被引优先 + 软多样性，不等于组内认可的代表作。",
+      "homepage selected publications 本轮未解析；代表作选择只依赖 citations。"
+    ]
+  },
+  "scholar": {
+    "name": "王瑞",
+    "name_en": "Rui Wang",
+    "institution": "上海交通大学",
+    "homepage": "https://wangruinlp.github.io/",
+    "orcid": "0000-0001-8007-2503",
+    "s2_author_id": "",
+    "author_ids": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "author_ids_input": [
+      "A5100431149",
+      "A5092029646",
+      "A5092013127"
+    ],
+    "author_id_audit": [
+      {
+        "id": "A5100431149",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Huaqiao University; Shanghai Jiao Tong University",
+          "作品级机构证据：47/200 篇的目标姓名署名目标机构（24%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 10 作品中 10 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 9 篇（90%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0001-8007-2503",
+        "orcid_match": null,
+        "institutions": [
+          "Huaqiao University",
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 265,
+        "cited_by_count": 7005,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 47,
+        "work_affiliation_ratio": 0.235,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 0.9,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 8
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 7
+          },
+          {
+            "topic": "Multimodal Machine Learning Applications",
+            "count": 5
+          },
+          {
+            "topic": "Sentiment Analysis and Opinion Mining",
+            "count": 2
+          },
+          {
+            "topic": "Domain Adaptation and Few-Shot Learning",
+            "count": 2
+          },
+          {
+            "topic": "Hate Speech and Cyberbullying Detection",
+            "count": 1
+          },
+          {
+            "topic": "Translation Studies and Practices",
+            "count": 1
+          },
+          {
+            "topic": "Emotion and Mood Recognition",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+            "year": 2024,
+            "cited_by_count": 297,
+            "openalex_id": "W4392616472"
+          },
+          {
+            "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+            "year": 2025,
+            "cited_by_count": 168,
+            "openalex_id": "W4407922851"
+          },
+          {
+            "title": "Threshold segmentation algorithm for automatic extraction of cerebral vessels from brain magnetic resonance angiography images",
+            "year": 2014,
+            "cited_by_count": 82,
+            "openalex_id": "W1977967056"
+          },
+          {
+            "title": "SG-Net: Syntax Guided Transformer for Language Representation",
+            "year": 2020,
+            "cited_by_count": 71,
+            "openalex_id": "W3115467422"
+          },
+          {
+            "title": "Text Compression-aided Transformer Encoding",
+            "year": 2021,
+            "cited_by_count": 60,
+            "openalex_id": "W3128933491"
+          },
+          {
+            "title": "Blind Spectrum Sensing by Information Theoretic Criteria for Cognitive Radios",
+            "year": 2010,
+            "cited_by_count": 56,
+            "openalex_id": "W2157987771"
+          },
+          {
+            "title": "Universal Multimodal Representation for Language Understanding",
+            "year": 2023,
+            "cited_by_count": 53,
+            "openalex_id": "W4313591130"
+          },
+          {
+            "title": "Neural Network Based Bilingual Language Model Growing for Statistical Machine Translation",
+            "year": 2014,
+            "cited_by_count": 50,
+            "openalex_id": "W2121870595"
+          },
+          {
+            "title": "Bilingual Continuous-Space Language Model Growing for Statistical Machine Translation",
+            "year": 2015,
+            "cited_by_count": 32,
+            "openalex_id": "W2155173537"
+          },
+          {
+            "title": "Integrating Prior Translation Knowledge Into Neural Machine Translation",
+            "year": 2021,
+            "cited_by_count": 30,
+            "openalex_id": "W4206537707"
+          },
+          {
+            "title": "Large Language Model for Multi-Domain Translation: Benchmarking and Domain CoT Fine-tuning",
+            "year": 2024,
+            "cited_by_count": 27,
+            "openalex_id": "W4404782168"
+          },
+          {
+            "title": "Converting Continuous-Space Language Models into N-Gram Language Models for Statistical Machine Translation",
+            "year": 2013,
+            "cited_by_count": 26,
+            "openalex_id": "W2252186615"
+          },
+          {
+            "title": "Neural Network Language Model for Chinese Pinyin Input Method Engine.",
+            "year": 2015,
+            "cited_by_count": 22,
+            "openalex_id": "W2398174936"
+          },
+          {
+            "title": "Graph-Based Bilingual Word Embedding for Statistical Machine Translation",
+            "year": 2018,
+            "cited_by_count": 21,
+            "openalex_id": "W3121416198"
+          },
+          {
+            "title": "Leveraging Word Guessing Games to Assess the Intelligence of Large Language Models",
+            "year": 2023,
+            "cited_by_count": 20,
+            "openalex_id": "W4388184869"
+          },
+          {
+            "title": "Penalty Decoding: Well Suppress the Self-Reinforcement Effect in Open-Ended Text Generation",
+            "year": 2023,
+            "cited_by_count": 19,
+            "openalex_id": "W4389519466"
+          },
+          {
+            "title": "Connecting Phrase based Statistical Machine Translation Adaptation",
+            "year": 2016,
+            "cited_by_count": 16,
+            "openalex_id": "W2499786410"
+          },
+          {
+            "title": "Automatic segmentation and volumetric quantification of white matter hyperintensities on fluid-attenuated inversion recovery images using the extreme value distribution",
+            "year": 2014,
+            "cited_by_count": 16,
+            "openalex_id": "W2074414901"
+          },
+          {
+            "title": "Unsupervised Sign Language Translation and Generation",
+            "year": 2024,
+            "cited_by_count": 15,
+            "openalex_id": "W4402669800"
+          },
+          {
+            "title": "A Machine Learning Method to Distinguish Machine Translation from Human Translation",
+            "year": 2015,
+            "cited_by_count": 15,
+            "openalex_id": "W2395826315"
+          }
+        ],
+        "accepted_works_total": 47,
+        "accepted_works_truncated": true
+      },
+      {
+        "id": "A5092029646",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University; Peking University",
+          "作品级机构证据：1/4 篇的目标姓名署名目标机构（25%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 4 作品中 2 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 2 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0000-0002-2006-7742",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Peking University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 848,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": false,
+        "work_affiliation_count": 1,
+        "work_affiliation_ratio": 0.25,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 2
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Artificial Intelligence Applications",
+            "count": 1
+          },
+          {
+            "topic": "Speech and dialogue systems",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+            "year": 2025,
+            "cited_by_count": 785,
+            "openalex_id": "W4405957960"
+          }
+        ],
+        "accepted_works_total": 1,
+        "accepted_works_truncated": false
+      },
+      {
+        "id": "A5092013127",
+        "status": "accepted",
+        "reasons": [
+          "display_name='Rui Wang' 与输入姓名匹配",
+          "输入无 ORCID，跳过 ORCID 校验",
+          "last_known_institutions 含目标机构：Shanghai Jiao Tong University",
+          "作品级机构证据：3/5 篇的目标姓名署名目标机构（60%；阈值：至少 3 篇且 ≥25%，或 ≥50%）",
+          "top 5 作品中 3 篇有 topics，与领域剖面 ['Topic Modeling', 'Natural Language Processing Techniques', 'Multimodal Machine Learning Applications'] 有重合的 3 篇（100%；outlier 阈值 < 20%）",
+          "判定 accepted：last_known_institutions 与输入机构一致"
+        ],
+        "display_name": "Rui Wang",
+        "orcid": "0009-0003-0840-7008",
+        "orcid_match": null,
+        "institutions": [
+          "Shanghai Jiao Tong University"
+        ],
+        "works_count": 5,
+        "cited_by_count": 687,
+        "name_match": true,
+        "institution_match": true,
+        "last_known_institution_match": true,
+        "work_affiliation_support": true,
+        "work_affiliation_count": 3,
+        "work_affiliation_ratio": 0.6,
+        "topic_outlier": false,
+        "topic_overlap_ratio": 1.0,
+        "top_topics": [
+          {
+            "topic": "Topic Modeling",
+            "count": 3
+          },
+          {
+            "topic": "Natural Language Processing Techniques",
+            "count": 2
+          },
+          {
+            "topic": "Mathematics, Computing, and Information Processing",
+            "count": 1
+          },
+          {
+            "topic": "Mathematics Education and Pedagogy",
+            "count": 1
+          },
+          {
+            "topic": "Advanced Text Analysis Techniques",
+            "count": 1
+          },
+          {
+            "topic": "Information Retrieval and Search Behavior",
+            "count": 1
+          }
+        ],
+        "accepted_works": [
+          {
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2026,
+            "cited_by_count": 379,
+            "openalex_id": "W4416052877"
+          },
+          {
+            "title": "Element-aware Summarization with Large Language Models: Expert-aligned Evaluation and Chain-of-Thought Method",
+            "year": 2023,
+            "cited_by_count": 169,
+            "openalex_id": "W4385572068"
+          },
+          {
+            "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+            "year": 2025,
+            "cited_by_count": 20,
+            "openalex_id": "W4414928248"
+          }
+        ],
+        "accepted_works_total": 3,
+        "accepted_works_truncated": false
+      }
+    ],
+    "disambiguation": {
+      "route": "author_id_identity_gate",
+      "status": "resolved",
+      "evidence": [
+        "已用输入 author id 消歧（3 个 id，合并作者作品）",
+        "身份质量门：accepted 3 / suspect 0 / rejected 0；只把 accepted id 写入 config。"
+      ],
+      "candidates_considered": [
+        {
+          "id": "A5100431149",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0000-0001-8007-2503",
+          "works_count": 265,
+          "cited_by_count": 7005,
+          "institutions": [
+            "Huaqiao University",
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_707d2bc2cc46bd8796aa8ec0.json"
+        },
+        {
+          "id": "A5092029646",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0000-0002-2006-7742",
+          "works_count": 5,
+          "cited_by_count": 848,
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Peking University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_d7f1134f14ea1d1ab411e2e6.json"
+        },
+        {
+          "id": "A5092013127",
+          "name": "Rui Wang",
+          "orcid": "https://orcid.org/0009-0003-0840-7008",
+          "works_count": 5,
+          "cited_by_count": 687,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "cache_ref": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\cache\\openalex_53cb5f692e57d58b4e29638a.json"
+        }
+      ],
+      "needs_manual_confirmation": false,
+      "accepted_ids": [
+        "A5100431149",
+        "A5092029646",
+        "A5092013127"
+      ],
+      "suspect_ids": [],
+      "rejected_ids": [],
+      "identity_gate_version": "identity_gate_v1"
+    }
+  },
+  "scope": {
+    "cap": 1000,
+    "year_from": 2015,
+    "year_to": 2026,
+    "max_works": 3,
+    "max_citing_per_work": 12,
+    "random_seed": 20261209,
+    "max_requests_per_source": 80,
+    "max_fulltext_downloads": 100,
+    "max_minutes": 60,
+    "s2_min_interval_sec": 3.0,
+    "openalex_min_interval_sec": 0.2,
+    "orcid_min_interval_sec": 0.2,
+    "openalex_mailto": "citation-demo@example.com",
+    "selection_rule": "auto_top_cited_soft_diverse",
+    "selection_notes": [
+      "按 cited_by_count 降序；年份过滤；标题去重；排除非研究条目。",
+      "候选池：前 max_works×3 篇；先取被引最高的 max_works 篇。",
+      "软多样性：dataset+benchmark 合计最多 1 篇；至少 1 篇 method/model；只有替代者被引 ≥ 被替换者×0.75 时才替换。",
+      "selection_score = cited_by_count × (1 + type bonus)，用于同量级候选比较。",
+      "homepage selected publications 本轮未解析；没有就纯 citations。",
+      "自动结果需人工确认，尤其是社区昵称、中文姓名与机构。"
+    ]
+  },
+  "selection_mode": "cue_first_all",
+  "cue_cap": 200,
+  "budget_per_work": 12,
+  "budget": {
+    "finding_cue_context": 8,
+    "estimation_coverage": 3,
+    "estimation_random": 1
+  },
+  "focus_areas": [],
+  "field_keywords": [
+    "Topic Modeling",
+    "Natural Language Processing Techniques",
+    "Artificial Intelligence Applications",
+    "Mathematics, Computing, and Information Processing",
+    "Mathematics Education and Pedagogy",
+    "Translation Studies and Practices",
+    "computational",
+    "overthinking",
+    "resources",
+    "o1-like"
+  ],
+  "roster_path": "",
+  "llm": {
+    "enabled": false,
+    "rubric": "v0.6.1",
+    "input_fields": [
+      "quote",
+      "context",
+      "citing_title",
+      "venue",
+      "work_type",
+      "aliases"
+    ],
+    "fallback": "rule",
+    "mode": "rule_only_phaseA"
+  },
+  "cache": {
+    "v3": "cache",
+    "demo": "../scholar_cite_agent_v2/cache"
+  },
+  "output_dir": "C:\\Users\\25716\\Default-Workspace\\scholar_cite_agent_v3\\out\\phaseF\\wangrui",
+  "seed_works": [
+    {
+      "work_key": "Do-NOT-Think-That-Much",
+      "title": "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+      "year": 2025,
+      "doi": "10.48550/arxiv.2412.21187",
+      "arxiv": "2412.21187",
+      "aliases": [
+        "Do NOT Think That Much",
+        "DNTTM",
+        "DNTMOL"
+      ],
+      "alias_meta": [
+        {
+          "alias": "Do NOT Think That Much",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "DNTTM",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        },
+        {
+          "alias": "DNTMOL",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        }
+      ],
+      "kind": "method",
+      "kind_zh": "方法",
+      "type": "method",
+      "contribution": "We introduce novel efficiency metrics from both outcome and process perspectives to evaluate the rational use of computational resources by o1-like models.",
+      "field_keywords": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Artificial Intelligence Applications",
+        "computational",
+        "overthinking",
+        "resources",
+        "o1-like",
+        "during",
+        "processes",
+        "strategies"
+      ],
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 1，type=method（方法），cited_by_count=785，year=2025",
+      "selection_score": 824.25,
+      "citation_count": 785,
+      "openalex_id": "W4405957960",
+      "global_rank": 1,
+      "diversity_round": "top_cited",
+      "venue": "International Conference on Machine Learning"
+    },
+    {
+      "work_key": "DeepMath-103K",
+      "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+      "year": 2026,
+      "doi": "10.48550/arxiv.2504.11456",
+      "arxiv": "2504.11456",
+      "aliases": [
+        "DeepMath-103K"
+      ],
+      "alias_meta": [
+        {
+          "alias": "DeepMath-103K",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "high"
+        }
+      ],
+      "kind": "dataset",
+      "kind_zh": "数据集",
+      "type": "dataset",
+      "contribution": "To this end, we introduce DeepMath-103K, a large-scale mathematical dataset designed with high difficulty (primarily levels 5-9), rigorous decontamination against numerous benchmarks, and verifiable answers for rule-based RL reward.",
+      "field_keywords": [
+        "Topic Modeling",
+        "Mathematics, Computing, and Information Processing",
+        "Mathematics Education and Pedagogy",
+        "mathematical",
+        "large-scale",
+        "verifiable",
+        "reasoning",
+        "advancing"
+      ],
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 2，type=dataset（数据集），cited_by_count=379，year=2026",
+      "selection_score": 386.58,
+      "citation_count": 379,
+      "openalex_id": "W4416052877",
+      "global_rank": 2,
+      "diversity_round": "top_cited",
+      "venue": "International Conference on Learning Representations"
+    },
+    {
+      "work_key": "EHTS",
+      "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+      "year": 2024,
+      "doi": "10.1162/tacl_a_00642",
+      "arxiv": "2305.04118",
+      "aliases": [
+        "Exploring Human-Like Translation Strategy",
+        "EHTS",
+        "EHTSLLM"
+      ],
+      "alias_meta": [
+        {
+          "alias": "Exploring Human-Like Translation Strategy",
+          "alias_source": "auto:title_prefix",
+          "alias_confidence": "medium"
+        },
+        {
+          "alias": "EHTS",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        },
+        {
+          "alias": "EHTSLLM",
+          "alias_source": "auto:acronym",
+          "alias_confidence": "low",
+          "low_confidence": true
+        }
+      ],
+      "kind": "model",
+      "kind_zh": "模型/系统",
+      "type": "model",
+      "contribution": "This work explores this possibility by proposing the MAPS framework, which stands for Multi-Aspect Prompting and Selection.",
+      "field_keywords": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Translation Studies and Practices",
+        "translation",
+        "human",
+        "process",
+        "maps",
+        "have",
+        "aspects",
+        "selection"
+      ],
+      "selection_rule": "auto_top_cited_soft_diverse",
+      "selection_reason": "被引优先（auto_top_cited_soft_diverse）：候选池按 cited_by_count 降序，取前 3 篇；全局第 3，type=model（模型/系统），cited_by_count=297，year=2024",
+      "selection_score": 311.85,
+      "citation_count": 297,
+      "openalex_id": "W4392616472",
+      "global_rank": 3,
+      "diversity_round": "top_cited",
+      "venue": "Transactions of the Association for Computational Linguistics"
+    }
+  ]
+}
